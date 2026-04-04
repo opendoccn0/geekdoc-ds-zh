@@ -9,6 +9,7 @@
 +   [Domino 博客中文翻译](docs/domino-blog/README.md)
 +   [数据科学初步导论](docs/ds-1st-intd/README.md)
 +   [数据科学和人工智能技术笔记](docs/ds-ai-tech-notes/README.md)
++   [数据科学 IPython 笔记本](docs/ds-ipynb/README.md)
 +   [数据中心化的计算导论](docs/dtcntr-intd-cmpt/README.md)
 +   [数据可视化的实践导论](docs/dtviz-prac-intd/README.md)
 +   [FirstRound 博客中文翻译](docs/firstround-blog/README.md)
