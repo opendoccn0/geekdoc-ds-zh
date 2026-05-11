@@ -32,4 +32,5 @@
 +   [用数据讲故事](docs/tlstr-dt/README.md)
 +   [理解模型-视图-控制器](docs/udstd-mvc/README.md)
 +   [统计推断与回归用户指南](docs/usrgd-stat-infr-rgrs/README.md)
++   [程序员的范畴论](docs/程序员的范畴论/README.md)
 +   [贝叶斯网络与 BayesiaLab](docs/贝叶斯网络和_BayesLab/README.md)
