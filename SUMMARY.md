@@ -37,3 +37,4 @@
 +   [贝叶斯网络与 BayesiaLab](docs/贝叶斯网络和_BayesLab/README.md)
 +   [量子信息理论](docs/量子信息论/README.md)
 +   [面向普通人的数据科学与分析](docs/面向普通人的数据科学与分析/README.md)
++   [面向机器学习的数学（MML）](docs/面向机器学习的数学（MML）/README.md)
