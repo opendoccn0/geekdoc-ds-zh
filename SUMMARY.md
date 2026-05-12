@@ -34,6 +34,7 @@
 +   [统计推断与回归用户指南](docs/usrgd-stat-infr-rgrs/README.md)
 +   [从初级角度看高级数据分析](docs/初级视角的高级数据分析/README.md)
 +   [情感分析与观点挖掘](docs/情感分析与观点挖掘/README.md)
++   [数学建模：入门与求解](docs/数学建模：入门与求解/README.md)
 +   [数学建模：计算与交流](docs/数学建模：计算与交流/README.md)
 +   [程序员的范畴论](docs/程序员的范畴论/README.md)
 +   [贝叶斯网络与 BayesiaLab](docs/贝叶斯网络和_BayesLab/README.md)
