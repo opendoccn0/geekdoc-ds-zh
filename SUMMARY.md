@@ -33,6 +33,7 @@
 +   [用数据讲故事](docs/tlstr-dt/README.md)
 +   [理解模型-视图-控制器](docs/udstd-mvc/README.md)
 +   [统计推断与回归用户指南](docs/usrgd-stat-infr-rgrs/README.md)
++   [作为计算机的数据中心](docs/作为计算机的数据中心/README.md)
 +   [信息检索导论](docs/信息检索导论/README.md)
 +   [从初级角度看高级数据分析](docs/初级视角的高级数据分析/README.md)
 +   [图论和复杂网络](docs/图论和复杂网络/README.md)
