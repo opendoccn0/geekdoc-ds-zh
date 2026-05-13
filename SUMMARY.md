@@ -46,6 +46,7 @@
 +   [算法信息论：物理学家和自然科学家的综述](docs/算法信息论：物理学家和自然科学家的综述/README.md)
 +   [算法设计与分析](docs/算法设计与分析/README.md)
 +   [线性规划](docs/线性规划/README.md)
++   [经济学、商业、金融等领域中的预测](docs/经济学、商业、金融等领域中的预测/README.md)
 +   [贝叶斯网络与 BayesiaLab](docs/贝叶斯网络和_BayesLab/README.md)
 +   [量子信息理论](docs/量子信息论/README.md)
 +   [随机算法（Sariel Har-Peled）](docs/随机算法（Sariel_Har-Peled）/README.md)
