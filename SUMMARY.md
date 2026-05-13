@@ -43,6 +43,7 @@
 +   [数学建模：计算与交流](docs/数学建模：计算与交流/README.md)
 +   [数据科学基础](docs/数据科学基础/README.md)
 +   [深度学习的数学导论（arxiv2310.20360）](docs/深度学习的数学导论（arxiv2310.20360）/README.md)
++   [矩阵秘籍书（MatrixCookbook）](docs/矩阵秘籍书（MatrixCookbook）/README.md)
 +   [程序员的范畴论](docs/程序员的范畴论/README.md)
 +   [算法信息论：物理学家和自然科学家的综述](docs/算法信息论：物理学家和自然科学家的综述/README.md)
 +   [算法设计与分析](docs/算法设计与分析/README.md)
