@@ -49,6 +49,7 @@
 +   [算法设计与分析](docs/算法设计与分析/README.md)
 +   [线性规划](docs/线性规划/README.md)
 +   [经济学、商业、金融等领域中的预测](docs/经济学、商业、金融等领域中的预测/README.md)
++   [计算机科学与工程的代数拓扑、微分和优化理论](docs/计算机科学与工程的代数拓扑、微分和优化理论/README.md)
 +   [贝叶斯网络与 BayesiaLab](docs/贝叶斯网络和_BayesLab/README.md)
 +   [量子信息理论](docs/量子信息论/README.md)
 +   [随机算法（Sariel Har-Peled）](docs/随机算法（Sariel_Har-Peled）/README.md)
