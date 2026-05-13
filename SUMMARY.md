@@ -34,6 +34,7 @@
 +   [统计推断与回归用户指南](docs/usrgd-stat-infr-rgrs/README.md)
 +   [信息检索导论](docs/信息检索导论/README.md)
 +   [从初级角度看高级数据分析](docs/初级视角的高级数据分析/README.md)
++   [图论和复杂网络](docs/图论和复杂网络/README.md)
 +   [如何编写良好的科学论文](docs/如何编写良好的科学论文/README.md)
 +   [实用数据清洗——19个必备技巧](docs/实用数据清洗——19个必备技巧/README.md)
 +   [情感分析与观点挖掘](docs/情感分析与观点挖掘/README.md)
