@@ -23,6 +23,7 @@
 +   [线性代数小书](docs/ltl-bk-linalg/README.md)
 +   [极简数学指南](docs/math-ln/README.md)
 +   [数据科学中的数学方法](docs/math-mtd-ds/README.md)
++   [OpenIntro 统计学中文第三版](docs/OpenIntro_统计学中文第三版/README.md)
 +   [基于物理的模拟](docs/phy-sim/README.md)
 +   [从 Python 到 Numpy](docs/py2np/README.md)
 +   [光线追踪之一周末的指南](docs/ray-trc-1wk/README.md)
