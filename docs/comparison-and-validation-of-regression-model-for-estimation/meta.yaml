@@ -1,0 +1,1505 @@
+groups:
+- md: "# Comparison And Validation Of Regression Model For Estimation Of Global Solar\
+    \ Radiation Using Python\n\nMayank Kumar¹\nM.Tech Research Scholar,\nDepartment\
+    \ of Electrical Engineering\nNational Institute of Technology, Jamshedpur\nmayankumar3299@gmail.com\n\
+    \nPrabhat Kumar⁴\nM.Tech Research Scholar,\nDepartment of Electrical Engineering\n\
+    National Institute of Technology, Jamshedpur\nprabhatkumarnc@gmail.com\n\nSoumyadeep\
+    \ Mukherjee²\nM.Tech Research Scholar,\nDepartment of Electrical Engineering\n\
+    National Institute of Technology, Jamshedpur\nsoumyadip.mukherjee41099@gmail.com\n\
+    \nArunjyoti Priyadarshini⁵\nM.Tech Research Scholar,\nDepartment of Electrical\
+    \ Engineering\nNational Institute of Technology, Jamshedpur\nnickyarunjyoti@gmail.com\n\
+    \nSamyak Biswas³\nM.Tech Research Scholar,\nDepartment of Electrical Engineering\n\
+    National Institute of Technology, Jamshedpur\nsamyak.bhs@gmail.com\n\nKumari Namrata⁶\n\
+    Associate Professor,\nDepartment of Electrical Engineering\nNational Institute\
+    \ of Technology, Jamshedpur\nnamrata.ee@nitjsr.ac.in\n\n**Abstract-** The major\
+    \ purpose behind this paper is to compare linear, quadratic and cubic regression\
+    \ analysis for estimation of global solar radiation and validating them by comparing\
+    \ the calculated data with the standard measured data given by metrological department\
+    \ for providing a suitable model for estimation. This paper analyses the Angstrom-Prescott’s\
+    \ model, Ögleman’s model and Samuel’s model are used for estimation of global\
+    \ solar radiation. After the experimental data being collected from the aforesaid\
+    \ models the data is being validated using Mean Absolute Percentage Error, Mean\
+    \ Bias Error, Root Mean Square Error, t-statistic. After the validation, a comparative\
+    \ study of the aforesaid models is done and finally a suitable model has been\
+    \ put forward.\n\n**Keywords-** Extra-terrestrial radiation, Day length, Global\
+    \ radiation, Solar angles, Mean Absolute Percentage Error, Mean Bias Error, Root\
+    \ Mean Square Error, t-statistic\n\n## I. INTRODUCTION\n\nThe terms \"energy crisis\"\
+    \ and \"energy security\" continue to dominate the news these days. As a result\
+    \ of these concerns, there are energy shortages in many regions of the world,\
+    \ as well as a strong demand for energy to meet human needs. Because India's energy\
+    \ crisis is so urgent, it's critical to encourage and expand renewable energy\
+    \ sources like solar energy.\n\nTo make more extensive use of renewable energy\
+    \ sources originating from the sun, one must first determine the availability\
+    \ of solar radiation [1] in a certain area before constructing solar power plants.\
+    \ Figure 1 depicts that the India receives a good amount of solar energy as the\
+    \ tropic of cancer passes through it but yet true potential of solar energy is\
+    \ not being utilized. Availability of solar radiation depends upon climatic changes\
+    \ [2] in chosen area and solar radiation geometry. The geometry of solar radiation\
+    \ includes various angles i.e. (Angle of latitude and Longitude, Solar angle,\
+    \ surface Azimuth angle, Declination angle and Hour angle). Very well-known different\
+    \ models i.e. (Angstrom-Prescott, Ögleman & Samuel) outcomes have been compared\
+    \ to know the availability of solar radiation in a specified area. Also, results\
+    \ of different Regression models like Linear, Quadratic and Cubic models have\
+    \ been compared for places Agra, Goa and Bhopal. Because the latitude of site\
+    \ has a significant impact on estimation models, choosing the best accurate model\
+    \ for each region is essential. By comparing measured and estimated values from\
+    \ many models, the most accurate model can be selected.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_0_0.png)\n\
+    \n### A. Solar angles[3]\n\n- **Declination Angle ($\\delta$):**\n  It can be\
+    \ defined as the angle formed between the equatorial plane of the earth and a\
+    \ line drawn through the earth's centre and the sun. The equation can be given\
+    \ as:\n  $$\\delta = 23.34 \\sin \\frac{360}{365} (284 + n) \\text{ degrees}$$\n\
+    \n- **Solar Altitude Angle ($\\alpha$):**\n  It can be defined as the angle between\
+    \ the sun's central ray and its projection onto a horizontal flat surface which\
+    \ contains the observer.\n\n- **Solar Zenith Angle ($\\theta_z$):**\n  It can\
+    \ be defined as the angle formed between the sun's ray and the normal to the horizontal\
+    \ flat surface.\n\n- **Solar Azimuth Angle ($\\gamma_s$):**\n  It can be defined\
+    \ as the angle formed between the projection of the sun's central ray measured\
+    \ in a clockwise direction on the horizontal flat surface and due south.\n\n##\
+    \ II. PROPOSED SYSTEM\n\nKeeping in mind that the terrestrial users of sun's rays\
+    \ do not get benefited by the nature of energy creation process we have come up\
+    \ with a system in which we measure the average global radiation. For calculating\
+    \ the average global solar radiation we use regression constants in models that\
+    \ are in linear, quadratic and cubic forms as suggested in Angstrom Prescott,\
+    \ Ögleman and Samuel models.\n\nIn this paper we have proposed a system in which\
+    \ we have compared the linear, quadratic and cubic regression analysis to get\
+    \ the most optimised result of the available solar radiation. The results are\
+    \ more precisely figured in tabular form. Further with an intention to conveniently\
+    \ compare the outputs we have presented the results in a graphical form.\n\n###\
+    \ A. Flowchart\n\nFlowchart represents the workflow of the system. At first when\
+    \ the code is initiated, we need to enter the values of various parameters such\
+    \ as the number of days of the year, latitude, empirical values of a and b, etc.\
+    \ After the data is being entered the code will run and calculate the declination\
+    \ angle, the hour angle and the maximum sunshine hour. Using the above obtained\
+    \ data, the average global extra-terrestrial radiation and the average global\
+    \ solar radiation is calculated using Ögleman model, Samuel model and Angstrom-Prescott\
+    \ model.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_1_0.png)\n\n### B. Code Explanation\n\
+    \n- The code majorly consists of three blocks they are as follows:\n  - Parameter\
+    \ calculation\n  - Comparison of different models\n  - Deviation from standard\
+    \ measured value\n- In the first block we have programmed the formulas of different\
+    \ parameters and calculated them.\n- In the second block we have programmed the\
+    \ formulas of regression analysis given by Angstrom-Prescott, Ögleman and Samuel\
+    \ for estimating the average global solar radiation.\n- In the third block we\
+    \ have computational programmed the formulas for calculating the errors between\
+    \ standard measured value and average global solar radiation for different models.\n\
+    \n## III. MODEL AND ESTIMATION\n\n### A. Study Location\n\nIn this paper we have\
+    \ considered three cities for estimation of global solar radiation on horizontal\
+    \ surface i.e., Bhopal, Agra and Goa. The geographical location of Bhopal is 23°17'\
+    \ N, 77°36' E. Bhopal lies in the central part of India. Agra lies within 27°17'\
+    \ N, 78° E.\n\nA city is characterised by the various seasons such as warm winters,\
+    \ hot and dry summers, and a monsoon. As it is close to the sandy Thar Desert\
+    \ to the west, the relatively dry city is Agra, with higher temperature swings\
+    \ than regions further east. Loo, a hot west wind that blows with considerable\
+    \ power primarily in April, May, and June, can induce fatal heatstroke. Monsoon\
+    \ rains often start in the first week of July and last until mid-September. Goa,\
+    \ a tiny emerald land on the west coast of India Goa covers an area of 3702 square\
+    \ kilometres and comprises two North and South Goa are the revenue districts.\
+    \ Goa's borders are determined by the Terekhol River in the north, which separates\
+    \ it from Maharashtra, Karnataka State in the east and south, and the Arabian\
+    \ Sea in the west. The geographical location of the Goa lies within 15°29' N,\
+    \ 74°12' E.\n\n### B. Solar radiation geometry on horizontal surface\n\nMonthly\
+    \ mean daily extra-terrestrial radiation ($\\bar{H}_0$) on horizontal surface\
+    \ can be calculated by using the following experimental equation:\n\n$$\\bar{H}_0\
+    \ = \\frac{24}{\\pi} I_{SC} \\left[1 + 0.0330 \\cos \\left(\\frac{360 \\times\
+    \ n}{365}\\right)\\right] \\times [\\sin \\omega_{ss} \\cos \\varphi \\cos \\\
+    delta + \\omega_{ss} \\sin \\varphi \\sin \\delta]$$\n\n$KJ/m^2 - day$ (1)\n\n\
+    where $I_{SC} = 1367 W/m^2$, is the solar constant, where we have\n\n- n- day\
+    \ of the year,\n- $\\omega_{ss}$- sunshine hour angle of the mean day of the month\
+    \ (in degrees)\n- $\\varphi$- latitude angle (in degrees)\n- $\\delta$- declination\
+    \ angle (in degrees).\n\nThe Cooper's formula can be used to calculate the declination\
+    \ angle ($\\delta$) [4]:\n\n$$\\delta = 23.34 \\sin \\frac{360}{365} (284 + n)$$\
+    \ (2)\n\nwhere n- day of the year starting from January as shown in Table 1. $\\\
+    omega_{ss}$-sunshine hour angle for a location [5],[6] is given by:\n\n$$\\omega_{ss}\
+    \ = \\cos^{-1}(-\\tan \\delta \\tan \\phi)$$ (3)\n\n### C. Regression Models for\
+    \ Analysis:\n\ni. Angstrom-Prescott Model\nThe Angstrom type is the most commonly\
+    \ used regression equation. It is a relationship between a location's solar irradiation\
+    \ and sunshine duration. As shown in the equation below a and b are the regression\
+    \ variables which are dependent on $\\varphi$ (latitude) and seasonal fluctuation.\
+    \ Angstrom is the monthly average daily global sun radiation on a horizontal surface\
+    \ $H_g$ [7]:\n\n$$\\frac{H_g}{H_0} = a + b(m)$$ (4)\nHere $m = \\left(\\frac{S}{S_{max}}\\\
+    right)$ where S is the monthly average daily hours of bright sunshine. $S_{max}$\
+    \ is monthly average of the maximum possible daily hours of sunshine which can\
+    \ be calculated by equation.:\n$$s_{max} = \\left(\\frac{2}{15}\\right) \\omega_{ss}$$\
+    \ (5)\na, b - Angstrom constants and their experimental relation is given by equation:\n\
+    \n$$a = -0.309 + 0.539 \\cos \\phi - 0.0693 E_L + 0.290 \\left(\\frac{S}{S_{max}}\\\
+    right)$$ (6)\n\n$$b = -1.527 - 1.027 \\cos \\phi - 0.0926 E_L - 0.359 \\left(\\\
+    frac{S}{S_{max}}\\right)$$ (7)\n\nii. Ögleman Model\nThe regression model that\
+    \ includes a second order polynomial equational approach towards measuring the\
+    \ average global radiation is the Ögleman equation that correlates In a quadratic\
+    \ form, the global solar radiation to m is shown below [8].\n\n$$\\frac{H_g}{H_0}\
+    \ = 0.145 + 0.845(m) - 0.280(m)^2$$ (8)\n\niii. Samuel Model\nThe cubic form of\
+    \ equation under the regression model is the Samuel model. In the equation given\
+    \ below Samuel proposed the ratio of global to extra-terrestrial radiation as\
+    \ a function of the ration of sunshine hours for third-order polynomials.\n\n\
+    $$\\frac{H_g}{H_0} = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$$ (9)\n\n## IV. METHODS\
+    \ OF VALIDATION\n\nEstimated global solar radiation data at the climatic conditions\
+    \ of Goa, Agra, and Bhopal are compared to data collected by the Indian meteorological\
+    \ department. The comparison is done by four statistical tests [9]:\n\n- Mean\
+    \ Absolute Percentage Error (MAPE),\n- Mean Bias Error (MBE),\n- Root Mean Square\
+    \ Error (RMSE),\n- t-statistics\n\nThese tests determine how accurate the correlations\
+    \ are.\n\n1) Mean Absolute Percentage Error (MAPE):\nThe mean absolute percentage\
+    \ error is a measure of accuracy that is usually"
+  mdcn: "# 基于Python的全球太阳辐射估算回归模型比较与验证\n\nMayank Kumar¹\n硕士研究生，\n电气工程系\n贾姆谢德普尔国家技术学院\n\
+    mayankumar3299@gmail.com\n\nPrabhat Kumar⁴\n硕士研究生，\n电气工程系\n贾姆谢德普尔国家技术学院\nprabhatkumarnc@gmail.com\n\
+    \nSoumyadeep Mukherjee²\n硕士研究生，\n电气工程系\n贾姆谢德普尔国家技术学院\nsoumyadip.mukherjee41099@gmail.com\n\
+    \nArunjyoti Priyadarshini⁵\n硕士研究生，\n电气工程系\n贾姆谢德普尔国家技术学院\nnickyarunjyoti@gmail.com\n\
+    \nSamyak Biswas³\n硕士研究生，\n电气工程系\n贾姆谢德普尔国家技术学院\nsamyak.bhs@gmail.com\n\nKumari\
+    \ Namrata⁶\n副教授，\n电气工程系\n贾姆谢德普尔国家技术学院\nnamrata.ee@nitjsr.ac.in\n\n**摘要-** 本文的主要目的是比较用于估算全球太阳辐射的线性、二次和三次回归分析，并通过将计算数据与气象部门提供的标准测量数据进行比较来验证它们，从而为估算提供一个合适的模型。本文分析了Angstrom-Prescott模型、Ögleman模型和Samuel模型，这些模型被用于估算全球太阳辐射。在从上述模型收集实验数据后，使用平均绝对百分比误差、平均偏差误差、均方根误差和t统计量对数据进行验证。验证后，对上述模型进行了比较研究，最终提出了一个合适的模型。\n\
+    \n**关键词-** 地外辐射，日照时长，全球辐射，太阳角度，平均绝对百分比误差，平均偏差误差，均方根误差，t统计量\n\n## I. 引言\n\n“能源危机”和“能源安全”这些术语如今继续主导着新闻。由于这些担忧，世界许多地区出现了能源短缺，同时为了满足人类需求，对能源的需求也十分迫切。由于印度的能源危机如此紧迫，鼓励和扩大太阳能等可再生能源至关重要。\n\
+    \n为了更广泛地利用源自太阳的可再生能源，首先必须在建设太阳能发电厂之前确定特定区域的太阳辐射可用性[1]。图1显示，由于北回归线穿过印度，印度接收了大量的太阳能，但太阳能的真正潜力尚未得到利用。太阳辐射的可用性取决于所选区域的气候变化[2]和太阳辐射几何学。太阳辐射的几何学包括各种角度，即（经纬度、太阳角度、表面方位角、赤纬角和时角）。本文比较了非常著名的不同模型（即Angstrom-Prescott、Ögleman和Samuel）的结果，以了解特定区域的太阳辐射可用性。同时，还比较了线性、二次和三次等不同回归模型在阿格拉、果阿和博帕尔等地的结果。由于场地的纬度对估算模型有显著影响，因此为每个地区选择最精确的模型至关重要。通过比较多个模型的测量值和估算值，可以选择最精确的模型。\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_0_0.png)\n\n### A. 太阳角度[3]\n\n- **赤纬角\
+    \ ($\\delta$):**\n  它可以定义为地球赤道平面与穿过地心和太阳的直线之间形成的角度。其方程可表示为：\n  $$\\delta = 23.34\
+    \ \\sin \\frac{360}{365} (284 + n) \\text{ degrees}$$\n\n- **太阳高度角 ($\\alpha$):**\n\
+    \  它可以定义为太阳中心光线与其在包含观察者的水平平面上的投影之间的角度。\n\n- **太阳天顶角 ($\\theta_z$):**\n  它可以定义为太阳光线与水平平面法线之间形成的角度。\n\
+    \n- **太阳方位角 ($\\gamma_s$):**\n  它可以定义为太阳中心光线在水平平面上的投影（顺时针方向测量）与正南方向之间形成的角度。\n\n\
+    ## II. 提出的系统\n\n考虑到太阳光线的地面用户无法从能量产生过程中受益，我们提出了一个系统来测量平均全球辐射。为了计算平均全球太阳辐射，我们在模型中使用回归常数，这些模型采用Angstrom\
+    \ Prescott、Ögleman和Samuel模型建议的线性、二次和三次形式。\n\n在本文中，我们提出了一个系统，其中我们比较了线性、二次和三次回归分析，以获得可用太阳辐射的最优化结果。结果以表格形式更精确地呈现。此外，为了方便比较输出，我们以图形形式展示了结果。\n\
+    \n### A. 流程图\n\n流程图表示系统的工作流程。首先，当代码启动时，我们需要输入各种参数的值，例如一年中的天数、纬度、a和b的经验值等。数据输入后，代码将运行并计算赤纬角、时角和最大日照时数。使用上述获得的数据，使用Ögleman模型、Samuel模型和Angstrom-Prescott模型计算平均全球地外辐射和平均全球太阳辐射。\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_1_0.png)\n\n### B. 代码说明\n\n- 代码主要由三个块组成，它们分别是：\n\
+    \  - 参数计算\n  - 不同模型的比较\n  - 与标准测量值的偏差\n- 在第一个块中，我们编写了不同参数的公式并进行了计算。\n- 在第二个块中，我们编写了Angstrom-Prescott、Ögleman和Samuel给出的用于估算平均全球太阳辐射的回归分析公式。\n\
+    - 在第三个块中，我们计算了不同模型的标准测量值与平均全球太阳辐射之间误差的公式。\n\n## III. 模型与估算\n\n### A. 研究地点\n\n\
+    本文考虑了三个城市来估算水平面上的全球太阳辐射，即博帕尔、阿格拉和果阿。博帕尔的地理位置是北纬23°17'，东经77°36'。博帕尔位于印度中部。阿格拉位于北纬27°17'，东经78°以内。\n\
+    \n一个城市的特征是拥有不同的季节，如温暖的冬季、炎热干燥的夏季和季风季节。由于靠近西部的沙质塔尔沙漠，阿格拉是一个相对干燥的城市，温度波动比东部地区更大。Loo是一种强劲的西风，主要在四月、五月和六月吹袭，可能导致致命的中暑。季风雨通常在七月的第一周开始，持续到九月中旬。果阿是印度西海岸上一块小小的翡翠之地，面积为3702平方公里，分为北果阿和南果阿两个收入区。果阿的边界由北部的特雷克霍尔河（将其与马哈拉施特拉邦分开）、东部和南部的卡纳塔克邦以及西部的阿拉伯海确定。果阿的地理位置位于北纬15°29'，东经74°12'以内。\n\
+    \n### B. 水平面上的太阳辐射几何学\n\n水平面上的月平均每日地外辐射 ($\\bar{H}_0$) 可以使用以下实验方程计算：\n\n$$\\bar{H}_0\
+    \ = \\frac{24}{\\pi} I_{SC} \\left[1 + 0.0330 \\cos \\left(\\frac{360 \\times\
+    \ n}{365}\\right)\\right] \\times [\\sin \\omega_{ss} \\cos \\varphi \\cos \\\
+    delta + \\omega_{ss} \\sin \\varphi \\sin \\delta]$$\n\n$KJ/m^2 - day$ (1)\n\n\
+    其中 $I_{SC} = 1367 W/m^2$ 是太阳常数，其中我们有\n\n- n- 一年中的天数，\n- $\\omega_{ss}$- 月平均日的日照时角（以度为单位）\n\
+    - $\\varphi$- 纬度角（以度为单位）\n- $\\delta$- 赤纬角（以度为单位）。\n\n赤纬角 ($\\delta$) 可以使用库珀公式计算[4]：\n\
+    \n$$\\delta = 23.34 \\sin \\frac{360}{365} (284 + n)$$ (2)\n\n其中 n- 从一月开始的一年中的天数，如表1所示。某地的日照时角\
+    \ $\\omega_{ss}$ [5],[6] 由下式给出：\n\n$$\\omega_{ss} = \\cos^{-1}(-\\tan \\delta\
+    \ \\tan \\phi)$$ (3)\n\n### C. 用于分析的回归模型：\n\ni. Angstrom-Prescott模型\nAngstrom类型是最常用的回归方程。它描述了某地的太阳辐照度与日照时长之间的关系。如下方程所示，a和b是回归变量，取决于\
+    \ $\\varphi$（纬度）和季节性波动。Angstrom是水平面上的月平均每日全球太阳辐射 $H_g$ [7]：\n\n$$\\frac{H_g}{H_0}\
+    \ = a + b(m)$$ (4)\n这里 $m = \\left(\\frac{S}{S_{max}}\\right)$，其中 S 是月平均每日日照时数。$S_{max}$\
+    \ 是月平均最大可能每日日照时数，可通过方程计算：\n$$s_{max} = \\left(\\frac{2}{15}\\right) \\omega_{ss}$$\
+    \ (5)\na, b - Angstrom常数，它们的经验关系由方程给出：\n\n$$a = -0.309 + 0.539 \\cos \\phi - 0.0693\
+    \ E_L + 0.290 \\left(\\frac{S}{S_{max}}\\right)$$ (6)\n\n$$b = -1.527 - 1.027\
+    \ \\cos \\phi - 0.0926 E_L - 0.359 \\left(\\frac{S}{S_{max}}\\right)$$ (7)\n\n\
+    ii. Ögleman模型\nÖgleman方程是包含二次多项式方程方法的回归模型，用于测量平均全球辐射。在二次形式中，全球太阳辐射与 m 的关系如下所示[8]。\n\
+    \n$$\\frac{H_g}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$$ (8)\n\niii. Samuel模型\n\
+    回归模型下的三次方程形式是Samuel模型。在下面给出的方程中，Samuel提出全球辐射与地外辐射的比率是日照时数比率的三阶多项式函数。\n\n$$\\frac{H_g}{H_0}\
+    \ = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$$ (9)\n\n## IV. 验证方法\n\n在果阿、阿格拉和博帕尔的气候条件下估算的全球太阳辐射数据与印度气象部门收集的数据进行了比较。比较通过四项统计检验[9]进行：\n\
+    \n- 平均绝对百分比误差 (MAPE)，\n- 平均偏差误差 (MBE)，\n- 均方根误差 (RMSE)，\n- t统计量\n\n这些检验确定了相关性的准确程度。\n\
+    \n1) 平均绝对百分比误差 (MAPE)：\n平均绝对百分比误差是一种通常用于衡量准确性的指标"
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    # Comparison And Validation Of Regression Model For Estimation Of Global Solar
+    Radiation Using Python
+
+
+    Mayank Kumar¹
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    mayankumar3299@gmail.com
+
+
+    Prabhat Kumar⁴
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    prabhatkumarnc@gmail.com
+
+
+    Soumyadeep Mukherjee²
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    soumyadip.mukherjee41099@gmail.com
+
+
+    Arunjyoti Priyadarshini⁵
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    nickyarunjyoti@gmail.com
+
+
+    Samyak Biswas³
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    samyak.bhs@gmail.com
+
+
+    Kumari Namrata⁶
+
+    Associate Professor,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    namrata.ee@nitjsr.ac.in
+
+
+    **Abstract-** The major purpose behind this paper is to compare linear, quadratic
+    and cubic regression analysis for estimation of global solar radiation and validating
+    them by comparing the calculated data with the standard measured data given by
+    metrological department for providing a suitable model for estimation. This paper
+    analyses the Angstrom-Prescott’s model, Ögleman’s model and Samuel’s model are
+    used for estimation of global solar radiation. After the experimental data being
+    collected from the aforesaid models the data is being validated using Mean Absolute
+    Percentage Error, Mean Bias Error, Root Mean Square Error, t-statistic. After
+    the validation, a comparative study of the aforesaid models is done and finally
+    a suitable model has been put forward.
+
+
+    **Keywords-** Extra-terrestrial radiation, Day length, Global radiation, Solar
+    angles, Mean Absolute Percentage Error, Mean Bias Error, Root Mean Square Error,
+    t-statistic
+
+
+    # I. INTRODUCTION
+
+
+    The terms "energy crisis" and "energy security" continue to dominate the news
+    these days. As a result of these concerns, there are energy shortages in many
+    regions of the world, as well as a strong demand for energy to meet human needs.
+    Because India''s energy crisis is so urgent, it''s critical to encourage and expand
+    renewable energy sources like solar energy.
+
+    To make more extensive use of renewable energy sources originating from the sun,
+    one must first determine the availability of solar radiation [1] in a certain
+    area before constructing solar power plants. Figure 1 depicts that the India receives
+    a good amount of solar
+
+
+    energy as the tropic of cancer passes through it but yet true potential of solar
+    energy is not being utilized. Availability of solar radiation depends upon climatic
+    changes [2] in chosen area and solar radiation geometry. The geometry of solar
+    radiation includes various angles i.e. (Angle of latitude and Longitude, Solar
+    angle, surface Azimuth angle, Declination angle and Hour angle). Very well-known
+    different models i.e. (Angstrom-Prescott, Ögleman & Samuel) outcomes have been
+    compared to know the availability of solar radiation in a specified area. Also,
+    results of different Regression models like Linear, Quadratic and Cubic models
+    have been compared for places Agra, Goa and Bhopal. Because the latitude of site
+    has a significant impact on estimation models, choosing the best accurate model
+    for each region is essential. By comparing measured and estimated values from
+    many models, the most accurate model can be selected.
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_0_0.png)'
+  - "[PAGE 1]\n\n# A. Solar angles[3]\n\n+   - **Declination Angle ($\\delta$):**\n\
+    \  It can be defined as the angle formed between the equatorial plane of the earth\
+    \ and a line drawn through the earth's centre and the sun. The equation can be\
+    \ given as:\n  $$\\delta = 23.34 \\sin \\frac{360}{365} (284 + n) \\text{ degrees}$$\n\
+    \n- **Solar Altitude Angle ($\\alpha$):**\n  It can be defined as the angle between\
+    \ the sun's central ray and its projection onto a horizontal flat surface which\
+    \ contains the observer.\n\n- **Solar Zenith Angle ($\\theta_z$):**\n  It can\
+    \ be defined as the angle formed between the sun's ray and the normal to the horizontal\
+    \ flat surface.\n\n- **Solar Azimuth Angle ($\\gamma_s$):**\n  It can be defined\
+    \ as the angle formed between the projection of the sun's central ray measured\
+    \ in a clockwise direction on the horizontal flat surface and due south.\n\n#\
+    \ II. PROPOSED SYSTEM\n\nKeeping in mind that the terrestrial users of sun's rays\
+    \ do not get benefited by the nature of energy creation process we have come up\
+    \ with a system in which we measure the average global radiation. For calculating\
+    \ the average global solar radiation we use regression constants in models that\
+    \ are in linear, quadratic and cubic forms as suggested in Angstrom Prescott,\
+    \ Ögleman and Samuel models.\n\nIn this paper we have proposed a system in which\
+    \ we have compared the linear, quadratic and cubic regression analysis to get\
+    \ the most optimised result of the available solar radiation. The results are\
+    \ more precisely figured in tabular form. Further with an intention to conveniently\
+    \ compare the outputs we have presented the results in a graphical form.\n\n#\
+    \ A. Flowchart\n\nFlowchart represents the workflow of the system. At first when\
+    \ the code is initiated, we need to enter the values of various parameters such\
+    \ as the number of days of the year, latitude, empirical values of a and b, etc.\
+    \ After the data is being entered the code will run and calculate the declination\
+    \ angle, the hour angle and the maximum sunshine hour. Using the above obtained\
+    \ data, the average global extra-terrestrial radiation and the average global\
+    \ solar radiation is calculated using Ögleman model, Samuel model and Angstrom-Prescott\
+    \ model.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_1_0.png)\n\n# B. Code Explanation\n\
+    \n+   - The code majorly consists of three blocks they are as follows:\n  - Parameter\
+    \ calculation\n  - Comparison of different models\n  - Deviation from standard\
+    \ measured value\n- In the first block we have programmed the formulas of different\
+    \ parameters and calculated them.\n- In the second block we have programmed the\
+    \ formulas of regression analysis given by Angstrom- Prescott, Ögleman and Samuel\
+    \ for estimating the average global solar radiation.\n- In the third block we\
+    \ have computational programmed the formulas for calculating the errors between\
+    \ standard measured value and average global solar radiation for different models.\n\
+    \n# III. MODEL AND ESTIMATION\n\n# A. Study Location\n\nIn this paper we have\
+    \ considered three cities for estimation of global solar radiation on horizontal\
+    \ surface i.e., Bhopal, Agra and Goa. The geographical location of Bhopal is 23°17'\
+    \ N, 77°36' E. Bhopal lies in the central part of India. Agra lies within 27°17'\
+    \ N, 78° E.\n\nA city is characterised by the various seasons such as warm winters,\
+    \ hot and dry summers, and a monsoon. As it is close to the sandy Thar Desert\
+    \ to the west, the relatively dry city is Agra, with higher temperature swings\
+    \ than regions further east. Loo, a hot west wind that blows with considerable\
+    \ power primarily in April, May, and June, can induce fatal heatstroke. Monsoon\
+    \ rains often start in the first week of July and last until mid-September. Goa,\
+    \ a tiny emerald land on the west coast of India Goa covers an area of 3702 square\
+    \ kilometres and comprises two North and South Goa are the revenue"
+  - '[PAGE 2]
+
+
+    districts. Goa''s borders are determined by the Terekhol River in the north, which
+    separates it from Maharashtra, Karnataka State in the east and south, and the
+    Arabian Sea in the west. The geographical location of the Goa lies within 15°29''
+    N, 74°12'' E.
+
+
+    # B. Solar radiation geometry on horizontal surface
+
+
+    Monthly mean daily extra-terrestrial radiation ($\bar{H}_0$) on horizontal surface
+    can be calculated by using the following experimental equation:
+
+
+    $$\bar{H}_0 = \frac{24}{\pi} I_{SC} \left[1 + 0.0330 \cos \left(\frac{360 \times
+    n}{365}\right)\right] \times [\sin \omega_{ss} \cos \varphi \cos \delta + \omega_{ss}
+    \sin \varphi \sin \delta]$$
+
+
+    $KJ/m^2 - day$ (1)
+
+
+    where $I_{SC} = 1367 W/m^2$, is the solar constant, where we have
+
+
+    +   - n- day of the year,
+
+    - $\omega_{ss}$- sunshine hour angle of the mean day of the month (in degrees)
+
+    - $\varphi$- latitude angle (in degrees)
+
+    - $\delta$- declination angle (in degrees).
+
+
+    The Cooper''s formula can be used to calculate the declination angle ($\delta$)
+    [4]:
+
+
+    $$\delta = 23.34 \sin \frac{360}{365} (284 + n)$$ (2)
+
+
+    where n- day of the year starting from January as shown in Table 1. $\omega_{ss}$-sunshine
+    hour angle for a location [5],[6] is given by:
+
+
+    $$\omega_{ss} = \cos^{-1}(-\tan \delta \tan \phi)$$ (3)
+
+
+    # C. Regression Models for Analysis:
+
+
+    i. Angstrom-Prescott Model
+
+    The Angstrom type is the most commonly used regression equation. It is a relationship
+    between a location''s solar irradiation and sunshine duration. As shown in the
+    equation below a and b are the regression variables which are dependent on $\varphi$
+    (latitude) and seasonal fluctuation. Angstrom is the monthly average daily global
+    sun radiation on a horizontal surface $H_g$ [7]:
+
+
+    $$\frac{H_g}{H_0} = a + b(m)$$ (4)
+
+    Here $m = \left(\frac{S}{S_{max}}\right)$ where S is the monthly average daily
+    hours of bright sunshine. $S_{max}$ is monthly average of the maximum
+
+
+    possible daily hours of sunshine which can be calculated by equation.:
+
+    $$s_{max} = \left(\frac{2}{15}\right) \omega_{ss}$$ (5)
+
+    a, b - Angstrom constants and their experimental relation is given by equation:
+
+
+    $$a = -0.309 + 0 \cdot 539 \cos \phi - 0.0693 E_L + 0.290 \left(\frac{S}{S_{max}}\right)$$
+    (6)
+
+
+    $$b = -1.527 - 1.027 \cos \phi - 0.0926 E_L - 0.359 \left(\frac{S}{S_{max}}\right)$$
+    (7)
+
+
+    ii. Ögleman Model
+
+    The regression model that includes a second order polynomial equational approach
+    towards measuring the average global radiation is the Ögleman equation that correlates
+    In a quadratic form, the global solar radiation to m is shown below [8].
+
+
+    $$\frac{H_g}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$$ (8)
+
+
+    iii. Samuel Model
+
+    The cubic form of equation under the regression model is the Samuel model. In
+    the equation given below Samuel proposed the ratio of global to extra-terrestrial
+    radiation as a function of the ration of sunshine hours for third-order polynomials.
+
+
+    $$\frac{H_g}{H_0} = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$$ (9)
+
+
+    # IV. METHODS OF VALIDATION
+
+
+    Estimated global solar radiation data at the climatic conditions of Goa, Agra,
+    and Bhopal are compared to data collected by the Indian meteorological department.
+    The comparison is done by four statistical tests [9]:
+
+
+    +   - Mean Absolute Percentage Error (MAPE),
+
+    - Mean Bias Error (MBE),
+
+    - Root Mean Square Error (RMSE),
+
+    - t-statistics
+
+
+    These tests determine how accurate the correlations are.
+
+
+    1) Mean Absolute Percentage Error (MAPE):
+
+    The mean absolute percentage error is a measure of accuracy that is usually'
+- md: "expressed as a percentage of the data. It can be stated as follows:\n\nmodels,\
+    \ we state that Ögleman model is the best approach.\n\n$$MAPE = \\frac{1}{n} \\\
+    sum_{i=1}^{n} \\left( \\frac{H_{mv} - H_{pv}}{H_{mv}} \\right) \\times 100$$ (10)\n\
+    \n2) Mean Bias Error (MBE): The average deviation of the estimated values from\
+    \ the standard measured data is quantified by the mean bias error, which is given\
+    \ by:\n\n$$MBE = \\frac{1}{n} \\sum_{i=1}^{n} (H_{pvi} - H_i)$$ (11)\n\n3) Root\
+    \ Mean Square Error (RMSE): This method is used to measure the variation of estimated\
+    \ values around the standard measured data and gives information for short-term\
+    \ performance. The Root Mean Square Error is expressed as:\n\n$$RMSE = \\sqrt{\\\
+    frac{1}{n} \\sum_{i=1}^{n} (H_{pvi} - H_i)^2}$$ (12)\n\n4) t-statistic (t-stat):\
+    \ As MBE and RMSE doesn't provide a reliable assessment in order to predict the\
+    \ best model this method is employed. It is expressed as:\n\n$$t\\text{-stat}\
+    \ = \\sqrt{\\frac{(n-1)MBE^2}{RMSE^2 - MBE^2}}$$ (13)\n\nwhere,\n- $H_{mv}$ -\
+    \ Measured Value,\n- $H_{pv}$ - Predicted value,\n- n - Total number of observations,\n\
+    - $H_{pvi}$ - $i^{th}$ Predicted Value\n- $H_i$ - $i^{th}$ Real Value.\n\n## V.\
+    \ RESULT AND OBSERVATION\n\n### A. Comparison of Models:\n\nThe above discussed\
+    \ models are used to calculate the average Global Solar Radiation and extra-terrestrial\
+    \ radiation. In this paper we have considered the locations of Goa, Agra and Bhopal.\
+    \ In Table (IV) we have compared the average solar radiation that are measured\
+    \ using the regression models named as Angstrom model, Ögleman model and Samuel\
+    \ model. In Table (III) we have compared the Extra-terrestrial radiation of the\
+    \ above-mentioned places taking into account an entire year. Finally, we have\
+    \ represented the results in graphical form for a more convenient analysis in\
+    \ order to conclude which of the above-mentioned regression models is the most\
+    \ desirable one. From the error analysis of the\n\nTABLE I. DAY CALCULATION\n\n\
+    | Month | Day | Day of the Year (n) |\n|---|---|---|\n| Jan | 17 | 16 |\n| Feb\
+    \ | 16 | 45 |\n| Mar | 16 | 75 |\n| Apr | 15 | 105 |\n| May | 15 | 136 |\n| Jun\
+    \ | 11 | 166 |\n| Jul | 17 | 197 |\n| Aug | 16 | 228 |\n| Sept | 15 | 259 |\n\
+    | Oct | 15 | 289 |\n| Nov | 14 | 320 |\n| Dec | 10 | 350 |\n\nTABLE II. REGRESSION\
+    \ MODEL\n\n| Model No. | Regression Equation | Model Type |\n|---|---|---|\n|\
+    \ 1 | $\\frac{Hg}{H_0} = a + b(m)$ | Linear |\n| 2 | $\\frac{Hg}{H_0} = 0.145\
+    \ + 0.845(m) - 0.280(m)^2$ | Quadratic |\n| 3 | $\\frac{Hg}{H_0} = -0.14 + 2.52(m)\
+    \ - 3.71(m)^2 + 2.24(m)^3$ | Cubic |\n\nHere, $Kt = \\frac{Hg}{H_0}$ is called\
+    \ measured clearance index.\n\nTABLE III. EXTRA-TERRESTRIAL RADIATION\n\n| Place\
+    \ | GOA | AGRA | BHOPAL |\n|---|---|---|---|\n| Month | Ho (KJ/m²-day) | Ho (KJ/m²-day)\
+    \ | Ho (KJ/m²-day) |\n| Jan | 27596.234 | 21386.59106 | 23386.357 |\n| Feb | 32713.288\
+    \ | 27211.76983 | 29036.994 |\n| Mar | 35798.907 | 32442.44413 | 33639.665 |\n\
+    | Apr | 37102.503 | 36296.61411 | 36714.797 |\n| May | 38713.1 | 40124.70295 |\
+    \ 39853.414 |\n| Jun | 40856.812 | 43442.41428 | 42807.276 |\n| Jul | 40744.084\
+    \ | 42817.98895 | 42345.577 |\n| Aug | 39271.782 | 39371.36966 | 39516.316 |\n\
+    | Sep | 36101.47 | 33334.66802 | 34580.351 |\n| Oct | 32416.965 | 27787.39105\
+    \ | 29351.261 |\n| Nov | 29424.048 | 23939.95067 | 25222.748 |\n| Dec | 28314.33\
+    \ | 21404.31858 | 23611.773 |\n\nTABLE IV. COMPARISON OF REGRESSION MODEL\n\n\
+    | Model | Angstrom-Prescott | Angstrom-Prescott | Angstrom-Prescott | Ögleman\
+    \ | Ögleman | Ögleman | Samuel | Samuel | Samuel |\n|---|---|---|---|---|---|---|---|---|---|\n\
+    | Place | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL |\n\
+    | Month | Hg (Kilojoule / m²-day) | Hg (Kilojoule / m²-day) | Hg (Kilojoule /\
+    \ m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule\
+    \ / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule\
+    \ / m²-day) |\n| Jan | 20099.389 | 15236.316 | 16461.6608 | 18657.324 | 13820.83957\
+    \ | 15608.747 | 20592.045 | 14086.627 | 16763.955 |\n| Feb | 23738.95 | 20281.217\
+    \ | 20807.118 | 22053.732 | 18173.3167 | 19639.155 | 24185.097 | 19542.395 | 21695.272\
+    \ |\n| Mar | 24730.771 | 24673.885 | 24398.982 | 23175.784 | 21970.83808 | 22951.865\
+    \ | 23677.524 | 24343.647 | 25894.436 |\n| Apr | 23974.563 | 27881.088 | 26589.001\
+    \ | 22587.009 | 24745.41916 | 25022.871 | 21816.264 | 27863.255 | 28154.096 |\n\
+    | May | 22871.9 | 30746.077 | 28798.147 | 21453.448 | 27310.59534 | 27118.926\
+    \ | 20250.772 | 30626.959 | 30392.6607 |\n| Jun | 19257.126 | 32002.116 | 28285.534\
+    \ | 16789.77 | 28773.72437 | 27155.7203 | 15880.239 | 30463.308 | 27083.794 |\n\
+    | Jul | 18638.125 | 27463.967 | 21302.875 | 15973.376 | 25400.48045 | 20243.322\
+    \ | 14931.637 | 24250.101 | 19285.128 |\n| Aug | 18723.064 | 24757.298 | 19009.122\
+    \ | 16423.298 | 22949.8439 | 17852.726 | 15580.643 | 21798.104 | 17037.071 |\n\
+    | Sep | 19304.428 | 22562.604 | 21049.265 | 17735.186 | 20693.02027 | 20365.224\
+    \ | 16861.981 | 20243.806 | 19396.943 |\n| Oct | 20420.343 | 20950.930 | 20649.717\
+    \ | 19240.261 | 18707.28132 | 19582.256 | 18372.195 | 20453.826 | 21015.495 |\n\
+    | Nov | 21101.55 | 18306.916 | 18104.5901 | 19651.872 | 16272.35407 | 17080.493\
+    \ | 21134.654 | 18187.597 | 18922.615 |\n| Dec | 20604.66 | 16020.470 | 16883.401\
+    \ | 19130.037 | 14337.1469 | 15944.815 | 21081.781 | 15509.117 | 17551.642 |\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_4_0.png)\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_4_1.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_4_2.png)\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_4_3.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_4_4.png)\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_0.png)\n\
+    \n- The statistical analysis reveals that Angstrom Prescott Model registered the\
+    \ highest deviation of solar radiation from standard measured value in all three\
+    \ cities whereas, the Samuel Model predicted the lowest deviation of solar radiation\
+    \ from standard measured value in Goa.\n- The Ögleman Model gave results closer\
+    \ to the standard values taken from the meteorological department. Hence it can\
+    \ be concluded that the Ögleman Model is the most preferred model for estimation\
+    \ for solar radiation for Bhopal and Agra.\n- These method of estimation of solar\
+    \ radiation are very useful for all cities in India and is also very useful in\
+    \ near future for Solar PV applications.\n- The results also reveal that there\
+    \ is a correlation between calculated and measured data.\n- Variations are also\
+    \ due to the cloudy nature of the atmosphere.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_1.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_5_2.png)\n\nFig.3. Plots of observation\n\
+    \n## REFERENCES\n\n## VI. CONCLUSION\n\n- [1] Fröhlich, C., Brusa, R.W. Solar\
+    \ radiation and its variation in time. *Sol Phys* **74**, 209–215 (1981). https://doi.org/10.1007/BF00151291\n\
+    - [2] Sukhatme, Suhas P., Sukhatme, K.. Solar Energy: Principles of Thermal Collection\
+    \ and Storage. India: Tata McGraw-Hill, 1996.\n- [3] Duffie, John A.., Beckman,\
+    \ William A.. Solar engineering of thermal processes. United States: Wiley, 2006.\n\
+    - [4] Cooper, P.I., 1969. The absorption of solar radiation in solar stills. Sol.\
+    \ Energy 12, 3.\n- [5] Solanki, C.S., 2011. Solar Photo Voltaic Fundamental, Technologies\
+    \ and Applications', second ed. PHI Learning Pvt. Ltd., New Delhi, p. 301.\n-\
+    \ [6] Solanki, C.S., Sangani, C.S., 2008. Estimation of monthly average direct\
+    \ normal solar radiation using elevation angle for any location. Sol. Energy Mater.\
+    \ Sol. Cells 92, 38–44\n- [7] Angstrom, A., 1924. Solar and terrestrial radiation.\
+    \ Q. J. T. Met. Soc. 50, 121–126.\n- [8] K. Namrata, S. Sharma and S. Saksena,\
+    \ \"Comparison of Different Models for Estimation of Global Solar Radiation in\
+    \ Jharkhand (India) Region,\" *Smart Grid and Renewable Energy*, Vol. 4 No. 4,\
+    \ 2013, pp. 348-352. doi: 10.4236/sgre.2013.44041\n- [9] Shukla, K. N.; Rangnekar,\
+    \ Saroj; Sudhakar, K. (2015) : Comparative study of isotropic and anisotropic\
+    \ sky models to estimate solar radiation incident on tilted surface: A case study\
+    \ for Bhopal, India, Energy Reports, ISSN 2352-4847, Elsevier, Amsterdam, Vol.\
+    \ 1, pp. 96-103, http://dx.doi.org/10.1016/j.egyr.2015.03.003\n\n- In this paper\
+    \ we have analysed a number of well-known models for the purpose of estimation\
+    \ of solar radiation components on horizontal surfaces.\n- The models namely include\
+    \ the Angstrom Prescott Model, the Ögleman Model and the Samuel Model.\n- For\
+    \ estimation of the best models, we generally compare the calculated values with\
+    \ the standard values available by the Indian meteorological department.\n- This\
+    \ comparison is done with the help of four statistical test:\n    - Mean Absolute\
+    \ Percentage Error (MAPE)\n    - Mean Bias Error (MBE)\n    - Root Mean Square\
+    \ Error (RMSE)\n    - t-Statistic (t-stat)"
+  mdcn: "表示为数据的百分比。可以表述如下：\n\n模型，我们指出Ögleman模型是最佳方法。\n\n$$MAPE = \\frac{1}{n} \\sum_{i=1}^{n}\
+    \ \\left( \\frac{H_{mv} - H_{pv}}{H_{mv}} \\right) \\times 100$$ (10)\n\n2) 平均偏差误差\
+    \ (MBE)：平均偏差误差用于量化估计值与标准测量数据之间的平均偏差，其计算公式为：\n\n$$MBE = \\frac{1}{n} \\sum_{i=1}^{n}\
+    \ (H_{pvi} - H_i)$$ (11)\n\n3) 均方根误差 (RMSE)：此方法用于衡量估计值围绕标准测量数据的波动情况，并提供短期性能信息。均方根误差表示为：\n\
+    \n$$RMSE = \\sqrt{\\frac{1}{n} \\sum_{i=1}^{n} (H_{pvi} - H_i)^2}$$ (12)\n\n4)\
+    \ t-统计量 (t-stat)：由于MBE和RMSE无法提供可靠的评估来预测最佳模型，因此采用此方法。其表示为：\n\n$$t\\text{-stat}\
+    \ = \\sqrt{\\frac{(n-1)MBE^2}{RMSE^2 - MBE^2}}$$ (13)\n\n其中，\n- $H_{mv}$ - 测量值，\n\
+    - $H_{pv}$ - 预测值，\n- n - 观测总数，\n- $H_{pvi}$ - 第$i$个预测值\n- $H_i$ - 第$i$个真实值。\n\n\
+    ## V. 结果与观察\n\n### A. 模型比较：\n\n上述讨论的模型用于计算平均全球太阳辐射和地球外辐射。本文考虑了果阿、阿格拉和博帕尔的地点。在表(IV)中，我们比较了使用名为Angstrom模型、Ögleman模型和Samuel模型的回归模型测量的平均太阳辐射。在表(III)中，我们考虑了全年的情况，比较了上述地点的地球外辐射。最后，我们以图形形式呈现结果，以便进行更便捷的分析，从而得出上述回归模型中哪一个最理想。从\n\
+    \n表 I. 天数计算\n\n| 月份 | 日期 | 年内天数 (n) |\n|---|---|---|\n| 一月 | 17 | 16 |\n| 二月 |\
+    \ 16 | 45 |\n| 三月 | 16 | 75 |\n| 四月 | 15 | 105 |\n| 五月 | 15 | 136 |\n| 六月 | 11\
+    \ | 166 |\n| 七月 | 17 | 197 |\n| 八月 | 16 | 228 |\n| 九月 | 15 | 259 |\n| 十月 | 15\
+    \ | 289 |\n| 十一月 | 14 | 320 |\n| 十二月 | 10 | 350 |\n\n表 II. 回归模型\n\n| 模型编号 | 回归方程\
+    \ | 模型类型 |\n|---|---|---|\n| 1 | $\\frac{Hg}{H_0} = a + b(m)$ | 线性 |\n| 2 | $\\\
+    frac{Hg}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$ | 二次 |\n| 3 | $\\frac{Hg}{H_0}\
+    \ = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$ | 三次 |\n\n此处，$Kt = \\frac{Hg}{H_0}$\
+    \ 称为测量透明指数。\n\n表 III. 地球外辐射\n\n| 地点 | 果阿 | 阿格拉 | 博帕尔 |\n|---|---|---|---|\n| 月份\
+    \ | Ho (千焦/平方米-天) | Ho (千焦/平方米-天) | Ho (千焦/平方米-天) |\n| 一月 | 27596.234 | 21386.59106\
+    \ | 23386.357 |\n| 二月 | 32713.288 | 27211.76983 | 29036.994 |\n| 三月 | 35798.907\
+    \ | 32442.44413 | 33639.665 |\n| 四月 | 37102.503 | 36296.61411 | 36714.797 |\n\
+    | 五月 | 38713.1 | 40124.70295 | 39853.414 |\n| 六月 | 40856.812 | 43442.41428 | 42807.276\
+    \ |\n| 七月 | 40744.084 | 42817.98895 | 42345.577 |\n| 八月 | 39271.782 | 39371.36966\
+    \ | 39516.316 |\n| 九月 | 36101.47 | 33334.66802 | 34580.351 |\n| 十月 | 32416.965\
+    \ | 27787.39105 | 29351.261 |\n| 十一月 | 29424.048 | 23939.95067 | 25222.748 |\n\
+    | 十二月 | 28314.33 | 21404.31858 | 23611.773 |\n\n表 IV. 回归模型比较\n\n| 模型 | Angstrom-Prescott\
+    \ | Angstrom-Prescott | Angstrom-Prescott | Ögleman | Ögleman | Ögleman | Samuel\
+    \ | Samuel | Samuel |\n|---|---|---|---|---|---|---|---|---|---|\n| 地点 | 果阿 |\
+    \ 阿格拉 | 博帕尔 | 果阿 | 阿格拉 | 博帕尔 | 果阿 | 阿格拉 | 博帕尔 |\n| 月份 | Hg (千焦 / 平方米-天) | Hg (千焦\
+    \ / 平方米-天) | Hg (千焦 / 平方米-天) | Hog (千焦 / 平方米-天) | Hog (千焦 / 平方米-天) | Hog (千焦 /\
+    \ 平方米-天) | Hsg (千焦 / 平方米-天) | Hsg (千焦 / 平方米-天) | Hsg (千焦 / 平方米-天) |\n| 一月 | 20099.389\
+    \ | 15236.316 | 16461.6608 | 18657.324 | 13820.83957 | 15608.747 | 20592.045 |\
+    \ 14086.627 | 16763.955 |\n| 二月 | 23738.95 | 20281.217 | 20807.118 | 22053.732\
+    \ | 18173.3167 | 19639.155 | 24185.097 | 19542.395 | 21695.272 |\n| 三月 | 24730.771\
+    \ | 24673.885 | 24398.982 | 23175.784 | 21970.83808 | 22951.865 | 23677.524 |\
+    \ 24343.647 | 25894.436 |\n| 四月 | 23974.563 | 27881.088 | 26589.001 | 22587.009\
+    \ | 24745.41916 | 25022.871 | 21816.264 | 27863.255 | 28154.096 |\n| 五月 | 22871.9\
+    \ | 30746.077 | 28798.147 | 21453.448 | 27310.59534 | 27118.926 | 20250.772 |\
+    \ 30626.959 | 30392.6607 |\n| 六月 | 19257.126 | 32002.116 | 28285.534 | 16789.77\
+    \ | 28773.72437 | 27155.7203 | 15880.239 | 30463.308 | 27083.794 |\n| 七月 | 18638.125\
+    \ | 27463.967 | 21302.875 | 15973.376 | 25400.48045 | 20243.322 | 14931.637 |\
+    \ 24250.101 | 19285.128 |\n| 八月 | 18723.064 | 24757.298 | 19009.122 | 16423.298\
+    \ | 22949.8439 | 17852.726 | 15580.643 | 21798.104 | 17037.071 |\n| 九月 | 19304.428\
+    \ | 22562.604 | 21049.265 | 17735.186 | 20693.02027 | 20365.224 | 16861.981 |\
+    \ 20243.806 | 19396.943 |\n| 十月 | 20420.343 | 20950.930 | 20649.717 | 19240.261\
+    \ | 18707.28132 | 19582.256 | 18372.195 | 20453.826 | 21015.495 |\n| 十一月 | 21101.55\
+    \ | 18306.916 | 18104.5901 | 19651.872 | 16272.35407 | 17080.493 | 21134.654 |\
+    \ 18187.597 | 18922.615 |\n| 十二月 | 20604.66 | 16020.470 | 16883.401 | 19130.037\
+    \ | 14337.1469 | 15944.815 | 21081.781 | 15509.117 | 17551.642 |\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_4_0.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_4_1.png)\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_4_2.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_4_3.png)\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_4_4.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_5_0.png)\n\n- 统计分析显示，Angstrom Prescott模型在所有三个城市中记录到的太阳辐射与标准测量值的偏差最大，而Samuel模型在果阿预测的太阳辐射与标准测量值的偏差最小。\n\
+    - Ögleman模型给出的结果更接近气象部门提供的标准值。因此可以得出结论，Ögleman模型是估算博帕尔和阿格拉太阳辐射的首选模型。\n- 这些太阳辐射估算方法对印度所有城市都非常有用，并且在不久的将来对太阳能光伏应用也非常有用。\n\
+    - 结果还表明，计算数据与测量数据之间存在相关性。\n- 变化也与大气的多云特性有关。\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_1.png)\n\
+    \n![](img/61a9587ac05aec35b1ef070aee29a39d_5_2.png)\n\n图3. 观测图\n\n## 参考文献\n\n\
+    ## VI. 结论\n\n- [1] Fröhlich, C., Brusa, R.W. Solar radiation and its variation\
+    \ in time. *Sol Phys* **74**, 209–215 (1981). https://doi.org/10.1007/BF00151291\n\
+    - [2] Sukhatme, Suhas P., Sukhatme, K.. Solar Energy: Principles of Thermal Collection\
+    \ and Storage. India: Tata McGraw-Hill, 1996.\n- [3] Duffie, John A.., Beckman,\
+    \ William A.. Solar engineering of thermal processes. United States: Wiley, 2006.\n\
+    - [4] Cooper, P.I., 1969. The absorption of solar radiation in solar stills. Sol.\
+    \ Energy 12, 3.\n- [5] Solanki, C.S., 2011. Solar Photo Voltaic Fundamental, Technologies\
+    \ and Applications', second ed. PHI Learning Pvt. Ltd., New Delhi, p. 301.\n-\
+    \ [6] Solanki, C.S., Sangani, C.S., 2008. Estimation of monthly average direct\
+    \ normal solar radiation using elevation angle for any location. Sol. Energy Mater.\
+    \ Sol. Cells 92, 38–44\n- [7] Angstrom, A., 1924. Solar and terrestrial radiation.\
+    \ Q. J. T. Met. Soc. 50, 121–126.\n- [8] K. Namrata, S. Sharma and S. Saksena,\
+    \ \"Comparison of Different Models for Estimation of Global Solar Radiation in\
+    \ Jharkhand (India) Region,\" *Smart Grid and Renewable Energy*, Vol. 4 No. 4,\
+    \ 2013, pp. 348-352. doi: 10.4236/sgre.2013.44041\n- [9] Shukla, K. N.; Rangnekar,\
+    \ Saroj; Sudhakar, K. (2015) : Comparative study of isotropic and anisotropic\
+    \ sky models to estimate solar radiation incident on tilted surface: A case study\
+    \ for Bhopal, India, Energy Reports, ISSN 2352-4847, Elsevier, Amsterdam, Vol.\
+    \ 1, pp. 96-103, http://dx.doi.org/10.1016/j.egyr.2015.03.003\n\n- 本文分析了多种用于估算水平面太阳辐射分量的知名模型。\n\
+    - 这些模型包括Angstrom Prescott模型、Ögleman模型和Samuel模型。\n- 为了估算最佳模型，我们通常将计算值与印度气象部门提供的标准值进行比较。\n\
+    - 此比较借助四种统计检验完成：\n    - 平均绝对百分比误差 (MAPE)\n    - 平均偏差误差 (MBE)\n    - 均方根误差 (RMSE)\n\
+    \    - t-统计量 (t-stat)"
+  merge: 1
+  raw:
+  - '[PAGE 3]
+
+
+    expressed as a percentage of the data. It can be stated as follows:
+
+
+    models, we state that Ögleman model is the best approach.
+
+
+    $$MAPE = \frac{1}{n} \sum_{i=1}^{n} \left( \frac{H_{mv} - H_{pv}}{H_{mv}} \right)
+    \times 100$$ (10)
+
+
+    2) Mean Bias Error (MBE): The average deviation of the estimated values from the
+    standard measured data is quantified by the mean bias error, which is given by:
+
+
+    $$MBE = \frac{1}{n} \sum_{i=1}^{n} (H_{pvi} - H_i)$$ (11)
+
+
+    3) Root Mean Square Error (RMSE): This method is used to measure the variation
+    of estimated values around the standard measured data and gives information for
+    short-term performance. The Root Mean Square Error is expressed as:
+
+
+    $$RMSE = \sqrt{\frac{1}{n} \sum_{i=1}^{n} (H_{pvi} - H_i)^2}$$ (12)
+
+
+    4) t -statistic (t -stat): As MBE and RMSE doesn''t provide a reliable assessment
+    in order to predict the best model this method is employed. It is expressed as:
+
+
+    $$t\text{-stat} = \sqrt{\frac{(n-1)MBE^2}{RMSE^2 - MBE^2}}$$ (13)
+
+
+    where,
+
+    - $H_{mv}$ -Measured Value,
+
+    - $H_{pv}$ - Predicted value,
+
+    - n - Total number of observations,
+
+    - $H_{pvi}$ - $i^{th}$ Predicted Value
+
+    - $H_i$ - $i^{th}$ Real Value.
+
+
+    # V. RESULT AND OBSERVATION
+
+
+    # A. Comparison of Models:
+
+
+    The above discussed models are used to calculate the average Global Solar Radiation
+    and extra-terrestrial radiation. In this paper we have considered the locations
+    of Goa, Agra and Bhopal. In Table (IV) we have compared the average solar radiation
+    that are measured using the regression models named as Angstrom model, Ögleman
+    model and Samuel model. In Table (III) we have compared the Extra-terrestrial
+    radiation of the above-mentioned places taking into account an entire year. Finally,
+    we have represented the results in graphical form for a more convenient analysis
+    in order to conclude which of the above-mentioned regression models is the most
+    desirable one. From the error analysis of the
+
+
+    TABLE I. DAY CALCULATION
+
+
+    | Month | Day | Day of the Year (n) |
+
+    |---|---|---|
+
+    | Jan | 17 | 16 |
+
+    | Feb | 16 | 45 |
+
+    | Mar | 16 | 75 |
+
+    | Apr | 15 | 105 |
+
+    | May | 15 | 136 |
+
+    | Jun | 11 | 166 |
+
+    | Jul | 17 | 197 |
+
+    | Aug | 16 | 228 |
+
+    | Sept | 15 | 259 |
+
+    | Oct | 15 | 289 |
+
+    | Nov | 14 | 320 |
+
+    | Dec | 10 | 350 |
+
+
+    TABLE II. REGRESSION MODEL
+
+
+    | Model No. | Regression Equation | Model Type |
+
+    |---|---|---|
+
+    | 1 | $\frac{Hg}{H_0} = a + b(m)$ | Linear |
+
+    | 2 | $\frac{Hg}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$ | Quadratic |
+
+    | 3 | $\frac{Hg}{H_0} = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$ | Cubic |
+
+
+    Here, $Kt = \frac{Hg}{H_0}$ is called measured clearance index.
+
+
+    TABLE III. EXTRA-TERRESTRIAL RADIATION
+
+
+    | Place | GOA | AGRA | BHOPAL |
+
+    |---|---|---|---|
+
+    | Month | Ho (KJ/m²-day) | Ho (KJ/m²-day) | Ho (KJ/m²-day) |
+
+    | Jan | 27596.234 | 21386.59106 | 23386.357 |
+
+    | Feb | 32713.288 | 27211.76983 | 29036.994 |
+
+    | Mar | 35798.907 | 32442.44413 | 33639.665 |
+
+    | Apr | 37102.503 | 36296.61411 | 36714.797 |
+
+    | May | 38713.1 | 40124.70295 | 39853.414 |
+
+    | Jun | 40856.812 | 43442.41428 | 42807.276 |
+
+    | Jul | 40744.084 | 42817.98895 | 42345.577 |
+
+    | Aug | 39271.782 | 39371.36966 | 39516.316 |
+
+    | Sep | 36101.47 | 33334.66802 | 34580.351 |
+
+    | Oct | 32416.965 | 27787.39105 | 29351.261 |
+
+    | Nov | 29424.048 | 23939.95067 | 25222.748 |
+
+    | Dec | 28314.33 | 21404.31858 | 23611.773 |'
+  - '[PAGE 4]
+
+
+    # TABLE IV COMPARISION OF REGRESSION MODEL
+
+
+    | Model | Angstrom-Prescott | Angstrom-Prescott | Angstrom-Prescott | Ögleman
+    | Ögleman | Ögleman | Samuel | Samuel | Samuel |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Place | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL |
+
+    | Month | Hg (Kilojoule / m²-day) | Hg (Kilojoule / m²-day) | Hg (Kilojoule /
+    m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule
+    / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule
+    / m²-day) |
+
+    | Jan | 20099.389 | 15236.316 | 16461.6608 | 18657.324 | 13820.83957 | 15608.747
+    | 20592.045 | 14086.627 | 16763.955 |
+
+    | Feb | 23738.95 | 20281.217 | 20807.118 | 22053.732 | 18173.3167 | 19639.155
+    | 24185.097 | 19542.395 | 21695.272 |
+
+    | Mar | 24730.771 | 24673.885 | 24398.982 | 23175.784 | 21970.83808 | 22951.865
+    | 23677.524 | 24343.647 | 25894.436 |
+
+    | Apr | 23974.563 | 27881.088 | 26589.001 | 22587.009 | 24745.41916 | 25022.871
+    | 21816.264 | 27863.255 | 28154.096 |
+
+    | May | 22871.9 | 30746.077 | 28798.147 | 21453.448 | 27310.59534 | 27118.926
+    | 20250.772 | 30626.959 | 30392.6607 |
+
+    | Jun | 19257.126 | 32002.116 | 28285.534 | 16789.77 | 28773.72437 | 27155.7203
+    | 15880.239 | 30463.308 | 27083.794 |
+
+    | Jul | 18638.125 | 27463.967 | 21302.875 | 15973.376 | 25400.48045 | 20243.322
+    | 14931.637 | 24250.101 | 19285.128 |
+
+    | Aug | 18723.064 | 24757.298 | 19009.122 | 16423.298 | 22949.8439 | 17852.726
+    | 15580.643 | 21798.104 | 17037.071 |
+
+    | Sep | 19304.428 | 22562.604 | 21049.265 | 17735.186 | 20693.02027 | 20365.224
+    | 16861.981 | 20243.806 | 19396.943 |
+
+    | Oct | 20420.343 | 20950.930 | 20649.717 | 19240.261 | 18707.28132 | 19582.256
+    | 18372.195 | 20453.826 | 21015.495 |
+
+    | Nov | 21101.55 | 18306.916 | 18104.5901 | 19651.872 | 16272.35407 | 17080.493
+    | 21134.654 | 18187.597 | 18922.615 |
+
+    | Dec | 20604.66 | 16020.470 | 16883.401 | 19130.037 | 14337.1469 | 15944.815
+    | 21081.781 | 15509.117 | 17551.642 |
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_0.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_1.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_2.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_3.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_4.png)'
+  - "[PAGE 5]\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_0.png)\n\n+   - The statistical\
+    \ analysis reveals that Angstrom Prescott Model registered the highest deviation\
+    \ of solar radiation from standard measured value in all three cities whereas,\
+    \ the Samuel Model predicted the lowest deviation of solar radiation from standard\
+    \ measured value in Goa.\n- The Ögleman Model gave results closer to the standard\
+    \ values taken from the meteorological department. Hence it can be concluded that\
+    \ the Ögleman Model is the most preferred model for estimation for solar radiation\
+    \ for Bhopal and Agra.\n- These method of estimation of solar radiation are very\
+    \ useful for all cities in India and is also very useful in near future for Solar\
+    \ PV applications.\n- The results also reveal that there is a correlation between\
+    \ calculated and measured data.\n- Variations are also due to the cloudy nature\
+    \ of the atmosphere.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_1.png)\n\n\
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_5_2.png)\n\nFig.3. Plots of observation\n\
+    \n# REFERENCES\n\n# VI. CONCLUSION\n\n+   [1] Fröhlich, C., Brusa, R.W. Solar\
+    \ radiation and its variation in time. *Sol Phys* **74**, 209–215 (1981). https://doi.org/10.1007/BF00151291\n\
+    [2] Sukhatme, Suhas P., Sukhatme, K.. Solar Energy: Principles of Thermal Collection\
+    \ and Storage. India: Tata McGraw-Hill, 1996.\n[3] Duffie, John A.., Beckman,\
+    \ William A.. Solar engineering of thermal processes. United States: Wiley, 2006.\n\
+    [4] Cooper, P.I., 1969. The absorption of solar radiation in solar stills. Sol.\
+    \ Energy 12, 3.\n[5] Solanki, C.S., 2011. Solar Photo Voltaic Fundamental, Technologies\
+    \ and Applications', second ed. PHI Learning Pvt. Ltd., New Delhi, p. 301.\n[6]\
+    \ Solanki, C.S., Sangani, C.S., 2008. Estimation of monthly average direct normal\
+    \ solar radiation using elevation angle for any location. Sol. Energy Mater. Sol.\
+    \ Cells 92, 38–44\n[7] Angstrom, A., 1924. Solar and terrestrial radiation. Q.\
+    \ J. T. Met. Soc. 50, 121–126.\n[8] K. Namrata, S. Sharma and S. Saksena, \"Comparison\
+    \ of Different Models for Estimation of Global Solar Radiation in Jharkhand (India)\
+    \ Region,\" *Smart Grid and Renewable Energy*, Vol. 4 No. 4, 2013, pp. 348-352.\
+    \ doi: 10.4236/sgre.2013.44041\n[9] Shukla, K. N.; Rangnekar, Saroj; Sudhakar,\
+    \ K. (2015) : Comparative study of isotropic and anisotropic sky models to estimate\
+    \ solar radiation incident on tilted surface: A case study for Bhopal, India,\
+    \ Energy Reports, ISSN 2352-4847, Elsevier, Amsterdam, Vol. 1, pp. 96-103, http://dx.doi.org/10.1016/j.egyr.2015.03.003\n\
+    \n+   - In this paper we have analysed a number of well-known models for the purpose\
+    \ of estimation of solar radiation components on horizontal surfaces.\n- The models\
+    \ namely include the Angstrom Prescott Model, the Ögleman Model and the Samuel\
+    \ Model.\n- For estimation of the best models, we generally compare the calculated\
+    \ values with the standard values available by the Indian meteorological department.\n\
+    - This comparison is done with the help of four statistical test:\n    - Mean\
+    \ Absolute Percentage Error (MAPE)\n    - Mean Bias Error (MBE)\n    - Root Mean\
+    \ Square Error (RMSE)\n    - t-Statistic (t-stat)"
+pages:
+- img_proc: true
+  md: '# Comparison And Validation Of Regression Model For Estimation Of Global Solar
+    Radiation Using Python
+
+
+    Mayank Kumar¹
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    mayankumar3299@gmail.com
+
+
+    Prabhat Kumar⁴
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    prabhatkumarnc@gmail.com
+
+
+    Soumyadeep Mukherjee²
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    soumyadip.mukherjee41099@gmail.com
+
+
+    Arunjyoti Priyadarshini⁵
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    nickyarunjyoti@gmail.com
+
+
+    Samyak Biswas³
+
+    M.Tech Research Scholar,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    samyak.bhs@gmail.com
+
+
+    Kumari Namrata⁶
+
+    Associate Professor,
+
+    Department of Electrical Engineering
+
+    National Institute of Technology, Jamshedpur
+
+    namrata.ee@nitjsr.ac.in
+
+
+    **Abstract-** The major purpose behind this paper is to compare linear, quadratic
+    and cubic regression analysis for estimation of global solar radiation and validating
+    them by comparing the calculated data with the standard measured data given by
+    metrological department for providing a suitable model for estimation. This paper
+    analyses the Angstrom-Prescott’s model, Ögleman’s model and Samuel’s model are
+    used for estimation of global solar radiation. After the experimental data being
+    collected from the aforesaid models the data is being validated using Mean Absolute
+    Percentage Error, Mean Bias Error, Root Mean Square Error, t-statistic. After
+    the validation, a comparative study of the aforesaid models is done and finally
+    a suitable model has been put forward.
+
+
+    **Keywords-** Extra-terrestrial radiation, Day length, Global radiation, Solar
+    angles, Mean Absolute Percentage Error, Mean Bias Error, Root Mean Square Error,
+    t-statistic
+
+
+    # I. INTRODUCTION
+
+
+    The terms "energy crisis" and "energy security" continue to dominate the news
+    these days. As a result of these concerns, there are energy shortages in many
+    regions of the world, as well as a strong demand for energy to meet human needs.
+    Because India''s energy crisis is so urgent, it''s critical to encourage and expand
+    renewable energy sources like solar energy.
+
+    To make more extensive use of renewable energy sources originating from the sun,
+    one must first determine the availability of solar radiation [1] in a certain
+    area before constructing solar power plants. Figure 1 depicts that the India receives
+    a good amount of solar
+
+
+    energy as the tropic of cancer passes through it but yet true potential of solar
+    energy is not being utilized. Availability of solar radiation depends upon climatic
+    changes [2] in chosen area and solar radiation geometry. The geometry of solar
+    radiation includes various angles i.e. (Angle of latitude and Longitude, Solar
+    angle, surface Azimuth angle, Declination angle and Hour angle). Very well-known
+    different models i.e. (Angstrom-Prescott, Ögleman & Samuel) outcomes have been
+    compared to know the availability of solar radiation in a specified area. Also,
+    results of different Regression models like Linear, Quadratic and Cubic models
+    have been compared for places Agra, Goa and Bhopal. Because the latitude of site
+    has a significant impact on estimation models, choosing the best accurate model
+    for each region is essential. By comparing measured and estimated values from
+    many models, the most accurate model can be selected.
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_0_0.png)'
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: "# A. Solar angles[3]\n\n+   - **Declination Angle ($\\delta$):**\n  It can\
+    \ be defined as the angle formed between the equatorial plane of the earth and\
+    \ a line drawn through the earth's centre and the sun. The equation can be given\
+    \ as:\n  $$\\delta = 23.34 \\sin \\frac{360}{365} (284 + n) \\text{ degrees}$$\n\
+    \n- **Solar Altitude Angle ($\\alpha$):**\n  It can be defined as the angle between\
+    \ the sun's central ray and its projection onto a horizontal flat surface which\
+    \ contains the observer.\n\n- **Solar Zenith Angle ($\\theta_z$):**\n  It can\
+    \ be defined as the angle formed between the sun's ray and the normal to the horizontal\
+    \ flat surface.\n\n- **Solar Azimuth Angle ($\\gamma_s$):**\n  It can be defined\
+    \ as the angle formed between the projection of the sun's central ray measured\
+    \ in a clockwise direction on the horizontal flat surface and due south.\n\n#\
+    \ II. PROPOSED SYSTEM\n\nKeeping in mind that the terrestrial users of sun's rays\
+    \ do not get benefited by the nature of energy creation process we have come up\
+    \ with a system in which we measure the average global radiation. For calculating\
+    \ the average global solar radiation we use regression constants in models that\
+    \ are in linear, quadratic and cubic forms as suggested in Angstrom Prescott,\
+    \ Ögleman and Samuel models.\n\nIn this paper we have proposed a system in which\
+    \ we have compared the linear, quadratic and cubic regression analysis to get\
+    \ the most optimised result of the available solar radiation. The results are\
+    \ more precisely figured in tabular form. Further with an intention to conveniently\
+    \ compare the outputs we have presented the results in a graphical form.\n\n#\
+    \ A. Flowchart\n\nFlowchart represents the workflow of the system. At first when\
+    \ the code is initiated, we need to enter the values of various parameters such\
+    \ as the number of days of the year, latitude, empirical values of a and b, etc.\
+    \ After the data is being entered the code will run and calculate the declination\
+    \ angle, the hour angle and the maximum sunshine hour. Using the above obtained\
+    \ data, the average global extra-terrestrial radiation and the average global\
+    \ solar radiation is calculated using Ögleman model, Samuel model and Angstrom-Prescott\
+    \ model.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_1_0.png)\n\n# B. Code Explanation\n\
+    \n+   - The code majorly consists of three blocks they are as follows:\n  - Parameter\
+    \ calculation\n  - Comparison of different models\n  - Deviation from standard\
+    \ measured value\n- In the first block we have programmed the formulas of different\
+    \ parameters and calculated them.\n- In the second block we have programmed the\
+    \ formulas of regression analysis given by Angstrom- Prescott, Ögleman and Samuel\
+    \ for estimating the average global solar radiation.\n- In the third block we\
+    \ have computational programmed the formulas for calculating the errors between\
+    \ standard measured value and average global solar radiation for different models.\n\
+    \n# III. MODEL AND ESTIMATION\n\n# A. Study Location\n\nIn this paper we have\
+    \ considered three cities for estimation of global solar radiation on horizontal\
+    \ surface i.e., Bhopal, Agra and Goa. The geographical location of Bhopal is 23°17'\
+    \ N, 77°36' E. Bhopal lies in the central part of India. Agra lies within 27°17'\
+    \ N, 78° E.\n\nA city is characterised by the various seasons such as warm winters,\
+    \ hot and dry summers, and a monsoon. As it is close to the sandy Thar Desert\
+    \ to the west, the relatively dry city is Agra, with higher temperature swings\
+    \ than regions further east. Loo, a hot west wind that blows with considerable\
+    \ power primarily in April, May, and June, can induce fatal heatstroke. Monsoon\
+    \ rains often start in the first week of July and last until mid-September. Goa,\
+    \ a tiny emerald land on the west coast of India Goa covers an area of 3702 square\
+    \ kilometres and comprises two North and South Goa are the revenue"
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: 'districts. Goa''s borders are determined by the Terekhol River in the north,
+    which separates it from Maharashtra, Karnataka State in the east and south, and
+    the Arabian Sea in the west. The geographical location of the Goa lies within
+    15°29'' N, 74°12'' E.
+
+
+    # B. Solar radiation geometry on horizontal surface
+
+
+    Monthly mean daily extra-terrestrial radiation ($\bar{H}_0$) on horizontal surface
+    can be calculated by using the following experimental equation:
+
+
+    $$\bar{H}_0 = \frac{24}{\pi} I_{SC} \left[1 + 0.0330 \cos \left(\frac{360 \times
+    n}{365}\right)\right] \times [\sin \omega_{ss} \cos \varphi \cos \delta + \omega_{ss}
+    \sin \varphi \sin \delta]$$
+
+
+    $KJ/m^2 - day$ (1)
+
+
+    where $I_{SC} = 1367 W/m^2$, is the solar constant, where we have
+
+
+    +   - n- day of the year,
+
+    - $\omega_{ss}$- sunshine hour angle of the mean day of the month (in degrees)
+
+    - $\varphi$- latitude angle (in degrees)
+
+    - $\delta$- declination angle (in degrees).
+
+
+    The Cooper''s formula can be used to calculate the declination angle ($\delta$)
+    [4]:
+
+
+    $$\delta = 23.34 \sin \frac{360}{365} (284 + n)$$ (2)
+
+
+    where n- day of the year starting from January as shown in Table 1. $\omega_{ss}$-sunshine
+    hour angle for a location [5],[6] is given by:
+
+
+    $$\omega_{ss} = \cos^{-1}(-\tan \delta \tan \phi)$$ (3)
+
+
+    # C. Regression Models for Analysis:
+
+
+    i. Angstrom-Prescott Model
+
+    The Angstrom type is the most commonly used regression equation. It is a relationship
+    between a location''s solar irradiation and sunshine duration. As shown in the
+    equation below a and b are the regression variables which are dependent on $\varphi$
+    (latitude) and seasonal fluctuation. Angstrom is the monthly average daily global
+    sun radiation on a horizontal surface $H_g$ [7]:
+
+
+    $$\frac{H_g}{H_0} = a + b(m)$$ (4)
+
+    Here $m = \left(\frac{S}{S_{max}}\right)$ where S is the monthly average daily
+    hours of bright sunshine. $S_{max}$ is monthly average of the maximum
+
+
+    possible daily hours of sunshine which can be calculated by equation.:
+
+    $$s_{max} = \left(\frac{2}{15}\right) \omega_{ss}$$ (5)
+
+    a, b - Angstrom constants and their experimental relation is given by equation:
+
+
+    $$a = -0.309 + 0 \cdot 539 \cos \phi - 0.0693 E_L + 0.290 \left(\frac{S}{S_{max}}\right)$$
+    (6)
+
+
+    $$b = -1.527 - 1.027 \cos \phi - 0.0926 E_L - 0.359 \left(\frac{S}{S_{max}}\right)$$
+    (7)
+
+
+    ii. Ögleman Model
+
+    The regression model that includes a second order polynomial equational approach
+    towards measuring the average global radiation is the Ögleman equation that correlates
+    In a quadratic form, the global solar radiation to m is shown below [8].
+
+
+    $$\frac{H_g}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$$ (8)
+
+
+    iii. Samuel Model
+
+    The cubic form of equation under the regression model is the Samuel model. In
+    the equation given below Samuel proposed the ratio of global to extra-terrestrial
+    radiation as a function of the ration of sunshine hours for third-order polynomials.
+
+
+    $$\frac{H_g}{H_0} = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$$ (9)
+
+
+    # IV. METHODS OF VALIDATION
+
+
+    Estimated global solar radiation data at the climatic conditions of Goa, Agra,
+    and Bhopal are compared to data collected by the Indian meteorological department.
+    The comparison is done by four statistical tests [9]:
+
+
+    +   - Mean Absolute Percentage Error (MAPE),
+
+    - Mean Bias Error (MBE),
+
+    - Root Mean Square Error (RMSE),
+
+    - t-statistics
+
+
+    These tests determine how accurate the correlations are.
+
+
+    1) Mean Absolute Percentage Error (MAPE):
+
+    The mean absolute percentage error is a measure of accuracy that is usually'
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: 'expressed as a percentage of the data. It can be stated as follows:
+
+
+    models, we state that Ögleman model is the best approach.
+
+
+    $$MAPE = \frac{1}{n} \sum_{i=1}^{n} \left( \frac{H_{mv} - H_{pv}}{H_{mv}} \right)
+    \times 100$$ (10)
+
+
+    2) Mean Bias Error (MBE): The average deviation of the estimated values from the
+    standard measured data is quantified by the mean bias error, which is given by:
+
+
+    $$MBE = \frac{1}{n} \sum_{i=1}^{n} (H_{pvi} - H_i)$$ (11)
+
+
+    3) Root Mean Square Error (RMSE): This method is used to measure the variation
+    of estimated values around the standard measured data and gives information for
+    short-term performance. The Root Mean Square Error is expressed as:
+
+
+    $$RMSE = \sqrt{\frac{1}{n} \sum_{i=1}^{n} (H_{pvi} - H_i)^2}$$ (12)
+
+
+    4) t -statistic (t -stat): As MBE and RMSE doesn''t provide a reliable assessment
+    in order to predict the best model this method is employed. It is expressed as:
+
+
+    $$t\text{-stat} = \sqrt{\frac{(n-1)MBE^2}{RMSE^2 - MBE^2}}$$ (13)
+
+
+    where,
+
+    - $H_{mv}$ -Measured Value,
+
+    - $H_{pv}$ - Predicted value,
+
+    - n - Total number of observations,
+
+    - $H_{pvi}$ - $i^{th}$ Predicted Value
+
+    - $H_i$ - $i^{th}$ Real Value.
+
+
+    # V. RESULT AND OBSERVATION
+
+
+    # A. Comparison of Models:
+
+
+    The above discussed models are used to calculate the average Global Solar Radiation
+    and extra-terrestrial radiation. In this paper we have considered the locations
+    of Goa, Agra and Bhopal. In Table (IV) we have compared the average solar radiation
+    that are measured using the regression models named as Angstrom model, Ögleman
+    model and Samuel model. In Table (III) we have compared the Extra-terrestrial
+    radiation of the above-mentioned places taking into account an entire year. Finally,
+    we have represented the results in graphical form for a more convenient analysis
+    in order to conclude which of the above-mentioned regression models is the most
+    desirable one. From the error analysis of the
+
+
+    TABLE I. DAY CALCULATION
+
+
+    | Month | Day | Day of the Year (n) |
+
+    |---|---|---|
+
+    | Jan | 17 | 16 |
+
+    | Feb | 16 | 45 |
+
+    | Mar | 16 | 75 |
+
+    | Apr | 15 | 105 |
+
+    | May | 15 | 136 |
+
+    | Jun | 11 | 166 |
+
+    | Jul | 17 | 197 |
+
+    | Aug | 16 | 228 |
+
+    | Sept | 15 | 259 |
+
+    | Oct | 15 | 289 |
+
+    | Nov | 14 | 320 |
+
+    | Dec | 10 | 350 |
+
+
+    TABLE II. REGRESSION MODEL
+
+
+    | Model No. | Regression Equation | Model Type |
+
+    |---|---|---|
+
+    | 1 | $\frac{Hg}{H_0} = a + b(m)$ | Linear |
+
+    | 2 | $\frac{Hg}{H_0} = 0.145 + 0.845(m) - 0.280(m)^2$ | Quadratic |
+
+    | 3 | $\frac{Hg}{H_0} = -0.14 + 2.52(m) - 3.71(m)^2 + 2.24(m)^3$ | Cubic |
+
+
+    Here, $Kt = \frac{Hg}{H_0}$ is called measured clearance index.
+
+
+    TABLE III. EXTRA-TERRESTRIAL RADIATION
+
+
+    | Place | GOA | AGRA | BHOPAL |
+
+    |---|---|---|---|
+
+    | Month | Ho (KJ/m²-day) | Ho (KJ/m²-day) | Ho (KJ/m²-day) |
+
+    | Jan | 27596.234 | 21386.59106 | 23386.357 |
+
+    | Feb | 32713.288 | 27211.76983 | 29036.994 |
+
+    | Mar | 35798.907 | 32442.44413 | 33639.665 |
+
+    | Apr | 37102.503 | 36296.61411 | 36714.797 |
+
+    | May | 38713.1 | 40124.70295 | 39853.414 |
+
+    | Jun | 40856.812 | 43442.41428 | 42807.276 |
+
+    | Jul | 40744.084 | 42817.98895 | 42345.577 |
+
+    | Aug | 39271.782 | 39371.36966 | 39516.316 |
+
+    | Sep | 36101.47 | 33334.66802 | 34580.351 |
+
+    | Oct | 32416.965 | 27787.39105 | 29351.261 |
+
+    | Nov | 29424.048 | 23939.95067 | 25222.748 |
+
+    | Dec | 28314.33 | 21404.31858 | 23611.773 |'
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: '# TABLE IV COMPARISION OF REGRESSION MODEL
+
+
+    | Model | Angstrom-Prescott | Angstrom-Prescott | Angstrom-Prescott | Ögleman
+    | Ögleman | Ögleman | Samuel | Samuel | Samuel |
+
+    |---|---|---|---|---|---|---|---|---|---|
+
+    | Place | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL | GOA | AGRA | BHOPAL |
+
+    | Month | Hg (Kilojoule / m²-day) | Hg (Kilojoule / m²-day) | Hg (Kilojoule /
+    m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule / m²-day) | Hog (Kilojoule
+    / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule / m²-day) | Hsg (Kilojoule
+    / m²-day) |
+
+    | Jan | 20099.389 | 15236.316 | 16461.6608 | 18657.324 | 13820.83957 | 15608.747
+    | 20592.045 | 14086.627 | 16763.955 |
+
+    | Feb | 23738.95 | 20281.217 | 20807.118 | 22053.732 | 18173.3167 | 19639.155
+    | 24185.097 | 19542.395 | 21695.272 |
+
+    | Mar | 24730.771 | 24673.885 | 24398.982 | 23175.784 | 21970.83808 | 22951.865
+    | 23677.524 | 24343.647 | 25894.436 |
+
+    | Apr | 23974.563 | 27881.088 | 26589.001 | 22587.009 | 24745.41916 | 25022.871
+    | 21816.264 | 27863.255 | 28154.096 |
+
+    | May | 22871.9 | 30746.077 | 28798.147 | 21453.448 | 27310.59534 | 27118.926
+    | 20250.772 | 30626.959 | 30392.6607 |
+
+    | Jun | 19257.126 | 32002.116 | 28285.534 | 16789.77 | 28773.72437 | 27155.7203
+    | 15880.239 | 30463.308 | 27083.794 |
+
+    | Jul | 18638.125 | 27463.967 | 21302.875 | 15973.376 | 25400.48045 | 20243.322
+    | 14931.637 | 24250.101 | 19285.128 |
+
+    | Aug | 18723.064 | 24757.298 | 19009.122 | 16423.298 | 22949.8439 | 17852.726
+    | 15580.643 | 21798.104 | 17037.071 |
+
+    | Sep | 19304.428 | 22562.604 | 21049.265 | 17735.186 | 20693.02027 | 20365.224
+    | 16861.981 | 20243.806 | 19396.943 |
+
+    | Oct | 20420.343 | 20950.930 | 20649.717 | 19240.261 | 18707.28132 | 19582.256
+    | 18372.195 | 20453.826 | 21015.495 |
+
+    | Nov | 21101.55 | 18306.916 | 18104.5901 | 19651.872 | 16272.35407 | 17080.493
+    | 21134.654 | 18187.597 | 18922.615 |
+
+    | Dec | 20604.66 | 16020.470 | 16883.401 | 19130.037 | 14337.1469 | 15944.815
+    | 21081.781 | 15509.117 | 17551.642 |
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_0.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_1.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_2.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_3.png)
+
+
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_4_4.png)'
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: "![](img/61a9587ac05aec35b1ef070aee29a39d_5_0.png)\n\n+   - The statistical\
+    \ analysis reveals that Angstrom Prescott Model registered the highest deviation\
+    \ of solar radiation from standard measured value in all three cities whereas,\
+    \ the Samuel Model predicted the lowest deviation of solar radiation from standard\
+    \ measured value in Goa.\n- The Ögleman Model gave results closer to the standard\
+    \ values taken from the meteorological department. Hence it can be concluded that\
+    \ the Ögleman Model is the most preferred model for estimation for solar radiation\
+    \ for Bhopal and Agra.\n- These method of estimation of solar radiation are very\
+    \ useful for all cities in India and is also very useful in near future for Solar\
+    \ PV applications.\n- The results also reveal that there is a correlation between\
+    \ calculated and measured data.\n- Variations are also due to the cloudy nature\
+    \ of the atmosphere.\n\n![](img/61a9587ac05aec35b1ef070aee29a39d_5_1.png)\n\n\
+    ![](img/61a9587ac05aec35b1ef070aee29a39d_5_2.png)\n\nFig.3. Plots of observation\n\
+    \n# REFERENCES\n\n# VI. CONCLUSION\n\n+   [1] Fröhlich, C., Brusa, R.W. Solar\
+    \ radiation and its variation in time. *Sol Phys* **74**, 209–215 (1981). https://doi.org/10.1007/BF00151291\n\
+    [2] Sukhatme, Suhas P., Sukhatme, K.. Solar Energy: Principles of Thermal Collection\
+    \ and Storage. India: Tata McGraw-Hill, 1996.\n[3] Duffie, John A.., Beckman,\
+    \ William A.. Solar engineering of thermal processes. United States: Wiley, 2006.\n\
+    [4] Cooper, P.I., 1969. The absorption of solar radiation in solar stills. Sol.\
+    \ Energy 12, 3.\n[5] Solanki, C.S., 2011. Solar Photo Voltaic Fundamental, Technologies\
+    \ and Applications', second ed. PHI Learning Pvt. Ltd., New Delhi, p. 301.\n[6]\
+    \ Solanki, C.S., Sangani, C.S., 2008. Estimation of monthly average direct normal\
+    \ solar radiation using elevation angle for any location. Sol. Energy Mater. Sol.\
+    \ Cells 92, 38–44\n[7] Angstrom, A., 1924. Solar and terrestrial radiation. Q.\
+    \ J. T. Met. Soc. 50, 121–126.\n[8] K. Namrata, S. Sharma and S. Saksena, \"Comparison\
+    \ of Different Models for Estimation of Global Solar Radiation in Jharkhand (India)\
+    \ Region,\" *Smart Grid and Renewable Energy*, Vol. 4 No. 4, 2013, pp. 348-352.\
+    \ doi: 10.4236/sgre.2013.44041\n[9] Shukla, K. N.; Rangnekar, Saroj; Sudhakar,\
+    \ K. (2015) : Comparative study of isotropic and anisotropic sky models to estimate\
+    \ solar radiation incident on tilted surface: A case study for Bhopal, India,\
+    \ Energy Reports, ISSN 2352-4847, Elsevier, Amsterdam, Vol. 1, pp. 96-103, http://dx.doi.org/10.1016/j.egyr.2015.03.003\n\
+    \n+   - In this paper we have analysed a number of well-known models for the purpose\
+    \ of estimation of solar radiation components on horizontal surfaces.\n- The models\
+    \ namely include the Angstrom Prescott Model, the Ögleman Model and the Samuel\
+    \ Model.\n- For estimation of the best models, we generally compare the calculated\
+    \ values with the standard values available by the Indian meteorological department.\n\
+    - This comparison is done with the help of four statistical test:\n    - Mean\
+    \ Absolute Percentage Error (MAPE)\n    - Mean Bias Error (MBE)\n    - Root Mean\
+    \ Square Error (RMSE)\n    - t-Statistic (t-stat)"
+  merge: -1
+  pgno: 5
+toc:
+- - '#'
+  - 基于Python的全球太阳辐射估算回归模型比较与验证
+- - '##'
+  - I. 引言
+- - '###'
+  - A. 太阳角度[3]
+- - '##'
+  - II. 提出的系统
+- - '###'
+  - A. 流程图
+- - '###'
+  - B. 代码说明
+- - '##'
+  - III. 模型与估算
+- - '###'
+  - A. 研究地点
+- - '###'
+  - B. 水平面上的太阳辐射几何学
+- - '###'
+  - C. 用于分析的回归模型：
+- - '##'
+  - IV. 验证方法
+- - '##'
+  - V. 结果与观察
+- - '###'
+  - A. 模型比较：
+- - '##'
+  - 参考文献
+- - '##'
+  - VI. 结论
