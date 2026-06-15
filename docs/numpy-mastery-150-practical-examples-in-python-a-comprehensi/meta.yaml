@@ -1,0 +1,4626 @@
+groups:
+- md: "# NumPy Mastery: 150 Practical Examples in Python\n\n# Understanding NumPy\
+    \ Universal Functions (ufuncs)\n\nNumPy, short for Numerical Python, is a fundamental\
+    \ library in Python for numerical computations. It provides support for working\
+    \ with arrays and matrices of data efficiently. Universal Functions, or ufuncs,\
+    \ are at the core of NumPy's power, enabling element-wise operations on arrays.\
+    \ This deep dive explores ufuncs in greater detail, covering their creation, different\
+    \ categories, and specific use cases.\n\n# Introduction to ufuncs\n\nUfuncs are\
+    \ a key feature of NumPy, designed to perform element-wise operations on arrays\
+    \ with remarkable efficiency. At their core, ufuncs are a type of function implemented\
+    \ in C that can operate on arrays, broadcasting the operation if necessary. These\
+    \ functions are designed to work seamlessly with arrays of various sizes and dimensions,\
+    \ making them a versatile tool for mathematical and numerical operations.\n\n\
+    # Key Advantages of ufuncs\n\nUfuncs offer several notable advantages:\n\n- **Speed**:\
+    \ Ufuncs are highly optimized, often faster than equivalent Python code with loops.\
+    \ The C implementation ensures efficient computation.\n- **Convenience**: They\
+    \ provide a concise and convenient way to express mathematical operations on arrays,\
+    \ eliminating the need for explicit loops.\n- **Broadcasting**: Ufuncs automatically\
+    \ handle broadcasting, allowing operations on arrays of different shapes, which\
+    \ greatly simplifies code.\n\n# Creating Custom ufuncs\n\nWhile NumPy offers a\
+    \ wide range of built-in ufuncs for common operations, you can also create custom\
+    \ ufuncs. This allows you to define your own element-wise functions and apply\
+    \ them to arrays efficiently.\n\n# Example: Creating a Custom ufunc\n\n```python\n\
+    import numpy as np\n\n# Define a custom Python function\ndef custom_function(x):\n\
+    \    return x ** 2 + 2 * x + 1\n\n# Create a ufunc from the custom function\n\
+    custom_ufunc = np.frompyfunc(custom_function, 1, 1)\n\n# Apply the custom ufunc\
+    \ to an array\narr = np.array([1, 2, 3, 4])\nresult = custom_ufunc(arr)\n\nprint(result)\
+    \  # Output: [4 9 16 25]\n```\n\nIn this example, we define a custom function\
+    \ `custom_function` and create a ufunc `custom_ufunc` from it. The ufunc is then\
+    \ applied to an array, performing element-wise operations.\n\n# Simple Arithmetic\
+    \ with ufuncs\n\nUfuncs provide a wide array of basic arithmetic operations, including\
+    \ addition, subtraction, multiplication, and division, among others. These operations\
+    \ are essential for numerical computations and are optimized for performance.\n\
+    \n# Example: Performing Arithmetic Operations with ufuncs\n\n```python\nimport\
+    \ numpy as np\n\n# Create two arrays\narr1 = np.array([1, 2, 3, 4])\narr2 = np.array([5,\
+    \ 6, 7, 8])\n\n# Perform arithmetic operations using ufuncs\naddition_result =\
+    \ np.add(arr1, arr2)\nsubtraction_result = np.subtract(arr1, arr2)\nmultiplication_result\
+    \ = np.multiply(arr1, arr2)\ndivision_result = np.divide(arr1, arr2)\n\nprint(\"\
+    Addition:\", addition_result)\nprint(\"Subtraction:\", subtraction_result)\nprint(\"\
+    Multiplication:\", multiplication_result)\nprint(\"Division:\", division_result)\n\
+    ```\n\nIn this example, we utilize ufuncs like `np.add()`, `np.subtract()`, `np.multiply()`,\
+    \ and `np.divide()` to perform element-wise arithmetic operations on two arrays.\n\
+    \n# Rounding Decimals with ufuncs\n\nUfuncs provide functions to round and truncate\
+    \ decimal values within arrays. This is crucial when working with data that requires\
+    \ specific precision or formatting.\n\n**Example: Rounding Decimals with ufuncs**\n\
+    \n```python\nimport numpy as np\n\n# Create an array with decimal values\narr\
+    \ = np.array([1.23, 2.45, 3.67, 4.89])\n\n# Round elements to the nearest integer\n\
+    rounded_arr = np.round(arr)\n\n# Round down to the nearest integer\nfloor_arr\
+    \ = np.floor(arr)\n\n# Round up to the nearest integer\nceil_arr = np.ceil(arr)\n\
+    \nprint(\"Rounded:\", rounded_arr)\nprint(\"Floor:\", floor_arr)\nprint(\"Ceil:\"\
+    , ceil_arr)\n```\n\nIn this example, we employ ufuncs like `np.round()`, `np.floor()`,\
+    \ and `np.ceil()` to round and truncate decimal values in an array.\n\n# Logarithmic\
+    \ Operations with ufuncs\n\nNumPy's ufuncs include functions for both natural\
+    \ logarithms (base e) and common logarithms (base 10). These are vital for working\
+    \ with data that follows exponential patterns, such as financial data or scientific\
+    \ measurements.\n\n# Example: Logarithmic Operations with ufuncs\n\n```python\n\
+    import numpy as np\n\n# Create an array of positive values\narr = np.array([1,\
+    \ 10, 100, 1000])\n\n# Calculate natural logarithms (ln) of elements\nln_arr =\
+    \ np.log(arr)\n\n# Calculate base 10 logarithms of elements\nlog10_arr = np.log10(arr)\n\
+    \nprint(\"Natural Logarithm (ln):\", ln_arr)\nprint(\"Base 10 Logarithm:\", log10_arr)\n\
+    ```\n\nIn this example, we use ufuncs like `np.log()` and `np.log10()` to compute\
+    \ the natural logarithm and base 10 logarithm of array elements, respectively.\n\
+    \n# Summations with ufuncs\n\nUfuncs offer efficient methods for calculating sums\
+    \ of array elements, both individually and cumulatively. These operations are\
+    \ essential for various applications, including statistics and data analysis.\n\
+    \n# Example: Summing Array Elements with ufuncs\n\n```python\nimport numpy as\
+    \ np\n\n# Create an array of numbers\narr = np.array([1, 2, 3, 4, 5])\n\n# Calculate\
+    \ the sum of all elements\ntotal_sum = np.sum(arr)\n\n# Calculate the cumulative\
+    \ sum\ncumulative_sum = np.cumsum(arr)\n\nprint(\"Total Sum:\", total_sum)\nprint(\"\
+    Cumulative Sum:\", cumulative_sum)\n```\n\nIn this example, we use the `np.sum()`\
+    \ ufunc to find the total sum of elements in an array and the `np.cumsum()` ufunc\
+    \ to calculate the cumulative sum.\n\n# Products with ufuncs\n\nUfuncs provide\
+    \ efficient ways to compute the product of array elements, both individually and\
+    \ cumulatively. Product operations are commonly used in mathematical calculations\
+    \ and statistical analysis.\n\n**Example: Computing Products with ufuncs**\n\n\
+    ```python\nimport numpy as np\n\n# Create an array of numbers\narr = np.array([1,\
+    \ 2, 3, 4, 5])\n\n# Calculate the product of all elements\ntotal_product = np.prod(arr)\n\
+    \n# Calculate the cumulative product\ncumulative_product = np.cumprod(arr)\n\n\
+    print(\"Total Product:\", total_product)\nprint(\"Cumulative Product:\", cumulative_product)\n\
+    ```\n\nIn this example, we use the `np.prod()` ufunc to find the total product\
+    \ of elements in an array and the `np.cumprod()` ufunc to calculate the cumulative\
+    \ product.\n\n# Differences with ufuncs\n\nUfuncs provide efficient methods for\
+    \ computing the differences between elements in an array, both individually and\
+    \ cumulatively. These operations are valuable in fields such as time series analysis\
+    \ and signal processing.\n\n**Example: Calculating Differences with ufuncs**\n\
+    \n```python\nimport numpy as np\n\n# Create an array of numbers\narr = np.array([1,\
+    \ 2, 4, 7, 11])\n\n# Calculate the differences between adjacent elements\ndifferences\
+    \ = np.diff(arr)\n\nprint(\"Differences:\", differences)\n```\n\nIn this example,\
+    \ we use the `np.diff()` ufunc to calculate the differences between adjacent elements\
+    \ in the array.\n\n# Finding the Least Common Multiple (LCM) with ufuncs\n\nUfuncs\
+    \ in NumPy can be used to find the Least Common Multiple (LCM) of multiple integers.\
+    \ The LCM is the smallest positive integer that is divisible by each of the given\
+    \ integers.\n\n# Example: Finding the LCM with ufuncs\n\n```python\nimport numpy\
+    \ as np\n\n# Create an array of integers\nintegers = np.array([12, 18, 24])\n\n\
+    # Find the LCM of the integers\nlcm = np.lcm.reduce(integers)\n\nprint(\"LCM:\"\
+    , lcm)\n```\n\nIn this example, we use the `np.lcm.reduce()` ufunc to find the\
+    \ LCM of the integers in the array.\n\n# Finding the Greatest Common Divisor (GCD)\
+    \ with ufuncs\n\nUfuncs in NumPy can also be used to find the Greatest Common\
+    \ Divisor (GCD) of multiple integers. The GCD is the largest positive integer\
+    \ that divides each of the given integers without a remainder.\n\n# Example: Finding\
+    \ the GCD with ufuncs\n\n```python\nimport numpy as np\n\n# Create an array of\
+    \ integers\nintegers = np.array([18, 24, 36])\n```"
+  mdcn: "# NumPy 精通：150 个 Python 实用示例\n\n# 理解 NumPy 通用函数 (ufuncs)\n\nNumPy，全称 Numerical\
+    \ Python，是 Python 中用于数值计算的基础库。它提供了高效处理数组和矩阵数据的支持。通用函数，或称 ufuncs，是 NumPy 强大功能的核心，能够对数组进行逐元素操作。本文将深入探讨\
+    \ ufuncs，涵盖其创建、不同类别以及具体用例。\n\n# ufuncs 简介\n\nUfuncs 是 NumPy 的一个关键特性，旨在以卓越的效率对数组执行逐元素操作。其核心是，ufuncs\
+    \ 是一种用 C 语言实现的函数，可以对数组进行操作，并在必要时进行广播。这些函数被设计为能够无缝地与各种大小和维度的数组一起工作，使其成为数学和数值运算的通用工具。\n\
+    \n# ufuncs 的主要优势\n\nUfuncs 提供了几个显著优势：\n\n- **速度**：Ufuncs 经过高度优化，通常比使用循环的等效 Python\
+    \ 代码更快。C 语言实现确保了高效的计算。\n- **便利性**：它们提供了一种简洁方便的方式来表达数组上的数学运算，无需显式循环。\n- **广播**：Ufuncs\
+    \ 自动处理广播，允许对不同形状的数组进行操作，这大大简化了代码。\n\n# 创建自定义 ufuncs\n\n虽然 NumPy 提供了广泛的内置 ufuncs\
+    \ 用于常见操作，但你也可以创建自定义 ufuncs。这允许你定义自己的逐元素函数并将其高效地应用于数组。\n\n# 示例：创建自定义 ufunc\n\n\
+    ```python\nimport numpy as np\n\n# Define a custom Python function\ndef custom_function(x):\n\
+    \    return x ** 2 + 2 * x + 1\n\n# Create a ufunc from the custom function\n\
+    custom_ufunc = np.frompyfunc(custom_function, 1, 1)\n\n# Apply the custom ufunc\
+    \ to an array\narr = np.array([1, 2, 3, 4])\nresult = custom_ufunc(arr)\n\nprint(result)\
+    \  # Output: [4 9 16 25]\n```\n\n在这个例子中，我们定义了一个自定义函数 `custom_function`，并从中创建了一个\
+    \ ufunc `custom_ufunc`。然后将该 ufunc 应用于一个数组，执行逐元素操作。\n\n# 使用 ufuncs 进行简单算术运算\n\n\
+    Ufuncs 提供了广泛的算术运算，包括加法、减法、乘法和除法等。这些操作对于数值计算至关重要，并且针对性能进行了优化。\n\n# 示例：使用 ufuncs\
+    \ 执行算术运算\n\n```python\nimport numpy as np\n\n# Create two arrays\narr1 = np.array([1,\
+    \ 2, 3, 4])\narr2 = np.array([5, 6, 7, 8])\n\n# Perform arithmetic operations\
+    \ using ufuncs\naddition_result = np.add(arr1, arr2)\nsubtraction_result = np.subtract(arr1,\
+    \ arr2)\nmultiplication_result = np.multiply(arr1, arr2)\ndivision_result = np.divide(arr1,\
+    \ arr2)\n\nprint(\"Addition:\", addition_result)\nprint(\"Subtraction:\", subtraction_result)\n\
+    print(\"Multiplication:\", multiplication_result)\nprint(\"Division:\", division_result)\n\
+    ```\n\n在这个例子中，我们利用 `np.add()`、`np.subtract()`、`np.multiply()` 和 `np.divide()`\
+    \ 等 ufuncs 对两个数组执行逐元素算术运算。\n\n# 使用 ufuncs 对小数进行四舍五入\n\nUfuncs 提供了对数组中的小数值进行四舍五入和截断的函数。当处理需要特定精度或格式的数据时，这至关重要。\n\
+    \n**示例：使用 ufuncs 对小数进行四舍五入**\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ with decimal values\narr = np.array([1.23, 2.45, 3.67, 4.89])\n\n# Round elements\
+    \ to the nearest integer\nrounded_arr = np.round(arr)\n\n# Round down to the nearest\
+    \ integer\nfloor_arr = np.floor(arr)\n\n# Round up to the nearest integer\nceil_arr\
+    \ = np.ceil(arr)\n\nprint(\"Rounded:\", rounded_arr)\nprint(\"Floor:\", floor_arr)\n\
+    print(\"Ceil:\", ceil_arr)\n```\n\n在这个例子中，我们使用 `np.round()`、`np.floor()` 和 `np.ceil()`\
+    \ 等 ufuncs 对数组中的小数值进行四舍五入和截断。\n\n# 使用 ufuncs 进行对数运算\n\nNumPy 的 ufuncs 包含用于自然对数（以\
+    \ e 为底）和常用对数（以 10 为底）的函数。这些对于处理遵循指数模式的数据（如金融数据或科学测量数据）至关重要。\n\n# 示例：使用 ufuncs\
+    \ 进行对数运算\n\n```python\nimport numpy as np\n\n# Create an array of positive values\n\
+    arr = np.array([1, 10, 100, 1000])\n\n# Calculate natural logarithms (ln) of elements\n\
+    ln_arr = np.log(arr)\n\n# Calculate base 10 logarithms of elements\nlog10_arr\
+    \ = np.log10(arr)\n\nprint(\"Natural Logarithm (ln):\", ln_arr)\nprint(\"Base\
+    \ 10 Logarithm:\", log10_arr)\n```\n\n在这个例子中，我们使用 `np.log()` 和 `np.log10()` 等\
+    \ ufuncs 分别计算数组元素的自然对数和以 10 为底的对数。\n\n# 使用 ufuncs 进行求和\n\nUfuncs 提供了高效的方法来计算数组元素的总和，包括单个求和和累积求和。这些操作对于各种应用至关重要，包括统计和数据分析。\n\
+    \n# 示例：使用 ufuncs 对数组元素求和\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ of numbers\narr = np.array([1, 2, 3, 4, 5])\n\n# Calculate the sum of all elements\n\
+    total_sum = np.sum(arr)\n\n# Calculate the cumulative sum\ncumulative_sum = np.cumsum(arr)\n\
+    \nprint(\"Total Sum:\", total_sum)\nprint(\"Cumulative Sum:\", cumulative_sum)\n\
+    ```\n\n在这个例子中，我们使用 `np.sum()` ufunc 来计算数组中所有元素的总和，并使用 `np.cumsum()` ufunc 来计算累积和。\n\
+    \n# 使用 ufuncs 进行乘积运算\n\nUfuncs 提供了高效的方法来计算数组元素的乘积，包括单个乘积和累积乘积。乘积运算在数学计算和统计分析中常用。\n\
+    \n**示例：使用 ufuncs 计算乘积**\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ of numbers\narr = np.array([1, 2, 3, 4, 5])\n\n# Calculate the product of all\
+    \ elements\ntotal_product = np.prod(arr)\n\n# Calculate the cumulative product\n\
+    cumulative_product = np.cumprod(arr)\n\nprint(\"Total Product:\", total_product)\n\
+    print(\"Cumulative Product:\", cumulative_product)\n```\n\n在这个例子中，我们使用 `np.prod()`\
+    \ ufunc 来计算数组中所有元素的总乘积，并使用 `np.cumprod()` ufunc 来计算累积乘积。\n\n# 使用 ufuncs 计算差值\n\
+    \nUfuncs 提供了高效的方法来计算数组中元素之间的差值，包括单个差值和累积差值。这些操作在时间序列分析和信号处理等领域很有价值。\n\n**示例：使用\
+    \ ufuncs 计算差值**\n\n```python\nimport numpy as np\n\n# Create an array of numbers\n\
+    arr = np.array([1, 2, 4, 7, 11])\n\n# Calculate the differences between adjacent\
+    \ elements\ndifferences = np.diff(arr)\n\nprint(\"Differences:\", differences)\n\
+    ```\n\n在这个例子中，我们使用 `np.diff()` ufunc 来计算数组中相邻元素之间的差值。\n\n# 使用 ufuncs 求最小公倍数 (LCM)\n\
+    \nNumPy 中的 ufuncs 可用于求多个整数的最小公倍数 (LCM)。LCM 是能被每个给定整数整除的最小正整数。\n\n# 示例：使用 ufuncs\
+    \ 求最小公倍数\n\n```python\nimport numpy as np\n\n# Create an array of integers\nintegers\
+    \ = np.array([12, 18, 24])\n\n# Find the LCM of the integers\nlcm = np.lcm.reduce(integers)\n\
+    \nprint(\"LCM:\", lcm)\n```\n\n在这个例子中，我们使用 `np.lcm.reduce()` ufunc 来求出数组中整数的最小公倍数。\n\
+    \n# 使用 ufuncs 求最大公约数 (GCD)\n\nNumPy 中的 ufuncs 也可用于求多个整数的最大公约数 (GCD)。GCD 是能整除每个给定整数且没有余数的最大正整数。\n\
+    \n# 示例：使用 ufuncs 求最大公约数\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ of integers\nintegers = np.array([18, 24, 36])\n```"
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    ![](img/212c95b72c91ef98dd58e71658cd1fd3_0_0.png)
+
+
+    # NumPy Mastery: 150 Practical Examples in Python'
+  - '[PAGE 1]
+
+
+    ![](img/212c95b72c91ef98dd58e71658cd1fd3_1_0.png)'
+  - '[PAGE 2]
+
+
+    # Understanding NumPy Universal Functions ( ufuncs )
+
+
+    NumPy, short for Numerical Python, is a fundamental library in Python for numerical
+    computations . It provides support for working with arrays and matrices of data
+    efficiently . Universal Functions, or ufuncs, are at the core of NumPy''s power,
+    enabling element - wise operations on arrays . This deep dive explores ufuncs
+    in greater detail, covering their creation, different categories, and specific
+    use cases .
+
+
+    # Introduction to ufuncs
+
+
+    Ufuncs are a key feature of NumPy, designed to perform element - wise operations
+    on arrays with remarkable efficiency . At their core, ufuncs are a type of function
+    implemented in C that can operate on arrays, broadcasting the operation if necessary
+    . These functions are designed to work seamlessly with arrays of various sizes
+    and dimensions, making them a versatile tool for mathematical and numerical operations
+    .
+
+
+    # Key Advantages of ufuncs
+
+
+    Ufuncs offer several notable advantages :
+
+
+    +   - **Speed** : Ufuncs are highly optimized, often faster than equivalent Python
+    code with loops . The C implementation ensures efficient computation .
+
+    - **Convenience** : They provide a concise and convenient way to express mathematical
+    operations on arrays, eliminating the need for explicit loops .
+
+    - **Broadcasting** : Ufuncs automatically handle broadcasting, allowing operations
+    on arrays of different shapes, which greatly simplifies code .
+
+
+    # Creating Custom ufuncs
+
+
+    While NumPy offers a wide range of built - in ufuncs for common operations, you
+    can also create custom ufuncs . This allows you to define your own element - wise
+    functions and apply them to arrays efficiently .'
+  - "[PAGE 3]\n\n# Example : Creating a Custom ufunc\n\n```\npythonCopy code\nimport\
+    \ numpy as np\n\n# Define a custom Python function\ndef custom_function( x ):\n\
+    \    return x ** 2 + 2 * x + 1\n\n# Create a ufunc from the custom function\n\
+    custom_ufunc = np.frompyfunc(custom_function, 1, 1)\n\n# Apply the custom ufunc\
+    \ to an array\narr = np.array([1, 2, 3, 4])\nresult = custom_ufunc(arr)\n\nprint(result)\
+    \  # Output : [ 4 9 16 25 ]\n```\n\nIn this example, we define a custom function\
+    \ custom_function and create a ufunc custom_ufunc from it . The ufunc is then\
+    \ applied to an array, performing element - wise operations .\n\n# Simple Arithmetic\
+    \ with ufuncs\n\nUfuncs provide a wide array of basic arithmetic operations, including\
+    \ addition, subtraction, multiplication, and division, among others . These operations\
+    \ are essential for numerical computations and are optimized for performance .\n\
+    \n# Example : Performing Arithmetic Operations with ufuncs\n\n```\npythonCopy\
+    \ code\nimport numpy as np\n\n# Create two arrays\narr1 = np.array([1, 2, 3, 4])\n\
+    arr2 = np.array([5, 6, 7, 8])\n\n# Perform arithmetic operations using ufuncs\n\
+    addition_result = np.add(arr1, arr2)\nsubtraction_result = np.subtract(arr1, arr2)\n\
+    multiplication_result = np.multiply(arr1, arr2)\ndivision_result = np.divide(arr1,\
+    \ arr2)\n```"
+  - '[PAGE 4]
+
+
+    ```
+
+    print("Addition:", addition_result)
+
+    print("Subtraction:", subtraction_result)
+
+    print("Multiplication:", multiplication_result)
+
+    print("Division:", division_result)
+
+    ```
+
+
+    In this example, we utilize ufuncs like np.add() , np.subtract() , np.multiply()
+    , and np.divide() to perform element - wise arithmetic operations on two arrays
+    .
+
+
+    # Rounding Decimals with ufuncs
+
+
+    Ufuncs provide functions to round and truncate decimal values within arrays .
+    This is crucial when working with data that requires specific precision or formatting
+    .
+
+
+    **Example : Rounding Decimals with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array with decimal values
+
+    arr = np.array([1.23, 2.45, 3.67, 4.89])
+
+
+    # Round elements to the nearest integer
+
+    rounded_arr = np.round(arr)
+
+
+    # Round down to the nearest integer
+
+    floor_arr = np.floor(arr)
+
+
+    # Round up to the nearest integer
+
+    ceil_arr = np.ceil(arr)
+
+
+    print("Rounded:", rounded_arr)
+
+    print("Floor:", floor_arr)
+
+    print("Ceil:", ceil_arr)
+
+    ```
+
+
+    In this example, we employ ufuncs like np.round() , np.floor() , and np.ceil()
+    to round and truncate decimal values in an array .
+
+
+    # Logarithmic Operations with ufuncs'
+  - '[PAGE 5]
+
+
+    NumPy''s ufuncs include functions for both natural logarithms ( base e ) and common
+    logarithms ( base 10 ). These are vital for working with data that follows exponential
+    patterns, such as financial data or scientific measurements .
+
+
+    # Example : Logarithmic Operations with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of positive values
+
+    arr = np.array([1, 10, 100, 1000])
+
+
+    # Calculate natural logarithms ( ln ) of elements
+
+    ln_arr = np.log(arr)
+
+
+    # Calculate base 10 logarithms of elements
+
+    log10_arr = np.log10(arr)
+
+
+    print("Natural Logarithm (ln):", ln_arr)
+
+    print("Base 10 Logarithm:", log10_arr)
+
+    ```
+
+
+    In this example, we use ufuncs like np.log() and np.log10() to compute the natural
+    logarithm and base 10 logarithm of array elements, respectively .
+
+
+    # Summations with ufuncs
+
+
+    Ufuncs offer efficient methods for calculating sums of array elements, both individually
+    and cumulatively . These operations are essential for various applications, including
+    statistics and data analysis .
+
+
+    # Example : Summing Array Elements with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+
+    # Calculate the sum of all elements
+
+    total_sum = np.sum(arr)
+
+
+    # Calculate the cumulative sum
+
+    cumulative_sum = np.cumsum(arr)
+
+    ```'
+  - '[PAGE 6]
+
+
+    ```
+
+    print("Total Sum:", total_sum)
+
+    print("Cumulative Sum:", cumulative_sum)
+
+    ```
+
+
+    In this example, we use the np.sum() ufunc to find the total sum of elements in
+    an array and the np.cumsum() ufunc to calculate the cumulative sum .
+
+
+    # Products with ufuncs
+
+
+    Ufuncs provide efficient ways to compute the product of array elements, both individually
+    and cumulatively . Product operations are commonly used in mathematical calculations
+    and statistical analysis .
+
+
+    **Example : Computing Products with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+
+    # Calculate the product of all elements
+
+    total_product = np.prod(arr)
+
+
+    # Calculate the cumulative product
+
+    cumulative_product = np.cumprod(arr)
+
+
+    print("Total Product:", total_product)
+
+    print("Cumulative Product:", cumulative_product)
+
+    ```
+
+
+    In this example, we use the np.prod() ufunc to find the total product of elements
+    in an array and the np.cumprod() ufunc to calculate the cumulative product .
+
+
+    # Differences with ufuncs
+
+
+    Ufuncs provide efficient methods for computing the differences between elements
+    in an array, both individually and cumulatively . These operations are valuable
+    in fields such as time series analysis and signal processing .
+
+
+    **Example : Calculating Differences with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+    ```'
+  - '[PAGE 7]
+
+
+    ```
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 4, 7, 11])
+
+
+    # Calculate the differences between adjacent elements
+
+    differences = np.diff(arr)
+
+
+    print("Differences:", differences)
+
+    ```
+
+
+    In this example, we use the np.diff() ufunc to calculate the differences between
+    adjacent elements in the array .
+
+
+    # Finding the Least Common Multiple ( LCM ) with ufuncs
+
+
+    Ufuncs in NumPy can be used to find the Least Common Multiple ( LCM ) of multiple
+    integers . The LCM is the smallest positive integer that is divisible by each
+    of the given integers .
+
+
+    # Example : Finding the LCM with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of integers
+
+    integers = np.array([12, 18, 24])
+
+
+    # Find the LCM of the integers
+
+    lcm = np.lcm.reduce(integers)
+
+
+    print("LCM:", lcm)
+
+    ```
+
+
+    In this example, we use the np.lcm.reduce() ufunc to find the LCM of the integers
+    in the array .
+
+
+    # Finding the Greatest Common Divisor ( GCD ) with ufuncs
+
+
+    Ufuncs in NumPy can also be used to find the Greatest Common Divisor ( GCD ) of
+    multiple integers . The GCD is the largest positive integer that divides each
+    of the given integers without a remainder .
+
+
+    # Example : Finding the GCD with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of integers
+
+    integers = np.array([18, 24, 36])
+
+    ```'
+- md: "## Find the GCD of the integers\n\n```python\ngcd = np.gcd.reduce(integers)\n\
+    \nprint(\"GCD:\", gcd)\n```\n\nIn this example, we use the `np.gcd.reduce()` ufunc\
+    \ to find the GCD of the integers in the array.\n\n## Trigonometric Operations\
+    \ with ufuncs\n\nNumPy's ufuncs include a wide range of trigonometric functions\
+    \ for working with angles and trigonometric identities. These functions are vital\
+    \ in various scientific and engineering applications.\n\n**Example: Trigonometric\
+    \ Operations with ufuncs**\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ of angles in radians\nangles_radians = np.array([0, np.pi/4, np.pi/2, np.pi])\n\
+    \n# Calculate sine, cosine, and tangent of the angles\nsine = np.sin(angles_radians)\n\
+    cosine = np.cos(angles_radians)\ntangent = np.tan(angles_radians)\n\nprint(\"\
+    Sine:\", sine)\nprint(\"Cosine:\", cosine)\nprint(\"Tangent:\", tangent)\n```\n\
+    \nIn this example, we use ufuncs like `np.sin()`, `np.cos()`, and `np.tan()` to\
+    \ compute the sine, cosine, and tangent of angles in radians.\n\n## Hyperbolic\
+    \ Operations with ufuncs\n\nUfuncs in NumPy also provide hyperbolic trigonometric\
+    \ functions for working with hyperbolic identities. These functions are essential\
+    \ in fields like physics, engineering, and statistics.\n\n**Example: Hyperbolic\
+    \ Operations with ufuncs**\n\n```python\nimport numpy as np\n\n# Create an array\
+    \ of values\nvalues = np.array([0, 1, 2])\n\n# Calculate hyperbolic sine and cosine\n\
+    sinh_values = np.sinh(values)\ncosh_values = np.cosh(values)\n\nprint(\"Hyperbolic\
+    \ Sine:\", sinh_values)\nprint(\"Hyperbolic Cosine:\", cosh_values)\n```\n\nIn\
+    \ this example, we use ufuncs like `np.sinh()` and `np.cosh()` to calculate hyperbolic\
+    \ sine and cosine.\n\n## Set Operations with ufuncs\n\nNumPy's ufuncs include\
+    \ functions for performing set operations on arrays, such as union, intersection,\
+    \ and set difference. These operations are crucial when dealing with data that\
+    \ can be categorized or grouped.\n\n**Example: Set Operations with ufuncs**\n\n\
+    ```python\nimport numpy as np\n\n# Create two arrays\narr1 = np.array([1, 2, 3,\
+    \ 4, 5])\narr2 = np.array([3, 4, 5, 6, 7])\n\n# Find the union of the two arrays\n\
+    union = np.union1d(arr1, arr2)\n\n# Find the intersection of the two arrays\n\
+    intersection = np.intersect1d(arr1, arr2)\n\n# Find the set difference (elements\
+    \ in arr1 but not in arr2)\ndifference = np.setdiff1d(arr1, arr2)\n\nprint(\"\
+    Union:\", union)\nprint(\"Intersection:\", intersection)\nprint(\"Set Difference:\"\
+    , difference)\n```\n\nIn this example, we use ufuncs like `np.union1d()`, `np.intersect1d()`,\
+    \ and `np.setdiff1d()` to perform set operations on two arrays.\n\nThis in-depth\
+    \ exploration of NumPy Universal Functions (ufuncs) provides a solid foundation\
+    \ for leveraging their power in various scientific, engineering, and data analysis\
+    \ tasks. By understanding the breadth of operations and the efficiency ufuncs\
+    \ offer, you can optimize your Python code for complex numerical computations\
+    \ and data manipulation.\n\n## 150 examples of how you can use NumPy in Python\
+    \ for various tasks:\n\n1. Import NumPy:\n\n```python\nimport numpy as np\n```\n\
+    \n2. Create a 1D NumPy array:\n\n```python\narr = np.array([1, 2, 3, 4, 5])\n\
+    ```\n\n3. Create a 2D NumPy array:\n\n```python\nmatrix = np.array([[1, 2, 3],\
+    \ [4, 5, 6]])\n```\n\n4. Get the shape of an array:\n\n```python\nshape = arr.shape\n\
+    ```\n\n5. Reshape an array:\n\n```python\nreshaped_arr = arr.reshape(2, 3)\n```\n\
+    \n6. Generate an array of zeros:\n\n```python\nzeros = np.zeros((3, 3))\n```\n\
+    \n7. Generate an array of ones:\n\n```python\nones = np.ones((2, 2))\n```\n\n\
+    8. Generate an identity matrix:\n\n```python\nidentity = np.eye(3)\n```\n\n9.\
+    \ Create a NumPy array filled with a specific value:\n\n```python\nfilled_arr\
+    \ = np.full((2, 2), 7)\n```\n\n10. Generate a range of numbers using arange:\n\
+    \n```python\nrange_arr = np.arange(0, 10, 2)\n```\n\n11. Generate evenly spaced\
+    \ numbers using linspace:\n\n```python\nlinspace_arr = np.linspace(0, 1, 5)\n\
+    ```\n\n12. Perform element-wise addition:\n\n```python\nsum_arr = arr + 2\n```\n\
+    \n13. Perform element-wise subtraction:\n\n```python\nsub_arr = arr - 2\n```\n\
+    \n14. Perform element-wise multiplication:\n\n```python\nmul_arr = arr * 2\n```\n\
+    \n15. Perform element-wise division:\n\n```python\ndiv_arr = arr / 2\n```\n\n\
+    16. Calculate the dot product of two arrays:\n\n```python\ndot_product = np.dot(arr,\
+    \ arr)\n```\n\n17. Transpose a matrix:\n\n```python\ntranspose_matrix = matrix.T\n\
+    ```\n\n18. Find the maximum element in an array:\n\n```python\nmax_val = arr.max()\n\
+    ```\n\n19. Find the minimum element in an array:\n\n```python\nmin_val = arr.min()\n\
+    ```\n\n20. Find the index of the maximum element:\n\n```python\nmax_index = arr.argmax()\n\
+    ```\n\n21. Find the index of the minimum element:\n\n```python\nmin_index = arr.argmin()\n\
+    ```\n\n22. Calculate the mean of an array:\n\n```python\nmean_val = arr.mean()\n\
+    ```\n\n23. Calculate the median of an array:\n\n```python\nmedian_val = np.median(arr)\n\
+    ```\n\n24. Calculate the standard deviation of an array:\n\n```python\nstd_dev\
+    \ = arr.std()\n```\n\n25. Perform element-wise comparison:\n\n```python\nbool_arr\
+    \ = arr > 3\n```\n\n26. Slice and select elements from an array:\n\n```python\n\
+    selected_elements = arr[1:4]\n```\n\n27. Perform element-wise logical operations:\n\
+    \n```python\nlogical_and = np.logical_and(arr > 2, arr < 5)\n```\n\n28. Find unique\
+    \ elements in an array:\n\n```python\nunique_vals = np.unique(arr)\n```\n\n29.\
+    \ Concatenate arrays horizontally:\n\n```python\nhstacked = np.hstack((arr, arr))\n\
+    ```\n\n30. Concatenate arrays vertically:\n\n```python\nvstacked = np.vstack((arr,\
+    \ arr))\n```\n\n31. Create a random 1D array:\n\n```python\nrandom_arr = np.random.rand(5)\n\
+    ```\n\n32. Create a random 2D array:\n\n```python\nrandom_matrix = np.random.rand(3,\
+    \ 3)\n```\n\n33. Create a random integer array:\n\n```python\nrandom_ints = np.random.randint(1,\
+    \ 10, size=(3, 3))\n```\n\n34. Reshape and flatten an array:\n\n```python\nflattened\
+    \ = random_matrix.ravel()\n```\n\n35. Sum elements along a specific axis:\n\n\
+    ```python\nsum_axis_0 = np.sum(matrix, axis=0)\n```\n\n36. Find the index of specific\
+    \ elements:\n\n```python\nindices = np.where(arr == 3)\n```\n\n37. Sort an array:\n\
+    \n```python\nsorted_arr = np.sort(arr)\n```\n\n38. Reverse an array:\n\n```python\n\
+    reversed_arr = np.flip(arr)\n```\n\n39. Create a boolean mask:\n\n```python\n\
+    mask = arr > 2\n```\n\n40. Apply a mask to filter elements:\n\n```python\nfiltered_arr\
+    \ = arr[mask]\n```\n\n41. Calculate element-wise square root:\n\n```python\nsqrt_arr\
+    \ = np.sqrt(arr)\n```\n\n42. Calculate element-wise exponential:\n\n```python\n\
+    exp_arr = np.exp(arr)\n```\n\n43. Calculate element-wise logarithm:\n\n```python\n\
+    log_arr = np.log(arr)\n```\n\n44. Calculate element-wise sine:\n\n```python\n\
+    sin_arr = np.sin(arr)\n```\n\n45. Calculate element-wise cosine:\n\n```python\n\
+    cos_arr = np.cos(arr)\n```\n\n46. Calculate element-wise absolute values:\n\n\
+    ```python\nabs_arr = np.abs(arr)\n```\n\n47. Generate a diagonal matrix:\n\n```python\n\
+    diag_matrix = np.diag([1, 2, 3])\n```\n\n48. Calculate the eigenvalues and eigenvectors\
+    \ of a matrix:\n\n```python\neigenvalues, eigenvectors = np.linalg.eig(matrix)\n\
+    ```\n\n49. Calculate the matrix determinant:\n\n```python\ndeterminant = np.linalg.det(matrix)\n\
+    ```\n\n50. Calculate the matrix inverse:\n\n```python\ninverse_matrix = np.linalg.inv(matrix)\n\
+    ```\n\n51. Solve a system of linear equations:\n\n```python\nsolution = np.linalg.solve(matrix,\
+    \ np.array([6, 15]))\n```\n\n52. Check if any elements are True in a boolean array:\n\
+    \n```python\nany_true = np.any(arr > 3)\n```\n\n53. Check if all elements are\
+    \ True in a boolean array:\n\n```python\nall_true = np.all(arr > 0)\n```\n\n54.\
+    \ Set operations with NumPy arrays:\n\n```python\nset_intersection = np.intersect1d(arr1,\
+    \ arr2)\nset_union = np.union1d(arr1, arr2)\nset_difference = np.setdiff1d(arr1,\
+    \ arr2)\n```\n\n55. Calculate element-wise absolute differences:\n\n```python\n\
+    abs_diff = np.abs(arr1 - arr2)\n```\n\n56. Calculate the correlation coefficient:\n\
+    \n```python\ncorrelation_coeff = np.corrcoef(arr1, arr2)\n```\n\n57. Reshape arrays\
+    \ using -1 for automatic dimension calculation:\n\n```python\nreshaped_auto =\
+    \ arr.reshape(-1, 5)  # Reshape to 5 columns, calculate rows automatically.\n\
+    ```\n\n58. Calculate the cumulative sum of elements:\n\n```python\ncumulative_sum\
+    \ = np.cumsum(arr)\n```\n\n59. Calculate the cumulative product of elements:\n\
+    \n```python\ncumulative_product = np.cumprod(arr)\n```\n\n60. Find the indices\
+    \ that would sort an array:\n\n```python\nsorted_indices = np.argsort(arr)\n```\n\
+    \n61. Find the nearest value in an array:\n\n```python\nnearest_value = arr[np.abs(arr\
+    \ - target).argmin()]\n```\n\n62. Create a boolean mask for NaN values:\n\n```python\n\
+    nan_mask = np.isnan(arr)\n```\n\n63. Replace NaN values with a specific value:\n\
+    \n```python\narr[nan_mask] = replacement_value\n```\n\n64. Calculate the 2D convolution\
+    \ of two matrices:\n\n```python\nconvolved_matrix = np.convolve(matrix1, matrix2,\
+    \ mode='full')\n```\n\n65. Apply element-wise functions to an array using `np.vectorize`:\n\
+    \n```python\ndef my_function(x):\n    return x ** 2\n\nvectorized_function = np.vectorize(my_function)\n\
+    result = vectorized_function(arr)\n```\n\n66. Calculate the Kronecker product\
+    \ of two arrays:\n\n```python\nkron_product = np.kron(matrix1, matrix2)\n```\n\
+    \n67. Calculate the Hadamard product of two arrays:\n\n```python\nhadamard_product\
+    \ = np.multiply(matrix1, matrix2)\n```\n\n68. Check if two arrays are element-wise\
+    \ equal:\n\n```python\nare_equal = np.array_equal(arr1, arr2)\n```\n\n69. Clip\
+    \ array values within a specified range:\n\n```python\nclipped_arr = np.clip(arr,\
+    \ min_val, max_val)\n```\n\n70. Calculate the element-wise reciprocal:\n\n```python\n\
+    reciprocal_arr = 1 / arr\n```\n\n71. Calculate the element-wise floor division:\n\
+    \n```python\nfloor_division_arr = np.floor_divide(arr, 2)\n```\n\n72. Create a\
+    \ 3D NumPy array:\n\n```python\nthree_dimensional = np.array([[[1, 2], [3, 4]],\
+    \ [[5, 6], [7, 8]]])\n```"
+  mdcn: "## 求整数的最大公约数\n\n```python\ngcd = np.gcd.reduce(integers)\n\nprint(\"GCD:\"\
+    , gcd)\n```\n\n在此示例中，我们使用 `np.gcd.reduce()` 通用函数来求数组中整数的最大公约数。\n\n## 使用通用函数进行三角运算\n\
+    \nNumPy 的通用函数包含一系列用于处理角度和三角恒等式的三角函数。这些函数在各种科学和工程应用中至关重要。\n\n**示例：使用通用函数进行三角运算**\n\
+    \n```python\nimport numpy as np\n\n# 创建一个以弧度为单位的角度数组\nangles_radians = np.array([0,\
+    \ np.pi/4, np.pi/2, np.pi])\n\n# 计算角度的正弦、余弦和正切\nsine = np.sin(angles_radians)\n\
+    cosine = np.cos(angles_radians)\ntangent = np.tan(angles_radians)\n\nprint(\"\
+    Sine:\", sine)\nprint(\"Cosine:\", cosine)\nprint(\"Tangent:\", tangent)\n```\n\
+    \n在此示例中，我们使用 `np.sin()`、`np.cos()` 和 `np.tan()` 等通用函数来计算以弧度为单位的角度的正弦、余弦和正切值。\n\
+    \n## 使用通用函数进行双曲运算\n\nNumPy 中的通用函数还提供双曲三角函数，用于处理双曲恒等式。这些函数在物理学、工程学和统计学等领域至关重要。\n\
+    \n**示例：使用通用函数进行双曲运算**\n\n```python\nimport numpy as np\n\n# 创建一个值数组\nvalues =\
+    \ np.array([0, 1, 2])\n\n# 计算双曲正弦和双曲余弦\nsinh_values = np.sinh(values)\ncosh_values\
+    \ = np.cosh(values)\n\nprint(\"Hyperbolic Sine:\", sinh_values)\nprint(\"Hyperbolic\
+    \ Cosine:\", cosh_values)\n```\n\n在此示例中，我们使用 `np.sinh()` 和 `np.cosh()` 等通用函数来计算双曲正弦和双曲余弦。\n\
+    \n## 使用通用函数进行集合运算\n\nNumPy 的通用函数包含用于对数组执行集合运算的函数，例如并集、交集和差集。当处理可分类或分组的数据时，这些操作至关重要。\n\
+    \n**示例：使用通用函数进行集合运算**\n\n```python\nimport numpy as np\n\n# 创建两个数组\narr1 = np.array([1,\
+    \ 2, 3, 4, 5])\narr2 = np.array([3, 4, 5, 6, 7])\n\n# 求两个数组的并集\nunion = np.union1d(arr1,\
+    \ arr2)\n\n# 求两个数组的交集\nintersection = np.intersect1d(arr1, arr2)\n\n# 求差集（在 arr1\
+    \ 中但不在 arr2 中的元素）\ndifference = np.setdiff1d(arr1, arr2)\n\nprint(\"Union:\",\
+    \ union)\nprint(\"Intersection:\", intersection)\nprint(\"Set Difference:\", difference)\n\
+    ```\n\n在此示例中，我们使用 `np.union1d()`、`np.intersect1d()` 和 `np.setdiff1d()` 等通用函数对两个数组执行集合运算。\n\
+    \n对 NumPy 通用函数（ufuncs）的深入探讨，为在各种科学、工程和数据分析任务中利用其强大功能奠定了坚实的基础。通过理解通用函数提供的广泛操作和高效性，你可以优化你的\
+    \ Python 代码，以进行复杂的数值计算和数据操作。\n\n## 150 个如何在 Python 中使用 NumPy 执行各种任务的示例：\n\n1.\
+    \  导入 NumPy：\n\n```python\nimport numpy as np\n```\n\n2.  创建一个一维 NumPy 数组：\n\n\
+    ```python\narr = np.array([1, 2, 3, 4, 5])\n```\n\n3.  创建一个二维 NumPy 数组：\n\n```python\n\
+    matrix = np.array([[1, 2, 3], [4, 5, 6]])\n```\n\n4.  获取数组的形状：\n\n```python\n\
+    shape = arr.shape\n```\n\n5.  重塑数组：\n\n```python\nreshaped_arr = arr.reshape(2,\
+    \ 3)\n```\n\n6.  生成一个全零数组：\n\n```python\nzeros = np.zeros((3, 3))\n```\n\n7. \
+    \ 生成一个全一数组：\n\n```python\nones = np.ones((2, 2))\n```\n\n8.  生成一个单位矩阵：\n\n```python\n\
+    identity = np.eye(3)\n```\n\n9.  创建一个用特定值填充的 NumPy 数组：\n\n```python\nfilled_arr\
+    \ = np.full((2, 2), 7)\n```\n\n10. 使用 arange 生成一个数字范围：\n\n```python\nrange_arr\
+    \ = np.arange(0, 10, 2)\n```\n\n11. 使用 linspace 生成均匀分布的数字：\n\n```python\nlinspace_arr\
+    \ = np.linspace(0, 1, 5)\n```\n\n12. 执行逐元素加法：\n\n```python\nsum_arr = arr + 2\n\
+    ```\n\n13. 执行逐元素减法：\n\n```python\nsub_arr = arr - 2\n```\n\n14. 执行逐元素乘法：\n\n```python\n\
+    mul_arr = arr * 2\n```\n\n15. 执行逐元素除法：\n\n```python\ndiv_arr = arr / 2\n```\n\n\
+    16. 计算两个数组的点积：\n\n```python\ndot_product = np.dot(arr, arr)\n```\n\n17. 转置矩阵：\n\
+    \n```python\ntranspose_matrix = matrix.T\n```\n\n18. 查找数组中的最大元素：\n\n```python\n\
+    max_val = arr.max()\n```\n\n19. 查找数组中的最小元素：\n\n```python\nmin_val = arr.min()\n\
+    ```\n\n20. 查找最大元素的索引：\n\n```python\nmax_index = arr.argmax()\n```\n\n21. 查找最小元素的索引：\n\
+    \n```python\nmin_index = arr.argmin()\n```\n\n22. 计算数组的平均值：\n\n```python\nmean_val\
+    \ = arr.mean()\n```\n\n23. 计算数组的中位数：\n\n```python\nmedian_val = np.median(arr)\n\
+    ```\n\n24. 计算数组的标准差：\n\n```python\nstd_dev = arr.std()\n```\n\n25. 执行逐元素比较：\n\n\
+    ```python\nbool_arr = arr > 3\n```\n\n26. 切片并从数组中选择元素：\n\n```python\nselected_elements\
+    \ = arr[1:4]\n```\n\n27. 执行逐元素逻辑运算：\n\n```python\nlogical_and = np.logical_and(arr\
+    \ > 2, arr < 5)\n```\n\n28. 查找数组中的唯一元素：\n\n```python\nunique_vals = np.unique(arr)\n\
+    ```\n\n29. 水平拼接数组：\n\n```python\nhstacked = np.hstack((arr, arr))\n```\n\n30.\
+    \ 垂直拼接数组：\n\n```python\nvstacked = np.vstack((arr, arr))\n```\n\n31. 创建一个随机一维数组：\n\
+    \n```python\nrandom_arr = np.random.rand(5)\n```\n\n32. 创建一个随机二维数组：\n\n```python\n\
+    random_matrix = np.random.rand(3, 3)\n```\n\n33. 创建一个随机整数数组：\n\n```python\nrandom_ints\
+    \ = np.random.randint(1, 10, size=(3, 3))\n```\n\n34. 重塑并展平数组：\n\n```python\n\
+    flattened = random_matrix.ravel()\n```\n\n35. 沿特定轴求和元素：\n\n```python\nsum_axis_0\
+    \ = np.sum(matrix, axis=0)\n```\n\n36. 查找特定元素的索引：\n\n```python\nindices = np.where(arr\
+    \ == 3)\n```\n\n37. 对数组排序：\n\n```python\nsorted_arr = np.sort(arr)\n```\n\n38.\
+    \ 反转数组：\n\n```python\nreversed_arr = np.flip(arr)\n```\n\n39. 创建一个布尔掩码：\n\n```python\n\
+    mask = arr > 2\n```\n\n40. 应用掩码过滤元素：\n\n```python\nfiltered_arr = arr[mask]\n\
+    ```\n\n41. 计算逐元素平方根：\n\n```python\nsqrt_arr = np.sqrt(arr)\n```\n\n42. 计算逐元素指数：\n\
+    \n```python\nexp_arr = np.exp(arr)\n```\n\n43. 计算逐元素对数：\n\n```python\nlog_arr\
+    \ = np.log(arr)\n```\n\n44. 计算逐元素正弦：\n\n```python\nsin_arr = np.sin(arr)\n```\n\
+    \n45. 计算逐元素余弦：\n\n```python\ncos_arr = np.cos(arr)\n```\n\n46. 计算逐元素绝对值：\n\n```python\n\
+    abs_arr = np.abs(arr)\n```\n\n47. 生成一个对角矩阵：\n\n```python\ndiag_matrix = np.diag([1,\
+    \ 2, 3])\n```\n\n48. 计算矩阵的特征值和特征向量：\n\n```python\neigenvalues, eigenvectors =\
+    \ np.linalg.eig(matrix)\n```\n\n49. 计算矩阵行列式：\n\n```python\ndeterminant = np.linalg.det(matrix)\n\
+    ```\n\n50. 计算矩阵的逆：\n\n```python\ninverse_matrix = np.linalg.inv(matrix)\n```\n\
+    \n51. 求解线性方程组：\n\n```python\nsolution = np.linalg.solve(matrix, np.array([6, 15]))\n\
+    ```\n\n52. 检查布尔数组中是否有任何元素为 True：\n\n```python\nany_true = np.any(arr > 3)\n```\n\
+    \n53. 检查布尔数组中是否所有元素都为 True：\n\n```python\nall_true = np.all(arr > 0)\n```\n\n\
+    54. 使用 NumPy 数组进行集合运算：\n\n```python\nset_intersection = np.intersect1d(arr1, arr2)\n\
+    set_union = np.union1d(arr1, arr2)\nset_difference = np.setdiff1d(arr1, arr2)\n\
+    ```\n\n55. 计算逐元素绝对差：\n\n```python\nabs_diff = np.abs(arr1 - arr2)\n```\n\n56.\
+    \ 计算相关系数：\n\n```python\ncorrelation_coeff = np.corrcoef(arr1, arr2)\n```\n\n57.\
+    \ 使用 -1 进行自动维度计算来重塑数组：\n\n```python\nreshaped_auto = arr.reshape(-1, 5)  # 重塑为\
+    \ 5 列，自动计算行数。\n```\n\n58. 计算元素的累积和：\n\n```python\ncumulative_sum = np.cumsum(arr)\n\
+    ```\n\n59. 计算元素的累积积：\n\n```python\ncumulative_product = np.cumprod(arr)\n```\n\
+    \n60. 查找将对数组进行排序的索引：\n\n```python\nsorted_indices = np.argsort(arr)\n```\n\n61.\
+    \ 查找数组中最近的值：\n\n```python\nnearest_value = arr[np.abs(arr - target).argmin()]\n\
+    ```\n\n62. 为 NaN 值创建布尔掩码：\n\n```python\nnan_mask = np.isnan(arr)\n```\n\n63. 用特定值替换\
+    \ NaN 值：\n\n```python\narr[nan_mask] = replacement_value\n```\n\n64. 计算两个矩阵的二维卷积：\n\
+    \n```python\nconvolved_matrix = np.convolve(matrix1, matrix2, mode='full')\n```\n\
+    \n65. 使用 `np.vectorize` 将逐元素函数应用于数组：\n\n```python\ndef my_function(x):\n    return\
+    \ x ** 2\n\nvectorized_function = np.vectorize(my_function)\nresult = vectorized_function(arr)\n\
+    ```\n\n66. 计算两个数组的克罗内克积：\n\n```python\nkron_product = np.kron(matrix1, matrix2)\n\
+    ```\n\n67. 计算两个数组的哈达玛积：\n\n```python\nhadamard_product = np.multiply(matrix1,\
+    \ matrix2)\n```\n\n68. 检查两个数组是否逐元素相等：\n\n```python\nare_equal = np.array_equal(arr1,\
+    \ arr2)\n```\n\n69. 将数组值裁剪到指定范围内：\n\n```python\nclipped_arr = np.clip(arr, min_val,\
+    \ max_val)\n```\n\n70. 计算逐元素倒数：\n\n```python\nreciprocal_arr = 1 / arr\n```\n\n\
+    71. 计算逐元素向下取整除法：\n\n```python\nfloor_division_arr = np.floor_divide(arr, 2)\n\
+    ```\n\n72. 创建一个三维 NumPy 数组：\n\n```python\nthree_dimensional = np.array([[[1, 2],\
+    \ [3, 4]], [[5, 6], [7, 8]]])\n```"
+  merge: 0
+  raw:
+  - '[PAGE 8]
+
+
+    ```
+
+    # Find the GCD of the integers
+
+    gcd = np.gcd.reduce(integers)
+
+
+    print("GCD:", gcd)
+
+    ```
+
+
+    In this example, we use the np.gcd.reduce() ufunc to find the GCD of the integers
+    in the array .
+
+
+    # Trigonometric Operations with ufuncs
+
+
+    NumPy''s ufuncs include a wide range of trigonometric functions for working with
+    angles and trigonometric identities . These functions are vital in various scientific
+    and engineering applications .
+
+
+    **Example : Trigonometric Operations with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of angles in radians
+
+    angles_radians = np.array([0, np.pi/4, np.pi/2, np.pi])
+
+
+    # Calculate sine, cosine, and tangent of the angles
+
+    sine = np.sin(angles_radians)
+
+    cosine = np.cos(angles_radians)
+
+    tangent = np.tan(angles_radians)
+
+
+    print("Sine:", sine)
+
+    print("Cosine:", cosine)
+
+    print("Tangent:", tangent)
+
+    ```
+
+
+    In this example, we use ufuncs like np.sin() , np.cos() , and np.tan() to compute
+    the sine, cosine, and tangent of angles in radians .
+
+
+    # Hyperbolic Operations with ufuncs
+
+
+    Ufuncs in NumPy also provide hyperbolic trigonometric functions for working with
+    hyperbolic identities . These functions are essential in fields like physics,
+    engineering, and statistics .
+
+
+    **Example : Hyperbolic Operations with ufuncs**'
+  - '[PAGE 9]
+
+
+    ```
+
+    python
+
+    import numpy as np
+
+
+    # Create an array of values
+
+    values = np.array([0, 1, 2])
+
+
+    # Calculate hyperbolic sine and cosine
+
+    sinh_values = np.sinh(values)
+
+    cosh_values = np.cosh(values)
+
+
+    print("Hyperbolic Sine:", sinh_values)
+
+    print("Hyperbolic Cosine:", cosh_values)
+
+    ```
+
+
+    In this example, we use ufuncs like np.sinh() and np.cosh() to calculate hyperbolic
+    sine and cosine.
+
+
+    # Set Operations with ufuncs
+
+
+    NumPy''s ufuncs include functions for performing set operations on arrays, such
+    as union, intersection, and set difference. These operations are crucial when
+    dealing with data that can be categorized or grouped.
+
+
+    **Example : Set Operations with ufuncs**
+
+
+    ```
+
+    python
+
+    import numpy as np
+
+
+    # Create two arrays
+
+    arr1 = np.array([1, 2, 3, 4, 5])
+
+    arr2 = np.array([3, 4, 5, 6, 7])
+
+
+    # Find the union of the two arrays
+
+    union = np.union1d(arr1, arr2)
+
+
+    # Find the intersection of the two arrays
+
+    intersection = np.intersect1d(arr1, arr2)
+
+
+    # Find the set difference ( elements in arr1 but not in arr2 )
+
+    difference = np.setdiff1d(arr1, arr2)
+
+
+    print("Union:", union)
+
+    print("Intersection:", intersection)
+
+    print("Set Difference:", difference)
+
+    ```'
+  - '[PAGE 10]
+
+
+    In this example, we use ufuncs like np.union1d() , np.intersect1d() , and np.setdiff1d()
+    to perform set operations on two arrays .
+
+    This in - depth exploration of NumPy Universal Functions ( ufuncs ) provides a
+    solid foundation for leveraging their power in various scientific, engineering,
+    and data analysis tasks . By understanding the breadth of operations and the efficiency
+    ufuncs offer, you can optimize your Python code for complex numerical computations
+    and data manipulation .'
+  - '[PAGE 11]
+
+
+    # 150 examples of how you can use NumPy in Python for various tasks :
+
+
+    1. Import NumPy :
+
+
+    ```
+
+    import numpy as np
+
+    ```
+
+
+    2. Create a 1D NumPy array :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+    ```
+
+
+    3. Create a 2D NumPy array :
+
+
+    ```
+
+    matrix = np.array([[1, 2, 3], [4, 5, 6]])
+
+    ```
+
+
+    4. Get the shape of an array :
+
+
+    ```
+
+    shape = arr.shape
+
+    ```
+
+
+    5. Reshape an array :
+
+
+    ```
+
+    reshaped_arr = arr.reshape(2, 3)
+
+    ```
+
+
+    6. Generate an array of zeros :
+
+
+    ```
+
+    zeros = np.zeros((3, 3))
+
+    ```
+
+
+    7. Generate an array of ones :
+
+
+    ```
+
+    ones = np.ones((2, 2))
+
+    ```
+
+
+    8. Generate an identity matrix :
+
+
+    ```
+
+    identity = np.eye(3)
+
+    ```
+
+
+    9. Create a NumPy array filled with a specific value :
+
+
+    ```
+
+    filled_arr = np.full((2, 2), 7)
+
+    ```
+
+
+    10. Generate a range of numbers using arange:
+
+
+    ```
+
+    range_arr = np.arange(0, 10, 2)
+
+    ```
+
+
+    11. Generate evenly spaced numbers using linspace:
+
+
+    ```
+
+    linspace_arr = np.linspace(0, 1, 5)
+
+    ```
+
+
+    12. Perform element - wise addition :
+
+
+    ```
+
+    sum_arr = arr + 2
+
+    ```'
+  - '[PAGE 12]
+
+
+    **13 . Perform element - wise subtraction :**
+
+
+    ```
+
+    sub_arr = arr – 2
+
+    ```
+
+
+    **14 . Perform element - wise multiplication :**
+
+
+    ```
+
+    mul_arr = arr * 2
+
+    ```
+
+
+    **15 . Perform element - wise division :**
+
+
+    ```
+
+    div_arr = arr / 2
+
+    ```
+
+
+    **16 . Calculate the dot product of two arrays :**
+
+
+    ```
+
+    dot_product = np.dot(arr, arr)
+
+    ```'
+  - '[PAGE 13]
+
+
+    **17. Transpose a matrix :**
+
+    transpose_matrix = matrix.T
+
+
+    **18. Find the maximum element in an array :**
+
+    max_val = arr.max()
+
+
+    **19. Find the minimum element in an array :**
+
+    min_val = arr.min()
+
+
+    **20. Find the index of the maximum element :**
+
+    max_index = arr.argmax()
+
+
+    **21. Find the index of the minimum element :**
+
+    min_index = arr.argmin()
+
+
+    **22. Calculate the mean of an array :**
+
+    mean_val = arr.mean()
+
+
+    **23. Calculate the median of an array :**
+
+    median_val = np.median(arr)
+
+
+    **24. Calculate the standard deviation of an array :**
+
+    std_dev = arr.std()
+
+
+    **25. Perform element - wise comparison :**
+
+    bool_arr = arr > 3
+
+
+    **26. Slice and select elements from an array :**
+
+    selected_elements = arr[1:4]
+
+
+    **27. Perform element - wise logical operations :**
+
+    logical_and = np.logical_and(arr > 2, arr < 5)
+
+
+    **28. Find unique elements in an array :**
+
+    unique_vals = np.unique(arr)
+
+
+    **29. Concatenate arrays horizontally :**'
+  - '[PAGE 14]
+
+
+    ```
+
+    hstacked = np.hstack((arr, arr))
+
+    ```
+
+
+    # 30 . Concatenate arrays vertically :
+
+
+    ```
+
+    vstacked = np.vstack((arr, arr))
+
+    ```
+
+
+    # 31 . Create a random 1D array :
+
+
+    ```
+
+    random_arr = np.random.rand(5)
+
+    ```
+
+
+    # 32 . Create a random 2D array :
+
+
+    ```
+
+    random_matrix = np.random.rand(3, 3)
+
+    ```'
+  - '[PAGE 15]
+
+
+    **33 . Create a random integer array :**
+
+    random_ints = np.random.randint(1, 10, size=(3, 3))
+
+
+    **34 . Reshape and flatten an array :**
+
+    flattened = random_matrix.ravel()
+
+
+    **35 . Sum elements along a specific axis :**
+
+    sum_axis_0 = np.sum(matrix, axis=0)
+
+
+    **36 . Find the index of specific elements :**
+
+    indices = np.where(arr == 3)
+
+
+    **37 . Sort an array :**
+
+    sorted_arr = np.sort(arr)
+
+
+    **38 . Reverse an array :**
+
+    reversed_arr = np.flip(arr)
+
+
+    **39 . Create a boolean mask :**
+
+    mask = arr > 2
+
+
+    **40 . Apply a mask to filter elements :**
+
+    filtered_arr = arr[mask]
+
+
+    **41 . Calculate element - wise square root :**
+
+    sqrt_arr = np.sqrt(arr)
+
+
+    **42 . Calculate element - wise exponential :**
+
+    exp_arr = np.exp(arr)
+
+
+    **43 . Calculate element - wise logarithm :**
+
+    log_arr = np.log(arr)
+
+
+    **44 . Calculate element - wise sine :**
+
+    sin_arr = np.sin(arr)
+
+
+    **45 . Calculate element - wise cosine :**'
+  - '[PAGE 16]
+
+
+    ```
+
+    cos_arr = np.cos(arr)
+
+    ```
+
+
+    # 46 . Calculate element - wise absolute values :
+
+
+    ```
+
+    abs_arr = np.abs(arr)
+
+    ```
+
+
+    # 47 . Generate a diagonal matrix :
+
+
+    ```
+
+    diag_matrix = np.diag([1, 2, 3])
+
+    ```
+
+
+    # 48 . Calculate the eigenvalues and eigenvectors of a matrix :
+
+
+    ```
+
+    eigenvalues, eigenvectors = np.linalg.eig(matrix)
+
+    ```'
+  - '[PAGE 17]
+
+
+    **49 . Calculate the matrix determinant :**
+
+    determinant = np.linalg.det(matrix)
+
+
+    **50 . Calculate the matrix inverse :**
+
+    inverse_matrix = np.linalg.inv(matrix)
+
+
+    **51 . Solve a system of linear equations :**
+
+    solution = np.linalg.solve(matrix, np.array([6, 15]))
+
+
+    **52 . Check if any elements are True in a boolean array :**
+
+    any_true = np.any(arr > 3)
+
+
+    **53 . Check if all elements are True in a boolean array :**
+
+    all_true = np.all(arr > 0)
+
+
+    **54 . Set operations with NumPy arrays :**
+
+    set_intersection = np.intersect1d(arr1, arr2)
+
+    set_union = np.union1d(arr1, arr2)
+
+    set_difference = np.setdiff1d(arr1, arr2)'
+  - '[PAGE 18]
+
+
+    **55 . Calculate element - wise absolute differences :**
+
+    abs_diff = np.abs(arr1 - arr2)
+
+
+    **56 . Calculate the correlation coefficient :**
+
+    correlation_coeff = np.corrcoef(arr1, arr2)
+
+
+    **57 . Reshape arrays using -1 for automatic dimension calculation :**
+
+    reshaped_auto = arr.reshape(-1, 5) # Reshape to 5 columns, calculate rows automatically
+    .
+
+
+    **58 . Calculate the cumulative sum of elements :**
+
+    cumulative_sum = np.cumsum(arr)
+
+
+    **59 . Calculate the cumulative product of elements :**
+
+    cumulative_product = np.cumprod(arr)
+
+
+    **60 . Find the indices that would sort an array :**
+
+    sorted_indices = np.argsort(arr)
+
+
+    **61 . Find the nearest value in an array :**
+
+    nearest_value = arr[np.abs(arr - target).argmin()]'
+  - "[PAGE 19]\n\n**62 . Create a boolean mask for NaN values :**\nnan_mask = np.isnan(arr)\n\
+    \n**63 . Replace NaN values with a specific value :**\narr[nan_mask] = replacement_value\n\
+    \n**64 . Calculate the 2D convolution of two matrices :**\nconvolved_matrix =\
+    \ np.convolve(matrix1, matrix2, mode='full')\n\n**65 . Apply element - wise functions\
+    \ to an array using  np.vectorize:**\npython\ndef my_function( x ):\n    return\
+    \ x ** 2\n\nvectorized_function = np.vectorize(my_function)\nresult = vectorized_function(arr)\n\
+    \n**66 . Calculate the Kronecker product of two arrays :**\nkron_product = np.kron(matrix1,\
+    \ matrix2)\n\n**67 . Calculate the Hadamard product of two arrays :**\nhadamard_product\
+    \ = np.multiply(matrix1, matrix2)\n\n**68 . Check if two arrays are element -\
+    \ wise equal :**\nare_equal = np.array_equal(arr1, arr2)\n\n**69 . Clip array\
+    \ values within a specified range :**\nclipped_arr = np.clip(arr, min_val, max_val)\n\
+    \n**70 . Calculate the element - wise reciprocal :**\nreciprocal_arr = 1 / arr\n\
+    \n**71 . Calculate the element - wise floor division :**\nfloor_division_arr =\
+    \ np.floor_divide(arr, 2)\n\n**72 . Create a 3D NumPy array :**\nthree_dimensional\
+    \ = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])"
+- md: "## 73. Calculate the mean along a specific axis:\nmean_along_axis0 = np.mean(matrix,\
+    \ axis=0)\n\n## 74. Calculate the median along a specific axis:\nmedian_along_axis1\
+    \ = np.median(matrix, axis=1)\n\n## 75. Calculate the standard deviation along\
+    \ a specific axis:\nstd_dev_along_axis1 = np.std(matrix, axis=1)\n\n## 76. Calculate\
+    \ the sum along multiple axes:\nsum_along_axes = np.sum(matrix, axis=(0, 1))\n\
+    \n## 77. Generate a random permutation of an array:\n```python\npermuted_arr =\
+    \ np.random.permutation(arr)\n```\n\n## 78. Compute the cross product of two arrays:\n\
+    ```python\ncross_product = np.cross(arr1, arr2)\n```\n\n## 79. Apply a custom\
+    \ function to elements along an axis:\n```python\ndef custom_function(x):\n  \
+    \  return x.max() - x.min()\n\nresult = np.apply_along_axis(custom_function, axis=0,\
+    \ arr=matrix)\n```\n\n## 80. Perform element-wise exponentiation:\n```python\n\
+    exponentiated_arr = np.power(arr, 2)\n```\n\n## 81. Calculate the cumulative minimum\
+    \ and maximum:\n```python\ncumulative_min = np.minimum.accumulate(arr)\ncumulative_max\
+    \ = np.maximum.accumulate(arr)\n```\n\n## 82. Perform element-wise rounding:\n\
+    ```python\nrounded_arr = np.round(arr, decimals=2)\n```\n\n## 83. Create a masked\
+    \ array:\n```python\nmasked_arr = np.ma.masked_where(arr < 2, arr)\n```\n\n##\
+    \ 84. Find the unique values and their counts:\n```python\nunique_values, counts\
+    \ = np.unique(arr, return_counts=True)\n```\n\n## 85. Calculate the Kruskal-Wallis\
+    \ H-test for non-parametric analysis of variance:\n```python\nfrom scipy.stats\
+    \ import kruskal\n\nh_statistic, p_value = kruskal(arr1, arr2, arr3)\n```\n\n\
+    ## 86. Perform element-wise cube root:\n```python\ncube_root_arr = np.cbrt(arr)\n\
+    ```\n\n## 87. Create a diagonal matrix with specified diagonals:\ndiagonal_matrix\
+    \ = np.diagflat([1, 2, 3], k=1)\n\n## 88. Calculate the element-wise absolute\
+    \ differences between two arrays:\nabsolute_diff = np.abs(arr1 - arr2)\n\n## 89.\
+    \ Compute the outer product of two vectors:\nouter_product = np.outer(vector1,\
+    \ vector2)\n\n## 90. Calculate the percentile of elements in an array:\npercentile_90\
+    \ = np.percentile(arr, 90)\n\n## 91. Create a repeating pattern of an array:\n\
+    repeated_pattern = np.tile(arr, 3)\n\n## 92. Calculate the Kronecker sum of two\
+    \ matrices:\nkron_sum = np.kron(matrix1, np.ones_like(matrix2)) + np.kron(np.ones_like(matrix1),\
+    \ matrix2)\n\n## 93. Calculate the cumulative product along a specific axis:\n\
+    cumulative_product_axis0 = np.cumprod(matrix, axis=0)\n\n## 94. Calculate the\
+    \ mode of an array:\n```python\nfrom scipy.stats import mode\nmode_value = mode(arr).mode[0]\n\
+    ```\n\n## 95. Calculate the Poisson distribution:\n```python\nfrom scipy.stats\
+    \ import poisson\npoisson_arr = poisson.rvs(mu=2, size=10)\n```\n\n## 96. Calculate\
+    \ the binomial distribution:\n```python\nfrom scipy.stats import binom\nbinom_arr\
+    \ = binom.rvs(n=10, p=0.3, size=5)\n```\n\n## 97. Calculate the mean absolute\
+    \ error (MAE) between two arrays:\n```python\nmae = np.mean(np.abs(predicted_values\
+    \ - actual_values))\n```\n\n## 98. Calculate the root mean squared error (RMSE)\
+    \ between two arrays:\n```python\nrmse = np.sqrt(np.mean((predicted_values - actual_values)\
+    \ ** 2))\n```\n\n## 99. Perform a matrix-vector multiplication:\n```python\nresult_vector\
+    \ = np.matmul(matrix, vector)\n```\n\n## 100. Calculate the 1D discrete Fourier\
+    \ Transform (DFT):\n```python\ndft = np.fft.fft(arr)\n```\n\n## 101. Create a\
+    \ 3x3 matrix with random integers between 0 and 9:\n```python\nrandom_matrix =\
+    \ np.random.randint(0, 10, (3, 3))\nprint(random_matrix)\n```\n\n## 102. Reshape\
+    \ a 1D array into a 2D array with automatic calculation of dimensions:\n```python\n\
+    arr = np.array([1, 2, 3, 4, 5, 6])\nreshaped_arr = arr.reshape(-1, 2)\nprint(reshaped_arr)\n\
+    ```\n\n## 103. Calculate the cross-correlation between two 1D arrays:\n```python\n\
+    from scipy.signal import correlate\n\narr1 = np.array([1, 2, 1, 1])\narr2 = np.array([0,\
+    \ 1, 0.5])\ncorrelation = correlate(arr1, arr2, mode='valid')\nprint(correlation)\n\
+    ```\n\n## 104. Calculate the cumulative sum along both rows and columns of a 2D\
+    \ array:\n```python\nmatrix = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])\ncumulative_sum_rows\
+    \ = np.cumsum(matrix, axis=1)\ncumulative_sum_columns = np.cumsum(matrix, axis=0)\n\
+    print(\"Cumulative Sum (Rows):\\n\", cumulative_sum_rows)\nprint(\"Cumulative\
+    \ Sum (Columns):\\n\", cumulative_sum_columns)\n```\n\n## 105. Create a boolean\
+    \ mask for values that meet multiple conditions:\n```python\narr = np.array([1,\
+    \ 2, 3, 4, 5, 6])\nmask = (arr > 2) & (arr < 6)\nfiltered_arr = arr[mask]\nprint(filtered_arr)\n\
+    ```\n\n## 106. Calculate the moving average of a 1D array using convolution:\n\
+    ```python\ndef moving_average(arr, window_size):\n    kernel = np.ones(window_size)\
+    \ / window_size\n    moving_avg = np.convolve(arr, kernel, mode='valid')\n   \
+    \ return moving_avg\n\narr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])\nwindow_size\
+    \ = 3\nresult = moving_average(arr, window_size)\nprint(result)\n```\n\n## 107.\
+    \ Calculate the matrix product of two 2D arrays:\n```python\nmatrix1 = np.array([[1,\
+    \ 2], [3, 4]])\nmatrix2 = np.array([[5, 6], [7, 8]])\nmatrix_product = np.matmul(matrix1,\
+    \ matrix2)\nprint(matrix_product)\n```\n\n## 108. Calculate the pairwise Euclidean\
+    \ distances between rows in a 2D array:\n```python\nfrom scipy.spatial import\
+    \ distance\n\nmatrix = np.array([[1, 2], [3, 4], [5, 6]])\ndistances = distance.cdist(matrix,\
+    \ matrix, 'euclidean')\nprint(distances)\n```\n\n## 109. Create a mask for outliers\
+    \ in a dataset using the z-score:\n```python\ndef find_outliers_zscore(data, threshold=2.0):\n\
+    \    z_scores = (data - np.mean(data)) / np.std(data)\n    mask = np.abs(z_scores)\
+    \ > threshold\n    return mask\n\ndata = np.array([1, 2, 2, 3, 4, 5, 100])\noutlier_mask\
+    \ = find_outliers_zscore(data)\nprint(outlier_mask)\n```\n\n## 110. Fit a polynomial\
+    \ regression model to data points using NumPy's polynomial functions:\n```python\n\
+    import matplotlib.pyplot as plt\n\n# Generate sample data\nx = np.array([1, 2,\
+    \ 3, 4, 5])\ny = np.array([2, 4, 7, 10, 15])\n\n# Fit a polynomial regression\
+    \ model\ncoefficients = np.polyfit(x, y, 2)  # Fit a 2nd-degree polynomial\npoly\
+    \ = np.poly1d(coefficients)\n\n# Predict values\nx_pred = np.linspace(0, 6, 100)\n\
+    y_pred = poly(x_pred)\n\n# Plot the data and the fitted curve\nplt.scatter(x,\
+    \ y, label='Data')\nplt.plot(x_pred, y_pred, label='Fitted Curve', color='red')\n\
+    plt.legend()\nplt.show()\n```\n\n## 111. Calculate the element-wise natural logarithm\
+    \ of a 1D array and handle zero values:\n```python\ndef safe_log(arr):\n    arr[arr\
+    \ == 0] = 1e-10  # Replace zeros with a small value to avoid division by zero\n\
+    \    log_arr = np.log(arr)\n    return log_arr\n\narr = np.array([1, 2, 0, 3,\
+    \ 0, 4])\nlog_arr = safe_log(arr)\nprint(log_arr)\n```\n\n## 112. Create a heatmap\
+    \ using NumPy and Matplotlib:\n```python\nimport matplotlib.pyplot as plt\n\n\
+    # Create a random 2D array\ndata = np.random.rand(5, 5)\n\n# Create a heatmap\n\
+    plt.imshow(data, cmap='viridis')\nplt.colorbar()\nplt.show()\n```\n\n## 113. Calculate\
+    \ the mean of a 2D array along a specific axis, ignoring NaN values:\n```python\n\
+    matrix = np.array([[1, 2, np.nan], [4, np.nan, 6], [7, 8, 9]])\nmean_along_columns\
+    \ = np.nanmean(matrix, axis=0)\nprint(mean_along_columns)\n```\n\n## 114. Simulate\
+    \ coin flips and calculate the probability of heads using random sampling:\n```python\n\
+    n_flips = 1000\ncoin_flips = np.random.choice(['H', 'T'], size=n_flips)\nn_heads\
+    \ = np.sum(coin_flips == 'H')\nprobability_heads = n_heads / n_flips\nprint(\"\
+    Probability of Heads:\", probability_heads)\n```\n\n## 115. Generate a 2D Gaussian\
+    \ distribution and create a contour plot:\n```python\nimport matplotlib.pyplot\
+    \ as plt\n\n# Generate data\nx, y = np.meshgrid(np.linspace(-3, 3, 100), np.linspace(-3,\
+    \ 3, 100))\nz = np.exp(-(x**2 + y**2) / 2) / (2 * np.pi)\n\n# Create a contour\
+    \ plot\nplt.contourf(x, y, z, cmap='viridis')\nplt.colorbar()\nplt.title('2D Gaussian\
+    \ Distribution')\nplt.show()\n```\n\n## 116. Calculate the Pearson correlation\
+    \ coefficient between two 1D arrays:\n```python\nfrom scipy.stats import pearsonr\n\
+    \narr1 = np.array([1, 2, 3, 4, 5])\narr2 = np.array([2, 3, 4, 5, 6])\ncorrelation_coefficient,\
+    \ p_value = pearsonr(arr1, arr2)\nprint(\"Pearson Correlation Coefficient:\",\
+    \ correlation_coefficient)\n```\n\n## 117. Perform element-wise conditional assignment\
+    \ using np.where:\n```python\narr = np.array([1, 2, 3, 4, 5])\nnew_arr = np.where(arr\
+    \ > 3, 0, arr)\nprint(new_arr)\n```"
+  mdcn: "## 73. 沿特定轴计算均值：\nmean_along_axis0 = np.mean(matrix, axis=0)\n\n## 74. 沿特定轴计算中位数：\n\
+    median_along_axis1 = np.median(matrix, axis=1)\n\n## 75. 沿特定轴计算标准差：\nstd_dev_along_axis1\
+    \ = np.std(matrix, axis=1)\n\n## 76. 沿多个轴计算总和：\nsum_along_axes = np.sum(matrix,\
+    \ axis=(0, 1))\n\n## 77. 生成数组的随机排列：\n```python\npermuted_arr = np.random.permutation(arr)\n\
+    ```\n\n## 78. 计算两个数组的叉积：\n```python\ncross_product = np.cross(arr1, arr2)\n```\n\
+    \n## 79. 沿轴对元素应用自定义函数：\n```python\ndef custom_function(x):\n    return x.max()\
+    \ - x.min()\n\nresult = np.apply_along_axis(custom_function, axis=0, arr=matrix)\n\
+    ```\n\n## 80. 执行逐元素幂运算：\n```python\nexponentiated_arr = np.power(arr, 2)\n```\n\
+    \n## 81. 计算累积最小值和最大值：\n```python\ncumulative_min = np.minimum.accumulate(arr)\n\
+    cumulative_max = np.maximum.accumulate(arr)\n```\n\n## 82. 执行逐元素舍入：\n```python\n\
+    rounded_arr = np.round(arr, decimals=2)\n```\n\n## 83. 创建掩码数组：\n```python\nmasked_arr\
+    \ = np.ma.masked_where(arr < 2, arr)\n```\n\n## 84. 查找唯一值及其计数：\n```python\nunique_values,\
+    \ counts = np.unique(arr, return_counts=True)\n```\n\n## 85. 计算用于非参数方差分析的Kruskal-Wallis\
+    \ H检验：\n```python\nfrom scipy.stats import kruskal\n\nh_statistic, p_value = kruskal(arr1,\
+    \ arr2, arr3)\n```\n\n## 86. 执行逐元素立方根运算：\n```python\ncube_root_arr = np.cbrt(arr)\n\
+    ```\n\n## 87. 创建具有指定对角线的对角矩阵：\ndiagonal_matrix = np.diagflat([1, 2, 3], k=1)\n\
+    \n## 88. 计算两个数组之间的逐元素绝对差：\nabsolute_diff = np.abs(arr1 - arr2)\n\n## 89. 计算两个向量的外积：\n\
+    outer_product = np.outer(vector1, vector2)\n\n## 90. 计算数组中元素的百分位数：\npercentile_90\
+    \ = np.percentile(arr, 90)\n\n## 91. 创建数组的重复模式：\nrepeated_pattern = np.tile(arr,\
+    \ 3)\n\n## 92. 计算两个矩阵的Kronecker和：\nkron_sum = np.kron(matrix1, np.ones_like(matrix2))\
+    \ + np.kron(np.ones_like(matrix1), matrix2)\n\n## 93. 沿特定轴计算累积乘积：\ncumulative_product_axis0\
+    \ = np.cumprod(matrix, axis=0)\n\n## 94. 计算数组的众数：\n```python\nfrom scipy.stats\
+    \ import mode\nmode_value = mode(arr).mode[0]\n```\n\n## 95. 计算泊松分布：\n```python\n\
+    from scipy.stats import poisson\npoisson_arr = poisson.rvs(mu=2, size=10)\n```\n\
+    \n## 96. 计算二项分布：\n```python\nfrom scipy.stats import binom\nbinom_arr = binom.rvs(n=10,\
+    \ p=0.3, size=5)\n```\n\n## 97. 计算两个数组之间的平均绝对误差（MAE）：\n```python\nmae = np.mean(np.abs(predicted_values\
+    \ - actual_values))\n```\n\n## 98. 计算两个数组之间的均方根误差（RMSE）：\n```python\nrmse = np.sqrt(np.mean((predicted_values\
+    \ - actual_values) ** 2))\n```\n\n## 99. 执行矩阵-向量乘法：\n```python\nresult_vector\
+    \ = np.matmul(matrix, vector)\n```\n\n## 100. 计算一维离散傅里叶变换（DFT）：\n```python\ndft\
+    \ = np.fft.fft(arr)\n```\n\n## 101. 创建一个3x3矩阵，其中包含0到9之间的随机整数：\n```python\nrandom_matrix\
+    \ = np.random.randint(0, 10, (3, 3))\nprint(random_matrix)\n```\n\n## 102. 将一维数组重塑为二维数组，并自动计算维度：\n\
+    ```python\narr = np.array([1, 2, 3, 4, 5, 6])\nreshaped_arr = arr.reshape(-1,\
+    \ 2)\nprint(reshaped_arr)\n```\n\n## 103. 计算两个一维数组之间的互相关：\n```python\nfrom scipy.signal\
+    \ import correlate\n\narr1 = np.array([1, 2, 1, 1])\narr2 = np.array([0, 1, 0.5])\n\
+    correlation = correlate(arr1, arr2, mode='valid')\nprint(correlation)\n```\n\n\
+    ## 104. 计算二维数组沿行和列的累积和：\n```python\nmatrix = np.array([[1, 2, 3], [4, 5, 6], [7,\
+    \ 8, 9]])\ncumulative_sum_rows = np.cumsum(matrix, axis=1)\ncumulative_sum_columns\
+    \ = np.cumsum(matrix, axis=0)\nprint(\"Cumulative Sum (Rows):\\n\", cumulative_sum_rows)\n\
+    print(\"Cumulative Sum (Columns):\\n\", cumulative_sum_columns)\n```\n\n## 105.\
+    \ 为满足多个条件的值创建布尔掩码：\n```python\narr = np.array([1, 2, 3, 4, 5, 6])\nmask = (arr\
+    \ > 2) & (arr < 6)\nfiltered_arr = arr[mask]\nprint(filtered_arr)\n```\n\n## 106.\
+    \ 使用卷积计算一维数组的移动平均：\n```python\ndef moving_average(arr, window_size):\n    kernel\
+    \ = np.ones(window_size) / window_size\n    moving_avg = np.convolve(arr, kernel,\
+    \ mode='valid')\n    return moving_avg\n\narr = np.array([1, 2, 3, 4, 5, 6, 7,\
+    \ 8, 9])\nwindow_size = 3\nresult = moving_average(arr, window_size)\nprint(result)\n\
+    ```\n\n## 107. 计算两个二维数组的矩阵乘积：\n```python\nmatrix1 = np.array([[1, 2], [3, 4]])\n\
+    matrix2 = np.array([[5, 6], [7, 8]])\nmatrix_product = np.matmul(matrix1, matrix2)\n\
+    print(matrix_product)\n```\n\n## 108. 计算二维数组中行之间的成对欧几里得距离：\n```python\nfrom scipy.spatial\
+    \ import distance\n\nmatrix = np.array([[1, 2], [3, 4], [5, 6]])\ndistances =\
+    \ distance.cdist(matrix, matrix, 'euclidean')\nprint(distances)\n```\n\n## 109.\
+    \ 使用z分数为数据集中的异常值创建掩码：\n```python\ndef find_outliers_zscore(data, threshold=2.0):\n\
+    \    z_scores = (data - np.mean(data)) / np.std(data)\n    mask = np.abs(z_scores)\
+    \ > threshold\n    return mask\n\ndata = np.array([1, 2, 2, 3, 4, 5, 100])\noutlier_mask\
+    \ = find_outliers_zscore(data)\nprint(outlier_mask)\n```\n\n## 110. 使用NumPy的多项式函数将多项式回归模型拟合到数据点：\n\
+    ```python\nimport matplotlib.pyplot as plt\n\n# 生成示例数据\nx = np.array([1, 2, 3,\
+    \ 4, 5])\ny = np.array([2, 4, 7, 10, 15])\n\n# 拟合多项式回归模型\ncoefficients = np.polyfit(x,\
+    \ y, 2)  # 拟合一个二次多项式\npoly = np.poly1d(coefficients)\n\n# 预测值\nx_pred = np.linspace(0,\
+    \ 6, 100)\ny_pred = poly(x_pred)\n\n# 绘制数据和拟合曲线\nplt.scatter(x, y, label='Data')\n\
+    plt.plot(x_pred, y_pred, label='Fitted Curve', color='red')\nplt.legend()\nplt.show()\n\
+    ```\n\n## 111. 计算一维数组的逐元素自然对数并处理零值：\n```python\ndef safe_log(arr):\n    arr[arr\
+    \ == 0] = 1e-10  # 将零替换为一个小值以避免除以零\n    log_arr = np.log(arr)\n    return log_arr\n\
+    \narr = np.array([1, 2, 0, 3, 0, 4])\nlog_arr = safe_log(arr)\nprint(log_arr)\n\
+    ```\n\n## 112. 使用NumPy和Matplotlib创建热图：\n```python\nimport matplotlib.pyplot as\
+    \ plt\n\n# 创建一个随机的二维数组\ndata = np.random.rand(5, 5)\n\n# 创建热图\nplt.imshow(data,\
+    \ cmap='viridis')\nplt.colorbar()\nplt.show()\n```\n\n## 113. 计算二维数组沿特定轴的均值，忽略NaN值：\n\
+    ```python\nmatrix = np.array([[1, 2, np.nan], [4, np.nan, 6], [7, 8, 9]])\nmean_along_columns\
+    \ = np.nanmean(matrix, axis=0)\nprint(mean_along_columns)\n```\n\n## 114. 模拟抛硬币并使用随机抽样计算正面朝上的概率：\n\
+    ```python\nn_flips = 1000\ncoin_flips = np.random.choice(['H', 'T'], size=n_flips)\n\
+    n_heads = np.sum(coin_flips == 'H')\nprobability_heads = n_heads / n_flips\nprint(\"\
+    Probability of Heads:\", probability_heads)\n```\n\n## 115. 生成二维高斯分布并创建等高线图：\n\
+    ```python\nimport matplotlib.pyplot as plt\n\n# 生成数据\nx, y = np.meshgrid(np.linspace(-3,\
+    \ 3, 100), np.linspace(-3, 3, 100))\nz = np.exp(-(x**2 + y**2) / 2) / (2 * np.pi)\n\
+    \n# 创建等高线图\nplt.contourf(x, y, z, cmap='viridis')\nplt.colorbar()\nplt.title('2D\
+    \ Gaussian Distribution')\nplt.show()\n```\n\n## 116. 计算两个一维数组之间的皮尔逊相关系数：\n```python\n\
+    from scipy.stats import pearsonr\n\narr1 = np.array([1, 2, 3, 4, 5])\narr2 = np.array([2,\
+    \ 3, 4, 5, 6])\ncorrelation_coefficient, p_value = pearsonr(arr1, arr2)\nprint(\"\
+    Pearson Correlation Coefficient:\", correlation_coefficient)\n```\n\n## 117. 使用np.where执行逐元素条件赋值：\n\
+    ```python\narr = np.array([1, 2, 3, 4, 5])\nnew_arr = np.where(arr > 3, 0, arr)\n\
+    print(new_arr)\n```"
+  merge: 0
+  raw:
+  - '[PAGE 20]
+
+
+    **73 . Calculate the mean along a specific axis :**
+
+    mean_along_axis0 = np.mean(matrix, axis=0)
+
+
+    **74 . Calculate the median along a specific axis :**
+
+    median_along_axis1 = np.median(matrix, axis=1)
+
+
+    **75 . Calculate the standard deviation along a specific axis :**
+
+    std_dev_along_axis1 = np.std(matrix, axis=1)
+
+
+    **76 . Calculate the sum along multiple axes :**
+
+    sum_along_axes = np.sum(matrix, axis=(0, 1))'
+  - "[PAGE 21]\n\n77. Generate a random permutation of an array :\n\n```\npermuted_arr\
+    \ = np.random.permutation(arr)\n```\n\n78. Compute the cross product of two arrays\
+    \ :\n\n```\ncross_product = np.cross(arr1, arr2)\n```\n\n79. Apply a custom function\
+    \ to elements along an axis :\n\n```\ndef custom_function( x ):\n    return x.max()\
+    \ - x.min()\n\nresult = np.apply_along_axis(custom_function, axis=0, arr=matrix)\n\
+    ```\n\n80. Perform element - wise exponentiation :\n\n```\nexponentiated_arr =\
+    \ np.power(arr, 2)\n```\n\n81. Calculate the cumulative minimum and maximum :\n\
+    \n```\ncumulative_min = np.minimum.accumulate(arr)\ncumulative_max = np.maximum.accumulate(arr)\n\
+    ```\n\n82. Perform element - wise rounding :\n\n```\nrounded_arr = np.round(arr,\
+    \ decimals=2)\n```\n\n83. Create a masked array :\n\n```\nmasked_arr = np.ma.masked_where(arr\
+    \ < 2, arr)\n```\n\n84. Find the unique values and their counts :\n\n```\nunique_values,\
+    \ counts = np.unique(arr, return_counts=True)\n```\n\n85. Calculate the Kruskal\
+    \ - Wallis H - test for non - parametric analysis of variance :\n\n```\nfrom scipy.stats\
+    \ import kruskal\n\nh_statistic, p_value = kruskal(arr1, arr2, arr3)\n```\n\n\
+    86. Perform element - wise cube root :\n\n```\ncube_root_arr = np.cbrt(arr)\n\
+    ```"
+  - '[PAGE 22]
+
+
+    **87 . Create a diagonal matrix with specified diagonals :**
+
+    diagonal_matrix = np.diagflat([1, 2, 3], k=1)
+
+
+    **88 . Calculate the element - wise absolute differences between two arrays :**
+
+    absolute_diff = np.abs(arr1 - arr2)
+
+
+    **89 . Compute the outer product of two vectors :**
+
+    outer_product = np.outer(vector1, vector2)
+
+
+    **90 . Calculate the percentile of elements in an array :**
+
+    percentile_90 = np.percentile(arr, 90)'
+  - '[PAGE 23]
+
+
+    **91 . Create a repeating pattern of an array :**
+
+    repeated_pattern = np.tile(arr, 3)
+
+
+    **92 . Calculate the Kronecker sum of two matrices :**
+
+    kron_sum = np.kron(matrix1, np.ones_like(matrix2)) + np.kron(np.ones_like(matrix1),
+    matrix2)
+
+
+    **93 . Calculate the cumulative product along a specific axis :**
+
+    cumulative_product_axis0 = np.cumprod(matrix, axis=0)
+
+
+    **94 . Calculate the mode of an array :**
+
+    from scipy.stats import mode
+
+    mode_value = mode(arr).mode[0]
+
+
+    **95 . Calculate the Poisson distribution :**
+
+    from scipy.stats import poisson
+
+    poisson_arr = poisson.rvs(mu=2, size=10)
+
+
+    **96 . Calculate the binomial distribution :**
+
+    from scipy.stats import binom
+
+    binom_arr = binom.rvs(n=10, p=0.3, size=5)'
+  - '[PAGE 24]
+
+
+    97. Calculate the mean absolute error ( MAE ) between two arrays :
+
+
+    ```
+
+    mae = np.mean(np.abs(predicted_values - actual_values))
+
+    ```
+
+
+    98. Calculate the root mean squared error ( RMSE ) between two arrays :
+
+
+    ```
+
+    rmse = np.sqrt(np.mean((predicted_values - actual_values) ** 2))
+
+    ```
+
+
+    99. Perform a matrix - vector multiplication :
+
+
+    ```
+
+    result_vector = np.matmul(matrix, vector)
+
+    ```
+
+
+    100. Calculate the 1D discrete Fourier Transform ( DFT ):
+
+
+    ```
+
+    dft = np.fft.fft(arr)
+
+    ```
+
+
+    101. Create a 3x3 matrix with random integers between 0 and 9 :
+
+
+    ```
+
+    random_matrix = np.random.randint(0, 10, (3, 3))
+
+    print(random_matrix)
+
+    ```
+
+
+    102. Reshape a 1D array into a 2D array with automatic calculation of dimensions
+    :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5, 6])
+
+    reshaped_arr = arr.reshape(-1, 2)
+
+    print(reshaped_arr)
+
+    ```'
+  - "[PAGE 25]\n\n# 103 . Calculate the cross - correlation between two 1D arrays\
+    \ :\n\n```\nfrom scipy.signal import correlate\n\narr1 = np.array([1, 2, 1, 1])\n\
+    arr2 = np.array([0, 1, 0.5])\ncorrelation = correlate(arr1, arr2, mode='valid')\n\
+    print(correlation)\n```\n\n# 104 . Calculate the cumulative sum along both rows\
+    \ and columns of a 2D array :\n\n```\nmatrix = np.array([[1, 2, 3], [4, 5, 6],\
+    \ [7, 8, 9]])\ncumulative_sum_rows = np.cumsum(matrix, axis=1)\ncumulative_sum_columns\
+    \ = np.cumsum(matrix, axis=0)\nprint(\"Cumulative Sum (Rows):\\n\", cumulative_sum_rows)\n\
+    print(\"Cumulative Sum (Columns):\\n\", cumulative_sum_columns)\n```\n\n# 105\
+    \ . Create a boolean mask for values that meet multiple conditions :\n\n```\n\
+    arr = np.array([1, 2, 3, 4, 5, 6])\nmask = (arr > 2) & (arr < 6)\nfiltered_arr\
+    \ = arr[mask]\nprint(filtered_arr)\n```\n\n# 106 . Calculate the moving average\
+    \ of a 1D array using convolution :\n\n```\ndef moving_average( arr, window_size\
+    \ ):\n    kernel = np.ones(window_size) / window_size\n    moving_avg = np.convolve(arr,\
+    \ kernel, mode='valid')\n    return moving_avg\n\narr = np.array([1, 2, 3, 4,\
+    \ 5, 6, 7, 8, 9])\nwindow_size = 3\nresult = moving_average(arr, window_size)\n\
+    print(result)\n```\n\n# 107 . Calculate the matrix product of two 2D arrays :\n\
+    \n```\nmatrix1 = np.array([[1, 2], [3, 4]])\nmatrix2 = np.array([[5, 6], [7, 8]])\n\
+    matrix_product = np.matmul(matrix1, matrix2)\n```"
+  - "[PAGE 26]\n\n```\nprint(matrix_product)\n```\n\n# 108 . Calculate the pairwise\
+    \ Euclidean distances between rows in a 2D array :\n\n```\nfrom scipy.spatial\
+    \ import distance\n\nmatrix = np.array([[1, 2], [3, 4], [5, 6]])\ndistances =\
+    \ distance.cdist(matrix, matrix, 'euclidean')\nprint(distances)\n```\n\n# 109\
+    \ . Create a mask for outliers in a dataset using the z - score :\n\n```\ndef\
+    \ find_outliers_zscore(data, threshold=2.0):\n    z_scores = (data - np.mean(data))\
+    \ / np.std(data)\n    mask = np.abs(z_scores) > threshold\n    return mask\n\n\
+    data = np.array([1, 2, 2, 3, 4, 5, 100])\noutlier_mask = find_outliers_zscore(data)\n\
+    print(outlier_mask)\n```"
+  - "[PAGE 27]\n\n# 110 . Fit a polynomial regression model to data points using NumPy's\
+    \ polynomial functions :\n\n```\nimport matplotlib.pyplot as plt\n\n# Generate\
+    \ sample data\nx = np.array([1, 2, 3, 4, 5])\ny = np.array([2, 4, 7, 10, 15])\n\
+    \n# Fit a polynomial regression model\ncoefficients = np.polyfit(x, y, 2)  # Fit\
+    \ a 2nd - degree polynomial\npoly = np.poly1d(coefficients)\n\n# Predict values\n\
+    x_pred = np.linspace(0, 6, 100)\ny_pred = poly(x_pred)\n\n# Plot the data and\
+    \ the fitted curve\nplt.scatter(x, y, label='Data')\nplt.plot(x_pred, y_pred,\
+    \ label='Fitted Curve', color='red')\nplt.legend()\nplt.show()\n```\n\n# 111 .\
+    \ Calculate the element - wise natural logarithm of a 1D array and handle zero\
+    \ values :\n\n```\ndef safe_log( arr ):\n    arr[arr == 0] = 1e-10  # Replace\
+    \ zeros with a small value to avoid division by zero\n    log_arr = np.log(arr)\n\
+    \    return log_arr\n\narr = np.array([1, 2, 0, 3, 0, 4])\nlog_arr = safe_log(arr)\n\
+    print(log_arr)\n```\n\n# 112 . Create a heatmap using NumPy and Matplotlib :\n\
+    \n```\nimport matplotlib.pyplot as plt\n\n# Create a random 2D array\ndata = np.random.rand(5,\
+    \ 5)\n```"
+  - '[PAGE 28]
+
+
+    ```
+
+    # Create a heatmap
+
+    plt.imshow(data, cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.show()
+
+    ```
+
+
+    # 113 . Calculate the mean of a 2D array along a specific axis, ignoring NaN values
+    :
+
+
+    ```
+
+    matrix = np.array([[1, 2, np.nan], [4, np.nan, 6], [7, 8, 9]])
+
+    mean_along_columns = np.nanmean(matrix, axis=0)
+
+    print(mean_along_columns)
+
+    ```
+
+
+    # 114 . Simulate coin flips and calculate the probability of heads using random
+    sampling :
+
+
+    ```
+
+    n_flips = 1000
+
+    coin_flips = np.random.choice([''H'', ''T''], size=n_flips)
+
+    n_heads = np.sum(coin_flips == ''H'')
+
+    probability_heads = n_heads / n_flips
+
+    print("Probability of Heads:", probability_heads)
+
+    ```'
+  - '[PAGE 29]
+
+
+    # 115. Generate a 2D Gaussian distribution and create a contour plot :
+
+
+    ```
+
+    import matplotlib.pyplot as plt
+
+
+    # Generate data
+
+    x, y = np.meshgrid(np.linspace(-3, 3, 100), np.linspace(-3, 3, 100))
+
+    z = np.exp(-(x**2 + y**2) / 2) / (2 * np.pi)
+
+
+    # Create a contour plot
+
+    plt.contourf(x, y, z, cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.title(''2D Gaussian Distribution'')
+
+    plt.show()
+
+    ```
+
+
+    # 116. Calculate the Pearson correlation coefficient between two 1D arrays :
+
+
+    ```
+
+    from scipy.stats import pearsonr
+
+
+    arr1 = np.array([1, 2, 3, 4, 5])
+
+    arr2 = np.array([2, 3, 4, 5, 6])
+
+    correlation_coefficient, p_value = pearsonr(arr1, arr2)
+
+    print("Pearson Correlation Coefficient:", correlation_coefficient)
+
+    ```
+
+
+    # 117. Perform element - wise conditional assignment using np.where:
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+    new_arr = np.where(arr > 3, 0, arr)
+
+    print(new_arr)
+
+    ```'
+- md: "## 118. Calculate the eigenvalues and eigenvectors of a real symmetric matrix:\n\
+    \n```python\nfrom scipy.linalg import eig\n\nmatrix = np.array([[4, -2, 2], [-2,\
+    \ 3, -2], [2, -2, 2]])\neigenvalues, eigenvectors = eig(matrix)\nprint(\"Eigenvalues:\"\
+    , eigenvalues)\nprint(\"Eigenvectors:\", eigenvectors)\n```\n\n## 119. Calculate\
+    \ the 2D discrete Fourier Transform (DFT) and visualize the magnitude spectrum:\n\
+    \n```python\nimport matplotlib.pyplot as plt\n\n# Create a 2D sinusoidal pattern\n\
+    x, y = np.meshgrid(np.linspace(0, 1, 100), np.linspace(0, 1, 100))\nfrequencies\
+    \ = 10  # Number of cycles\nz = np.sin(2 * np.pi * frequencies * (x + y))\n\n\
+    # Compute the 2D DFT\ndft = np.fft.fft2(z)\nmagnitude_spectrum = np.abs(dft)\n\
+    \n# Visualize the magnitude spectrum\nplt.imshow(np.log(1 + magnitude_spectrum),\
+    \ cmap='viridis')\nplt.colorbar()\nplt.title('Magnitude Spectrum (log-scale)')\n\
+    plt.show()\n```\n\n## 120. Fit a logistic regression model to a dataset using\
+    \ NumPy and gradient descent:\n\n```python\n# Generate sample data\nX = np.array([[1,\
+    \ 2], [2, 3], [3, 4], [4, 5], [5, 6]])\ny = np.array([0, 0, 1, 1, 1])\n\n# Initialize\
+    \ model parameters\ntheta = np.zeros(X.shape[1])\n\n# Define sigmoid function\n\
+    def sigmoid(x):\n    return 1 / (1 + np.exp(-x))\n\n# Gradient descent\nlearning_rate\
+    \ = 0.1\nnum_iterations = 1000\n\nfor _ in range(num_iterations):\n    predictions\
+    \ = sigmoid(np.dot(X, theta))\n    gradient = np.dot(X.T, (predictions - y)) /\
+    \ len(y)\n    theta -= learning_rate * gradient\n\nprint(\"Optimal Theta:\", theta)\n\
+    ```\n\n## 121. Calculate the element-wise absolute differences between two 2D\
+    \ arrays and find the maximum difference:\n\n```python\narr1 = np.array([[1, 2],\
+    \ [3, 4]])\narr2 = np.array([[3, 1], [4, 6]])\nabsolute_diff = np.abs(arr1 - arr2)\n\
+    max_diff = np.max(absolute_diff)\nprint(\"Absolute Differences:\\n\", absolute_diff)\n\
+    print(\"Maximum Difference:\", max_diff)\n```\n\n## 122. Implement a simple k-means\
+    \ clustering algorithm from scratch using NumPy:\n\n```python\n# Generate random\
+    \ data points\ndata = np.random.rand(100, 2)\n\n# Define the number of clusters\n\
+    k = 3\n\n# Initialize cluster centroids randomly\ncentroids = data[np.random.choice(len(data),\
+    \ k, replace=False)]\n\n# Perform k-means clustering\nnum_iterations = 100\nfor\
+    \ _ in range(num_iterations):\n    # Assign each point to the nearest centroid\n\
+    \    distances = np.linalg.norm(data[:, np.newaxis] - centroids, axis=2)\n   \
+    \ labels = np.argmin(distances, axis=1)\n\n    # Update centroids\n    for i in\
+    \ range(k):\n        centroids[i] = np.mean(data[labels == i], axis=0)\n\n# Visualize\
+    \ the clustered data points and centroids\nplt.scatter(data[:, 0], data[:, 1],\
+    \ c=labels, cmap='viridis')\nplt.scatter(centroids[:, 0], centroids[:, 1], c='red',\
+    \ marker='x', s=100)\nplt.title('K-Means Clustering')\nplt.show()\n```\n\n## 123.\
+    \ Calculate the element-wise mean squared error (MSE) between two images:\n\n\
+    ```python\nfrom scipy.ndimage import imread\n\n# Load two images (grayscale)\n\
+    image1 = imread('image1.png', mode='L')\nimage2 = imread('image2.png', mode='L')\n\
+    \n# Calculate MSE\nmse = np.mean((image1 - image2) ** 2)\nprint(\"Mean Squared\
+    \ Error:\", mse)\n```\n\n## 124. Create a 2D array with values from a custom function\
+    \ applied element-wise:\n\n```python\ndef custom_function(x, y):\n    return x\
+    \ + y * 2\n\nx_values = np.linspace(1, 5, 5)\ny_values = np.linspace(6, 10, 5)\n\
+    result = np.fromfunction(np.vectorize(custom_function), (5, 5), x=x_values,\n\
+    y=y_values)\nprint(result)\n```\n\n## 125. Implement the Run-Length Encoding (RLE)\
+    \ algorithm to compress a 1D binary array:\n\n```python\ndef run_length_encode(arr):\n\
+    \    encoded = []\n    current_run = arr[0]\n    run_length = 1\n\n    for i in\
+    \ range(1, len(arr)):\n        if arr[i] == current_run:\n            run_length\
+    \ += 1\n        else:\n            encoded.append((current_run, run_length))\n\
+    \            current_run = arr[i]\n            run_length = 1\n\n    encoded.append((current_run,\
+    \ run_length))\n    return encoded\n\nbinary_array = np.array([1, 1, 0, 0, 1,\
+    \ 1, 1, 0, 0, 0])\nencoded_result = run_length_encode(binary_array)\nprint(encoded_result)\n\
+    ```\n\n## 126. Use NumPy to calculate the integral of a function over a specified\
+    \ range:\n\n```python\nfrom scipy.integrate import quad\n\n# Define the function\
+    \ to integrate\ndef my_function(x):\n    return x ** 2\n\n# Integrate the function\
+    \ from 0 to 1\nresult, _ = quad(my_function, 0, 1)\nprint(\"Integral:\", result)\n\
+    ```\n\n## 127. Calculate the element-wise Hamming distance between two 1D arrays:\n\
+    \n```python\ndef hamming_distance(arr1, arr2):\n    return np.sum(arr1 != arr2)\n\
+    \nbinary1 = np.array([0, 1, 1, 0, 1])\nbinary2 = np.array([1, 1, 0, 0, 1])\ndistance\
+    \ = hamming_distance(binary1, binary2)\nprint(\"Hamming Distance:\", distance)\n\
+    ```\n\n## 128. Calculate the outer product of two vectors and visualize it as\
+    \ a matrix:\n\n```python\nvector1 = np.array([1, 2, 3])\nvector2 = np.array([4,\
+    \ 5, 6])\nouter_product = np.outer(vector1, vector2)\nprint(\"Outer Product:\\\
+    n\", outer_product)\n```\n\n## 129. Generate a random permutation of an array\
+    \ using Fisher-Yates shuffle:\n\n```python\ndef fisher_yates_shuffle(arr):\n \
+    \   n = len(arr)\n    for i in range(n - 1, 0, -1):\n        j = np.random.randint(0,\
+    \ i + 1)\n        arr[i], arr[j] = arr[j], arr[i]\n\noriginal_arr = np.array([1,\
+    \ 2, 3, 4, 5])\nshuffled_arr = original_arr.copy()\nfisher_yates_shuffle(shuffled_arr)\n\
+    print(\"Original Array:\", original_arr)\nprint(\"Shuffled Array:\", shuffled_arr)\n\
+    ```\n\n## 130. Calculate the 2D convolution of an image and a kernel using NumPy:\n\
+    \n```python\nfrom scipy.signal import convolve2d\nimport matplotlib.pyplot as\
+    \ plt\n\n# Create a simple image\nimage = np.array([[1, 2, 3],\n             \
+    \     [4, 5, 6],\n                  [7, 8, 9]])\n\n# Create a kernel\nkernel =\
+    \ np.array([[0, 1, 0],\n                   [1, -4, 1],\n                   [0,\
+    \ 1, 0]])\n\n# Perform convolution\nresult = convolve2d(image, kernel, mode='same')\n\
+    \n# Visualize the original image and the result\nplt.subplot(121)\nplt.imshow(image,\
+    \ cmap='gray')\nplt.title('Original Image')\n\nplt.subplot(122)\nplt.imshow(result,\
+    \ cmap='gray')\nplt.title('Convolved Image')\nplt.show()\n```\n\n## 131. Create\
+    \ a random symmetric positive-definite matrix and perform a Cholesky decomposition:\n\
+    \n```python\n# Generate a random symmetric matrix\nA = np.random.rand(3, 3)\n\
+    symmetric_matrix = A @ A.T\n\n# Perform Cholesky decomposition\nL = np.linalg.cholesky(symmetric_matrix)\n\
+    \n# Verify that L is lower triangular and LL^T equals the original matrix\nprint(\"\
+    Cholesky Decomposition (L):\\n\", L)\nprint(\"Reconstructed Matrix (LL^T):\\n\"\
+    , L @ L.T)\n```\n\n## 132. Create a simple feedforward neural network with random\
+    \ weights and perform forward pass:\n\n```python\n# Define the input data\ninput_data\
+    \ = np.array([0.5, 0.2, 0.7])\n\n# Define the network architecture (weights and\
+    \ biases)\ninput_size = 3\nhidden_size = 4\noutput_size = 2\n\nweights_input_hidden\
+    \ = np.random.rand(input_size, hidden_size)\nbiases_hidden = np.random.rand(hidden_size)\n\
+    \nweights_hidden_output = np.random.rand(hidden_size, output_size)\nbiases_output\
+    \ = np.random.rand(output_size)\n\n# Perform forward pass\nhidden_layer_input\
+    \ = np.dot(input_data, weights_input_hidden) + biases_hidden\nhidden_layer_output\
+    \ = 1 / (1 + np.exp(-hidden_layer_input))\n\noutput_layer_input = np.dot(hidden_layer_output,\
+    \ weights_hidden_output) + biases_output\noutput_layer_output = 1 / (1 + np.exp(-output_layer_input))\n\
+    \nprint(\"Output Layer Output:\", output_layer_output)\n```\n\n## 133. Calculate\
+    \ the element-wise outer product of a 1D array with itself:\n\n```python\narr\
+    \ = np.array([1, 2, 3, 4])\nouter_product = np.outer(arr, arr)\nprint(\"Outer\
+    \ Product:\\n\", outer_product)\n```\n\n## 134. Use NumPy to solve a system of\
+    \ linear equations with multiple variables:\n\n```python\n# Define the coefficient\
+    \ matrix (A) and the right-hand side (b)\nA = np.array([[2, 1, -1],\n        \
+    \    [1, 3, 2],\n            [1, 0, 3]])\nb = np.array([8, 13, 6])\n\n# Solve\
+    \ for the unknowns (x)\nx = np.linalg.solve(A, b)\nprint(\"Solution (x):\", x)\n\
+    ```\n\n## 135. Generate a random symmetric matrix and find its eigenvalues and\
+    \ eigenvectors:\n\n```python\n# Generate a random symmetric matrix\nsymmetric_matrix\
+    \ = np.random.rand(4, 4)\nsymmetric_matrix = (symmetric_matrix + symmetric_matrix.T)\
+    \ / 2  # Ensure symmetry\n\n# Calculate eigenvalues and eigenvectors\neigenvalues,\
+    \ eigenvectors = np.linalg.eig(symmetric_matrix)\nprint(\"Eigenvalues:\", eigenvalues)\n\
+    print(\"Eigenvectors:\\n\", eigenvectors)\n```\n\n## 136. Calculate the element-wise\
+    \ reciprocal of a 1D array, handling zero values:\n\n```python\ndef reciprocal_with_zero_handling(arr):\n\
+    \    reciprocal_arr = np.where(arr != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\
+    \narr = np.array([1, 2, 0, 3, 0, 4])\nreciprocal_arr = reciprocal_with_zero_handling(arr)\n\
+    print(reciprocal_arr)\n```"
+  mdcn: "## 118. 计算实对称矩阵的特征值和特征向量：\n\n```python\nfrom scipy.linalg import eig\n\n\
+    matrix = np.array([[4, -2, 2], [-2, 3, -2], [2, -2, 2]])\neigenvalues, eigenvectors\
+    \ = eig(matrix)\nprint(\"Eigenvalues:\", eigenvalues)\nprint(\"Eigenvectors:\"\
+    , eigenvectors)\n```\n\n## 119. 计算二维离散傅里叶变换（DFT）并可视化幅度谱：\n\n```python\nimport\
+    \ matplotlib.pyplot as plt\n\n# Create a 2D sinusoidal pattern\nx, y = np.meshgrid(np.linspace(0,\
+    \ 1, 100), np.linspace(0, 1, 100))\nfrequencies = 10  # Number of cycles\nz =\
+    \ np.sin(2 * np.pi * frequencies * (x + y))\n\n# Compute the 2D DFT\ndft = np.fft.fft2(z)\n\
+    magnitude_spectrum = np.abs(dft)\n\n# Visualize the magnitude spectrum\nplt.imshow(np.log(1\
+    \ + magnitude_spectrum), cmap='viridis')\nplt.colorbar()\nplt.title('Magnitude\
+    \ Spectrum (log-scale)')\nplt.show()\n```\n\n## 120. 使用NumPy和梯度下降法为数据集拟合逻辑回归模型：\n\
+    \n```python\n# Generate sample data\nX = np.array([[1, 2], [2, 3], [3, 4], [4,\
+    \ 5], [5, 6]])\ny = np.array([0, 0, 1, 1, 1])\n\n# Initialize model parameters\n\
+    theta = np.zeros(X.shape[1])\n\n# Define sigmoid function\ndef sigmoid(x):\n \
+    \   return 1 / (1 + np.exp(-x))\n\n# Gradient descent\nlearning_rate = 0.1\nnum_iterations\
+    \ = 1000\n\nfor _ in range(num_iterations):\n    predictions = sigmoid(np.dot(X,\
+    \ theta))\n    gradient = np.dot(X.T, (predictions - y)) / len(y)\n    theta -=\
+    \ learning_rate * gradient\n\nprint(\"Optimal Theta:\", theta)\n```\n\n## 121.\
+    \ 计算两个二维数组的逐元素绝对差值并找出最大差值：\n\n```python\narr1 = np.array([[1, 2], [3, 4]])\narr2\
+    \ = np.array([[3, 1], [4, 6]])\nabsolute_diff = np.abs(arr1 - arr2)\nmax_diff\
+    \ = np.max(absolute_diff)\nprint(\"Absolute Differences:\\n\", absolute_diff)\n\
+    print(\"Maximum Difference:\", max_diff)\n```\n\n## 122. 使用NumPy从头实现一个简单的k-means聚类算法：\n\
+    \n```python\n# Generate random data points\ndata = np.random.rand(100, 2)\n\n\
+    # Define the number of clusters\nk = 3\n\n# Initialize cluster centroids randomly\n\
+    centroids = data[np.random.choice(len(data), k, replace=False)]\n\n# Perform k-means\
+    \ clustering\nnum_iterations = 100\nfor _ in range(num_iterations):\n    # Assign\
+    \ each point to the nearest centroid\n    distances = np.linalg.norm(data[:, np.newaxis]\
+    \ - centroids, axis=2)\n    labels = np.argmin(distances, axis=1)\n\n    # Update\
+    \ centroids\n    for i in range(k):\n        centroids[i] = np.mean(data[labels\
+    \ == i], axis=0)\n\n# Visualize the clustered data points and centroids\nplt.scatter(data[:,\
+    \ 0], data[:, 1], c=labels, cmap='viridis')\nplt.scatter(centroids[:, 0], centroids[:,\
+    \ 1], c='red', marker='x', s=100)\nplt.title('K-Means Clustering')\nplt.show()\n\
+    ```\n\n## 123. 计算两张图像的逐元素均方误差（MSE）：\n\n```python\nfrom scipy.ndimage import imread\n\
+    \n# Load two images (grayscale)\nimage1 = imread('image1.png', mode='L')\nimage2\
+    \ = imread('image2.png', mode='L')\n\n# Calculate MSE\nmse = np.mean((image1 -\
+    \ image2) ** 2)\nprint(\"Mean Squared Error:\", mse)\n```\n\n## 124. 创建一个二维数组，其值由自定义函数逐元素应用得到：\n\
+    \n```python\ndef custom_function(x, y):\n    return x + y * 2\n\nx_values = np.linspace(1,\
+    \ 5, 5)\ny_values = np.linspace(6, 10, 5)\nresult = np.fromfunction(np.vectorize(custom_function),\
+    \ (5, 5), x=x_values,\ny=y_values)\nprint(result)\n```\n\n## 125. 实现游程编码（RLE）算法以压缩一维二进制数组：\n\
+    \n```python\ndef run_length_encode(arr):\n    encoded = []\n    current_run =\
+    \ arr[0]\n    run_length = 1\n\n    for i in range(1, len(arr)):\n        if arr[i]\
+    \ == current_run:\n            run_length += 1\n        else:\n            encoded.append((current_run,\
+    \ run_length))\n            current_run = arr[i]\n            run_length = 1\n\
+    \n    encoded.append((current_run, run_length))\n    return encoded\n\nbinary_array\
+    \ = np.array([1, 1, 0, 0, 1, 1, 1, 0, 0, 0])\nencoded_result = run_length_encode(binary_array)\n\
+    print(encoded_result)\n```\n\n## 126. 使用NumPy计算函数在指定范围内的积分：\n\n```python\nfrom\
+    \ scipy.integrate import quad\n\n# Define the function to integrate\ndef my_function(x):\n\
+    \    return x ** 2\n\n# Integrate the function from 0 to 1\nresult, _ = quad(my_function,\
+    \ 0, 1)\nprint(\"Integral:\", result)\n```\n\n## 127. 计算两个一维数组的逐元素汉明距离：\n\n```python\n\
+    def hamming_distance(arr1, arr2):\n    return np.sum(arr1 != arr2)\n\nbinary1\
+    \ = np.array([0, 1, 1, 0, 1])\nbinary2 = np.array([1, 1, 0, 0, 1])\ndistance =\
+    \ hamming_distance(binary1, binary2)\nprint(\"Hamming Distance:\", distance)\n\
+    ```\n\n## 128. 计算两个向量的外积并将其可视化为矩阵：\n\n```python\nvector1 = np.array([1, 2, 3])\n\
+    vector2 = np.array([4, 5, 6])\nouter_product = np.outer(vector1, vector2)\nprint(\"\
+    Outer Product:\\n\", outer_product)\n```\n\n## 129. 使用Fisher-Yates洗牌算法生成数组的随机排列：\n\
+    \n```python\ndef fisher_yates_shuffle(arr):\n    n = len(arr)\n    for i in range(n\
+    \ - 1, 0, -1):\n        j = np.random.randint(0, i + 1)\n        arr[i], arr[j]\
+    \ = arr[j], arr[i]\n\noriginal_arr = np.array([1, 2, 3, 4, 5])\nshuffled_arr =\
+    \ original_arr.copy()\nfisher_yates_shuffle(shuffled_arr)\nprint(\"Original Array:\"\
+    , original_arr)\nprint(\"Shuffled Array:\", shuffled_arr)\n```\n\n## 130. 使用NumPy计算图像和卷积核的二维卷积：\n\
+    \n```python\nfrom scipy.signal import convolve2d\nimport matplotlib.pyplot as\
+    \ plt\n\n# Create a simple image\nimage = np.array([[1, 2, 3],\n             \
+    \     [4, 5, 6],\n                  [7, 8, 9]])\n\n# Create a kernel\nkernel =\
+    \ np.array([[0, 1, 0],\n                   [1, -4, 1],\n                   [0,\
+    \ 1, 0]])\n\n# Perform convolution\nresult = convolve2d(image, kernel, mode='same')\n\
+    \n# Visualize the original image and the result\nplt.subplot(121)\nplt.imshow(image,\
+    \ cmap='gray')\nplt.title('Original Image')\n\nplt.subplot(122)\nplt.imshow(result,\
+    \ cmap='gray')\nplt.title('Convolved Image')\nplt.show()\n```\n\n## 131. 创建一个随机对称正定矩阵并执行Cholesky分解：\n\
+    \n```python\n# Generate a random symmetric matrix\nA = np.random.rand(3, 3)\n\
+    symmetric_matrix = A @ A.T\n\n# Perform Cholesky decomposition\nL = np.linalg.cholesky(symmetric_matrix)\n\
+    \n# Verify that L is lower triangular and LL^T equals the original matrix\nprint(\"\
+    Cholesky Decomposition (L):\\n\", L)\nprint(\"Reconstructed Matrix (LL^T):\\n\"\
+    , L @ L.T)\n```\n\n## 132. 创建一个具有随机权重的简单前馈神经网络并执行前向传播：\n\n```python\n# Define\
+    \ the input data\ninput_data = np.array([0.5, 0.2, 0.7])\n\n# Define the network\
+    \ architecture (weights and biases)\ninput_size = 3\nhidden_size = 4\noutput_size\
+    \ = 2\n\nweights_input_hidden = np.random.rand(input_size, hidden_size)\nbiases_hidden\
+    \ = np.random.rand(hidden_size)\n\nweights_hidden_output = np.random.rand(hidden_size,\
+    \ output_size)\nbiases_output = np.random.rand(output_size)\n\n# Perform forward\
+    \ pass\nhidden_layer_input = np.dot(input_data, weights_input_hidden) + biases_hidden\n\
+    hidden_layer_output = 1 / (1 + np.exp(-hidden_layer_input))\n\noutput_layer_input\
+    \ = np.dot(hidden_layer_output, weights_hidden_output) + biases_output\noutput_layer_output\
+    \ = 1 / (1 + np.exp(-output_layer_input))\n\nprint(\"Output Layer Output:\", output_layer_output)\n\
+    ```\n\n## 133. 计算一维数组与其自身的逐元素外积：\n\n```python\narr = np.array([1, 2, 3, 4])\n\
+    outer_product = np.outer(arr, arr)\nprint(\"Outer Product:\\n\", outer_product)\n\
+    ```\n\n## 134. 使用NumPy求解具有多个变量的线性方程组：\n\n```python\n# Define the coefficient matrix\
+    \ (A) and the right-hand side (b)\nA = np.array([[2, 1, -1],\n            [1,\
+    \ 3, 2],\n            [1, 0, 3]])\nb = np.array([8, 13, 6])\n\n# Solve for the\
+    \ unknowns (x)\nx = np.linalg.solve(A, b)\nprint(\"Solution (x):\", x)\n```\n\n\
+    ## 135. 生成一个随机对称矩阵并求其特征值和特征向量：\n\n```python\n# Generate a random symmetric matrix\n\
+    symmetric_matrix = np.random.rand(4, 4)\nsymmetric_matrix = (symmetric_matrix\
+    \ + symmetric_matrix.T) / 2  # Ensure symmetry\n\n# Calculate eigenvalues and\
+    \ eigenvectors\neigenvalues, eigenvectors = np.linalg.eig(symmetric_matrix)\n\
+    print(\"Eigenvalues:\", eigenvalues)\nprint(\"Eigenvectors:\\n\", eigenvectors)\n\
+    ```\n\n## 136. 计算一维数组的逐元素倒数，并处理零值：\n\n```python\ndef reciprocal_with_zero_handling(arr):\n\
+    \    reciprocal_arr = np.where(arr != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\
+    \narr = np.array([1, 2, 0, 3, 0, 4])\nreciprocal_arr = reciprocal_with_zero_handling(arr)\n\
+    print(reciprocal_arr)\n```"
+  merge: 0
+  raw:
+  - '[PAGE 30]
+
+
+    # 118 . Calculate the eigenvalues and eigenvectors of a real symmetric matrix
+    :
+
+
+    ```
+
+    from scipy.linalg import eig
+
+
+    matrix = np.array([[4, -2, 2], [-2, 3, -2], [2, -2, 2]])
+
+    eigenvalues, eigenvectors = eig(matrix)
+
+    print("Eigenvalues:", eigenvalues)
+
+    print("Eigenvectors:", eigenvectors)
+
+    ```
+
+
+    # 119 . Calculate the 2D discrete Fourier Transform ( DFT ) and visualize the
+    magnitude spectrum :
+
+
+    ```
+
+    import matplotlib.pyplot as plt
+
+
+    # Create a 2D sinusoidal pattern
+
+    x, y = np.meshgrid(np.linspace(0, 1, 100), np.linspace(0, 1, 100))
+
+    frequencies = 10  # Number of cycles
+
+    z = np.sin(2 * np.pi * frequencies * (x + y))
+
+
+    # Compute the 2D DFT
+
+    dft = np.fft.fft2(z)
+
+    magnitude_spectrum = np.abs(dft)
+
+
+    # Visualize the magnitude spectrum
+
+    plt.imshow(np.log(1 + magnitude_spectrum), cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.title(''Magnitude Spectrum (log-scale)'')
+
+    plt.show()
+
+    ```'
+  - "[PAGE 31]\n\n# 120 . Fit a logistic regression model to a dataset using NumPy\
+    \ and gradient descent :\n\n```\n# Generate sample data\nX = np.array([[1, 2],\
+    \ [2, 3], [3, 4], [4, 5], [5, 6]])\ny = np.array([0, 0, 1, 1, 1])\n\n# Initialize\
+    \ model parameters\ntheta = np.zeros(X.shape[1])\n\n# Define sigmoid function\n\
+    def sigmoid( x ):\n    return 1 / (1 + np.exp(-x))\n\n# Gradient descent\nlearning_rate\
+    \ = 0.1\nnum_iterations = 1000\n\nfor _ in range(num_iterations):\n    predictions\
+    \ = sigmoid(np.dot(X, theta))\n    gradient = np.dot(X.T, (predictions - y)) /\
+    \ len(y)\n    theta -= learning_rate * gradient\n\nprint(\"Optimal Theta:\", theta)\n\
+    ```"
+  - "[PAGE 32]\n\n# 121 . Calculate the element - wise absolute differences between\
+    \ two 2D arrays and find the maximum difference :\n\n```\narr1 = np.array([[1,\
+    \ 2], [3, 4]])\narr2 = np.array([[3, 1], [4, 6]])\nabsolute_diff = np.abs(arr1\
+    \ - arr2)\nmax_diff = np.max(absolute_diff)\nprint(\"Absolute Differences:\\n\"\
+    , absolute_diff)\nprint(\"Maximum Difference:\", max_diff)\n```\n\n# 122 . Implement\
+    \ a simple k - means clustering algorithm from scratch using NumPy :\n\n```\n\
+    # Generate random data points\ndata = np.random.rand(100, 2)\n\n# Define the number\
+    \ of clusters\nk = 3\n\n# Initialize cluster centroids randomly\ncentroids = data[np.random.choice(len(data),\
+    \ k, replace=False)]\n\n# Perform k - means clustering\nnum_iterations = 100\n\
+    for _ in range(num_iterations):\n    # Assign each point to the nearest centroid\n\
+    \    distances = np.linalg.norm(data[:, np.newaxis] - centroids, axis=2)\n   \
+    \ labels = np.argmin(distances, axis=1)\n\n    # Update centroids\n    for i in\
+    \ range(k):\n        centroids[i] = np.mean(data[labels == i], axis=0)\n\n# Visualize\
+    \ the clustered data points and centroids\nplt.scatter(data[:, 0], data[:, 1],\
+    \ c=labels, cmap='viridis')\nplt.scatter(centroids[:, 0], centroids[:, 1], c='red',\
+    \ marker='x', s=100)\nplt.title('K-Means Clustering')\nplt.show()\n```"
+  - "[PAGE 33]\n\n# 123 . Calculate the element - wise mean squared error ( MSE )\
+    \ between two images :\n\n```\nfrom scipy.ndimage import imread\n\n# Load two\
+    \ images ( grayscale )\nimage1 = imread('image1.png', mode='L')\nimage2 = imread('image2.png',\
+    \ mode='L')\n\n# Calculate MSE\nmse = np.mean((image1 - image2) ** 2)\nprint(\"\
+    Mean Squared Error:\", mse)\n```\n\n# 124 . Create a 2D array with values from\
+    \ a custom function applied element - wise :\n\n```\ndef custom_function( x, y\
+    \ ):\n    return x + y * 2\n\nx_values = np.linspace(1, 5, 5)\ny_values = np.linspace(6,\
+    \ 10, 5)\nresult = np.fromfunction(np.vectorize(custom_function), (5, 5), x=x_values,\n\
+    y=y_values)\nprint(result)\n```"
+  - "[PAGE 34]\n\n# 125. Implement the Run - Length Encoding ( RLE ) algorithm to\
+    \ compress a 1D binary array :\n\n```\ndef run_length_encode( arr ):\n    encoded\
+    \ = []\n    current_run = arr[0]\n    run_length = 1\n\n    for i in range(1,\
+    \ len(arr)):\n        if arr[i] == current_run:\n            run_length += 1\n\
+    \        else:\n            encoded.append((current_run, run_length))\n      \
+    \      current_run = arr[i]\n            run_length = 1\n\n    encoded.append((current_run,\
+    \ run_length))\n    return encoded\n\nbinary_array = np.array([1, 1, 0, 0, 1,\
+    \ 1, 1, 0, 0, 0])\nencoded_result = run_length_encode(binary_array)\nprint(encoded_result)\n\
+    ```\n\n# 126. Use NumPy to calculate the integral of a function over a specified\
+    \ range :\n\n```\nfrom scipy.integrate import quad\n\n# Define the function to\
+    \ integrate\ndef my_function( x ):\n    return x ** 2\n\n# Integrate the function\
+    \ from 0 to 1\nresult, _ = quad(my_function, 0, 1)\nprint(\"Integral:\", result)\n\
+    ```"
+  - "[PAGE 35]\n\n# 127. Calculate the element - wise Hamming distance between two\
+    \ 1D arrays :\n\n```\ndef hamming_distance( arr1, arr2 ):\n    return np.sum(arr1\
+    \ != arr2)\n\nbinary1 = np.array([0, 1, 1, 0, 1])\nbinary2 = np.array([1, 1, 0,\
+    \ 0, 1])\ndistance = hamming_distance(binary1, binary2)\nprint(\"Hamming Distance:\"\
+    , distance)\n```\n\n# 128. Calculate the outer product of two vectors and visualize\
+    \ it as a matrix :\n\n```\nvector1 = np.array([1, 2, 3])\nvector2 = np.array([4,\
+    \ 5, 6])\nouter_product = np.outer(vector1, vector2)\nprint(\"Outer Product:\\\
+    n\", outer_product)\n```\n\n# 129. Generate a random permutation of an array using\
+    \ Fisher - Yates shuffle :\n\n```\ndef fisher_yates_shuffle( arr ):\n    n = len(arr)\n\
+    \    for i in range(n - 1, 0, -1):\n        j = np.random.randint(0, i + 1)\n\
+    \        arr[i], arr[j] = arr[j], arr[i]\n\noriginal_arr = np.array([1, 2, 3,\
+    \ 4, 5])\nshuffled_arr = original_arr.copy()\nfisher_yates_shuffle(shuffled_arr)\n\
+    print(\"Original Array:\", original_arr)\nprint(\"Shuffled Array:\", shuffled_arr)\n\
+    ```"
+  - "[PAGE 36]\n\n# 130 . Calculate the 2D convolution of an image and a kernel using\
+    \ NumPy :\n\n```\nfrom scipy.signal import convolve2d\nimport matplotlib.pyplot\
+    \ as plt\n\n# Create a simple image\nimage = np.array([[1, 2, 3],\n          \
+    \        [4, 5, 6],\n                  [7, 8, 9]])\n\n# Create a kernel\nkernel\
+    \ = np.array([[0, 1, 0],\n                   [1, -4, 1],\n                   [0,\
+    \ 1, 0]])\n\n# Perform convolution\nresult = convolve2d(image, kernel, mode='same')\n\
+    \n# Visualize the original image and the result\nplt.subplot(121)\nplt.imshow(image,\
+    \ cmap='gray')\nplt.title('Original Image')\n\nplt.subplot(122)\nplt.imshow(result,\
+    \ cmap='gray')\nplt.title('Convolved Image')\nplt.show()\n```"
+  - '[PAGE 37]
+
+
+    # 131 . Create a random symmetric positive - definite matrix and perform a Cholesky
+    decomposition :
+
+
+    ```
+
+    # Generate a random symmetric matrix
+
+    A = np.random.rand(3, 3)
+
+    symmetric_matrix = A @ A.T
+
+
+    # Perform Cholesky decomposition
+
+    L = np.linalg.cholesky(symmetric_matrix)
+
+
+    # Verify that L is lower triangular and LL^T equals the original matrix
+
+    print("Cholesky Decomposition (L):\n", L)
+
+    print("Reconstructed Matrix (LL^T):\n", L @ L.T)
+
+    ```
+
+
+    # 132 . Create a simple feedforward neural network with random weights and perform
+    forward pass :
+
+
+    ```
+
+    # Define the input data
+
+    input_data = np.array([0.5, 0.2, 0.7])
+
+
+    # Define the network architecture ( weights and biases )
+
+    input_size = 3
+
+    hidden_size = 4
+
+    output_size = 2
+
+
+    weights_input_hidden = np.random.rand(input_size, hidden_size)
+
+    biases_hidden = np.random.rand(hidden_size)
+
+
+    weights_hidden_output = np.random.rand(hidden_size, output_size)
+
+    biases_output = np.random.rand(output_size)
+
+
+    # Perform forward pass
+
+    hidden_layer_input = np.dot(input_data, weights_input_hidden) + biases_hidden
+
+    hidden_layer_output = 1 / (1 + np.exp(-hidden_layer_input))
+
+
+    output_layer_input = np.dot(hidden_layer_output, weights_hidden_output) + biases_output
+
+    output_layer_output = 1 / (1 + np.exp(-output_layer_input))
+
+
+    print("Output Layer Output:", output_layer_output)
+
+    ```'
+  - "[PAGE 38]\n\n# 133 . Calculate the element - wise outer product of a 1D array\
+    \ with itself :\n\n```\narr = np.array([1, 2, 3, 4])\nouter_product = np.outer(arr,\
+    \ arr)\nprint(\"Outer Product:\\n\", outer_product)\n```\n\n# 134 . Use NumPy\
+    \ to solve a system of linear equations with multiple variables :\n\n```\n# Define\
+    \ the coefficient matrix ( A ) and the right - hand side ( b )\nA = np.array([[2,\
+    \ 1, -1],\n            [1, 3, 2],\n            [1, 0, 3]])\nb = np.array([8, 13,\
+    \ 6])\n\n# Solve for the unknowns ( x )\nx = np.linalg.solve(A, b)\nprint(\"Solution\
+    \ (x):\", x)\n```\n\n# 135 . Generate a random symmetric matrix and find its eigenvalues\
+    \ and eigenvectors :\n\n```\n# Generate a random symmetric matrix\nsymmetric_matrix\
+    \ = np.random.rand(4, 4)\nsymmetric_matrix = (symmetric_matrix + symmetric_matrix.T)\
+    \ / 2  # Ensure symmetry\n\n# Calculate eigenvalues and eigenvectors\neigenvalues,\
+    \ eigenvectors = np.linalg.eig(symmetric_matrix)\nprint(\"Eigenvalues:\", eigenvalues)\n\
+    print(\"Eigenvectors:\\n\", eigenvectors)\n```\n\n# 136 . Calculate the element\
+    \ - wise reciprocal of a 1D array, handling zero values :\n\n```\ndef reciprocal_with_zero_handling(\
+    \ arr ):\n    reciprocal_arr = np.where(arr != 0, 1 / arr, np.inf)\n    return\
+    \ reciprocal_arr\n\narr = np.array([1, 2, 0, 3, 0, 4])\nreciprocal_arr = reciprocal_with_zero_handling(arr)\n\
+    print(reciprocal_arr)\n```"
+- md: "## 137. Create a simple 3D array and calculate the mean along specified axes:\n\
+    \n```python\nthree_dimensional = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])\n\
+    mean_along_axis0 = np.mean(three_dimensional, axis=0)\nmean_along_axis1 = np.mean(three_dimensional,\
+    \ axis=1)\nmean_along_axis2 = np.mean(three_dimensional, axis=2)\nprint(\"Mean\
+    \ along Axis 0:\\n\", mean_along_axis0)\nprint(\"Mean along Axis 1:\\n\", mean_along_axis1)\n\
+    print(\"Mean along Axis 2:\\n\", mean_along_axis2)\n```\n\n## 138. Create a boolean\
+    \ mask for values within a specified range in a 1D array:\n\n```python\narr =\
+    \ np.array([1, 2, 3, 4, 5, 6])\nlower_bound = 2\nupper_bound = 5\nmask = (arr\
+    \ >= lower_bound) & (arr <= upper_bound)\nfiltered_arr = arr[mask]\nprint(filtered_arr)\n\
+    ```\n\n## 139. Calculate the element-wise square root of a 2D array and handle\
+    \ negative values:\n\n```python\ndef safe_sqrt(arr):\n    arr[arr < 0] = 0  #\
+    \ Replace negative values with 0\n    sqrt_arr = np.sqrt(arr)\n    return sqrt_arr\n\
+    \nmatrix = np.array([[1, 4], [-1, 9]])\nsqrt_matrix = safe_sqrt(matrix)\nprint(sqrt_matrix)\n\
+    ```\n\n## 140. Create a 2D array with a specific pattern using NumPy's meshgrid:\n\
+    \n```python\nx = np.linspace(-1, 1, 5)\ny = np.linspace(-1, 1, 5)\nx_grid, y_grid\
+    \ = np.meshgrid(x, y)\nresult = x_grid ** 2 + y_grid ** 2\nprint(result)\n```\n\
+    \n## 141. Calculate the determinant of a 2D matrix and check if it's invertible:\n\
+    \n```python\nmatrix = np.array([[2, 1], [1, 3]])\ndeterminant = np.linalg.det(matrix)\n\
+    is_invertible = determinant != 0\nprint(\"Determinant:\", determinant)\nprint(\"\
+    Is Invertible:\", is_invertible)\n```\n\n## 142. Implement a simple 2D convolution\
+    \ operation with a custom kernel:\n\n```python\ndef custom_convolution(image,\
+    \ kernel):\n    output = np.zeros_like(image)\n    k_height, k_width = kernel.shape\n\
+    \    i_height, i_width = image.shape\n\n    for i in range(i_height - k_height\
+    \ + 1):\n        for j in range(i_width - k_width + 1):\n            output[i,\
+    \ j] = np.sum(image[i:i + k_height, j:j + k_width] * kernel)\n\n    return output\n\
+    \n# Create a simple image and kernel\nimage = np.array([[1, 2, 1], [0, 0, 0],\
+    \ [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2], [1, 0, -1]])\n\n\
+    # Perform convolution\nconvolved_image = custom_convolution(image, kernel)\nprint(\"\
+    Convolved Image:\\n\", convolved_image)\n```\n\n## 143. Calculate the element-wise\
+    \ reciprocal of a 2D array and handle zero values:\n\n```python\ndef reciprocal_with_zero_handling(arr):\n\
+    \    reciprocal_arr = np.where(arr != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\
+    \nmatrix = np.array([[1, 2], [0, 3], [0, 0]])\nreciprocal_matrix = reciprocal_with_zero_handling(matrix)\n\
+    print(reciprocal_matrix)\n```\n\n## 144. Create a masked array to handle invalid\
+    \ values in a 1D array:\n\n```python\narr = np.array([1, 2, -999, 4, -999, 6])\n\
+    mask = arr == -999\nmasked_arr = np.ma.masked_where(mask, arr)\nprint(masked_arr)\n\
+    ```\n\n## 145. Find the unique values in a 2D array along each column and count\
+    \ their occurrences:\n\n```python\nmatrix = np.array([[1, 2, 3], [2, 3, 4], [3,\
+    \ 4, 5], [2, 3, 4]])\nunique_values = [np.unique(matrix[:, i]) for i in range(matrix.shape[1])]\n\
+    value_counts = [np.bincount(matrix[:, i]) for i in range(matrix.shape[1])]\nprint(\"\
+    Unique Values for Each Column:\", unique_values)\nprint(\"Value Counts for Each\
+    \ Column:\", value_counts)\n```\n\n## 146. Implement a 2D convolution operation\
+    \ with zero padding:\n\n```python\ndef convolution_with_padding(image, kernel):\n\
+    \    k_height, k_width = kernel.shape\n    i_height, i_width = image.shape\n \
+    \   padding_height = k_height // 2\n    padding_width = k_width // 2\n\n    padded_image\
+    \ = np.pad(image, ((padding_height, padding_height),\n                       \
+    \           (padding_width, padding_width)), mode='constant')\n    output = np.zeros_like(image)\n\
+    \n    for i in range(i_height):\n        for j in range(i_width):\n          \
+    \  output[i, j] = np.sum(padded_image[i:i + k_height, j:j + k_width] * kernel)\n\
+    \n    return output\n\n# Create a simple image and kernel\nimage = np.array([[1,\
+    \ 2, 1], [0, 0, 0], [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2],\
+    \ [1, 0, -1]])\n\n# Perform convolution with padding\nconvolved_image = convolution_with_padding(image,\
+    \ kernel)\nprint(\"Convoluted Image with Padding:\\n\", convolved_image)\n```\n\
+    \n## 147. Calculate the element-wise cosine similarity between rows in a 2D array:\n\
+    \n```python\nfrom scipy.spatial.distance import cosine\n\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\ncosine_similarity = np.zeros((matrix.shape[0],\
+    \ matrix.shape[0]))\n\nfor i in range(matrix.shape[0]):\n    for j in range(i,\
+    \ matrix.shape[0]):\n        similarity = 1 - cosine(matrix[i], matrix[j])\n \
+    \       cosine_similarity[i, j] = similarity\n        cosine_similarity[j, i]\
+    \ = similarity\n\nprint(\"Cosine Similarity Matrix:\\n\", cosine_similarity)\n\
+    ```\n\n## 148. Generate a random permutation of integers within a specified range:\n\
+    \n```python\nn = 10\npermutation = np.random.permutation(np.arange(1, n + 1))\n\
+    print(\"Random Permutation:\", permutation)\n```\n\n## 149. Calculate the element-wise\
+    \ reciprocal of a 3D array and handle zero values:\n\n```python\ndef reciprocal_with_zero_handling(arr):\n\
+    \    arr[arr == 0] = 1e-10  # Replace zeros with a small value to avoid division\
+    \ by zero\n    reciprocal_arr = 1 / arr\n    return reciprocal_arr\n\ntensor =\
+    \ np.array([[[1, 2], [3, 0]], [[0, 5], [6, 7]]])\nreciprocal_tensor = reciprocal_with_zero_handling(tensor)\n\
+    print(reciprocal_tensor)\n```\n\n## 150. Create a mask for values within a specified\
+    \ range in a 2D array and calculate their sum:\n\n```python\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\nmin_val = 3\nmax_val = 7\nmask = (matrix >= min_val)\
+    \ & (matrix <= max_val)\nsum_of_masked_values = np.sum(matrix[mask])\nprint(\"\
+    Sum of Masked Values:\", sum_of_masked_values)\n```\n\nThese examples demonstrate\
+    \ a wide range of capabilities and applications of NumPy in Python, including\
+    \ matrix operations, image processing, statistical analysis, and more. NumPy is\
+    \ a versatile library that is essential for scientific computing and data manipulation."
+  mdcn: "## 137. 创建一个简单的三维数组并沿指定轴计算均值：\n\n```python\nthree_dimensional = np.array([[[1,\
+    \ 2], [3, 4]], [[5, 6], [7, 8]]])\nmean_along_axis0 = np.mean(three_dimensional,\
+    \ axis=0)\nmean_along_axis1 = np.mean(three_dimensional, axis=1)\nmean_along_axis2\
+    \ = np.mean(three_dimensional, axis=2)\nprint(\"Mean along Axis 0:\\n\", mean_along_axis0)\n\
+    print(\"Mean along Axis 1:\\n\", mean_along_axis1)\nprint(\"Mean along Axis 2:\\\
+    n\", mean_along_axis2)\n```\n\n## 138. 为一维数组中指定范围内的值创建布尔掩码：\n\n```python\narr\
+    \ = np.array([1, 2, 3, 4, 5, 6])\nlower_bound = 2\nupper_bound = 5\nmask = (arr\
+    \ >= lower_bound) & (arr <= upper_bound)\nfiltered_arr = arr[mask]\nprint(filtered_arr)\n\
+    ```\n\n## 139. 计算二维数组的逐元素平方根并处理负值：\n\n```python\ndef safe_sqrt(arr):\n    arr[arr\
+    \ < 0] = 0  # 将负值替换为0\n    sqrt_arr = np.sqrt(arr)\n    return sqrt_arr\n\nmatrix\
+    \ = np.array([[1, 4], [-1, 9]])\nsqrt_matrix = safe_sqrt(matrix)\nprint(sqrt_matrix)\n\
+    ```\n\n## 140. 使用NumPy的meshgrid创建具有特定模式的二维数组：\n\n```python\nx = np.linspace(-1,\
+    \ 1, 5)\ny = np.linspace(-1, 1, 5)\nx_grid, y_grid = np.meshgrid(x, y)\nresult\
+    \ = x_grid ** 2 + y_grid ** 2\nprint(result)\n```\n\n## 141. 计算二维矩阵的行列式并检查其是否可逆：\n\
+    \n```python\nmatrix = np.array([[2, 1], [1, 3]])\ndeterminant = np.linalg.det(matrix)\n\
+    is_invertible = determinant != 0\nprint(\"Determinant:\", determinant)\nprint(\"\
+    Is Invertible:\", is_invertible)\n```\n\n## 142. 使用自定义核实现简单的二维卷积操作：\n\n```python\n\
+    def custom_convolution(image, kernel):\n    output = np.zeros_like(image)\n  \
+    \  k_height, k_width = kernel.shape\n    i_height, i_width = image.shape\n\n \
+    \   for i in range(i_height - k_height + 1):\n        for j in range(i_width -\
+    \ k_width + 1):\n            output[i, j] = np.sum(image[i:i + k_height, j:j +\
+    \ k_width] * kernel)\n\n    return output\n\n# 创建一个简单的图像和核\nimage = np.array([[1,\
+    \ 2, 1], [0, 0, 0], [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2],\
+    \ [1, 0, -1]])\n\n# 执行卷积\nconvolved_image = custom_convolution(image, kernel)\n\
+    print(\"Convolved Image:\\n\", convolved_image)\n```\n\n## 143. 计算二维数组的逐元素倒数并处理零值：\n\
+    \n```python\ndef reciprocal_with_zero_handling(arr):\n    reciprocal_arr = np.where(arr\
+    \ != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\nmatrix = np.array([[1,\
+    \ 2], [0, 3], [0, 0]])\nreciprocal_matrix = reciprocal_with_zero_handling(matrix)\n\
+    print(reciprocal_matrix)\n```\n\n## 144. 创建掩码数组以处理一维数组中的无效值：\n\n```python\narr\
+    \ = np.array([1, 2, -999, 4, -999, 6])\nmask = arr == -999\nmasked_arr = np.ma.masked_where(mask,\
+    \ arr)\nprint(masked_arr)\n```\n\n## 145. 查找二维数组中每列的唯一值并计算其出现次数：\n\n```python\n\
+    matrix = np.array([[1, 2, 3], [2, 3, 4], [3, 4, 5], [2, 3, 4]])\nunique_values\
+    \ = [np.unique(matrix[:, i]) for i in range(matrix.shape[1])]\nvalue_counts =\
+    \ [np.bincount(matrix[:, i]) for i in range(matrix.shape[1])]\nprint(\"Unique\
+    \ Values for Each Column:\", unique_values)\nprint(\"Value Counts for Each Column:\"\
+    , value_counts)\n```\n\n## 146. 实现带零填充的二维卷积操作：\n\n```python\ndef convolution_with_padding(image,\
+    \ kernel):\n    k_height, k_width = kernel.shape\n    i_height, i_width = image.shape\n\
+    \    padding_height = k_height // 2\n    padding_width = k_width // 2\n\n    padded_image\
+    \ = np.pad(image, ((padding_height, padding_height),\n                       \
+    \           (padding_width, padding_width)), mode='constant')\n    output = np.zeros_like(image)\n\
+    \n    for i in range(i_height):\n        for j in range(i_width):\n          \
+    \  output[i, j] = np.sum(padded_image[i:i + k_height, j:j + k_width] * kernel)\n\
+    \n    return output\n\n# 创建一个简单的图像和核\nimage = np.array([[1, 2, 1], [0, 0, 0],\
+    \ [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2], [1, 0, -1]])\n\n\
+    # 执行带填充的卷积\nconvolved_image = convolution_with_padding(image, kernel)\nprint(\"\
+    Convoluted Image with Padding:\\n\", convolved_image)\n```\n\n## 147. 计算二维数组中各行之间的逐元素余弦相似度：\n\
+    \n```python\nfrom scipy.spatial.distance import cosine\n\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\ncosine_similarity = np.zeros((matrix.shape[0],\
+    \ matrix.shape[0]))\n\nfor i in range(matrix.shape[0]):\n    for j in range(i,\
+    \ matrix.shape[0]):\n        similarity = 1 - cosine(matrix[i], matrix[j])\n \
+    \       cosine_similarity[i, j] = similarity\n        cosine_similarity[j, i]\
+    \ = similarity\n\nprint(\"Cosine Similarity Matrix:\\n\", cosine_similarity)\n\
+    ```\n\n## 148. 生成指定范围内整数的随机排列：\n\n```python\nn = 10\npermutation = np.random.permutation(np.arange(1,\
+    \ n + 1))\nprint(\"Random Permutation:\", permutation)\n```\n\n## 149. 计算三维数组的逐元素倒数并处理零值：\n\
+    \n```python\ndef reciprocal_with_zero_handling(arr):\n    arr[arr == 0] = 1e-10\
+    \  # 将零替换为一个很小的值以避免除以零\n    reciprocal_arr = 1 / arr\n    return reciprocal_arr\n\
+    \ntensor = np.array([[[1, 2], [3, 0]], [[0, 5], [6, 7]]])\nreciprocal_tensor =\
+    \ reciprocal_with_zero_handling(tensor)\nprint(reciprocal_tensor)\n```\n\n## 150.\
+    \ 为二维数组中指定范围内的值创建掩码并计算其总和：\n\n```python\nmatrix = np.array([[1, 2, 3], [4, 5,\
+    \ 6], [7, 8, 9]])\nmin_val = 3\nmax_val = 7\nmask = (matrix >= min_val) & (matrix\
+    \ <= max_val)\nsum_of_masked_values = np.sum(matrix[mask])\nprint(\"Sum of Masked\
+    \ Values:\", sum_of_masked_values)\n```\n\n这些示例展示了NumPy在Python中的广泛功能和应用，包括矩阵运算、图像处理、统计分析等。NumPy是一个功能强大的库，对于科学计算和数据处理至关重要。"
+  merge: 0
+  raw:
+  - '[PAGE 39]
+
+
+    # 137 . Create a simple 3D array and calculate the mean along specified axes :
+
+
+    ```
+
+    three_dimensional = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+    mean_along_axis0 = np.mean(three_dimensional, axis=0)
+
+    mean_along_axis1 = np.mean(three_dimensional, axis=1)
+
+    mean_along_axis2 = np.mean(three_dimensional, axis=2)
+
+    print("Mean along Axis 0:\n", mean_along_axis0)
+
+    print("Mean along Axis 1:\n", mean_along_axis1)
+
+    print("Mean along Axis 2:\n", mean_along_axis2)
+
+    ```
+
+
+    # 138 . Create a boolean mask for values within a specified range in a 1D array
+    :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5, 6])
+
+    lower_bound = 2
+
+    upper_bound = 5
+
+    mask = (arr >= lower_bound) & (arr <= upper_bound)
+
+    filtered_arr = arr[mask]
+
+    print(filtered_arr)
+
+    ```'
+  - "[PAGE 40]\n\n# 139. Calculate the element-wise square root of a 2D array and\
+    \ handle negative values:\n\n```\ndef safe_sqrt(arr):\n    arr[arr < 0] = 0  #\
+    \ Replace negative values with 0\n    sqrt_arr = np.sqrt(arr)\n    return sqrt_arr\n\
+    \nmatrix = np.array([[1, 4], [-1, 9]])\nsqrt_matrix = safe_sqrt(matrix)\nprint(sqrt_matrix)\n\
+    ```\n\n# 140. Create a 2D array with a specific pattern using NumPy's meshgrid:\n\
+    \n```\nx = np.linspace(-1, 1, 5)\ny = np.linspace(-1, 1, 5)\nx_grid, y_grid =\
+    \ np.meshgrid(x, y)\nresult = x_grid ** 2 + y_grid ** 2\nprint(result)\n```\n\n\
+    # 141. Calculate the determinant of a 2D matrix and check if it's invertible:\n\
+    \n```\nmatrix = np.array([[2, 1], [1, 3]])\ndeterminant = np.linalg.det(matrix)\n\
+    is_invertible = determinant != 0\nprint(\"Determinant:\", determinant)\nprint(\"\
+    Is Invertible:\", is_invertible)\n```"
+  - "[PAGE 41]\n\n# 142 . Implement a simple 2D convolution operation with a custom\
+    \ kernel :\n\n```\ndef custom_convolution( image, kernel ):\n    output = np.zeros_like(image)\n\
+    \    k_height, k_width = kernel.shape\n    i_height, i_width = image.shape\n\n\
+    \    for i in range(i_height - k_height + 1):\n        for j in range(i_width\
+    \ - k_width + 1):\n            output[i, j] = np.sum(image[i:i + k_height, j:j\
+    \ + k_width] * kernel)\n\n    return output\n\n# Create a simple image and kernel\n\
+    image = np.array([[1, 2, 1], [0, 0, 0], [-1, -2, -1]])\nkernel = np.array([[1,\
+    \ 0, -1], [2, 0, -2], [1, 0, -1]])\n\n# Perform convolution\nconvolved_image =\
+    \ custom_convolution(image, kernel)\nprint(\"Convolved Image:\\n\", convolved_image)\n\
+    ```\n\n# 143 . Calculate the element - wise reciprocal of a 2D array and handle\
+    \ zero values :\n\n```\ndef reciprocal_with_zero_handling( arr ):\n    reciprocal_arr\
+    \ = np.where(arr != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\nmatrix =\
+    \ np.array([[1, 2], [0, 3], [0, 0]])\nreciprocal_matrix = reciprocal_with_zero_handling(matrix)\n\
+    print(reciprocal_matrix)\n```"
+  - "[PAGE 42]\n\n# 144 . Create a masked array to handle invalid values in a 1D array\
+    \ :\n\n```\narr = np.array([1, 2, -999, 4, -999, 6])\nmask = arr == -999\nmasked_arr\
+    \ = np.ma.masked_where(mask, arr)\nprint(masked_arr)\n```\n\n# 145 . Find the\
+    \ unique values in a 2D array along each column and count their occurrences :\n\
+    \n```\nmatrix = np.array([[1, 2, 3], [2, 3, 4], [3, 4, 5], [2, 3, 4]])\nunique_values\
+    \ = [np.unique(matrix[:, i]) for i in range(matrix.shape[1])]\nvalue_counts =\
+    \ [np.bincount(matrix[:, i]) for i in range(matrix.shape[1])]\nprint(\"Unique\
+    \ Values for Each Column:\", unique_values)\nprint(\"Value Counts for Each Column:\"\
+    , value_counts)\n```\n\n# 146 . Implement a 2D convolution operation with zero\
+    \ padding :\n\n```\ndef convolution_with_padding(image, kernel):\n    k_height,\
+    \ k_width = kernel.shape\n    i_height, i_width = image.shape\n    padding_height\
+    \ = k_height // 2\n    padding_width = k_width // 2\n\n    padded_image = np.pad(image,\
+    \ ((padding_height, padding_height),\n                                  (padding_width,\
+    \ padding_width)), mode='constant')\n    output = np.zeros_like(image)\n\n   \
+    \ for i in range(i_height):\n        for j in range(i_width):\n            output[i,\
+    \ j] = np.sum(padded_image[i:i + k_height, j:j + k_width] * kernel)\n\n    return\
+    \ output\n\n# Create a simple image and kernel\nimage = np.array([[1, 2, 1], [0,\
+    \ 0, 0], [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2], [1, 0, -1]])\n\
+    \n# Perform convolution with padding\nconvolved_image = convolution_with_padding(image,\
+    \ kernel)\n```"
+  - "[PAGE 43]\n\n```\nprint(\"Convoluted Image with Padding:\\n\", convolved_image)\n\
+    ```\n\n# 147 . Calculate the element - wise cosine similarity between rows in\
+    \ a 2D array :\n\n```\nfrom scipy.spatial.distance import cosine\n\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\ncosine_similarity = np.zeros((matrix.shape[0],\
+    \ matrix.shape[0]))\n\nfor i in range(matrix.shape[0]):\n    for j in range(i,\
+    \ matrix.shape[0]):\n        similarity = 1 - cosine(matrix[i], matrix[j])\n \
+    \       cosine_similarity[i, j] = similarity\n        cosine_similarity[j, i]\
+    \ = similarity\n\nprint(\"Cosine Similarity Matrix:\\n\", cosine_similarity)\n\
+    ```\n\n# 148 . Generate a random permutation of integers within a specified range\
+    \ :\n\n```\nn = 10\npermutation = np.random.permutation(np.arange(1, n + 1))\n\
+    print(\"Random Permutation:\", permutation)\n```"
+  - "[PAGE 44]\n\n# 149 . Calculate the element - wise reciprocal of a 3D array and\
+    \ handle zero values :\n\n```\ndef reciprocal_with_zero_handling( arr ):\n   \
+    \ arr[arr == 0] = 1e-10  # Replace zeros with a small value to avoid division\
+    \ by zero\n    reciprocal_arr = 1 / arr\n    return reciprocal_arr\n\ntensor =\
+    \ np.array([[[1, 2], [3, 0]], [[0, 5], [6, 7]]])\nreciprocal_tensor = reciprocal_with_zero_handling(tensor)\n\
+    print(reciprocal_tensor)\n```\n\n# 150 . Create a mask for values within a specified\
+    \ range in a 2D array and calculate their sum :\n\n```\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\nmin_val = 3\nmax_val = 7\nmask = (matrix >= min_val)\
+    \ & (matrix <= max_val)\nsum_of_masked_values = np.sum(matrix[mask])\nprint(\"\
+    Sum of Masked Values:\", sum_of_masked_values)\n```\n\nThese examples demonstrate\
+    \ a wide range of capabilities and applications of NumPy in Python, including\
+    \ matrix operations, image processing, statistical analysis, and more . NumPy\
+    \ is a versatile library that is essential for scientific computing and data manipulation\
+    \ ."
+pages:
+- img_proc: true
+  md: '![](img/212c95b72c91ef98dd58e71658cd1fd3_0_0.png)
+
+
+    # NumPy Mastery: 150 Practical Examples in Python'
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: '![](img/212c95b72c91ef98dd58e71658cd1fd3_1_0.png)'
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: '# Understanding NumPy Universal Functions ( ufuncs )
+
+
+    NumPy, short for Numerical Python, is a fundamental library in Python for numerical
+    computations . It provides support for working with arrays and matrices of data
+    efficiently . Universal Functions, or ufuncs, are at the core of NumPy''s power,
+    enabling element - wise operations on arrays . This deep dive explores ufuncs
+    in greater detail, covering their creation, different categories, and specific
+    use cases .
+
+
+    # Introduction to ufuncs
+
+
+    Ufuncs are a key feature of NumPy, designed to perform element - wise operations
+    on arrays with remarkable efficiency . At their core, ufuncs are a type of function
+    implemented in C that can operate on arrays, broadcasting the operation if necessary
+    . These functions are designed to work seamlessly with arrays of various sizes
+    and dimensions, making them a versatile tool for mathematical and numerical operations
+    .
+
+
+    # Key Advantages of ufuncs
+
+
+    Ufuncs offer several notable advantages :
+
+
+    +   - **Speed** : Ufuncs are highly optimized, often faster than equivalent Python
+    code with loops . The C implementation ensures efficient computation .
+
+    - **Convenience** : They provide a concise and convenient way to express mathematical
+    operations on arrays, eliminating the need for explicit loops .
+
+    - **Broadcasting** : Ufuncs automatically handle broadcasting, allowing operations
+    on arrays of different shapes, which greatly simplifies code .
+
+
+    # Creating Custom ufuncs
+
+
+    While NumPy offers a wide range of built - in ufuncs for common operations, you
+    can also create custom ufuncs . This allows you to define your own element - wise
+    functions and apply them to arrays efficiently .'
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: "# Example : Creating a Custom ufunc\n\n```\npythonCopy code\nimport numpy as\
+    \ np\n\n# Define a custom Python function\ndef custom_function( x ):\n    return\
+    \ x ** 2 + 2 * x + 1\n\n# Create a ufunc from the custom function\ncustom_ufunc\
+    \ = np.frompyfunc(custom_function, 1, 1)\n\n# Apply the custom ufunc to an array\n\
+    arr = np.array([1, 2, 3, 4])\nresult = custom_ufunc(arr)\n\nprint(result)  # Output\
+    \ : [ 4 9 16 25 ]\n```\n\nIn this example, we define a custom function custom_function\
+    \ and create a ufunc custom_ufunc from it . The ufunc is then applied to an array,\
+    \ performing element - wise operations .\n\n# Simple Arithmetic with ufuncs\n\n\
+    Ufuncs provide a wide array of basic arithmetic operations, including addition,\
+    \ subtraction, multiplication, and division, among others . These operations are\
+    \ essential for numerical computations and are optimized for performance .\n\n\
+    # Example : Performing Arithmetic Operations with ufuncs\n\n```\npythonCopy code\n\
+    import numpy as np\n\n# Create two arrays\narr1 = np.array([1, 2, 3, 4])\narr2\
+    \ = np.array([5, 6, 7, 8])\n\n# Perform arithmetic operations using ufuncs\naddition_result\
+    \ = np.add(arr1, arr2)\nsubtraction_result = np.subtract(arr1, arr2)\nmultiplication_result\
+    \ = np.multiply(arr1, arr2)\ndivision_result = np.divide(arr1, arr2)\n```"
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: '```
+
+    print("Addition:", addition_result)
+
+    print("Subtraction:", subtraction_result)
+
+    print("Multiplication:", multiplication_result)
+
+    print("Division:", division_result)
+
+    ```
+
+
+    In this example, we utilize ufuncs like np.add() , np.subtract() , np.multiply()
+    , and np.divide() to perform element - wise arithmetic operations on two arrays
+    .
+
+
+    # Rounding Decimals with ufuncs
+
+
+    Ufuncs provide functions to round and truncate decimal values within arrays .
+    This is crucial when working with data that requires specific precision or formatting
+    .
+
+
+    **Example : Rounding Decimals with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array with decimal values
+
+    arr = np.array([1.23, 2.45, 3.67, 4.89])
+
+
+    # Round elements to the nearest integer
+
+    rounded_arr = np.round(arr)
+
+
+    # Round down to the nearest integer
+
+    floor_arr = np.floor(arr)
+
+
+    # Round up to the nearest integer
+
+    ceil_arr = np.ceil(arr)
+
+
+    print("Rounded:", rounded_arr)
+
+    print("Floor:", floor_arr)
+
+    print("Ceil:", ceil_arr)
+
+    ```
+
+
+    In this example, we employ ufuncs like np.round() , np.floor() , and np.ceil()
+    to round and truncate decimal values in an array .
+
+
+    # Logarithmic Operations with ufuncs'
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: 'NumPy''s ufuncs include functions for both natural logarithms ( base e ) and
+    common logarithms ( base 10 ). These are vital for working with data that follows
+    exponential patterns, such as financial data or scientific measurements .
+
+
+    # Example : Logarithmic Operations with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of positive values
+
+    arr = np.array([1, 10, 100, 1000])
+
+
+    # Calculate natural logarithms ( ln ) of elements
+
+    ln_arr = np.log(arr)
+
+
+    # Calculate base 10 logarithms of elements
+
+    log10_arr = np.log10(arr)
+
+
+    print("Natural Logarithm (ln):", ln_arr)
+
+    print("Base 10 Logarithm:", log10_arr)
+
+    ```
+
+
+    In this example, we use ufuncs like np.log() and np.log10() to compute the natural
+    logarithm and base 10 logarithm of array elements, respectively .
+
+
+    # Summations with ufuncs
+
+
+    Ufuncs offer efficient methods for calculating sums of array elements, both individually
+    and cumulatively . These operations are essential for various applications, including
+    statistics and data analysis .
+
+
+    # Example : Summing Array Elements with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+
+    # Calculate the sum of all elements
+
+    total_sum = np.sum(arr)
+
+
+    # Calculate the cumulative sum
+
+    cumulative_sum = np.cumsum(arr)
+
+    ```'
+  merge: -1
+  pgno: 5
+- img_proc: true
+  md: '```
+
+    print("Total Sum:", total_sum)
+
+    print("Cumulative Sum:", cumulative_sum)
+
+    ```
+
+
+    In this example, we use the np.sum() ufunc to find the total sum of elements in
+    an array and the np.cumsum() ufunc to calculate the cumulative sum .
+
+
+    # Products with ufuncs
+
+
+    Ufuncs provide efficient ways to compute the product of array elements, both individually
+    and cumulatively . Product operations are commonly used in mathematical calculations
+    and statistical analysis .
+
+
+    **Example : Computing Products with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+
+    # Calculate the product of all elements
+
+    total_product = np.prod(arr)
+
+
+    # Calculate the cumulative product
+
+    cumulative_product = np.cumprod(arr)
+
+
+    print("Total Product:", total_product)
+
+    print("Cumulative Product:", cumulative_product)
+
+    ```
+
+
+    In this example, we use the np.prod() ufunc to find the total product of elements
+    in an array and the np.cumprod() ufunc to calculate the cumulative product .
+
+
+    # Differences with ufuncs
+
+
+    Ufuncs provide efficient methods for computing the differences between elements
+    in an array, both individually and cumulatively . These operations are valuable
+    in fields such as time series analysis and signal processing .
+
+
+    **Example : Calculating Differences with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+    ```'
+  merge: -1
+  pgno: 6
+- img_proc: true
+  md: '```
+
+    # Create an array of numbers
+
+    arr = np.array([1, 2, 4, 7, 11])
+
+
+    # Calculate the differences between adjacent elements
+
+    differences = np.diff(arr)
+
+
+    print("Differences:", differences)
+
+    ```
+
+
+    In this example, we use the np.diff() ufunc to calculate the differences between
+    adjacent elements in the array .
+
+
+    # Finding the Least Common Multiple ( LCM ) with ufuncs
+
+
+    Ufuncs in NumPy can be used to find the Least Common Multiple ( LCM ) of multiple
+    integers . The LCM is the smallest positive integer that is divisible by each
+    of the given integers .
+
+
+    # Example : Finding the LCM with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of integers
+
+    integers = np.array([12, 18, 24])
+
+
+    # Find the LCM of the integers
+
+    lcm = np.lcm.reduce(integers)
+
+
+    print("LCM:", lcm)
+
+    ```
+
+
+    In this example, we use the np.lcm.reduce() ufunc to find the LCM of the integers
+    in the array .
+
+
+    # Finding the Greatest Common Divisor ( GCD ) with ufuncs
+
+
+    Ufuncs in NumPy can also be used to find the Greatest Common Divisor ( GCD ) of
+    multiple integers . The GCD is the largest positive integer that divides each
+    of the given integers without a remainder .
+
+
+    # Example : Finding the GCD with ufuncs
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of integers
+
+    integers = np.array([18, 24, 36])
+
+    ```'
+  merge: -1
+  pgno: 7
+- img_proc: true
+  md: '```
+
+    # Find the GCD of the integers
+
+    gcd = np.gcd.reduce(integers)
+
+
+    print("GCD:", gcd)
+
+    ```
+
+
+    In this example, we use the np.gcd.reduce() ufunc to find the GCD of the integers
+    in the array .
+
+
+    # Trigonometric Operations with ufuncs
+
+
+    NumPy''s ufuncs include a wide range of trigonometric functions for working with
+    angles and trigonometric identities . These functions are vital in various scientific
+    and engineering applications .
+
+
+    **Example : Trigonometric Operations with ufuncs**
+
+
+    ```
+
+    pythonCopy code
+
+    import numpy as np
+
+
+    # Create an array of angles in radians
+
+    angles_radians = np.array([0, np.pi/4, np.pi/2, np.pi])
+
+
+    # Calculate sine, cosine, and tangent of the angles
+
+    sine = np.sin(angles_radians)
+
+    cosine = np.cos(angles_radians)
+
+    tangent = np.tan(angles_radians)
+
+
+    print("Sine:", sine)
+
+    print("Cosine:", cosine)
+
+    print("Tangent:", tangent)
+
+    ```
+
+
+    In this example, we use ufuncs like np.sin() , np.cos() , and np.tan() to compute
+    the sine, cosine, and tangent of angles in radians .
+
+
+    # Hyperbolic Operations with ufuncs
+
+
+    Ufuncs in NumPy also provide hyperbolic trigonometric functions for working with
+    hyperbolic identities . These functions are essential in fields like physics,
+    engineering, and statistics .
+
+
+    **Example : Hyperbolic Operations with ufuncs**'
+  merge: -1
+  pgno: 8
+- img_proc: true
+  md: '```
+
+    python
+
+    import numpy as np
+
+
+    # Create an array of values
+
+    values = np.array([0, 1, 2])
+
+
+    # Calculate hyperbolic sine and cosine
+
+    sinh_values = np.sinh(values)
+
+    cosh_values = np.cosh(values)
+
+
+    print("Hyperbolic Sine:", sinh_values)
+
+    print("Hyperbolic Cosine:", cosh_values)
+
+    ```
+
+
+    In this example, we use ufuncs like np.sinh() and np.cosh() to calculate hyperbolic
+    sine and cosine.
+
+
+    # Set Operations with ufuncs
+
+
+    NumPy''s ufuncs include functions for performing set operations on arrays, such
+    as union, intersection, and set difference. These operations are crucial when
+    dealing with data that can be categorized or grouped.
+
+
+    **Example : Set Operations with ufuncs**
+
+
+    ```
+
+    python
+
+    import numpy as np
+
+
+    # Create two arrays
+
+    arr1 = np.array([1, 2, 3, 4, 5])
+
+    arr2 = np.array([3, 4, 5, 6, 7])
+
+
+    # Find the union of the two arrays
+
+    union = np.union1d(arr1, arr2)
+
+
+    # Find the intersection of the two arrays
+
+    intersection = np.intersect1d(arr1, arr2)
+
+
+    # Find the set difference ( elements in arr1 but not in arr2 )
+
+    difference = np.setdiff1d(arr1, arr2)
+
+
+    print("Union:", union)
+
+    print("Intersection:", intersection)
+
+    print("Set Difference:", difference)
+
+    ```'
+  merge: -1
+  pgno: 9
+- img_proc: true
+  md: 'In this example, we use ufuncs like np.union1d() , np.intersect1d() , and np.setdiff1d()
+    to perform set operations on two arrays .
+
+    This in - depth exploration of NumPy Universal Functions ( ufuncs ) provides a
+    solid foundation for leveraging their power in various scientific, engineering,
+    and data analysis tasks . By understanding the breadth of operations and the efficiency
+    ufuncs offer, you can optimize your Python code for complex numerical computations
+    and data manipulation .'
+  merge: -1
+  pgno: 10
+- img_proc: true
+  md: '# 150 examples of how you can use NumPy in Python for various tasks :
+
+
+    1. Import NumPy :
+
+
+    ```
+
+    import numpy as np
+
+    ```
+
+
+    2. Create a 1D NumPy array :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+    ```
+
+
+    3. Create a 2D NumPy array :
+
+
+    ```
+
+    matrix = np.array([[1, 2, 3], [4, 5, 6]])
+
+    ```
+
+
+    4. Get the shape of an array :
+
+
+    ```
+
+    shape = arr.shape
+
+    ```
+
+
+    5. Reshape an array :
+
+
+    ```
+
+    reshaped_arr = arr.reshape(2, 3)
+
+    ```
+
+
+    6. Generate an array of zeros :
+
+
+    ```
+
+    zeros = np.zeros((3, 3))
+
+    ```
+
+
+    7. Generate an array of ones :
+
+
+    ```
+
+    ones = np.ones((2, 2))
+
+    ```
+
+
+    8. Generate an identity matrix :
+
+
+    ```
+
+    identity = np.eye(3)
+
+    ```
+
+
+    9. Create a NumPy array filled with a specific value :
+
+
+    ```
+
+    filled_arr = np.full((2, 2), 7)
+
+    ```
+
+
+    10. Generate a range of numbers using arange:
+
+
+    ```
+
+    range_arr = np.arange(0, 10, 2)
+
+    ```
+
+
+    11. Generate evenly spaced numbers using linspace:
+
+
+    ```
+
+    linspace_arr = np.linspace(0, 1, 5)
+
+    ```
+
+
+    12. Perform element - wise addition :
+
+
+    ```
+
+    sum_arr = arr + 2
+
+    ```'
+  merge: -1
+  pgno: 11
+- img_proc: true
+  md: '**13 . Perform element - wise subtraction :**
+
+
+    ```
+
+    sub_arr = arr – 2
+
+    ```
+
+
+    **14 . Perform element - wise multiplication :**
+
+
+    ```
+
+    mul_arr = arr * 2
+
+    ```
+
+
+    **15 . Perform element - wise division :**
+
+
+    ```
+
+    div_arr = arr / 2
+
+    ```
+
+
+    **16 . Calculate the dot product of two arrays :**
+
+
+    ```
+
+    dot_product = np.dot(arr, arr)
+
+    ```'
+  merge: -1
+  pgno: 12
+- img_proc: true
+  md: '**17. Transpose a matrix :**
+
+    transpose_matrix = matrix.T
+
+
+    **18. Find the maximum element in an array :**
+
+    max_val = arr.max()
+
+
+    **19. Find the minimum element in an array :**
+
+    min_val = arr.min()
+
+
+    **20. Find the index of the maximum element :**
+
+    max_index = arr.argmax()
+
+
+    **21. Find the index of the minimum element :**
+
+    min_index = arr.argmin()
+
+
+    **22. Calculate the mean of an array :**
+
+    mean_val = arr.mean()
+
+
+    **23. Calculate the median of an array :**
+
+    median_val = np.median(arr)
+
+
+    **24. Calculate the standard deviation of an array :**
+
+    std_dev = arr.std()
+
+
+    **25. Perform element - wise comparison :**
+
+    bool_arr = arr > 3
+
+
+    **26. Slice and select elements from an array :**
+
+    selected_elements = arr[1:4]
+
+
+    **27. Perform element - wise logical operations :**
+
+    logical_and = np.logical_and(arr > 2, arr < 5)
+
+
+    **28. Find unique elements in an array :**
+
+    unique_vals = np.unique(arr)
+
+
+    **29. Concatenate arrays horizontally :**'
+  merge: -1
+  pgno: 13
+- img_proc: true
+  md: '```
+
+    hstacked = np.hstack((arr, arr))
+
+    ```
+
+
+    # 30 . Concatenate arrays vertically :
+
+
+    ```
+
+    vstacked = np.vstack((arr, arr))
+
+    ```
+
+
+    # 31 . Create a random 1D array :
+
+
+    ```
+
+    random_arr = np.random.rand(5)
+
+    ```
+
+
+    # 32 . Create a random 2D array :
+
+
+    ```
+
+    random_matrix = np.random.rand(3, 3)
+
+    ```'
+  merge: -1
+  pgno: 14
+- img_proc: true
+  md: '**33 . Create a random integer array :**
+
+    random_ints = np.random.randint(1, 10, size=(3, 3))
+
+
+    **34 . Reshape and flatten an array :**
+
+    flattened = random_matrix.ravel()
+
+
+    **35 . Sum elements along a specific axis :**
+
+    sum_axis_0 = np.sum(matrix, axis=0)
+
+
+    **36 . Find the index of specific elements :**
+
+    indices = np.where(arr == 3)
+
+
+    **37 . Sort an array :**
+
+    sorted_arr = np.sort(arr)
+
+
+    **38 . Reverse an array :**
+
+    reversed_arr = np.flip(arr)
+
+
+    **39 . Create a boolean mask :**
+
+    mask = arr > 2
+
+
+    **40 . Apply a mask to filter elements :**
+
+    filtered_arr = arr[mask]
+
+
+    **41 . Calculate element - wise square root :**
+
+    sqrt_arr = np.sqrt(arr)
+
+
+    **42 . Calculate element - wise exponential :**
+
+    exp_arr = np.exp(arr)
+
+
+    **43 . Calculate element - wise logarithm :**
+
+    log_arr = np.log(arr)
+
+
+    **44 . Calculate element - wise sine :**
+
+    sin_arr = np.sin(arr)
+
+
+    **45 . Calculate element - wise cosine :**'
+  merge: -1
+  pgno: 15
+- img_proc: true
+  md: '```
+
+    cos_arr = np.cos(arr)
+
+    ```
+
+
+    # 46 . Calculate element - wise absolute values :
+
+
+    ```
+
+    abs_arr = np.abs(arr)
+
+    ```
+
+
+    # 47 . Generate a diagonal matrix :
+
+
+    ```
+
+    diag_matrix = np.diag([1, 2, 3])
+
+    ```
+
+
+    # 48 . Calculate the eigenvalues and eigenvectors of a matrix :
+
+
+    ```
+
+    eigenvalues, eigenvectors = np.linalg.eig(matrix)
+
+    ```'
+  merge: -1
+  pgno: 16
+- img_proc: true
+  md: '**49 . Calculate the matrix determinant :**
+
+    determinant = np.linalg.det(matrix)
+
+
+    **50 . Calculate the matrix inverse :**
+
+    inverse_matrix = np.linalg.inv(matrix)
+
+
+    **51 . Solve a system of linear equations :**
+
+    solution = np.linalg.solve(matrix, np.array([6, 15]))
+
+
+    **52 . Check if any elements are True in a boolean array :**
+
+    any_true = np.any(arr > 3)
+
+
+    **53 . Check if all elements are True in a boolean array :**
+
+    all_true = np.all(arr > 0)
+
+
+    **54 . Set operations with NumPy arrays :**
+
+    set_intersection = np.intersect1d(arr1, arr2)
+
+    set_union = np.union1d(arr1, arr2)
+
+    set_difference = np.setdiff1d(arr1, arr2)'
+  merge: -1
+  pgno: 17
+- img_proc: true
+  md: '**55 . Calculate element - wise absolute differences :**
+
+    abs_diff = np.abs(arr1 - arr2)
+
+
+    **56 . Calculate the correlation coefficient :**
+
+    correlation_coeff = np.corrcoef(arr1, arr2)
+
+
+    **57 . Reshape arrays using -1 for automatic dimension calculation :**
+
+    reshaped_auto = arr.reshape(-1, 5) # Reshape to 5 columns, calculate rows automatically
+    .
+
+
+    **58 . Calculate the cumulative sum of elements :**
+
+    cumulative_sum = np.cumsum(arr)
+
+
+    **59 . Calculate the cumulative product of elements :**
+
+    cumulative_product = np.cumprod(arr)
+
+
+    **60 . Find the indices that would sort an array :**
+
+    sorted_indices = np.argsort(arr)
+
+
+    **61 . Find the nearest value in an array :**
+
+    nearest_value = arr[np.abs(arr - target).argmin()]'
+  merge: -1
+  pgno: 18
+- img_proc: true
+  md: "**62 . Create a boolean mask for NaN values :**\nnan_mask = np.isnan(arr)\n\
+    \n**63 . Replace NaN values with a specific value :**\narr[nan_mask] = replacement_value\n\
+    \n**64 . Calculate the 2D convolution of two matrices :**\nconvolved_matrix =\
+    \ np.convolve(matrix1, matrix2, mode='full')\n\n**65 . Apply element - wise functions\
+    \ to an array using  np.vectorize:**\npython\ndef my_function( x ):\n    return\
+    \ x ** 2\n\nvectorized_function = np.vectorize(my_function)\nresult = vectorized_function(arr)\n\
+    \n**66 . Calculate the Kronecker product of two arrays :**\nkron_product = np.kron(matrix1,\
+    \ matrix2)\n\n**67 . Calculate the Hadamard product of two arrays :**\nhadamard_product\
+    \ = np.multiply(matrix1, matrix2)\n\n**68 . Check if two arrays are element -\
+    \ wise equal :**\nare_equal = np.array_equal(arr1, arr2)\n\n**69 . Clip array\
+    \ values within a specified range :**\nclipped_arr = np.clip(arr, min_val, max_val)\n\
+    \n**70 . Calculate the element - wise reciprocal :**\nreciprocal_arr = 1 / arr\n\
+    \n**71 . Calculate the element - wise floor division :**\nfloor_division_arr =\
+    \ np.floor_divide(arr, 2)\n\n**72 . Create a 3D NumPy array :**\nthree_dimensional\
+    \ = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])"
+  merge: -1
+  pgno: 19
+- img_proc: true
+  md: '**73 . Calculate the mean along a specific axis :**
+
+    mean_along_axis0 = np.mean(matrix, axis=0)
+
+
+    **74 . Calculate the median along a specific axis :**
+
+    median_along_axis1 = np.median(matrix, axis=1)
+
+
+    **75 . Calculate the standard deviation along a specific axis :**
+
+    std_dev_along_axis1 = np.std(matrix, axis=1)
+
+
+    **76 . Calculate the sum along multiple axes :**
+
+    sum_along_axes = np.sum(matrix, axis=(0, 1))'
+  merge: -1
+  pgno: 20
+- img_proc: true
+  md: "77. Generate a random permutation of an array :\n\n```\npermuted_arr = np.random.permutation(arr)\n\
+    ```\n\n78. Compute the cross product of two arrays :\n\n```\ncross_product = np.cross(arr1,\
+    \ arr2)\n```\n\n79. Apply a custom function to elements along an axis :\n\n```\n\
+    def custom_function( x ):\n    return x.max() - x.min()\n\nresult = np.apply_along_axis(custom_function,\
+    \ axis=0, arr=matrix)\n```\n\n80. Perform element - wise exponentiation :\n\n\
+    ```\nexponentiated_arr = np.power(arr, 2)\n```\n\n81. Calculate the cumulative\
+    \ minimum and maximum :\n\n```\ncumulative_min = np.minimum.accumulate(arr)\n\
+    cumulative_max = np.maximum.accumulate(arr)\n```\n\n82. Perform element - wise\
+    \ rounding :\n\n```\nrounded_arr = np.round(arr, decimals=2)\n```\n\n83. Create\
+    \ a masked array :\n\n```\nmasked_arr = np.ma.masked_where(arr < 2, arr)\n```\n\
+    \n84. Find the unique values and their counts :\n\n```\nunique_values, counts\
+    \ = np.unique(arr, return_counts=True)\n```\n\n85. Calculate the Kruskal - Wallis\
+    \ H - test for non - parametric analysis of variance :\n\n```\nfrom scipy.stats\
+    \ import kruskal\n\nh_statistic, p_value = kruskal(arr1, arr2, arr3)\n```\n\n\
+    86. Perform element - wise cube root :\n\n```\ncube_root_arr = np.cbrt(arr)\n\
+    ```"
+  merge: -1
+  pgno: 21
+- img_proc: true
+  md: '**87 . Create a diagonal matrix with specified diagonals :**
+
+    diagonal_matrix = np.diagflat([1, 2, 3], k=1)
+
+
+    **88 . Calculate the element - wise absolute differences between two arrays :**
+
+    absolute_diff = np.abs(arr1 - arr2)
+
+
+    **89 . Compute the outer product of two vectors :**
+
+    outer_product = np.outer(vector1, vector2)
+
+
+    **90 . Calculate the percentile of elements in an array :**
+
+    percentile_90 = np.percentile(arr, 90)'
+  merge: -1
+  pgno: 22
+- img_proc: true
+  md: '**91 . Create a repeating pattern of an array :**
+
+    repeated_pattern = np.tile(arr, 3)
+
+
+    **92 . Calculate the Kronecker sum of two matrices :**
+
+    kron_sum = np.kron(matrix1, np.ones_like(matrix2)) + np.kron(np.ones_like(matrix1),
+    matrix2)
+
+
+    **93 . Calculate the cumulative product along a specific axis :**
+
+    cumulative_product_axis0 = np.cumprod(matrix, axis=0)
+
+
+    **94 . Calculate the mode of an array :**
+
+    from scipy.stats import mode
+
+    mode_value = mode(arr).mode[0]
+
+
+    **95 . Calculate the Poisson distribution :**
+
+    from scipy.stats import poisson
+
+    poisson_arr = poisson.rvs(mu=2, size=10)
+
+
+    **96 . Calculate the binomial distribution :**
+
+    from scipy.stats import binom
+
+    binom_arr = binom.rvs(n=10, p=0.3, size=5)'
+  merge: -1
+  pgno: 23
+- img_proc: true
+  md: '97. Calculate the mean absolute error ( MAE ) between two arrays :
+
+
+    ```
+
+    mae = np.mean(np.abs(predicted_values - actual_values))
+
+    ```
+
+
+    98. Calculate the root mean squared error ( RMSE ) between two arrays :
+
+
+    ```
+
+    rmse = np.sqrt(np.mean((predicted_values - actual_values) ** 2))
+
+    ```
+
+
+    99. Perform a matrix - vector multiplication :
+
+
+    ```
+
+    result_vector = np.matmul(matrix, vector)
+
+    ```
+
+
+    100. Calculate the 1D discrete Fourier Transform ( DFT ):
+
+
+    ```
+
+    dft = np.fft.fft(arr)
+
+    ```
+
+
+    101. Create a 3x3 matrix with random integers between 0 and 9 :
+
+
+    ```
+
+    random_matrix = np.random.randint(0, 10, (3, 3))
+
+    print(random_matrix)
+
+    ```
+
+
+    102. Reshape a 1D array into a 2D array with automatic calculation of dimensions
+    :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5, 6])
+
+    reshaped_arr = arr.reshape(-1, 2)
+
+    print(reshaped_arr)
+
+    ```'
+  merge: -1
+  pgno: 24
+- img_proc: true
+  md: "# 103 . Calculate the cross - correlation between two 1D arrays :\n\n```\n\
+    from scipy.signal import correlate\n\narr1 = np.array([1, 2, 1, 1])\narr2 = np.array([0,\
+    \ 1, 0.5])\ncorrelation = correlate(arr1, arr2, mode='valid')\nprint(correlation)\n\
+    ```\n\n# 104 . Calculate the cumulative sum along both rows and columns of a 2D\
+    \ array :\n\n```\nmatrix = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])\ncumulative_sum_rows\
+    \ = np.cumsum(matrix, axis=1)\ncumulative_sum_columns = np.cumsum(matrix, axis=0)\n\
+    print(\"Cumulative Sum (Rows):\\n\", cumulative_sum_rows)\nprint(\"Cumulative\
+    \ Sum (Columns):\\n\", cumulative_sum_columns)\n```\n\n# 105 . Create a boolean\
+    \ mask for values that meet multiple conditions :\n\n```\narr = np.array([1, 2,\
+    \ 3, 4, 5, 6])\nmask = (arr > 2) & (arr < 6)\nfiltered_arr = arr[mask]\nprint(filtered_arr)\n\
+    ```\n\n# 106 . Calculate the moving average of a 1D array using convolution :\n\
+    \n```\ndef moving_average( arr, window_size ):\n    kernel = np.ones(window_size)\
+    \ / window_size\n    moving_avg = np.convolve(arr, kernel, mode='valid')\n   \
+    \ return moving_avg\n\narr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])\nwindow_size\
+    \ = 3\nresult = moving_average(arr, window_size)\nprint(result)\n```\n\n# 107\
+    \ . Calculate the matrix product of two 2D arrays :\n\n```\nmatrix1 = np.array([[1,\
+    \ 2], [3, 4]])\nmatrix2 = np.array([[5, 6], [7, 8]])\nmatrix_product = np.matmul(matrix1,\
+    \ matrix2)\n```"
+  merge: -1
+  pgno: 25
+- img_proc: true
+  md: "```\nprint(matrix_product)\n```\n\n# 108 . Calculate the pairwise Euclidean\
+    \ distances between rows in a 2D array :\n\n```\nfrom scipy.spatial import distance\n\
+    \nmatrix = np.array([[1, 2], [3, 4], [5, 6]])\ndistances = distance.cdist(matrix,\
+    \ matrix, 'euclidean')\nprint(distances)\n```\n\n# 109 . Create a mask for outliers\
+    \ in a dataset using the z - score :\n\n```\ndef find_outliers_zscore(data, threshold=2.0):\n\
+    \    z_scores = (data - np.mean(data)) / np.std(data)\n    mask = np.abs(z_scores)\
+    \ > threshold\n    return mask\n\ndata = np.array([1, 2, 2, 3, 4, 5, 100])\noutlier_mask\
+    \ = find_outliers_zscore(data)\nprint(outlier_mask)\n```"
+  merge: -1
+  pgno: 26
+- img_proc: true
+  md: "# 110 . Fit a polynomial regression model to data points using NumPy's polynomial\
+    \ functions :\n\n```\nimport matplotlib.pyplot as plt\n\n# Generate sample data\n\
+    x = np.array([1, 2, 3, 4, 5])\ny = np.array([2, 4, 7, 10, 15])\n\n# Fit a polynomial\
+    \ regression model\ncoefficients = np.polyfit(x, y, 2)  # Fit a 2nd - degree polynomial\n\
+    poly = np.poly1d(coefficients)\n\n# Predict values\nx_pred = np.linspace(0, 6,\
+    \ 100)\ny_pred = poly(x_pred)\n\n# Plot the data and the fitted curve\nplt.scatter(x,\
+    \ y, label='Data')\nplt.plot(x_pred, y_pred, label='Fitted Curve', color='red')\n\
+    plt.legend()\nplt.show()\n```\n\n# 111 . Calculate the element - wise natural\
+    \ logarithm of a 1D array and handle zero values :\n\n```\ndef safe_log( arr ):\n\
+    \    arr[arr == 0] = 1e-10  # Replace zeros with a small value to avoid division\
+    \ by zero\n    log_arr = np.log(arr)\n    return log_arr\n\narr = np.array([1,\
+    \ 2, 0, 3, 0, 4])\nlog_arr = safe_log(arr)\nprint(log_arr)\n```\n\n# 112 . Create\
+    \ a heatmap using NumPy and Matplotlib :\n\n```\nimport matplotlib.pyplot as plt\n\
+    \n# Create a random 2D array\ndata = np.random.rand(5, 5)\n```"
+  merge: -1
+  pgno: 27
+- img_proc: true
+  md: '```
+
+    # Create a heatmap
+
+    plt.imshow(data, cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.show()
+
+    ```
+
+
+    # 113 . Calculate the mean of a 2D array along a specific axis, ignoring NaN values
+    :
+
+
+    ```
+
+    matrix = np.array([[1, 2, np.nan], [4, np.nan, 6], [7, 8, 9]])
+
+    mean_along_columns = np.nanmean(matrix, axis=0)
+
+    print(mean_along_columns)
+
+    ```
+
+
+    # 114 . Simulate coin flips and calculate the probability of heads using random
+    sampling :
+
+
+    ```
+
+    n_flips = 1000
+
+    coin_flips = np.random.choice([''H'', ''T''], size=n_flips)
+
+    n_heads = np.sum(coin_flips == ''H'')
+
+    probability_heads = n_heads / n_flips
+
+    print("Probability of Heads:", probability_heads)
+
+    ```'
+  merge: -1
+  pgno: 28
+- img_proc: true
+  md: '# 115. Generate a 2D Gaussian distribution and create a contour plot :
+
+
+    ```
+
+    import matplotlib.pyplot as plt
+
+
+    # Generate data
+
+    x, y = np.meshgrid(np.linspace(-3, 3, 100), np.linspace(-3, 3, 100))
+
+    z = np.exp(-(x**2 + y**2) / 2) / (2 * np.pi)
+
+
+    # Create a contour plot
+
+    plt.contourf(x, y, z, cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.title(''2D Gaussian Distribution'')
+
+    plt.show()
+
+    ```
+
+
+    # 116. Calculate the Pearson correlation coefficient between two 1D arrays :
+
+
+    ```
+
+    from scipy.stats import pearsonr
+
+
+    arr1 = np.array([1, 2, 3, 4, 5])
+
+    arr2 = np.array([2, 3, 4, 5, 6])
+
+    correlation_coefficient, p_value = pearsonr(arr1, arr2)
+
+    print("Pearson Correlation Coefficient:", correlation_coefficient)
+
+    ```
+
+
+    # 117. Perform element - wise conditional assignment using np.where:
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5])
+
+    new_arr = np.where(arr > 3, 0, arr)
+
+    print(new_arr)
+
+    ```'
+  merge: -1
+  pgno: 29
+- img_proc: true
+  md: '# 118 . Calculate the eigenvalues and eigenvectors of a real symmetric matrix
+    :
+
+
+    ```
+
+    from scipy.linalg import eig
+
+
+    matrix = np.array([[4, -2, 2], [-2, 3, -2], [2, -2, 2]])
+
+    eigenvalues, eigenvectors = eig(matrix)
+
+    print("Eigenvalues:", eigenvalues)
+
+    print("Eigenvectors:", eigenvectors)
+
+    ```
+
+
+    # 119 . Calculate the 2D discrete Fourier Transform ( DFT ) and visualize the
+    magnitude spectrum :
+
+
+    ```
+
+    import matplotlib.pyplot as plt
+
+
+    # Create a 2D sinusoidal pattern
+
+    x, y = np.meshgrid(np.linspace(0, 1, 100), np.linspace(0, 1, 100))
+
+    frequencies = 10  # Number of cycles
+
+    z = np.sin(2 * np.pi * frequencies * (x + y))
+
+
+    # Compute the 2D DFT
+
+    dft = np.fft.fft2(z)
+
+    magnitude_spectrum = np.abs(dft)
+
+
+    # Visualize the magnitude spectrum
+
+    plt.imshow(np.log(1 + magnitude_spectrum), cmap=''viridis'')
+
+    plt.colorbar()
+
+    plt.title(''Magnitude Spectrum (log-scale)'')
+
+    plt.show()
+
+    ```'
+  merge: -1
+  pgno: 30
+- img_proc: true
+  md: "# 120 . Fit a logistic regression model to a dataset using NumPy and gradient\
+    \ descent :\n\n```\n# Generate sample data\nX = np.array([[1, 2], [2, 3], [3,\
+    \ 4], [4, 5], [5, 6]])\ny = np.array([0, 0, 1, 1, 1])\n\n# Initialize model parameters\n\
+    theta = np.zeros(X.shape[1])\n\n# Define sigmoid function\ndef sigmoid( x ):\n\
+    \    return 1 / (1 + np.exp(-x))\n\n# Gradient descent\nlearning_rate = 0.1\n\
+    num_iterations = 1000\n\nfor _ in range(num_iterations):\n    predictions = sigmoid(np.dot(X,\
+    \ theta))\n    gradient = np.dot(X.T, (predictions - y)) / len(y)\n    theta -=\
+    \ learning_rate * gradient\n\nprint(\"Optimal Theta:\", theta)\n```"
+  merge: -1
+  pgno: 31
+- img_proc: true
+  md: "# 121 . Calculate the element - wise absolute differences between two 2D arrays\
+    \ and find the maximum difference :\n\n```\narr1 = np.array([[1, 2], [3, 4]])\n\
+    arr2 = np.array([[3, 1], [4, 6]])\nabsolute_diff = np.abs(arr1 - arr2)\nmax_diff\
+    \ = np.max(absolute_diff)\nprint(\"Absolute Differences:\\n\", absolute_diff)\n\
+    print(\"Maximum Difference:\", max_diff)\n```\n\n# 122 . Implement a simple k\
+    \ - means clustering algorithm from scratch using NumPy :\n\n```\n# Generate random\
+    \ data points\ndata = np.random.rand(100, 2)\n\n# Define the number of clusters\n\
+    k = 3\n\n# Initialize cluster centroids randomly\ncentroids = data[np.random.choice(len(data),\
+    \ k, replace=False)]\n\n# Perform k - means clustering\nnum_iterations = 100\n\
+    for _ in range(num_iterations):\n    # Assign each point to the nearest centroid\n\
+    \    distances = np.linalg.norm(data[:, np.newaxis] - centroids, axis=2)\n   \
+    \ labels = np.argmin(distances, axis=1)\n\n    # Update centroids\n    for i in\
+    \ range(k):\n        centroids[i] = np.mean(data[labels == i], axis=0)\n\n# Visualize\
+    \ the clustered data points and centroids\nplt.scatter(data[:, 0], data[:, 1],\
+    \ c=labels, cmap='viridis')\nplt.scatter(centroids[:, 0], centroids[:, 1], c='red',\
+    \ marker='x', s=100)\nplt.title('K-Means Clustering')\nplt.show()\n```"
+  merge: -1
+  pgno: 32
+- img_proc: true
+  md: "# 123 . Calculate the element - wise mean squared error ( MSE ) between two\
+    \ images :\n\n```\nfrom scipy.ndimage import imread\n\n# Load two images ( grayscale\
+    \ )\nimage1 = imread('image1.png', mode='L')\nimage2 = imread('image2.png', mode='L')\n\
+    \n# Calculate MSE\nmse = np.mean((image1 - image2) ** 2)\nprint(\"Mean Squared\
+    \ Error:\", mse)\n```\n\n# 124 . Create a 2D array with values from a custom function\
+    \ applied element - wise :\n\n```\ndef custom_function( x, y ):\n    return x\
+    \ + y * 2\n\nx_values = np.linspace(1, 5, 5)\ny_values = np.linspace(6, 10, 5)\n\
+    result = np.fromfunction(np.vectorize(custom_function), (5, 5), x=x_values,\n\
+    y=y_values)\nprint(result)\n```"
+  merge: -1
+  pgno: 33
+- img_proc: true
+  md: "# 125. Implement the Run - Length Encoding ( RLE ) algorithm to compress a\
+    \ 1D binary array :\n\n```\ndef run_length_encode( arr ):\n    encoded = []\n\
+    \    current_run = arr[0]\n    run_length = 1\n\n    for i in range(1, len(arr)):\n\
+    \        if arr[i] == current_run:\n            run_length += 1\n        else:\n\
+    \            encoded.append((current_run, run_length))\n            current_run\
+    \ = arr[i]\n            run_length = 1\n\n    encoded.append((current_run, run_length))\n\
+    \    return encoded\n\nbinary_array = np.array([1, 1, 0, 0, 1, 1, 1, 0, 0, 0])\n\
+    encoded_result = run_length_encode(binary_array)\nprint(encoded_result)\n```\n\
+    \n# 126. Use NumPy to calculate the integral of a function over a specified range\
+    \ :\n\n```\nfrom scipy.integrate import quad\n\n# Define the function to integrate\n\
+    def my_function( x ):\n    return x ** 2\n\n# Integrate the function from 0 to\
+    \ 1\nresult, _ = quad(my_function, 0, 1)\nprint(\"Integral:\", result)\n```"
+  merge: -1
+  pgno: 34
+- img_proc: true
+  md: "# 127. Calculate the element - wise Hamming distance between two 1D arrays\
+    \ :\n\n```\ndef hamming_distance( arr1, arr2 ):\n    return np.sum(arr1 != arr2)\n\
+    \nbinary1 = np.array([0, 1, 1, 0, 1])\nbinary2 = np.array([1, 1, 0, 0, 1])\ndistance\
+    \ = hamming_distance(binary1, binary2)\nprint(\"Hamming Distance:\", distance)\n\
+    ```\n\n# 128. Calculate the outer product of two vectors and visualize it as a\
+    \ matrix :\n\n```\nvector1 = np.array([1, 2, 3])\nvector2 = np.array([4, 5, 6])\n\
+    outer_product = np.outer(vector1, vector2)\nprint(\"Outer Product:\\n\", outer_product)\n\
+    ```\n\n# 129. Generate a random permutation of an array using Fisher - Yates shuffle\
+    \ :\n\n```\ndef fisher_yates_shuffle( arr ):\n    n = len(arr)\n    for i in range(n\
+    \ - 1, 0, -1):\n        j = np.random.randint(0, i + 1)\n        arr[i], arr[j]\
+    \ = arr[j], arr[i]\n\noriginal_arr = np.array([1, 2, 3, 4, 5])\nshuffled_arr =\
+    \ original_arr.copy()\nfisher_yates_shuffle(shuffled_arr)\nprint(\"Original Array:\"\
+    , original_arr)\nprint(\"Shuffled Array:\", shuffled_arr)\n```"
+  merge: -1
+  pgno: 35
+- img_proc: true
+  md: "# 130 . Calculate the 2D convolution of an image and a kernel using NumPy :\n\
+    \n```\nfrom scipy.signal import convolve2d\nimport matplotlib.pyplot as plt\n\n\
+    # Create a simple image\nimage = np.array([[1, 2, 3],\n                  [4, 5,\
+    \ 6],\n                  [7, 8, 9]])\n\n# Create a kernel\nkernel = np.array([[0,\
+    \ 1, 0],\n                   [1, -4, 1],\n                   [0, 1, 0]])\n\n#\
+    \ Perform convolution\nresult = convolve2d(image, kernel, mode='same')\n\n# Visualize\
+    \ the original image and the result\nplt.subplot(121)\nplt.imshow(image, cmap='gray')\n\
+    plt.title('Original Image')\n\nplt.subplot(122)\nplt.imshow(result, cmap='gray')\n\
+    plt.title('Convolved Image')\nplt.show()\n```"
+  merge: -1
+  pgno: 36
+- img_proc: true
+  md: '# 131 . Create a random symmetric positive - definite matrix and perform a
+    Cholesky decomposition :
+
+
+    ```
+
+    # Generate a random symmetric matrix
+
+    A = np.random.rand(3, 3)
+
+    symmetric_matrix = A @ A.T
+
+
+    # Perform Cholesky decomposition
+
+    L = np.linalg.cholesky(symmetric_matrix)
+
+
+    # Verify that L is lower triangular and LL^T equals the original matrix
+
+    print("Cholesky Decomposition (L):\n", L)
+
+    print("Reconstructed Matrix (LL^T):\n", L @ L.T)
+
+    ```
+
+
+    # 132 . Create a simple feedforward neural network with random weights and perform
+    forward pass :
+
+
+    ```
+
+    # Define the input data
+
+    input_data = np.array([0.5, 0.2, 0.7])
+
+
+    # Define the network architecture ( weights and biases )
+
+    input_size = 3
+
+    hidden_size = 4
+
+    output_size = 2
+
+
+    weights_input_hidden = np.random.rand(input_size, hidden_size)
+
+    biases_hidden = np.random.rand(hidden_size)
+
+
+    weights_hidden_output = np.random.rand(hidden_size, output_size)
+
+    biases_output = np.random.rand(output_size)
+
+
+    # Perform forward pass
+
+    hidden_layer_input = np.dot(input_data, weights_input_hidden) + biases_hidden
+
+    hidden_layer_output = 1 / (1 + np.exp(-hidden_layer_input))
+
+
+    output_layer_input = np.dot(hidden_layer_output, weights_hidden_output) + biases_output
+
+    output_layer_output = 1 / (1 + np.exp(-output_layer_input))
+
+
+    print("Output Layer Output:", output_layer_output)
+
+    ```'
+  merge: -1
+  pgno: 37
+- img_proc: true
+  md: "# 133 . Calculate the element - wise outer product of a 1D array with itself\
+    \ :\n\n```\narr = np.array([1, 2, 3, 4])\nouter_product = np.outer(arr, arr)\n\
+    print(\"Outer Product:\\n\", outer_product)\n```\n\n# 134 . Use NumPy to solve\
+    \ a system of linear equations with multiple variables :\n\n```\n# Define the\
+    \ coefficient matrix ( A ) and the right - hand side ( b )\nA = np.array([[2,\
+    \ 1, -1],\n            [1, 3, 2],\n            [1, 0, 3]])\nb = np.array([8, 13,\
+    \ 6])\n\n# Solve for the unknowns ( x )\nx = np.linalg.solve(A, b)\nprint(\"Solution\
+    \ (x):\", x)\n```\n\n# 135 . Generate a random symmetric matrix and find its eigenvalues\
+    \ and eigenvectors :\n\n```\n# Generate a random symmetric matrix\nsymmetric_matrix\
+    \ = np.random.rand(4, 4)\nsymmetric_matrix = (symmetric_matrix + symmetric_matrix.T)\
+    \ / 2  # Ensure symmetry\n\n# Calculate eigenvalues and eigenvectors\neigenvalues,\
+    \ eigenvectors = np.linalg.eig(symmetric_matrix)\nprint(\"Eigenvalues:\", eigenvalues)\n\
+    print(\"Eigenvectors:\\n\", eigenvectors)\n```\n\n# 136 . Calculate the element\
+    \ - wise reciprocal of a 1D array, handling zero values :\n\n```\ndef reciprocal_with_zero_handling(\
+    \ arr ):\n    reciprocal_arr = np.where(arr != 0, 1 / arr, np.inf)\n    return\
+    \ reciprocal_arr\n\narr = np.array([1, 2, 0, 3, 0, 4])\nreciprocal_arr = reciprocal_with_zero_handling(arr)\n\
+    print(reciprocal_arr)\n```"
+  merge: -1
+  pgno: 38
+- img_proc: true
+  md: '# 137 . Create a simple 3D array and calculate the mean along specified axes
+    :
+
+
+    ```
+
+    three_dimensional = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+    mean_along_axis0 = np.mean(three_dimensional, axis=0)
+
+    mean_along_axis1 = np.mean(three_dimensional, axis=1)
+
+    mean_along_axis2 = np.mean(three_dimensional, axis=2)
+
+    print("Mean along Axis 0:\n", mean_along_axis0)
+
+    print("Mean along Axis 1:\n", mean_along_axis1)
+
+    print("Mean along Axis 2:\n", mean_along_axis2)
+
+    ```
+
+
+    # 138 . Create a boolean mask for values within a specified range in a 1D array
+    :
+
+
+    ```
+
+    arr = np.array([1, 2, 3, 4, 5, 6])
+
+    lower_bound = 2
+
+    upper_bound = 5
+
+    mask = (arr >= lower_bound) & (arr <= upper_bound)
+
+    filtered_arr = arr[mask]
+
+    print(filtered_arr)
+
+    ```'
+  merge: -1
+  pgno: 39
+- img_proc: true
+  md: "# 139. Calculate the element-wise square root of a 2D array and handle negative\
+    \ values:\n\n```\ndef safe_sqrt(arr):\n    arr[arr < 0] = 0  # Replace negative\
+    \ values with 0\n    sqrt_arr = np.sqrt(arr)\n    return sqrt_arr\n\nmatrix =\
+    \ np.array([[1, 4], [-1, 9]])\nsqrt_matrix = safe_sqrt(matrix)\nprint(sqrt_matrix)\n\
+    ```\n\n# 140. Create a 2D array with a specific pattern using NumPy's meshgrid:\n\
+    \n```\nx = np.linspace(-1, 1, 5)\ny = np.linspace(-1, 1, 5)\nx_grid, y_grid =\
+    \ np.meshgrid(x, y)\nresult = x_grid ** 2 + y_grid ** 2\nprint(result)\n```\n\n\
+    # 141. Calculate the determinant of a 2D matrix and check if it's invertible:\n\
+    \n```\nmatrix = np.array([[2, 1], [1, 3]])\ndeterminant = np.linalg.det(matrix)\n\
+    is_invertible = determinant != 0\nprint(\"Determinant:\", determinant)\nprint(\"\
+    Is Invertible:\", is_invertible)\n```"
+  merge: -1
+  pgno: 40
+- img_proc: true
+  md: "# 142 . Implement a simple 2D convolution operation with a custom kernel :\n\
+    \n```\ndef custom_convolution( image, kernel ):\n    output = np.zeros_like(image)\n\
+    \    k_height, k_width = kernel.shape\n    i_height, i_width = image.shape\n\n\
+    \    for i in range(i_height - k_height + 1):\n        for j in range(i_width\
+    \ - k_width + 1):\n            output[i, j] = np.sum(image[i:i + k_height, j:j\
+    \ + k_width] * kernel)\n\n    return output\n\n# Create a simple image and kernel\n\
+    image = np.array([[1, 2, 1], [0, 0, 0], [-1, -2, -1]])\nkernel = np.array([[1,\
+    \ 0, -1], [2, 0, -2], [1, 0, -1]])\n\n# Perform convolution\nconvolved_image =\
+    \ custom_convolution(image, kernel)\nprint(\"Convolved Image:\\n\", convolved_image)\n\
+    ```\n\n# 143 . Calculate the element - wise reciprocal of a 2D array and handle\
+    \ zero values :\n\n```\ndef reciprocal_with_zero_handling( arr ):\n    reciprocal_arr\
+    \ = np.where(arr != 0, 1 / arr, np.inf)\n    return reciprocal_arr\n\nmatrix =\
+    \ np.array([[1, 2], [0, 3], [0, 0]])\nreciprocal_matrix = reciprocal_with_zero_handling(matrix)\n\
+    print(reciprocal_matrix)\n```"
+  merge: -1
+  pgno: 41
+- img_proc: true
+  md: "# 144 . Create a masked array to handle invalid values in a 1D array :\n\n\
+    ```\narr = np.array([1, 2, -999, 4, -999, 6])\nmask = arr == -999\nmasked_arr\
+    \ = np.ma.masked_where(mask, arr)\nprint(masked_arr)\n```\n\n# 145 . Find the\
+    \ unique values in a 2D array along each column and count their occurrences :\n\
+    \n```\nmatrix = np.array([[1, 2, 3], [2, 3, 4], [3, 4, 5], [2, 3, 4]])\nunique_values\
+    \ = [np.unique(matrix[:, i]) for i in range(matrix.shape[1])]\nvalue_counts =\
+    \ [np.bincount(matrix[:, i]) for i in range(matrix.shape[1])]\nprint(\"Unique\
+    \ Values for Each Column:\", unique_values)\nprint(\"Value Counts for Each Column:\"\
+    , value_counts)\n```\n\n# 146 . Implement a 2D convolution operation with zero\
+    \ padding :\n\n```\ndef convolution_with_padding(image, kernel):\n    k_height,\
+    \ k_width = kernel.shape\n    i_height, i_width = image.shape\n    padding_height\
+    \ = k_height // 2\n    padding_width = k_width // 2\n\n    padded_image = np.pad(image,\
+    \ ((padding_height, padding_height),\n                                  (padding_width,\
+    \ padding_width)), mode='constant')\n    output = np.zeros_like(image)\n\n   \
+    \ for i in range(i_height):\n        for j in range(i_width):\n            output[i,\
+    \ j] = np.sum(padded_image[i:i + k_height, j:j + k_width] * kernel)\n\n    return\
+    \ output\n\n# Create a simple image and kernel\nimage = np.array([[1, 2, 1], [0,\
+    \ 0, 0], [-1, -2, -1]])\nkernel = np.array([[1, 0, -1], [2, 0, -2], [1, 0, -1]])\n\
+    \n# Perform convolution with padding\nconvolved_image = convolution_with_padding(image,\
+    \ kernel)\n```"
+  merge: -1
+  pgno: 42
+- img_proc: true
+  md: "```\nprint(\"Convoluted Image with Padding:\\n\", convolved_image)\n```\n\n\
+    # 147 . Calculate the element - wise cosine similarity between rows in a 2D array\
+    \ :\n\n```\nfrom scipy.spatial.distance import cosine\n\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\ncosine_similarity = np.zeros((matrix.shape[0],\
+    \ matrix.shape[0]))\n\nfor i in range(matrix.shape[0]):\n    for j in range(i,\
+    \ matrix.shape[0]):\n        similarity = 1 - cosine(matrix[i], matrix[j])\n \
+    \       cosine_similarity[i, j] = similarity\n        cosine_similarity[j, i]\
+    \ = similarity\n\nprint(\"Cosine Similarity Matrix:\\n\", cosine_similarity)\n\
+    ```\n\n# 148 . Generate a random permutation of integers within a specified range\
+    \ :\n\n```\nn = 10\npermutation = np.random.permutation(np.arange(1, n + 1))\n\
+    print(\"Random Permutation:\", permutation)\n```"
+  merge: -1
+  pgno: 43
+- img_proc: true
+  md: "# 149 . Calculate the element - wise reciprocal of a 3D array and handle zero\
+    \ values :\n\n```\ndef reciprocal_with_zero_handling( arr ):\n    arr[arr == 0]\
+    \ = 1e-10  # Replace zeros with a small value to avoid division by zero\n    reciprocal_arr\
+    \ = 1 / arr\n    return reciprocal_arr\n\ntensor = np.array([[[1, 2], [3, 0]],\
+    \ [[0, 5], [6, 7]]])\nreciprocal_tensor = reciprocal_with_zero_handling(tensor)\n\
+    print(reciprocal_tensor)\n```\n\n# 150 . Create a mask for values within a specified\
+    \ range in a 2D array and calculate their sum :\n\n```\nmatrix = np.array([[1,\
+    \ 2, 3], [4, 5, 6], [7, 8, 9]])\nmin_val = 3\nmax_val = 7\nmask = (matrix >= min_val)\
+    \ & (matrix <= max_val)\nsum_of_masked_values = np.sum(matrix[mask])\nprint(\"\
+    Sum of Masked Values:\", sum_of_masked_values)\n```\n\nThese examples demonstrate\
+    \ a wide range of capabilities and applications of NumPy in Python, including\
+    \ matrix operations, image processing, statistical analysis, and more . NumPy\
+    \ is a versatile library that is essential for scientific computing and data manipulation\
+    \ ."
+  merge: -1
+  pgno: 44
+toc:
+- - '#'
+  - NumPy 精通：150 个 Python 实用示例
+- - '##'
+  - 理解 NumPy 通用函数 (ufuncs)
+- - '###'
+  - ufuncs 简介
+- - '###'
+  - ufuncs 的主要优势
+- - '###'
+  - 创建自定义 ufuncs
+- - '####'
+  - 示例：创建自定义 ufunc
+- - '#####'
+  - Define a custom Python function
+- - '#####'
+  - Create a ufunc from the custom function
+- - '#####'
+  - Apply the custom ufunc to an array
+- - '###'
+  - 使用 ufuncs 进行简单算术运算
+- - '####'
+  - 示例：使用 ufuncs 执行算术运算
+- - '#####'
+  - Create two arrays
+- - '#####'
+  - Perform arithmetic operations using ufuncs
+- - '###'
+  - 使用 ufuncs 对小数进行四舍五入
+- - '####'
+  - Create an array with decimal values
+- - '####'
+  - Round elements to the nearest integer
+- - '####'
+  - Round down to the nearest integer
+- - '####'
+  - Round up to the nearest integer
+- - '###'
+  - 使用 ufuncs 进行对数运算
+- - '####'
+  - 示例：使用 ufuncs 进行对数运算
+- - '#####'
+  - Create an array of positive values
+- - '#####'
+  - Calculate natural logarithms (ln) of elements
+- - '#####'
+  - Calculate base 10 logarithms of elements
+- - '###'
+  - 使用 ufuncs 进行求和
+- - '####'
+  - 示例：使用 ufuncs 对数组元素求和
+- - '#####'
+  - Create an array of numbers
+- - '#####'
+  - Calculate the sum of all elements
+- - '#####'
+  - Calculate the cumulative sum
+- - '###'
+  - 使用 ufuncs 进行乘积运算
+- - '####'
+  - Create an array of numbers
+- - '####'
+  - Calculate the product of all elements
+- - '####'
+  - Calculate the cumulative product
+- - '###'
+  - 使用 ufuncs 计算差值
+- - '####'
+  - Create an array of numbers
+- - '####'
+  - Calculate the differences between adjacent elements
+- - '###'
+  - 使用 ufuncs 求最小公倍数 (LCM)
+- - '####'
+  - 示例：使用 ufuncs 求最小公倍数
+- - '#####'
+  - Create an array of integers
+- - '#####'
+  - Find the LCM of the integers
+- - '###'
+  - 使用 ufuncs 求最大公约数 (GCD)
+- - '####'
+  - 示例：使用 ufuncs 求最大公约数
+- - '#####'
+  - Create an array of integers
+- - '#####'
+  - 求整数的最大公约数
+- - '###'
+  - 使用通用函数进行三角运算
+- - '####'
+  - 创建一个以弧度为单位的角度数组
+- - '####'
+  - 计算角度的正弦、余弦和正切
+- - '###'
+  - 使用通用函数进行双曲运算
+- - '####'
+  - 创建一个值数组
+- - '####'
+  - 计算双曲正弦和双曲余弦
+- - '###'
+  - 使用通用函数进行集合运算
+- - '####'
+  - 创建两个数组
+- - '####'
+  - 求两个数组的并集
+- - '####'
+  - 求两个数组的交集
+- - '####'
+  - 求差集（在 arr1 中但不在 arr2 中的元素）
+- - '##'
+  - 150 个如何在 Python 中使用 NumPy 执行各种任务的示例：
+- - '###'
+  - 73. 沿特定轴计算均值：
+- - '###'
+  - 74. 沿特定轴计算中位数：
+- - '###'
+  - 75. 沿特定轴计算标准差：
+- - '###'
+  - 76. 沿多个轴计算总和：
+- - '###'
+  - 77. 生成数组的随机排列：
+- - '###'
+  - 78. 计算两个数组的叉积：
+- - '###'
+  - 79. 沿轴对元素应用自定义函数：
+- - '###'
+  - 80. 执行逐元素幂运算：
+- - '###'
+  - 81. 计算累积最小值和最大值：
+- - '###'
+  - 82. 执行逐元素舍入：
+- - '###'
+  - 83. 创建掩码数组：
+- - '###'
+  - 84. 查找唯一值及其计数：
+- - '###'
+  - 85. 计算用于非参数方差分析的Kruskal-Wallis H检验：
+- - '###'
+  - 86. 执行逐元素立方根运算：
+- - '###'
+  - 87. 创建具有指定对角线的对角矩阵：
+- - '###'
+  - 88. 计算两个数组之间的逐元素绝对差：
+- - '###'
+  - 89. 计算两个向量的外积：
+- - '###'
+  - 90. 计算数组中元素的百分位数：
+- - '###'
+  - 91. 创建数组的重复模式：
+- - '###'
+  - 92. 计算两个矩阵的Kronecker和：
+- - '###'
+  - 93. 沿特定轴计算累积乘积：
+- - '###'
+  - 94. 计算数组的众数：
+- - '###'
+  - 95. 计算泊松分布：
+- - '###'
+  - 96. 计算二项分布：
+- - '###'
+  - 97. 计算两个数组之间的平均绝对误差（MAE）：
+- - '###'
+  - 98. 计算两个数组之间的均方根误差（RMSE）：
+- - '###'
+  - 99. 执行矩阵-向量乘法：
+- - '###'
+  - 100. 计算一维离散傅里叶变换（DFT）：
+- - '###'
+  - 101. 创建一个3x3矩阵，其中包含0到9之间的随机整数：
+- - '###'
+  - 102. 将一维数组重塑为二维数组，并自动计算维度：
+- - '###'
+  - 103. 计算两个一维数组之间的互相关：
+- - '###'
+  - 104. 计算二维数组沿行和列的累积和：
+- - '###'
+  - 105. 为满足多个条件的值创建布尔掩码：
+- - '###'
+  - 106. 使用卷积计算一维数组的移动平均：
+- - '###'
+  - 107. 计算两个二维数组的矩阵乘积：
+- - '###'
+  - 108. 计算二维数组中行之间的成对欧几里得距离：
+- - '###'
+  - 109. 使用z分数为数据集中的异常值创建掩码：
+- - '###'
+  - 110. 使用NumPy的多项式函数将多项式回归模型拟合到数据点：
+- - '####'
+  - 生成示例数据
+- - '####'
+  - 拟合多项式回归模型
+- - '####'
+  - 预测值
+- - '####'
+  - 绘制数据和拟合曲线
+- - '###'
+  - 111. 计算一维数组的逐元素自然对数并处理零值：
+- - '###'
+  - 112. 使用NumPy和Matplotlib创建热图：
+- - '####'
+  - 创建一个随机的二维数组
+- - '####'
+  - 创建热图
+- - '###'
+  - 113. 计算二维数组沿特定轴的均值，忽略NaN值：
+- - '###'
+  - 114. 模拟抛硬币并使用随机抽样计算正面朝上的概率：
+- - '###'
+  - 115. 生成二维高斯分布并创建等高线图：
+- - '####'
+  - 生成数据
+- - '####'
+  - 创建等高线图
+- - '###'
+  - 116. 计算两个一维数组之间的皮尔逊相关系数：
+- - '###'
+  - 117. 使用np.where执行逐元素条件赋值：
+- - '###'
+  - 118. 计算实对称矩阵的特征值和特征向量：
+- - '###'
+  - 119. 计算二维离散傅里叶变换（DFT）并可视化幅度谱：
+- - '####'
+  - Create a 2D sinusoidal pattern
+- - '####'
+  - Compute the 2D DFT
+- - '####'
+  - Visualize the magnitude spectrum
+- - '###'
+  - 120. 使用NumPy和梯度下降法为数据集拟合逻辑回归模型：
+- - '####'
+  - Generate sample data
+- - '####'
+  - Initialize model parameters
+- - '####'
+  - Define sigmoid function
+- - '####'
+  - Gradient descent
+- - '###'
+  - 121. 计算两个二维数组的逐元素绝对差值并找出最大差值：
+- - '###'
+  - 122. 使用NumPy从头实现一个简单的k-means聚类算法：
+- - '####'
+  - Generate random data points
+- - '####'
+  - Define the number of clusters
+- - '####'
+  - Initialize cluster centroids randomly
+- - '####'
+  - Perform k-means clustering
+- - '####'
+  - Visualize the clustered data points and centroids
+- - '###'
+  - 123. 计算两张图像的逐元素均方误差（MSE）：
+- - '####'
+  - Load two images (grayscale)
+- - '####'
+  - Calculate MSE
+- - '###'
+  - 124. 创建一个二维数组，其值由自定义函数逐元素应用得到：
+- - '###'
+  - 125. 实现游程编码（RLE）算法以压缩一维二进制数组：
+- - '###'
+  - 126. 使用NumPy计算函数在指定范围内的积分：
+- - '####'
+  - Define the function to integrate
+- - '####'
+  - Integrate the function from 0 to 1
+- - '###'
+  - 127. 计算两个一维数组的逐元素汉明距离：
+- - '###'
+  - 128. 计算两个向量的外积并将其可视化为矩阵：
+- - '###'
+  - 129. 使用Fisher-Yates洗牌算法生成数组的随机排列：
+- - '###'
+  - 130. 使用NumPy计算图像和卷积核的二维卷积：
+- - '####'
+  - Create a simple image
+- - '####'
+  - Create a kernel
+- - '####'
+  - Perform convolution
+- - '####'
+  - Visualize the original image and the result
+- - '###'
+  - 131. 创建一个随机对称正定矩阵并执行Cholesky分解：
+- - '####'
+  - Generate a random symmetric matrix
+- - '####'
+  - Perform Cholesky decomposition
+- - '####'
+  - Verify that L is lower triangular and LL^T equals the original matrix
+- - '###'
+  - 132. 创建一个具有随机权重的简单前馈神经网络并执行前向传播：
+- - '####'
+  - Define the input data
+- - '####'
+  - Define the network architecture (weights and biases)
+- - '####'
+  - Perform forward pass
+- - '###'
+  - 133. 计算一维数组与其自身的逐元素外积：
+- - '###'
+  - 134. 使用NumPy求解具有多个变量的线性方程组：
+- - '####'
+  - Define the coefficient matrix (A) and the right-hand side (b)
+- - '####'
+  - Solve for the unknowns (x)
+- - '###'
+  - 135. 生成一个随机对称矩阵并求其特征值和特征向量：
+- - '####'
+  - Generate a random symmetric matrix
+- - '####'
+  - Calculate eigenvalues and eigenvectors
+- - '###'
+  - 136. 计算一维数组的逐元素倒数，并处理零值：
+- - '###'
+  - 137. 创建一个简单的三维数组并沿指定轴计算均值：
+- - '###'
+  - 138. 为一维数组中指定范围内的值创建布尔掩码：
+- - '###'
+  - 139. 计算二维数组的逐元素平方根并处理负值：
+- - '###'
+  - 140. 使用NumPy的meshgrid创建具有特定模式的二维数组：
+- - '###'
+  - 141. 计算二维矩阵的行列式并检查其是否可逆：
+- - '###'
+  - 142. 使用自定义核实现简单的二维卷积操作：
+- - '####'
+  - 创建一个简单的图像和核
+- - '####'
+  - 执行卷积
+- - '###'
+  - 143. 计算二维数组的逐元素倒数并处理零值：
+- - '###'
+  - 144. 创建掩码数组以处理一维数组中的无效值：
+- - '###'
+  - 145. 查找二维数组中每列的唯一值并计算其出现次数：
+- - '###'
+  - 146. 实现带零填充的二维卷积操作：
+- - '####'
+  - 创建一个简单的图像和核
+- - '####'
+  - 执行带填充的卷积
+- - '###'
+  - 147. 计算二维数组中各行之间的逐元素余弦相似度：
+- - '###'
+  - 148. 生成指定范围内整数的随机排列：
+- - '###'
+  - 149. 计算三维数组的逐元素倒数并处理零值：
+- - '###'
+  - 150. 为二维数组中指定范围内的值创建掩码并计算其总和：
