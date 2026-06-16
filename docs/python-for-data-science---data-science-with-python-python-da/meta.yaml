@@ -1,0 +1,3935 @@
+groups:
+- md: "# DATA SCIENCE WITH PYTHON\n\n# PYTHON\n\n# FOR\n\n# DATA SCIENCE\n\nPYTHON\
+    \ DATA SCIENCE\n\n![](img/b532255dd736d5afc755a8f5aa0a76d7_0_0.png)\n\nMAGNUS\
+    \ D'JANGO\n\n![](img/b532255dd736d5afc755a8f5aa0a76d7_1_0.png)\n\n# Python for\
+    \ Data Science\n\nBuild Your Python Data Science Skills\n\nMagnus D’Jango\n\n\
+    # © Copyright 2021 - All rights reserved.\n\nThe content contained within this\
+    \ book may not be reproduced, duplicated or transmitted without direct written\
+    \ permission from the author or the publisher.\n\nUnder no circumstances will\
+    \ any blame or legal responsibility be held against the publisher, or author,\
+    \ for any damages, reparation, or monetary loss due to the information contained\
+    \ within this book, either directly or indirectly.\n\n# Legal Notice:\n\nThis\
+    \ book is copyright protected. It is only for personal use. You cannot amend,\
+    \ distribute, sell, use, quote or paraphrase any part, or the content within this\
+    \ book, without the consent of the author or publisher.\n\n# Disclaimer Notice:\n\
+    \nPlease note the information contained within this document is for educational\
+    \ and entertainment purposes only. All effort has been executed to present accurate,\
+    \ up to date, reliable, complete information. No warranties of any kind are declared\
+    \ or implied. Readers acknowledge that the author is not engaged in the rendering\
+    \ of legal, financial, medical or professional advice. The content within this\
+    \ book has been derived from various sources. Please consult a licensed professional\
+    \ before attempting any techniques outlined in this book.\n\nBy reading this document,\
+    \ the reader agrees that under no circumstances is the author responsible for\
+    \ any losses, direct or indirect, that are incurred as a result of the use of\
+    \ the information contained within this document, including, but not limited to,\
+    \ errors, omissions, or inaccuracies.\n\n# Table of Contents\n\n- [Introduction](#)\n\
+    - [Python for Data Science](#)\n    - [Data Science and Data Analysis](#)\n- [Chapter\
+    \ 1: Data Science for Business](#)\n    - [Python Used in Businesses](#)\n   \
+    \     - [The Importance Using Python in Businesses](#)\n- [Chapter 2: Data Science\
+    \ Projects with Python](#)\n    - [Ideas for Python Data Science Projects](#)\n\
+    - [Chapter 3: Data Science and Machine Learning](#)\n    - [Data Science vs. Machine\
+    \ Learning](#)\n        - [Python Machine Learning](#)\n- [Chapter 4: Python Programming\
+    \ for Kids](#)\n    - [Benefits of Python Programming](#)\n        - [Python Software\
+    \ and Games](#)\n- [Chapter 5: History of Python Programming](#)\n    - [The Origin\
+    \ of Python](#)\n        - [Impact of Python](#)\n- [Conclusion](#)\n- [References](#)\n\
+    \n# Your FREE Gift\n\nI have something for you. It won’t cost you a dime. This\
+    \ is a FREE 40-page PDF guide. I’d like you to have free copies with my compliments.\n\
+    \nYou can grab Your copy by clicking on the following link and joining my mailing\
+    \ list.\n\n# FREE BOOKS\n\nhttps://imris-kdp-publishing.com/\n\nBefore we jump\
+    \ into this Book, I’d like to express my thanks. I realize there are many books\
+    \ on this subject that you could otherwise spend your time reading. You’re taking\
+    \ a chance on me. I appreciate it. Giving you a FREE PDF copy of this amazing\
+    \ guide is my way of showing that appreciation.\n\nOn that note, let’s dig in.\
+    \ You’re going to love what’s coming your way in the following pages.\n\n# Introduction\n\
+    \nPython has recently risen to prominence as one of the world's most popular programming\
+    \ languages. It's utilized in everything from machine learning to website development\
+    \ and software testing. It is suitable for both developers and non-developers.\
+    \ Python is a computer programming language that is frequently used to create\
+    \ websites and applications, automate operations, and undertake data analysis.\
+    \ Python is a general-purpose programming language, which means it can be used\
+    \ to develop a wide range of applications and isn't specialized for any particular\
+    \ problem. This versatility, along with its ease of use for beginners, has made\
+    \ it one of the most popular programming languages today. According to a poll\
+    \ done by industry analysis firm RedMonk, it will be the most popular programming\
+    \ language among developers in 2020.\n\n# Python for Data Science\n\nPython is\
+    \ frequently used for website and software development, task automation, data\
+    \ analysis, and data visualization. You can build programs for a variety of purposes,\
+    \ such as making a career, solving a challenging data analysis challenge, having\
+    \ fun, or assisting someone else in addressing a problem. Python has become a\
+    \ data science industry standard, allowing data analysts and other professionals\
+    \ to utilize the language to do complicated statistical computations, produce\
+    \ data visualizations, design machine learning algorithms, handle and analyze\
+    \ data, and accomplish other data-related activities. Python can create a broad\
+    \ variety of data visualizations, including line and bar graphs, pie charts, histograms,\
+    \ and 3D plots.\n\nTensorFlow and Keras are two Python frameworks that let coders\
+    \ develop programs for data analysis and machine learning more rapidly and effectively.\
+    \ We will look at why Python is so popular in the burgeoning data science field,\
+    \ as well as how you might utilize it in your big data and machine learning projects.\n\
+    \n# Data Science and Data Analysis\n\nThe primary distinction between a data analyst\
+    \ and a data scientist is that the former seeks useful insights from existing\
+    \ data, whilst the latter is more concerned with the hypotheticals, the what-ifs.\
+    \ Data analysts manage the day-to-day, utilizing data to answer queries, whereas\
+    \ data scientists aim to forecast the future and frame those predictions in new\
+    \ questions. To put it another way, data analysts focus on the here and now, whereas\
+    \ data scientists extrapolate what could be. The distinctions between the two\
+    \ specialties are frequently blurred, which is why the benefits that Python bestows\
+    \ on data science might be the same ones obtained by data analysis.\n\nData analysts,\
+    \ on the other hand, should be familiar with spreadsheet applications, such as\
+    \ Excel. Professionals working with data science applications do not want to be\
+    \ mired down by complex programming requirements. Python is popular among newer\
+    \ data scientists because of its ease of use, which makes it accessible. Python\
+    \ is so popular that a surprising 48 percent of data scientists with five or fewer\
+    \ years of expertise consider it their favorite programming language.\n\n# Chapter\
+    \ 1: Data Science for Business\n\nPython simplifies things for everyone; it is\
+    \ widely used and is one of the top programming languages for data analysis, web\
+    \ development, system administration, developing automation scripts, and other\
+    \ applications. Python provides users with the ability to save, read, and manipulate\
+    \ data immediately. It also features a large and expanding ecosystem of open-source\
+    \ packages and libraries.\n\nPython may be used in practically any area, including\
+    \ healthcare, finance, technology, and consulting. Machine learning algorithms\
+    \ written in Python are being used in the healthcare industry to prevent and diagnose\
+    \ disease, as well as to optimize hospital operations. With the use of internet\
+    \ of things (IoT) technology, farmers utilize Python to forecast agricultural\
+    \ yields and control crop diseases and pests. Python is one of the most popular\
+    \ business analytics languages today, and it is growing at an astounding rate.\
+    \ It is widely regarded as one of the easiest programming languages to read and\
+    \ learn since its programming syntax is basic and its instructions are similar\
+    \ to those of the English language.\n\n# Python Used in Businesses\n\nPython and\
+    \ other open-source programming languages, such as R, are rapidly replacing Excel,\
+    \ which isn't scalable for today's corporate demands. For many years, Excel has\
+    \ been the de facto decision engine for businesses. However, it was designed for\
+    \ a world in which datasets were modest, real-time information was not required,\
+    \ and cooperation was not as vital. Open-source programming languages may assist\
+    \ businesses in making better use of their data, and many professions increasingly\
+    \ demand coding ability to be data literate.\n\nAccording to Chris Cardillo, in\
+    \ 2016, a data scientist, \"if someone spends more than four hours a day on Excel,\
+    \ they will surely profit from learning Python/R.\" Evaluating your workforce\
+    \ via this perspective is beneficial because it compares the requirement for programming\
+    \ to a readily apparent trend in the workplace. Chris became a data scientist\
+    \ because of his ability to enhance job results using open-source tools. One of\
+    \ the fundamental purposes of business analytics is to describe what has occurred\
+    \ so that patterns and measurements can be evaluated across time. This is known\
+    \ as descriptive analytics, and it is normally carried out by data analysts.\n\
+    \nData analysts frequently use Python to describe and categorize existing data.\
+    \ They do exploratory data analysis, which involves profiling the data, visualizing\
+    \ the results, and making observations to determine the next steps in the investigation.\
+    \ Python is used to manage data through libraries such as pandas, simplify operations,\
+    \ and produce visualizations using Matplotlib.\n\n# The Importance Using Python\
+    \ in Businesses\n\nAnother goal of business analytics is to plan for the future\
+    \ by forecasting what will occur. This is referred to as predictive analytics.\
+    \ Python is increasingly becoming the machine learning language of choice, and\
+    \ it is used to build models for Bayesian networks, decision trees, and much more."
+  mdcn: "# 使用Python进行数据科学\n\n# Python\n\n# 用于\n\n# 数据科学\n\nPYTHON 数据科学\n\n![](img/b532255dd736d5afc755a8f5aa0a76d7_0_0.png)\n\
+    \nMAGNUS D'JANGO\n\n![](img/b532255dd736d5afc755a8f5aa0a76d7_1_0.png)\n\n# Python\
+    \ 数据科学\n\n构建你的Python数据科学技能\n\nMagnus D’Jango\n\n# © 版权所有 2021 - 保留所有权利。\n\n未经作者或出版商直接书面许可，不得复制、转载或传播本书所含内容。\n\
+    \n在任何情况下，出版商或作者均不对因本书所含信息直接或间接造成的任何损害、赔偿或金钱损失承担任何责任或法律责任。\n\n# 法律声明：\n\n本书受版权保护。仅供个人使用。未经作者或出版商同意，不得修改、分发、出售、使用、引用或转述本书任何部分或内容。\n\
+    \n# 免责声明：\n\n请注意，本文档所含信息仅供教育和娱乐目的。已尽一切努力提供准确、最新、可靠、完整的信息。不声明或暗示任何类型的保证。读者承认作者不提供法律、金融、医疗或专业建议。本书内容源自多种来源。在尝试本书概述的任何技术之前，请咨询持证专业人士。\n\
+    \n阅读本文档即表示读者同意，在任何情况下，作者均不对因使用本文档所含信息而造成的任何直接或间接损失负责，包括但不限于错误、遗漏或不准确之处。\n\n# 目录\n\
+    \n- [引言](#)\n- [Python 数据科学](#)\n    - [数据科学与数据分析](#)\n- [第1章：商业数据科学](#)\n   \
+    \ - [商业中使用的Python](#)\n        - [在商业中使用Python的重要性](#)\n- [第2章：使用Python的数据科学项目](#)\n\
+    \    - [Python数据科学项目创意](#)\n- [第3章：数据科学与机器学习](#)\n    - [数据科学 vs. 机器学习](#)\n \
+    \       - [Python机器学习](#)\n- [第4章：儿童Python编程](#)\n    - [Python编程的好处](#)\n   \
+    \     - [Python软件与游戏](#)\n- [第5章：Python编程史](#)\n        - [Python的起源](#)\n   \
+    \         - [Python的影响](#)\n- [结论](#)\n- [参考文献](#)\n\n# 你的免费礼物\n\n我有东西要送给你。这不会花费你一分钱。这是一份免费的40页PDF指南。我希望你能免费获得它，这是我的一点心意。\n\
+    \n你可以点击以下链接并加入我的邮件列表来获取你的副本。\n\n# 免费书籍\n\nhttps://imris-kdp-publishing.com/\n\n\
+    在我们开始本书之前，我想表达我的感谢。我知道关于这个主题有很多书，你本可以花时间去读它们。你选择了我，我很感激。赠送你这本精彩指南的免费PDF副本，是我表达谢意的方式。\n\
+    \n那么，让我们开始吧。你会喜欢接下来几页的内容。\n\n# 引言\n\nPython最近崛起，成为世界上最受欢迎的编程语言之一。它被应用于从机器学习到网站开发和软件测试的各个领域。它既适合开发者，也适合非开发者。Python是一种计算机编程语言，常用于创建网站和应用程序、自动化操作以及进行数据分析。Python是一种通用编程语言，这意味着它可以用于开发各种应用程序，而不专门针对任何特定问题。这种多功能性，加上它对初学者的易用性，使其成为当今最受欢迎的编程语言之一。根据行业分析公司RedMonk的一项调查，它将在2020年成为开发者中最受欢迎的编程语言。\n\
+    \n# Python 数据科学\n\nPython常用于网站和软件开发、任务自动化、数据分析和数据可视化。你可以为各种目的构建程序，例如谋生、解决具有挑战性的数据分析问题、娱乐或帮助他人解决问题。Python已成为数据科学行业的标准，使数据分析师和其他专业人员能够使用该语言进行复杂的统计计算、生成数据可视化、设计机器学习算法、处理和分析数据以及完成其他数据相关活动。Python可以创建各种数据可视化，包括折线图和条形图、饼图、直方图和3D图。\n\
+    \nTensorFlow和Keras是两个Python框架，它们让程序员能够更快速、更高效地开发用于数据分析和机器学习的程序。我们将探讨为什么Python在蓬勃发展的数据科学领域如此受欢迎，以及你如何在大数据和机器学习项目中使用它。\n\
+    \n# 数据科学与数据分析\n\n数据分析师和数据科学家之间的主要区别在于，前者从现有数据中寻找有用的见解，而后者更关注假设性问题，即“如果……会怎样”。数据分析师处理日常事务，利用数据回答问题，而数据科学家则旨在预测未来，并将这些预测转化为新的问题。换句话说，数据分析师关注当下，而数据科学家则推断未来可能的情况。这两个专业之间的区别经常模糊不清，这就是为什么Python赋予数据科学的好处可能与数据分析获得的好处相同。\n\
+    \n然而，数据分析师应该熟悉电子表格应用程序，例如Excel。从事数据科学应用的专业人员不希望被复杂的编程要求所困扰。Python因其易用性而受到新数据科学家的欢迎，这使得它易于上手。Python如此受欢迎，以至于令人惊讶的是，48%拥有五年或更少经验的数据科学家将其视为最喜欢的编程语言。\n\
+    \n# 第1章：商业数据科学\n\nPython让一切变得简单；它被广泛使用，是数据分析、网站开发、系统管理、开发自动化脚本等领域的顶级编程语言之一。Python为用户提供了立即保存、读取和操作数据的能力。它还拥有一个庞大且不断增长的开源包和库生态系统。\n\
+    \nPython几乎可以在任何领域使用，包括医疗保健、金融、技术和咨询。用Python编写的机器学习算法正在医疗保健行业中用于预防和诊断疾病，以及优化医院运营。借助物联网技术，农民利用Python预测农业产量并控制作物病虫害。Python是当今最受欢迎的商业分析语言之一，并且正以惊人的速度增长。它被广泛认为是最容易阅读和学习的编程语言之一，因为其编程语法简单，指令类似于英语。\n\
+    \n# 商业中使用的Python\n\nPython和其他开源编程语言，如R，正在迅速取代Excel，因为Excel无法满足当今企业的可扩展性需求。多年来，Excel一直是企业事实上的决策引擎。然而，它是为一个数据集规模较小、不需要实时信息、协作不那么重要的世界而设计的。开源编程语言可以帮助企业更好地利用数据，而且许多职业越来越需要编码能力才能具备数据素养。\n\
+    \n据数据科学家Chris Cardillo在2016年说，“如果有人每天在Excel上花费超过四个小时，他们肯定会从学习Python/R中受益。”从这个角度评估你的员工是有益的，因为它将编程需求与工作场所一个明显的趋势进行了比较。Chris之所以成为数据科学家，是因为他能够使用开源工具提高工作成果。商业分析的基本目的之一是描述已经发生的事情，以便可以评估随时间变化的模式和度量。这被称为描述性分析，通常由数据分析师执行。\n\
+    \n数据分析师经常使用Python来描述和分类现有数据。他们进行探索性数据分析，包括分析数据概况、可视化结果并进行观察，以确定调查的下一步。Python通过pandas等库来管理数据，简化操作，并使用Matplotlib生成可视化。\n\
+    \n# 在商业中使用Python的重要性\n\n商业分析的另一个目标是通过预测未来会发生什么来为未来做计划。这被称为预测分析。Python正日益成为首选的机器学习语言，它被用于构建贝叶斯网络、决策树等模型。"
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    # DATA SCIENCE WITH PYTHON
+
+
+    # PYTHON
+
+
+    # FOR
+
+
+    # DATA SCIENCE
+
+
+    PYTHON DATA SCIENCE
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_0_0.png)
+
+
+    MAGNUS D''JANGO'
+  - '[PAGE 1]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_1_0.png)
+
+
+    # # Python for Data Science
+
+
+    Build Your Python Data Science Skills
+
+
+    Magnus D’Jango'
+  - '[PAGE 2]
+
+
+    # © Copyright 2021 - All rights reserved.
+
+
+    The content contained within this book may not be reproduced, duplicated or transmitted
+    without direct written permission from the author or the publisher.
+
+
+    Under no circumstances will any blame or legal responsibility be held against
+    the publisher, or author, for any damages, reparation, or monetary loss due to
+    the information contained within this book, either directly or indirectly.
+
+
+    # Legal Notice:
+
+
+    This book is copyright protected. It is only for personal use. You cannot amend,
+    distribute, sell, use, quote or paraphrase any part, or the content within this
+    book, without the consent of the author or publisher.
+
+
+    # Disclaimer Notice:
+
+
+    Please note the information contained within this document is for educational
+    and entertainment purposes only. All effort has been executed to present accurate,
+    up to date, reliable, complete information. No warranties of any kind are declared
+    or implied. Readers acknowledge that the author is not engaged in the rendering
+    of legal, financial, medical or professional advice. The content within this book
+    has been derived from various sources. Please consult a licensed professional
+    before attempting any techniques outlined in this book.
+
+
+    By reading this document, the reader agrees that under no circumstances is the
+    author responsible for any losses, direct or indirect, that are incurred as a
+    result of the use of the information contained within this document, including,
+    but not limited to, errors, omissions, or inaccuracies.'
+  - "[PAGE 3]\n\n# Table of Contents\n\n+   - [Introduction](#)\n    - [Python for\
+    \ Data Science](#)\n        - [Data Science and Data Analysis](#)\n- [Chapter\
+    \ 1: Data Science for Business](#)\n    - [Python Used in Businesses](#)\n   \
+    \     - [The Importance Using Python in Businesses](#)\n- [Chapter 2: Data Science\
+    \ Projects with Python](#)\n    - [Ideas for Python Data Science Projects](#)\n\
+    - [Chapter 3: Data Science and Machine Learning](#)\n    - [Data Science vs. Machine\
+    \ Learning](#)\n        - [Python Machine Learning](#)\n- [Chapter 4: Python Programming\
+    \ for Kids](#)\n    - [Benefits of Python Programming](#)\n        - [Python Software\
+    \ and Games](#)\n- [Chapter 5: History of Python Programming](#)\n    - [The Origin\
+    \ of Python](#)\n        - [Impact of Python](#)\n- [Conclusion](#)\n- [References](#)\n\
+    \n# Your FREE Gift\n\nI have something for you. It won’t cost you a dime. This\
+    \ is a FREE 40-page PDF guide. I’d like you to have free copies with my compliments."
+  - '[PAGE 4]
+
+
+    You can grab Your copy by clicking on the following link and joining my mailing
+    list.
+
+
+    # FREE BOOKS
+
+
+    https://imris-kdp-publishing.com/
+
+
+    Before we jump into this Book, I’d like to express my thanks. I realize there
+    are many books on this subject that you could otherwise spend your time reading.
+    You’re taking a chance on me. I appreciate it. Giving you a FREE PDF copy of this
+    amazing guide is my way of showing that appreciation.
+
+    On that note, let’s dig in. You’re going to love what’s coming your way in the
+    following pages.'
+  - '[PAGE 5]
+
+
+    # Introduction
+
+
+    Python has recently risen to prominence as one of the world''s most popular programming
+    languages. It''s utilized in everything from machine learning to website development
+    and software testing. It is suitable for both developers and non-developers. Python
+    is a computer programming language that is frequently used to create websites
+    and applications, automate operations, and undertake data analysis. Python is
+    a general-purpose programming language, which means it can be used to develop
+    a wide range of applications and isn''t specialized for any particular problem.
+    This versatility, along with its ease of use for beginners, has made it one of
+    the most popular programming languages today. According to a poll done by industry
+    analysis firm RedMonk, it will be the most popular programming language among
+    developers in 2020.'
+  - '[PAGE 6]
+
+
+    # Python for Data Science
+
+
+    Python is frequently used for website and software development, task automation,
+    data analysis, and data visualization. You can build programs for a variety of
+    purposes, such as making a career, solving a challenging data analysis challenge,
+    having fun, or assisting someone else in addressing a problem. Python has become
+    a data science industry standard, allowing data analysts and other professionals
+    to utilize the language to do complicated statistical computations, produce data
+    visualizations, design machine learning algorithms, handle and analyze data, and
+    accomplish other data-related activities. Python can create a broad variety of
+    data visualizations, including line and bar graphs, pie charts, histograms, and
+    3D plots.
+
+
+    TensorFlow and Keras are two Python frameworks that let coders develop programs
+    for data analysis and machine learning more rapidly and effectively. We will look
+    at why Python is so popular in the burgeoning data science field, as well as how
+    you might utilize it in your big data and machine learning projects.
+
+
+    # Data Science and Data Analysis
+
+
+    The primary distinction between a data analyst and a data scientist is that the
+    former seeks useful insights from existing data, whilst the latter is more concerned
+    with the hypotheticals, the what-ifs. Data analysts manage the day-to-day, utilizing
+    data to answer queries, whereas data scientists aim to forecast the future and
+    frame those predictions in new questions. To put it another way, data analysts
+    focus on the here and now, whereas data scientists extrapolate what could be.
+    The distinctions between the two specialties are frequently blurred, which is
+    why the benefits that Python bestows on data science might be the same ones obtained
+    by data analysis.
+
+
+    Data analysts, on the other hand, should be familiar with spreadsheet'
+  - '[PAGE 7]
+
+
+    applications, such as Excel. Professionals working with data science applications
+    do not want to be mired down by complex programming requirements. Python is popular
+    among newer data scientists because of its ease of use, which makes it accessible.
+    Python is so popular that a surprising 48 percent of data scientists with five
+    or fewer years of expertise consider it their favorite programming language.'
+  - '[PAGE 8]
+
+
+    # Chapter 1: Data Science for Business
+
+
+    Python simplifies things for everyone; it is widely used and is one of the top
+    programming languages for data analysis, web development, system administration,
+    developing automation scripts, and other applications. Python provides users with
+    the ability to save, read, and manipulate data immediately. It also features a
+    large and expanding ecosystem of open-source packages and libraries.
+
+
+    Python may be used in practically any area, including healthcare, finance, technology,
+    and consulting. Machine learning algorithms written in Python are being used in
+    the healthcare industry to prevent and diagnose disease, as well as to optimize
+    hospital operations. With the use of internet of things (IoT) technology, farmers
+    utilize Python to forecast agricultural yields and control crop diseases and pests.
+    Python is one of the most popular business analytics languages today, and it is
+    growing at an astounding rate. It is widely regarded as one of the easiest programming
+    languages to read and learn since its programming syntax is basic and its instructions
+    are similar to those of the English language.'
+  - '[PAGE 9]
+
+
+    # Python Used in Businesses
+
+
+    Python and other open-source programming languages, such as R, are rapidly replacing
+    Excel, which isn''t scalable for today''s corporate demands. For many years, Excel
+    has been the de facto decision engine for businesses. However, it was designed
+    for a world in which datasets were modest, real-time information was not required,
+    and cooperation was not as vital. Open-source programming languages may assist
+    businesses in making better use of their data, and many professions increasingly
+    demand coding ability to be data literate.
+
+
+    According to Chris Cardillo, in 2016, a data scientist, "if someone spends more
+    than four hours a day on Excel, they will surely profit from learning Python/R."
+    Evaluating your workforce via this perspective is beneficial because it compares
+    the requirement for programming to a readily apparent trend in the workplace.
+    Chris became a data scientist because of his ability to enhance job results using
+    open-source tools. One of the fundamental purposes of business analytics is to
+    describe what has occurred so that patterns and measurements can be evaluated
+    across time. This is known as descriptive analytics, and it is normally carried
+    out by data analysts.
+
+
+    Data analysts frequently use Python to describe and categorize existing data.
+    They do exploratory data analysis, which involves profiling the data, visualizing
+    the results, and making observations to determine the next steps in the investigation.
+    Python is used to manage data through libraries such as pandas, simplify operations,
+    and produce visualizations using Matplotlib.
+
+
+    # The Importance Using Python in Businesses
+
+
+    Another goal of business analytics is to plan for the future by forecasting what
+    will occur. This is referred to as predictive analytics. Python is increasingly
+    becoming the machine learning language of choice, and it is used to build models
+    for Bayesian networks, decision trees, and much more.'
+- md: 'TensorFlow is a prominent Python framework used by many data scientists to
+    easily access a variety of supervised and unsupervised machine learning methods.
+
+
+    Prescriptive analytics, also known as decision science, is the ultimate stage
+    of business analytics that predicts what, when, and why certain events will occur—and
+    then decides what to do with that knowledge. It employs data in the decision-making
+    process. Cassie Kozyrkov, Chief Data Scientist at Google Cloud, explores the connection
+    between decision intelligence and data science in her DataFramed podcast. Decision
+    scientists focus their data analysis around business concerns and employ many
+    of the same methodologies and tools as data scientists. Their purpose is to make
+    insights useful, as a result, their models and visualization approaches must be
+    designed to express those insights. Python is frequently used to construct predictive
+    analytics tools, such as deep learning, which employs artificial neural networks
+    to optimize results.
+
+
+    ## Chapter 2: Data Science Projects with Python
+
+
+    With the exponential growth of artificial intelligence (AI), businesses are keen
+    to recruit experienced data scientists to help them develop. Doing projects on
+    data science is beneficial and develops your skills. Data science is a prospering
+    job path for this generation. More need for data scientists is increasing in the
+    industry. It has recently been estimated that demand will multiply several times
+    over in the following years. As a result, if you are new to data science, the
+    best thing you can do is work on some real-time data science project ideas. If
+    you want to know what it''s like to be a professional in data science after gaining
+    some solid theoretical knowledge, now is the time to conduct some practical tasks.
+
+
+    We promise you that the more you practice with data science projects, the faster
+    you will progress towards being a competent data scientist professional. As a
+    result, participating in actual data science projects will improve your knowledge,
+    technical abilities, and general confidence. Why is this so? Because the interviewer
+    will understand that you are serious about a data science job.
+
+
+    Your real-time experience on live data science projects will give you a firm grasp
+    of data science trends and technology. So, get your hands on real-time data science
+    projects and you will see how useful it will be for your rapid career progress.
+    The following steps will explain the process of a data science project.
+
+
+    **Step 1: Define a Problem Statement**
+
+    You must first describe the problem you''re attempting to address. At this point,
+    you should be clear on your project''s goals.
+
+
+    **Step 2: Gathering Data**
+
+    As the name implies, at this step you must collect all the data that is required
+    to answer the problem. Data collection is difficult since most of the time you
+    will not discover data ready for you in a database. Instead, you''ll have to go
+    out and get the data yourself or scrape it off the internet.
+
+
+    **Step 3: Clean Up the Data**
+
+    If you ask a data scientist what their least favorite procedure in data science
+    is, they would most likely say data cleaning. The practice of deleting redundant,
+    missing, duplicate, and superfluous data is known as data cleansing. This stage
+    is regarded as one of the most time-consuming in data science. However, to avoid
+    incorrect predictions, any discrepancies in the data must be removed.
+
+
+    **Step 4: Data Exploration and Analysis**
+
+    When you''ve finished cleaning up the data, it''s time to channel your inner Sherlock
+    Holmes. You must find patterns and trends in the data at this stage of the data
+    science life-cycle. This is where you may glean important information and investigate
+    the data''s behavior.
+
+
+    **Step 5: Data Modeling**
+
+    This stage focuses on developing a model that best answers your challenge. This
+    stage is always preceded by a procedure known as data splicing, in which you divide
+    the whole data set into two proportions. The model is then built using the training
+    data set, and it is ultimately evaluated using the test data set.
+
+
+    **Step 6: Optimize and Deploy**
+
+    This is the final phase of the data science life-cycle. At this point, you must
+    attempt to increase the data model''s efficiency so that it can generate more
+    accurate predictions. The model will eventually be deployed in a production or
+    production-like environment for final user acceptance.
+
+
+    ## Ideas for Python Data Science Projects
+
+
+    Most real-world tasks you will solve in the future, as well as some of the projects
+    covered in this article, will necessitate an EDA (exploratory data analysis).
+    This stage is critical in any data science project since it allows you to make
+    sense of your data and gain meaningful insights using visualization tools.
+
+
+    EDA also aids in identifying unexpected outcomes and outliers in your data. Graphs
+    like the histogram, boxplot, and barplot, for example, will assist you in identifying
+    outliers so that you may eliminate them and do a better analysis. These are the
+    most popular data science ideas used to improve your skill.
+
+
+    1. Emotional Intelligence
+
+    The first job on this list will be to create a machine learning model that predicts
+    the emotion of a movie review. Sentiment analysis is a natural language processing
+    (NLP) approach used to detect whether the input is positive, negative, or neutral.
+    It is beneficial to businesses since it allows them to grasp their consumers''
+    overall thoughts.
+
+
+    2. Detection of Fake News
+
+    Fake news detection is likely the most user-friendly detection project. Fake news
+    is widely disseminated on the internet. This causes widespread concern and alarm
+    among the general public. This is why it is critical to determine the veracity
+    of the information. Fortunately, we can complete this data science assignment
+    using Python.
+
+
+    3. Conversational interfaces
+
+    A chatbot is just a program that mimics human interaction by using voice instructions
+    or text dialogues. Advanced chatbots are created using artificial intelligence
+    and are found in most messaging apps on your phone.
+
+
+    4. Prediction of Customer Churn
+
+    Customer churn is the rate at which a company''s customers discontinue doing business
+    with it. This is the proportion of customers that cancel their memberships within
+    a specified period.
+
+
+    5. Identification of Credit Card Fraud
+
+    If you want to make this job a little more difficult, you might try credit card
+    fraud detection. Credit card fraud costs both consumers and businesses billions
+    of dollars each year, and fraudsters are constantly looking for new methods to
+    execute these illicit acts. As a result, fraud detection systems have become critical
+    for banks to reduce losses.
+
+
+    ## Chapter 3: Data Science and Machine Learning
+
+
+    At its core, data science is a discipline of study that seeks to extract meaning
+    and insights from data using a scientific method. Data science, according to Dr.
+    Thomas Miller of Northwestern University, 2018, is "a blend of information technology,
+    modeling, and business management." Universities have recognized the value of
+    data science and have developed online data science degree programs. Machine learning,
+    on the other hand, refers to a collection of approaches used by data scientists
+    to teach computers to learn from data. These strategies generate products that
+    work well without the need for explicit rules to be programmed. Both data science
+    and machine learning are prominent buzzwords these days. These two phrases are
+    frequently used interchangeably, although they are not synonyms. Although machine
+    learning is included in data science, it is a large area with many distinct technologies.
+
+
+    ## Data Science vs. Machine Learning
+
+
+    **Data Science:**
+
+
+    Massive volumes of data have been generated as a result of the proliferation of
+    smartphones and the digitalization of so many aspects of daily life. Simultaneously,
+    the persistence of Moore''s Law, the assumption that computer power will drastically
+    rise in power and relative cost over time, has made inexpensive computing power
+    broadly available. Data science serves as a bridge between these two technologies.
+    Data scientists may gain more insight from data than ever before by integrating
+    these components.
+
+
+    The study of data science necessitates a one-of-a-kind set of skills and expertise.
+    A good data scientist is proficient in programming languages such as R and Python,
+    understands statistical methodologies, and has the expertise to apply these abilities
+    to real-world situations. A master''s degree in data science will help you improve
+    your existing skill and prepare you for a lengthy career in this ever-growing
+    industry.
+
+
+    Though it may seem simple, data science is dependent on data. The availability
+    of enormous datasets and cheap computer power has fueled the tremendous expansion
+    of data science. Only with these resources can data science be productive. Small
+    datasets, unstructured data, and erroneous data can waste a lot of effort, resulting
+    in models that provide meaningless or misleading findings. Data science will fail
+    if the data does not capture the true source of variance.
+
+
+    **Machine Learning:**
+
+
+    While machine learning appears to be capable of answering every query, it is not
+    all powerful. Machine learning algorithms are now more capable than ever in producing
+    valuable outcomes with minimum human interaction. However, engineers and programmers
+    may still be required to limit and optimize these algorithms to function in new
+    challenges. There are also a slew of issues that machine learning isn''t especially
+    adept at resolving. If a traditional program or equation can solve a problem,
+    adding machine learning'
+  mdcn: "TensorFlow 是一个著名的 Python 框架，被许多数据科学家广泛使用，以便轻松访问各种监督式和无监督式机器学习方法。\n\n规范性分析，也称为决策科学，是商业分析的最终阶段，它预测什么、何时以及为何某些事件会发生——然后决定如何利用这些知识。它在决策过程中运用数据。谷歌云首席数据科学家\
+    \ Cassie Kozyrkov 在她的 DataFramed 播客中探讨了决策智能与数据科学之间的联系。决策科学家围绕业务问题进行数据分析，并采用与数据科学家相同的许多方法和工具。他们的目标是使洞察变得有用，因此，他们的模型和可视化方法必须设计成能够表达这些洞察。Python\
+    \ 经常被用来构建预测分析工具，例如深度学习，它利用人工神经网络来优化结果。\n\n## 第 2 章：使用 Python 的数据科学项目\n\n随着人工智能（AI）的指数级增长，企业热衷于招聘经验丰富的数据科学家来帮助他们发展。进行数据科学项目是有益的，并能提升你的技能。数据科学是这一代人蓬勃发展的职业道路。行业对数据科学家的需求正在增加。最近估计，未来几年需求将成倍增长。因此，如果你是数据科学新手，你能做的最好的事情就是着手一些实时数据科学项目创意。如果你想在获得一些扎实的理论知识后了解成为数据科学专业人士是什么感觉，现在就是进行一些实践任务的时候了。\n\
+    \n我们向你保证，你参与数据科学项目实践越多，你朝着成为一名胜任的数据科学家专业人士进步就越快。因此，参与实际的数据科学项目将提升你的知识、技术能力和整体信心。为什么会这样？因为面试官会明白你对数据科学工作是认真的。\n\
+    \n你在实时数据科学项目上的实际经验将使你牢固掌握数据科学的趋势和技术。所以，动手参与实时数据科学项目，你将看到它对你快速的职业发展有多么有用。以下步骤将解释数据科学项目的过程。\n\
+    \n**步骤 1：定义问题陈述**\n你必须首先描述你试图解决的问题。此时，你应该清楚你的项目目标。\n\n**步骤 2：收集数据**\n顾名思义，在这一步，你必须收集回答问题所需的所有数据。数据收集是困难的，因为大多数时候你不会在数据库中发现现成的数据。相反，你必须自己去获取数据或从互联网上抓取。\n\
+    \n**步骤 3：清理数据**\n如果你问数据科学家他们在数据科学中最不喜欢的流程是什么，他们很可能会说数据清洗。删除冗余、缺失、重复和多余数据的过程被称为数据清理。这个阶段被认为是数据科学中最耗时的阶段之一。然而，为了避免错误的预测，必须消除数据中的任何差异。\n\
+    \n**步骤 4：数据探索与分析**\n当你完成数据清理后，是时候释放你内心的福尔摩斯了。在数据科学生命周期的这个阶段，你必须在数据中寻找模式和趋势。在这里，你可以收集重要信息并研究数据的行为。\n\
+    \n**步骤 5：数据建模**\n这个阶段专注于开发一个最能回答你挑战的模型。这个阶段之前总有一个称为数据拼接的过程，在这个过程中，你将整个数据集分成两个部分。然后使用训练数据集构建模型，最终使用测试数据集进行评估。\n\
+    \n**步骤 6：优化与部署**\n这是数据科学生命周期的最后阶段。此时，你必须尝试提高数据模型的效率，以便它能产生更准确的预测。模型最终将被部署到生产或类似生产的环境中，以进行最终的用户验收。\n\
+    \n## Python 数据科学项目创意\n\n你未来将解决的大多数现实世界任务，以及本文涵盖的一些项目，都将需要 EDA（探索性数据分析）。这个阶段在任何数据科学项目中都至关重要，因为它使你能够理解数据，并使用可视化工具获得有意义的洞察。\n\
+    \nEDA 还有助于识别数据中的意外结果和异常值。例如，直方图、箱线图和条形图等图表将帮助你识别异常值，以便你可以消除它们并进行更好的分析。这些是最流行的数据科学创意，用于提升你的技能。\n\
+    \n1.  **情感分析**\n    这个列表上的第一项工作将是创建一个预测电影评论情感的机器学习模型。情感分析是一种自然语言处理（NLP）方法，用于检测输入是积极的、消极的还是中性的。它对企业有益，因为它使他们能够了解客户的整体想法。\n\
+    \n2.  **假新闻检测**\n    假新闻检测可能是最用户友好的检测项目。假新闻在互联网上广泛传播。这引起了公众的普遍关注和警觉。这就是为什么确定信息的真实性至关重要。幸运的是，我们可以使用\
+    \ Python 完成这项数据科学任务。\n\n3.  **对话式界面**\n    聊天机器人只是一个通过使用语音指令或文本对话来模拟人类交互的程序。高级聊天机器人是使用人工智能创建的，可以在你手机上的大多数消息应用程序中找到。\n\
+    \n4.  **客户流失预测**\n    客户流失是指公司客户停止与其业务往来的比率。这是在特定时期内取消会员资格的客户比例。\n\n5.  **信用卡欺诈识别**\n\
+    \    如果你想让这项工作更具挑战性，你可以尝试信用卡欺诈检测。信用卡欺诈每年给消费者和企业造成数十亿美元的损失，欺诈者不断寻找新的方法来执行这些非法行为。因此，欺诈检测系统对于银行减少损失变得至关重要。\n\
+    \n## 第 3 章：数据科学与机器学习\n\n从本质上讲，数据科学是一个研究学科，旨在使用科学方法从数据中提取意义和洞察。根据西北大学 Thomas Miller\
+    \ 博士（2018 年）的说法，数据科学是“信息技术、建模和业务管理的融合”。大学已经认识到数据科学的价值，并开发了在线数据科学学位课程。另一方面，机器学习指的是数据科学家用来教计算机从数据中学习的一系列方法。这些策略生成的产品无需编程明确规则即可良好运行。数据科学和机器学习都是当今的流行词。这两个短语经常互换使用，但它们不是同义词。尽管机器学习包含在数据科学中，但它是一个拥有许多不同技术的广阔领域。\n\
+    \n## 数据科学 vs. 机器学习\n\n**数据科学：**\n\n智能手机的普及和日常生活中许多方面的数字化产生了海量数据。与此同时，摩尔定律的持续存在——即计算机性能将随着时间的推移在性能和相对成本上大幅提升的假设——使得廉价的计算能力广泛可用。数据科学充当了这两种技术之间的桥梁。通过整合这些组件，数据科学家可以从数据中获得比以往更多的洞察。\n\
+    \n数据科学的研究需要一套独特的技能和专业知识。一名优秀的数据科学家精通 R 和 Python 等编程语言，理解统计方法，并具备将这些技能应用于现实世界情况的专业知识。数据科学硕士学位将帮助你提升现有技能，并为你在这个不断发展的行业中长期的职业生涯做好准备。\n\
+    \n尽管看起来很简单，但数据科学依赖于数据。海量数据集和廉价计算能力的可用性推动了数据科学的巨大发展。只有拥有这些资源，数据科学才能富有成效。小型数据集、非结构化数据和错误数据会浪费大量精力，导致模型产生无意义或误导性的结果。如果数据没有捕捉到真正的方差来源，数据科学将会失败。\n\
+    \n**机器学习：**\n\n虽然机器学习似乎能够回答每一个问题，但它并非万能。机器学习算法现在比以往任何时候都更有能力以最少的人为干预产生有价值的结果。然而，工程师和程序员可能仍然需要限制和优化这些算法以应对新的挑战。还有许多机器学习并不特别擅长解决的问题。如果传统的程序或方程可以解决一个问题，添加机器学习"
+  merge: 0
+  raw:
+  - '[PAGE 10]
+
+
+    TensorFlow is a prominent Python framework used by many data scientists to easily
+    access a variety of supervised and unsupervised machine learning methods.
+
+
+    Prescriptive analytics, also known as decision science, is the ultimate stage
+    of business analytics that predicts what, when, and why certain events will occur—and
+    then decides what to do with that knowledge. It employs data in the decision-making
+    process. Cassie Kozyrkov, Chief Data Scientist at Google Cloud, explores the connection
+    between decision intelligence and data science in her DataFramed podcast. Decision
+    scientists focus their data analysis around business concerns and employ many
+    of the same methodologies and tools as data scientists. Their purpose is to make
+    insights useful, as a result, their models and visualization approaches must be
+    designed to express those insights. Python is frequently used to construct predictive
+    analytics tools, such as deep learning, which employs artificial neural networks
+    to optimize results.'
+  - '[PAGE 11]
+
+
+    # Chapter 2: Data Science Projects with Python
+
+
+    With the exponential growth of artificial intelligence (AI), businesses are keen
+    to recruit experienced data scientists to help them develop. Doing projects on
+    data science is beneficial and develops your skills. Data science is a prospering
+    job path for this generation. More need for data scientists is increasing in the
+    industry. It has recently been estimated that demand will multiply several times
+    over in the following years. As a result, if you are new to data science, the
+    best thing you can do is work on some real-time data science project ideas. If
+    you want to know what it''s like to be a professional in data science after gaining
+    some solid theoretical knowledge, now is the time to conduct some practical tasks.
+
+
+    We promise you that the more you practice with data science projects, the faster
+    you will progress towards being a competent data scientist professional. As a
+    result, participating in actual data science projects will improve your knowledge,
+    technical abilities, and general confidence. Why is this so? Because the interviewer
+    will understand that you are serious about a data science job.
+
+
+    Your real-time experience on live data science projects will give you a firm grasp
+    of data science trends and technology. So, get your hands on real-time data science
+    projects and you will see how useful it will be for your rapid career progress.
+    The following steps will explain the process of a data science project.
+
+
+    **Step 1: Define a Problem Statement**
+
+    You must first describe the problem you''re attempting to address. At this point,
+    you should be clear on your project''s goals.
+
+
+    **Step 2: Gathering Data**
+
+    As the name implies, at this step you must collect all the data that is required
+    to answer the problem. Data collection is difficult since most of the time you
+    will not discover data ready for you in a database. Instead, you''ll have to go
+    out and get the data yourself or scrape it off the internet.'
+  - '[PAGE 12]
+
+
+    # Step 3: Clean Up the Data
+
+
+    If you ask a data scientist what their least favorite procedure in data science
+    is, they would most likely say data cleaning. The practice of deleting redundant,
+    missing, duplicate, and superfluous data is known as data cleansing. This stage
+    is regarded as one of the most time-consuming in data science. However, to avoid
+    incorrect predictions, any discrepancies in the data must be removed.
+
+
+    # Step 4: Data Exploration and Analysis
+
+
+    When you''ve finished cleaning up the data, it''s time to channel your inner Sherlock
+    Holmes. You must find patterns and trends in the data at this stage of the data
+    science life-cycle. This is where you may glean important information and investigate
+    the data''s behavior.
+
+
+    # Step 5: Data Modeling
+
+
+    This stage focuses on developing a model that best answers your challenge. This
+    stage is always preceded by a procedure known as data splicing, in which you divide
+    the whole data set into two proportions. The model is then built using the training
+    data set, and it is ultimately evaluated using the test data set.
+
+
+    # Step 6: Optimize and Deploy
+
+
+    This is the final phase of the data science life-cycle. At this point, you must
+    attempt to increase the data model''s efficiency so that it can generate more
+    accurate predictions. The model will eventually be deployed in a production or
+    production-like environment for final user acceptance.'
+  - '[PAGE 13]
+
+
+    # Ideas for Python Data Science Projects
+
+
+    Most real-world tasks you will solve in the future, as well as some of the projects
+    covered in this article, will necessitate an EDA (exploratory data analysis).
+    This stage is critical in any data science project since it allows you to make
+    sense of your data and gain meaningful insights using visualization tools.
+
+
+    EDA also aids in identifying unexpected outcomes and outliers in your data. Graphs
+    like the histogram, boxplot, and barplot, for example, will assist you in identifying
+    outliers so that you may eliminate them and do a better analysis. These are the
+    most popular data science ideas used to improve your skill.
+
+
+    1. Emotional Intelligence
+
+    The first job on this list will be to create a machine learning model that predicts
+    the emotion of a movie review. Sentiment analysis is a natural language processing
+    (NLP) approach used to detect whether the input is positive, negative, or neutral.
+    It is beneficial to businesses since it allows them to grasp their consumers''
+    overall thoughts.
+
+
+    2. Detection of Fake News
+
+    Fake news detection is likely the most user-friendly detection project. Fake news
+    is widely disseminated on the internet. This causes widespread concern and alarm
+    among the general public. This is why it is critical to determine the veracity
+    of the information. Fortunately, we can complete this data science assignment
+    using Python.
+
+
+    3. Conversational interfaces
+
+    A chatbot is just a program that mimics human interaction by using voice instructions
+    or text dialogues. Advanced chatbots are created using artificial intelligence
+    and are found in most messaging apps on your phone.
+
+
+    4. Prediction of Customer Churn'
+  - '[PAGE 14]
+
+
+    Customer churn is the rate at which a company''s customers discontinue doing business
+    with it. This is the proportion of customers that cancel their memberships within
+    a specified period.
+
+
+    # 5. Identification of Credit Card Fraud
+
+
+    If you want to make this job a little more difficult, you might try credit card
+    fraud detection. Credit card fraud costs both consumers and businesses billions
+    of dollars each year, and fraudsters are constantly looking for new methods to
+    execute these illicit acts. As a result, fraud detection systems have become critical
+    for banks to reduce losses.'
+  - '[PAGE 15]
+
+
+    # Chapter 3: Data Science and Machine Learning
+
+
+    At its core, data science is a discipline of study that seeks to extract meaning
+    and insights from data using a scientific method. Data science, according to Dr.
+    Thomas Miller of Northwestern University, 2018, is "a blend of information technology,
+    modeling, and business management." Universities have recognized the value of
+    data science and have developed online data science degree programs. Machine learning,
+    on the other hand, refers to a collection of approaches used by data scientists
+    to teach computers to learn from data. These strategies generate products that
+    work well without the need for explicit rules to be programmed. Both data science
+    and machine learning are prominent buzzwords these days. These two phrases are
+    frequently used interchangeably, although they are not synonyms. Although machine
+    learning is included in data science, it is a large area with many distinct technologies.'
+  - '[PAGE 16]
+
+
+    # Data Science vs. Machine Learning
+
+
+    **Data Science:**
+
+
+    Massive volumes of data have been generated as a result of the proliferation of
+    smartphones and the digitalization of so many aspects of daily life. Simultaneously,
+    the persistence of Moore''s Law, the assumption that computer power will drastically
+    rise in power and relative cost over time, has made inexpensive computing power
+    broadly available. Data science serves as a bridge between these two technologies.
+    Data scientists may gain more insight from data than ever before by integrating
+    these components.
+
+
+    The study of data science necessitates a one-of-a-kind set of skills and expertise.
+    A good data scientist is proficient in programming languages such as R and Python,
+    understands statistical methodologies, and has the expertise to apply these abilities
+    to real-world situations. A master''s degree in data science will help you improve
+    your existing skill and prepare you for a lengthy career in this ever-growing
+    industry.
+
+
+    Though it may seem simple, data science is dependent on data. The availability
+    of enormous datasets and cheap computer power has fueled the tremendous expansion
+    of data science. Only with these resources can data science be productive. Small
+    datasets, unstructured data, and erroneous data can waste a lot of effort, resulting
+    in models that provide meaningless or misleading findings. Data science will fail
+    if the data does not capture the true source of variance.
+
+
+    **Machine Learning:**
+
+
+    While machine learning appears to be capable of answering every query, it is not
+    all powerful. Machine learning algorithms are now more capable than ever in producing
+    valuable outcomes with minimum human interaction. However, engineers and programmers
+    may still be required to limit and optimize these algorithms to function in new
+    challenges. There are also a slew of issues that machine learning isn''t especially
+    adept at resolving. If a traditional program or equation can solve a problem,
+    adding machine learning'
+- md: 'may complicate, rather than simplify, the process.
+
+
+    Machine learning is being used in a variety of sectors. Cutting expenses by allowing
+    a machine learning algorithm to make judgments can be a profitable solution to
+    a variety of issues. The use of these approaches in businesses, such as financing,
+    employment, and medical, raises serious ethical considerations.
+
+
+    These biases may be disguised because machine learning algorithms work without
+    clear guidelines. Some machine learning algorithms are currently “black boxes:”
+    We know what goes in and what comes out, but not how it got there. Google is researching
+    to improve understanding of how neural networks think. However, this research
+    may need to be expanded to address data bias and other ethical difficulties with
+    machine learning.
+
+
+    Data science is a broad, diverse discipline that uses vast volumes of data and
+    processing capacity to generate insights. Machine learning is one of the most
+    interesting tools in current data science.
+
+
+    ## Python Machine Learning
+
+
+    Machine learning''s function is to detect patterns in data. A machine learning
+    engineer is in charge of obtaining, processing, refining, cleaning, organizing,
+    and interpreting data to create intelligent algorithms. Python is simple to learn.
+    Because linear algebra and calculus principles may be so hard, they need the greatest
+    amount of work. Python is easy to implement, which allows machine learning developers
+    to evaluate ideas rapidly.
+
+
+    Python is quickly becoming the most used programming language on the planet. Python
+    is the programming language of choice for many well-known organizations, like
+    Facebook, Google, Quora, Amazon, and Netflix, to mention a few. This is due to
+    its simplicity, adaptability, and ease of maintenance. It''s widely employed in
+    some of the most intriguing and cutting-edge technologies, including machine learning,
+    artificial intelligence, and robots. Furthermore, Python is becoming the most
+    popular introductory language at colleges. It''s also regularly acquired by experienced
+    developers looking to expand their skill set. The more businesses and individuals
+    that utilize Python, the more their business will be easier for them.
+
+
+    One of the primary reasons Python is the favored language for machine learning
+    is its extensive library support. A library is a collection of functions and procedures
+    that may be used by a computer language. Having access to diverse libraries enables
+    developers to do difficult tasks without having to rewrite several lines of code.
+    Because machine learning is strongly reliant on mathematical optimization, probability,
+    and statistics, Python modules make it easier for data scientists to conduct diverse
+    investigations. Here are some libraries that you can use with Python:
+
+
+    - Pandas is a high-level data structuring and analysis tool.
+
+    - Keras is a deep learning platform.
+
+    - Matplotlib is for creating 2D plots, histograms, charts, and so on.
+
+    - StatsModels is for statistical techniques, data exploration, and other purposes.
+
+
+    Testing is a crucial element of software development. Python for machine learning
+    can operate on virtually any platform, including Windows, macOS, Linux, Unix,
+    etc. Why is this important? It makes testing a breeze because you can run tests
+    on whatever platform you choose. All your developers need to do is utilize a tool
+    like PyInstaller to prepare their code to operate on multiple platforms. Python
+    for machine learning will save you a significant amount of time and money.
+
+
+    There is a global shortage of programmers. Python is a simple language to learn,
+    with a low entrance barrier. What does it imply? More data scientists can master
+    it quickly, and as a result, they can get involved in machine learning projects.
+    Python, believe it or not, is remarkably close to the English language, making
+    it easy to learn. You can comfortably work with complicated systems because of
+    their simple phrase structure.
+
+
+    ## Chapter 4: Python Programming for Kids
+
+
+    The ability to code is becoming increasingly important in today''s environment.
+    Coding is no longer limited to computer scientists and programmers; it is now
+    available to everyone. It is also seen as a vital skill to have in any employment.
+    Kids who are thinking about their future and want to learn code may find choosing
+    which specific code to learn a daunting challenge. But one language is exactly
+    in the middle. Python is recommended for youngsters since it is both simple to
+    learn and extensively utilized in the real world. Python is suitable for children
+    since some languages employ a blend of symbols and acronyms. These are known as
+    “block” languages. A block programming language, such as Scratch, is an example.
+    Although Scratch is appropriate for primary school students, it is quickly outgrown.
+    That is not the case with Python, which drives YouTube, the world''s second-largest
+    search engine. Python is used by scientists to work with massive data collections.
+
+
+    Python is a wonderful choice for youngsters since it is surprisingly simple to
+    learn. It was designed to be more legible and intuitive than other back-end programming
+    languages.
+
+
+    Data types, variables, functions, loops, and modules are the five essential principles
+    that your youngster may master to develop a good foundation in Python.
+
+
+    A data type is a form of data categorization that instructs the compiler on how
+    to use a piece of data. It specifies the values that an object can have and the
+    operations that can be done on it. Most programming languages provide fundamental
+    data types like integers, characters, and booleans.
+
+
+    Variables are containers that contain a value, such as text or a number. You may
+    recall these from math class. Variables are useful because they can be readily
+    reused and altered.
+
+
+    When called, a function is a piece of code that acts. You may pass data into a
+    function by passing parameters. As a result, a function can return data.
+
+
+    A loop is a section of code that repeats itself. There are two kinds of loops
+    in Python: For loops and while loops. A for loop, similar to a list, repeats a
+    set of commands over a sequence of data.
+
+
+    ## Benefits of Python Programming
+
+
+    Richard Feynman, one of the twentieth century''s most talented scientists and
+    instructors, devised the Feynman Technique, an effective learning approach. The
+    Feynman Technique''s basic principle is that "to learn anything fully, you should
+    strive to teach it to someone else." As a result, topics that you don''t fully
+    understand become clear, allowing you to simply pinpoint areas that require improvement.
+    Kids may improve their coding abilities by educating others, whether they are
+    presenting ideas to their classmates or to teach adults. The whiteboard is an
+    excellent teaching tool.
+
+
+    Children who study Python can enhance and grow a variety of aspects of their educational
+    curriculum, including arithmetic, writing, and creativity. Python may also help
+    your youngsters enhance their writing abilities. This will help students build
+    a more concise and disciplined manner of delivering stories in English.
+
+
+    It will also help them solve problems. Python guides them through the process
+    of developing efficient and easy solutions through critical thinking. Coding helps
+    children to visualize more abstract ideas in a pleasant way that allows them to
+    apply mathematics to real-world issues, which will benefit them in arithmetic.
+
+
+    ## Python Software and Games
+
+
+    There are several options for children to learn Python or any other language,
+    such as coding websites, applications, and games. With so many tools accessible,
+    it might be tough to select the most effective ones.
+
+
+    Motivation is an essential component of effective learning. Without the right
+    incentives, students might get bored and quit a topic before they''ve mastered
+    it. As a result, gamification is now widely used in both online and face-to-face
+    classes. Leader boards, competitions, and awards are excellent ways to keep children''s
+    attention while teaching them everything from algebra to'
+  mdcn: '可能会使过程复杂化，而非简化。
+
+
+    机器学习正被应用于各个领域。通过让机器学习算法做出决策来削减成本，可以成为解决多种问题的盈利方案。在金融、就业和医疗等企业中使用这些方法，会引发严重的伦理考量。
+
+
+    这些偏见可能被掩盖，因为机器学习算法在没有明确指导原则的情况下运行。一些机器学习算法目前是“黑箱”：我们知道输入和输出，但不知道其内部运作机制。谷歌正在研究以增进对神经网络“思考”方式的理解。然而，这项研究可能需要扩展，以解决数据偏见和机器学习的其他伦理难题。
+
+
+    数据科学是一个广泛、多样化的学科，它利用海量数据和处理能力来生成洞察。机器学习是当前数据科学中最引人入胜的工具之一。
+
+
+    ## Python 机器学习
+
+
+    机器学习的功能是检测数据中的模式。机器学习工程师负责获取、处理、优化、清理、组织和解释数据，以创建智能算法。Python 易于学习。由于线性代数和微积分原理可能非常困难，它们需要投入最多的精力。Python
+    易于实现，这使得机器学习开发者能够快速评估想法。
+
+
+    Python 正迅速成为全球使用最广泛的编程语言。Python 是许多知名组织（如 Facebook、Google、Quora、Amazon 和 Netflix
+    等）的首选编程语言。这得益于其简洁性、适应性和易于维护性。它被广泛应用于一些最引人入胜和前沿的技术中，包括机器学习、人工智能和机器人技术。此外，Python
+    正成为大学中最受欢迎的入门语言。它也经常被希望扩展技能集的资深开发者学习。使用 Python 的企业和个人越多，他们的业务就越容易开展。
+
+
+    Python 成为机器学习首选语言的主要原因之一是其广泛的库支持。库是计算机语言可以使用的一组函数和过程。能够访问各种库使开发者能够执行复杂任务，而无需重写多行代码。由于机器学习严重依赖数学优化、概率和统计学，Python
+    模块使数据科学家更容易进行各种研究。以下是一些你可以与 Python 一起使用的库：
+
+
+    - Pandas 是一个高级数据结构和分析工具。
+
+    - Keras 是一个深度学习平台。
+
+    - Matplotlib 用于创建二维图、直方图、图表等。
+
+    - StatsModels 用于统计技术、数据探索和其他目的。
+
+
+    测试是软件开发的关键环节。用于机器学习的 Python 几乎可以在任何平台上运行，包括 Windows、macOS、Linux、Unix 等。为什么这很重要？它使测试变得轻而易举，因为你可以选择在任何平台上运行测试。你所有的开发者需要做的就是使用像
+    PyInstaller 这样的工具来准备他们的代码，使其能在多个平台上运行。用于机器学习的 Python 将为你节省大量的时间和金钱。
+
+
+    全球范围内程序员短缺。Python 是一门易于学习的语言，入门门槛低。这意味着什么？更多的数据科学家可以快速掌握它，因此他们可以参与到机器学习项目中。信不信由你，Python
+    与英语非常接近，使其易于学习。由于其简单的句子结构，你可以轻松地处理复杂的系统。
+
+
+    ## 第四章：儿童 Python 编程
+
+
+    在当今环境中，编程能力正变得越来越重要。编程不再局限于计算机科学家和程序员；它现在对所有人开放。它也被视为任何工作中都至关重要的技能。正在考虑未来并想学习编程的孩子可能会发现，选择学习哪种特定的编程语言是一个艰巨的挑战。但有一种语言恰好处于中间位置。推荐孩子们学习
+    Python，因为它既易于学习，又在现实世界中被广泛使用。Python 适合儿童，因为有些语言使用符号和缩写的组合。这些被称为“积木”语言。积木编程语言，例如
+    Scratch，就是一个例子。虽然 Scratch 适合小学生，但它很快就会被超越。Python 则不同，它驱动着全球第二大搜索引擎 YouTube。科学家们使用
+    Python 来处理海量数据集。
+
+
+    Python 是孩子们的绝佳选择，因为它出奇地易于学习。它的设计比其他后端编程语言更具可读性和直观性。
+
+
+    数据类型、变量、函数、循环和模块是你的孩子可以掌握的五个基本原则，以在 Python 方面打下良好基础。
+
+
+    数据类型是一种数据分类形式，它指示编译器如何使用一段数据。它指定了对象可以具有的值以及可以对其进行的操作。大多数编程语言提供基本数据类型，如整数、字符和布尔值。
+
+
+    变量是包含值的容器，例如文本或数字。你可能在数学课上记得这些。变量很有用，因为它们可以轻松重用和修改。
+
+
+    函数是一段在被调用时执行的代码。你可以通过传递参数将数据传递给函数。因此，函数可以返回数据。
+
+
+    循环是一段重复执行的代码。Python 中有两种循环：For 循环和 while 循环。For 循环类似于列表，它在一系列数据上重复一组命令。
+
+
+    ## Python 编程的好处
+
+
+    理查德·费曼，二十世纪最有才华的科学家和教育家之一，发明了费曼技巧，一种有效的学习方法。费曼技巧的基本原则是“要完全学会任何东西，你应该努力把它教给别人。”因此，你不完全理解的主题会变得清晰，使你能够轻松地找出需要改进的领域。孩子们可以通过教别人来提高他们的编程能力，无论是向同学展示想法还是教成年人。白板是一个极好的教学工具。
+
+
+    学习 Python 的孩子们可以提升和发展他们教育课程的多个方面，包括算术、写作和创造力。Python 还可以帮助你的孩子们提高写作能力。这将帮助学生以更简洁、更有纪律的方式用英语讲述故事。
+
+
+    它还将帮助他们解决问题。Python 通过批判性思维引导他们开发高效且简单的解决方案。编程帮助孩子们以一种有趣的方式将更抽象的概念可视化，使他们能够将数学应用于现实世界的问题，这将使他们在算术方面受益。
+
+
+    ## Python 软件和游戏
+
+
+    有多种选择可以让孩子们学习 Python 或任何其他语言，例如编程网站、应用程序和游戏。有这么多工具可供选择，可能很难选出最有效的那些。
+
+
+    动机是有效学习的重要组成部分。没有正确的激励，学生可能会感到厌烦，并在掌握一个主题之前就放弃它。因此，游戏化现在被广泛应用于在线和面对面课程中。排行榜、竞赛和奖励是保持孩子们注意力的好方法，同时教他们从代数到'
+  merge: 1
+  raw:
+  - '[PAGE 17]
+
+
+    may complicate, rather than simplify, the process.
+
+
+    Machine learning is being used in a variety of sectors. Cutting expenses by allowing
+    a machine learning algorithm to make judgments can be a profitable solution to
+    a variety of issues. The use of these approaches in businesses, such as financing,
+    employment, and medical, raises serious ethical considerations.
+
+
+    These biases may be disguised because machine learning algorithms work without
+    clear guidelines. Some machine learning algorithms are currently “black boxes:”
+    We know what goes in and what comes out, but not how it got there. Google is researching
+    to improve understanding of how neural networks think. However, this research
+    may need to be expanded to address data bias and other ethical difficulties with
+    machine learning.
+
+
+    Data science is a broad, diverse discipline that uses vast volumes of data and
+    processing capacity to generate insights. Machine learning is one of the most
+    interesting tools in current data science.
+
+
+    # Python Machine Learning
+
+
+    Machine learning''s function is to detect patterns in data. A machine learning
+    engineer is in charge of obtaining, processing, refining, cleaning, organizing,
+    and interpreting data to create intelligent algorithms. Python is simple to learn.
+    Because linear algebra and calculus principles may be so hard, they need the greatest
+    amount of work. Python is easy to implement, which allows machine learning developers
+    to evaluate ideas rapidly.
+
+
+    Python is quickly becoming the most used programming language on the planet. Python
+    is the programming language of choice for many well-known organizations, like
+    Facebook, Google, Quora, Amazon, and Netflix, to mention a few. This is due to
+    its simplicity, adaptability, and ease of maintenance. It''s widely employed in
+    some of the most intriguing and cutting-edge technologies, including machine learning,
+    artificial intelligence, and robots. Furthermore, Python is becoming the most
+    popular introductory language at colleges. It''s also regularly acquired by experienced
+    developers looking to expand their skill set. The more businesses and individuals
+    that'
+  - '[PAGE 18]
+
+
+    utilize Python, the more their business will be easier for them.
+
+
+    One of the primary reasons Python is the favored language for machine learning
+    is its extensive library support. A library is a collection of functions and procedures
+    that may be used by a computer language. Having access to diverse libraries enables
+    developers to do difficult tasks without having to rewrite several lines of code.
+    Because machine learning is strongly reliant on mathematical optimization, probability,
+    and statistics, Python modules make it easier for data scientists to conduct diverse
+    investigations. Here are some libraries that you can use with Python:
+
+
+    +   - Pandas is a high-level data structuring and analysis tool.
+
+    - Keras is a deep learning platform.
+
+    - Matplotlib is for creating 2D plots, histograms, charts, and so on.
+
+    - StatsModels is for statistical techniques, data exploration, and other purposes.
+
+
+    Testing is a crucial element of software development. Python for machine learning
+    can operate on virtually any platform, including Windows, macOS, Linux, Unix,
+    etc. Why is this important? It makes testing a breeze because you can run tests
+    on whatever platform you choose. All your developers need to do is utilize a tool
+    like PyInstaller to prepare their code to operate on multiple platforms. Python
+    for machine learning will save you a significant amount of time and money.
+
+
+    There is a global shortage of programmers. Python is a simple language to learn,
+    with a low entrance barrier. What does it imply? More data scientists can master
+    it quickly, and as a result, they can get involved in machine learning projects.
+    Python, believe it or not, is remarkably close to the English language, making
+    it easy to learn. You can comfortably work with complicated systems because of
+    their simple phrase structure.'
+  - '[PAGE 19]
+
+
+    # Chapter 4: Python Programming for Kids
+
+
+    The ability to code is becoming increasingly important in today''s environment.
+    Coding is no longer limited to computer scientists and programmers; it is now
+    available to everyone. It is also seen as a vital skill to have in any employment.
+    Kids who are thinking about their future and want to learn code may find choosing
+    which specific code to learn a daunting challenge. But one language is exactly
+    in the middle. Python is recommended for youngsters since it is both simple to
+    learn and extensively utilized in the real world. Python is suitable for children
+    since some languages employ a blend of symbols and acronyms. These are known as
+    “block” languages. A block programming language, such as Scratch, is an example.
+    Although Scratch is appropriate for primary school students, it is quickly outgrown.
+    That is not the case with Python, which drives YouTube, the world''s second-largest
+    search engine. Python is used by scientists to work with massive data collections.
+
+
+    Python is a wonderful choice for youngsters since it is surprisingly simple to
+    learn. It was designed to be more legible and intuitive than other back-end programming
+    languages.
+
+
+    Data types, variables, functions, loops, and modules are the five essential principles
+    that your youngster may master to develop a good foundation in Python.
+
+
+    A data type is a form of data categorization that instructs the compiler on how
+    to use a piece of data. It specifies the values that an object can have and the
+    operations that can be done on it. Most programming languages provide fundamental
+    data types like integers, characters, and booleans.
+
+
+    Variables are containers that contain a value, such as text or a number. You may
+    recall these from math class. Variables are useful because they can be readily
+    reused and altered.
+
+
+    When called, a function is a piece of code that acts. You may pass data into a
+    function by passing parameters. As a result, a function can return data.'
+  - '[PAGE 20]
+
+
+    A loop is a section of code that repeats itself. There are two kinds of loops
+    in Python: For loops and while loops. A for loop, similar to a list, repeats a
+    set of commands over a sequence of data.'
+  - '[PAGE 21]
+
+
+    # Benefits of Python Programming
+
+
+    Richard Feynman, one of the twentieth century''s most talented scientists and
+    instructors, devised the Feynman Technique, an effective learning approach. The
+    Feynman Technique''s basic principle is that "to learn anything fully, you should
+    strive to teach it to someone else." As a result, topics that you don''t fully
+    understand become clear, allowing you to simply pinpoint areas that require improvement.
+    Kids may improve their coding abilities by educating others, whether they are
+    presenting ideas to their classmates or to teach adults. The whiteboard is an
+    excellent teaching tool.
+
+
+    Children who study Python can enhance and grow a variety of aspects of their educational
+    curriculum, including arithmetic, writing, and creativity. Python may also help
+    your youngsters enhance their writing abilities. This will help students build
+    a more concise and disciplined manner of delivering stories in English.
+
+
+    It will also help them solve problems. Python guides them through the process
+    of developing efficient and easy solutions through critical thinking. Coding helps
+    children to visualize more abstract ideas in a pleasant way that allows them to
+    apply mathematics to real-world issues, which will benefit them in arithmetic.
+
+
+    # Python Software and Games
+
+
+    There are several options for children to learn Python or any other language,
+    such as coding websites, applications, and games. With so many tools accessible,
+    it might be tough to select the most effective ones.
+
+
+    Motivation is an essential component of effective learning. Without the right
+    incentives, students might get bored and quit a topic before they''ve mastered
+    it. As a result, gamification is now widely used in both online and face-to-face
+    classes. Leader boards, competitions, and awards are excellent ways to keep children''s
+    attention while teaching them everything from algebra to'
+- md: '## Chapter 5: History of Python Programming
+
+
+    Python is a popular, object-oriented, high-level programming language with dynamic
+    semantics. Python''s simple and concise syntax promotes readability, reducing
+    the cost of system maintenance. Python allows modules and packages, which promotes
+    program modularity and code reuse. The Python interpreter and the substantial
+    standard library are free to use and distribute in source or binary form for all
+    major platforms.
+
+
+    Python is frequently adopted by programmers because of the improved productivity
+    it offers. When the interpreter detects an error, it throws an exception. The
+    interpreter produces a stack trace if the program does not catch the exception.
+    The debugger is developed in Python, demonstrating the language''s capacity for
+    introspection.
+
+
+    ### The Origin of Python
+
+
+    Guido van Rossum at Centrum Wiskunde & Informatica in the Netherlands invented
+    Python in the late 1980s as a successor to the ABC programming language, which
+    was influenced by SETL and capable of exceptional handling and interface with
+    the Amoeba operating system. Van Rossum was the project''s main developer until
+    July 12, 2018, when he announced his permanent vacation from his responsibilities
+    as Python''s "Benevolent Dictator For Life," a title bestowed upon him by the
+    Python community to reflect his long-term commitment as the project''s chief decision-maker.
+
+
+    ### Impact of Python
+
+
+    While Python continues to draw new users at a rapid pace, some in the community
+    anticipate obstacles ahead, as well as a need for Python to develop to remain
+    relevant. At 2020 Python Language Summit, BeeWare co-founder Russell Keith-Magee
+    said, “We’re getting fairly close to this goal. Thanks to a recent grant from
+    the PSF, the Android back end, which has historically lagged behind, has undergone
+    rapid progress over the last few months. We’ve also had some really good recent
+    community contributions improving the Windows back end.”
+
+
+    Keith-Magee, whose BeeWare project intends to make it feasible to develop a single
+    Python program and have it run anywhere, reeled off a laundry list of Python''s
+    existing issues with supporting platforms other than ordinary x86 PCs. “I''m delighted
+    Eric is still working on it because I believe it''s vital to work. Even unsuccessful
+    initiatives that enable multi-threaded Python programs to function over many cores,
+    such as The Gilectomy, are teaching him valuable lessons about how Python might
+    improve at spreading workloads across cores.”
+
+
+    The Python community is also working to update the language''s standard library
+    of built-in code, recently publishing a proposal to remove old modules from the
+    library, addressing some recent comments about the status of Python''s standard
+    library. The library is widely regarded as one of Python''s strengths since it
+    can be used to do a wide range of everyday tasks, which is why Python is referred
+    to as having “batteries included.” A discussion in 2020 Python Language Summit,
+    however, questioned whether Python would be better served by allowing individuals
+    to choose code libraries from the PyPI repository rather than having functionality
+    included with the language as the standard library. There are also concerns about
+    whether the composition of the bodies overseeing the language''s development,
+    Python core developers, and the Python Steering Council will better reflect the
+    diverse user base of Python users in 2019.
+
+
+    “When we hear about Python or PyLadies, we think about individuals in North America
+    or Canada, when in reality, there are large user bases in other areas of the world,”
+    Nick Heath said. Nick stated that he wants to see it happen and that everyone
+    needs to do their part. Ultimately, despite the joking image of a benevolent dictator
+    overseeing things, the ideas that have molded Python in recent years, according
+    to Warsaw, have sprouted forth from the community and from individuals pushing
+    what''s possible with Python by opening the door to new uses. It''s coming up
+    from the community rather than being a top-down type of thing, he explains. When
+    you have numerous individuals working on massive codebases, having this extra
+    layer of security is more than just a good thing to have.
+
+
+    Van Rossum is certain that the community-driven growth of the language will continue
+    to be effective now that the steering committee is in place and there is a greater
+    user base than ever before. There is a robust core developer community that now
+    has a new governance framework, and so I think we''re better equipped for whatever
+    demands are made of Python as a language to adapt, he adds, citing the community''s
+    deep expertise in certain elements of Python. “If anybody has any concerns about
+    the Python community''s capacity to continue to uncover unanticipated new uses
+    for the language, Warsaw points to Python''s part in capturing the first ever
+    photograph of a black hole.” Nick Heath stated.
+
+
+    ### Conclusion
+
+
+    Data is a critical component of every firm or corporation. To uncover information
+    that is helpful for corporate decision-making, it is necessary to gather, handle,
+    and evaluate data flow in a fast and correct manner. The data science sector is
+    developing at a rapid pace. The volume of data might be considerable, making information
+    management complicated and time-consuming. Python is a popular programming language
+    in scientific computing because it includes massive data-oriented feature packages
+    that help speed up and simplify data processing, saving time. Python is the best
+    programming language for data science, business, and machine learning, and it
+    is also simple to learn. Expand your knowledge by learning data science with Python,
+    it will open many doors.
+
+
+    ### Your FREE Gift
+
+
+    You can grab Your copy by clicking on the following link and joining my mailing
+    list.
+
+
+    [FREE BOOKS](https://imris-kdp-publishing.com/)
+
+
+    ### Our Other Titles
+
+
+    Python programming. Look for gamification while looking for online Python classes,
+    boot camps, and live workshops for your youngster.
+
+
+    When learning about Python, some children become overwhelmed and frustrated. The
+    aim is to ease children into Python learning by introducing little amounts of
+    material at a time. It''s much better if the material is structured in a very
+    visual style. Children must practice gaining confidence. Python programming, like
+    any other talent, demands regular practice. Children who utilize their Python
+    abilities to construct projects and solve issues regularly will retain their knowledge.
+    Those who do not are likely to forget the majority of what they have learned in
+    a short period. It will also help them solve problems. Python guides them through
+    the process of developing efficient and easy solutions through critical thinking.
+    Coding helps children to visualize more abstract ideas in a pleasant way that
+    allows them to apply mathematics to real-world issues, which will benefit them
+    in arithmetic.
+
+
+    Kids can remember playing a game, and here are the best Python Programming games
+    for them:
+
+
+    - **CheckIO:** In this browser-based game, children learn about Python before
+    attempting to complete "missions" using their code.
+
+    - **CodeCombat:** Kids learn to write in Python by playing a game called CodeCombat.
+    There is no requirement for prior coding experience, however, gamers may begin
+    programming immediately. The game includes simple instructions for building code
+    that moves a character around on the screen. The visuals are on par with what
+    youngsters are used to seeing in other video games.
+
+    - **PyGame:** In this collection of simple programming classes, aspiring coders
+    may create a game. All of the code is supplied in a step-by-step format for children
+    to follow. Inquisitive children may want to experiment with different portions
+    of it to see what occurs. Scary PyGame is introduced to students through the game
+    Spot the Difference. PyGame is a Python file library designed specifically for
+    game development, for those children interested in creating games.
+
+
+    Coding is one of the most in-demand employment abilities, it''s no longer a mystery
+    that it makes for a solid career. Coding jobs pay well, and the work of a programmer
+    is widely visible across a variety of sectors, making it an all-around terrific
+    profession. Python offers a lot of intriguing and important applications ranging
+    from encryption to artificial intelligence to machine learning and much more.
+    Teaching your children Python programming will help them in the future.'
+  mdcn: '## 第五章：Python编程的历史
+
+
+    Python是一种流行的、面向对象的、具有动态语义的高级编程语言。Python简洁明了的语法提升了可读性，降低了系统维护成本。Python支持模块和包，这促进了程序的模块化和代码重用。Python解释器和丰富的标准库可以免费使用，并以源代码或二进制形式在所有主要平台上分发。
+
+
+    Python因其带来的生产力提升而常被程序员采用。当解释器检测到错误时，会抛出异常。如果程序未捕获该异常，解释器会生成堆栈跟踪。调试器是用Python开发的，这展示了该语言的自省能力。
+
+
+    ### Python的起源
+
+
+    Python由荷兰数学与计算机科学中心的Guido van Rossum在20世纪80年代末发明，作为ABC编程语言的后继者。ABC语言受到SETL的影响，并具备异常处理和与Amoeba操作系统交互的能力。Van
+    Rossum是该项目的主要开发者，直到2018年7月12日，他宣布永久卸任Python“终身仁慈独裁者”的职务。这个头衔是Python社区授予他的，以体现他作为项目首席决策者的长期承诺。
+
+
+    ### Python的影响
+
+
+    尽管Python仍在快速吸引新用户，但社区中的一些人预见到了未来的障碍，以及Python需要发展以保持其相关性。在2020年Python语言峰会上，BeeWare联合创始人Russell
+    Keith-Magee表示：“我们正非常接近这个目标。得益于PSF最近的一笔资助，历史上一直落后的Android后端在过去几个月里取得了快速进展。我们还得到了一些非常好的社区贡献，改进了Windows后端。”
+
+
+    Keith-Magee的BeeWare项目旨在使开发单个Python程序并使其在任何地方运行成为可能。他列举了Python在支持普通x86 PC以外的平台方面存在的一系列现有问题。“我很高兴Eric仍在研究这个，因为我认为这项工作至关重要。即使是那些未能成功的尝试，比如The
+    Gilectomy，旨在使多线程Python程序能在多个核心上运行，也让他学到了关于Python如何改进跨核心工作负载分配的宝贵经验。”
+
+
+    Python社区也在努力更新语言的内置代码标准库，最近发布了一项提案，建议从库中移除旧模块，以回应一些关于Python标准库现状的评论。该库被广泛认为是Python的优势之一，因为它可用于执行各种日常任务，这就是为什么Python被称为“自带电池”。然而，在2020年Python语言峰会上的一次讨论质疑，Python是否应该允许个人从PyPI仓库中选择代码库，而不是将功能作为标准库包含在语言中，这样会更好。人们还担心，监督语言开发的机构、Python核心开发者和Python指导委员会的组成，是否能更好地反映2019年Python用户群体的多样性。
+
+
+    “当我们听到Python或PyLadies时，我们想到的是北美或加拿大地区的人，而实际上，世界其他地区也有庞大的用户群体，”Nick Heath说。Nick表示他希望看到这种情况发生，并且每个人都需要尽自己的一份力。最终，尽管有一个仁慈独裁者监督一切的玩笑形象，但Warsaw认为，近年来塑造Python的理念是从社区中萌芽的，是个人通过打开新用途的大门，推动Python可能性的结果。他解释说，这是自下而上而非自上而下的方式。当有众多个人在庞大的代码库上工作时，拥有这层额外的安全保障不仅仅是一件好事。
+
+
+    Van Rossum确信，在指导委员会成立且用户群体比以往任何时候都更大的情况下，社区驱动的语言发展将继续有效。他补充说，现在有一个强大的核心开发者社区，并且有了新的治理框架，因此我认为我们能更好地适应对Python语言提出的任何需求，他引用了社区在Python某些方面的深厚专业知识。“如果有人对Python社区继续发现该语言意想不到的新用途的能力有任何担忧，Warsaw指出了Python在捕捉首张黑洞照片中的作用。”Nick
+    Heath表示。
+
+
+    ### 结论
+
+
+    数据是每家公司或企业的关键组成部分。为了发现对企业决策有用的信息，有必要快速、准确地收集、处理和评估数据流。数据科学领域正在快速发展。数据量可能相当大，使得信息管理变得复杂且耗时。Python是科学计算中流行的编程语言，因为它包含大量的面向数据的功能包，有助于加速和简化数据处理，节省时间。Python是数据科学、商业和机器学习的最佳编程语言，而且它也易于学习。通过学习Python数据科学来扩展你的知识，它将为你打开许多大门。
+
+
+    ### 您的免费礼物
+
+
+    您可以通过点击以下链接并加入我的邮件列表来获取您的副本。
+
+
+    [免费书籍](https://imris-kdp-publishing.com/)
+
+
+    ### 我们的其他著作
+
+
+    Python编程。在为您的孩子寻找在线Python课程、训练营和现场研讨会时，可以关注游戏化元素。
+
+
+    在学习Python时，一些孩子会感到不知所措和沮丧。目标是通过每次引入少量材料，让孩子们轻松进入Python学习。如果材料以非常直观的方式组织，效果会好得多。孩子们必须通过练习来建立信心。Python编程像任何其他技能一样，需要定期练习。那些定期运用Python技能来构建项目和解决问题的孩子将保留他们的知识。那些不这样做的人很可能会在短时间内忘记他们所学的大部分内容。这也将帮助他们解决问题。Python引导他们通过批判性思维来开发高效且简单的解决方案。编码帮助孩子们以一种有趣的方式将更抽象的想法可视化，使他们能够将数学应用于现实世界的问题，这将对他们的算术学习有益。
+
+
+    孩子们可以记住玩过的游戏，以下是为他们准备的最佳Python编程游戏：
+
+
+    - **CheckIO：** 在这款基于浏览器的游戏中，孩子们在尝试使用他们的代码完成“任务”之前，先学习Python知识。
+
+    - **CodeCombat：** 孩子们通过玩一款名为CodeCombat的游戏来学习用Python编写代码。不需要任何先前的编码经验，玩家可以立即开始编程。游戏包含简单的说明，用于构建代码以在屏幕上移动角色。其视觉效果与孩子们在其他电子游戏中习惯看到的相当。
+
+    - **PyGame：** 在这个简单的编程课程集合中，有抱负的编码者可以创建一个游戏。所有代码都以逐步格式提供，供孩子们遵循。好奇的孩子可能想尝试不同的部分，看看会发生什么。对于那些对创建游戏感兴趣的孩子，通过游戏“找不同”向他们介绍PyGame。PyGame是一个专门为游戏开发设计的Python文件库。
+
+
+    编码是最受欢迎的就业技能之一，它能带来稳定的职业生涯已不再是秘密。编码工作报酬丰厚，程序员的工作在各个领域都广泛可见，使其成为一个全方位的绝佳职业。Python提供了许多有趣且重要的应用，从加密到人工智能再到机器学习等等。教您的孩子Python编程将对他们未来有所帮助。'
+  merge: 0
+  raw:
+  - '[PAGE 22]
+
+
+    Python programming. Look for gamification while looking for online Python classes,
+    boot camps, and live workshops for your youngster.
+
+
+    When learning about Python, some children become overwhelmed and frustrated. The
+    aim is to ease children into Python learning by introducing little amounts of
+    material at a time. It''s much better if the material is structured in a very
+    visual style. Children must practice gaining confidence. Python programming, like
+    any other talent, demands regular practice. Children who utilize their Python
+    abilities to construct projects and solve issues regularly will retain their knowledge.
+    Those who do not are likely to forget the majority of what they have learned in
+    a short period. It will also help them solve problems. Python guides them through
+    the process of developing efficient and easy solutions through critical thinking.
+    Coding helps children to visualize more abstract ideas in a pleasant way that
+    allows them to apply mathematics to real-world issues, which will benefit them
+    in arithmetic.
+
+
+    Kids can remember playing a game, and here are the best Python Programming games
+    for them:
+
+
+    # CheckIO:
+
+
+    In this browser-based game, children learn about Python before attempting to complete
+    "missions" using their code.
+
+
+    # CodeCombat:
+
+
+    Kids learn to write in Python by playing a game called CodeCombat. There is no
+    requirement for prior coding experience, however, gamers may begin programming
+    immediately. The game includes simple instructions for building code that moves
+    a character around on the screen. The visuals are on par with what youngsters
+    are used to seeing in other video games.
+
+
+    # PyGame:
+
+
+    In this collection of simple programming classes, aspiring coders may create a
+    game. All of the code is supplied in a step-by-step format for children to follow.
+    Inquisitive children may want to experiment with different portions of it to see
+    what occurs. Scary PyGame is introduced to students through the game Spot the
+    Difference. PyGame is a Python file library designed'
+  - '[PAGE 23]
+
+
+    specifically for game development, for those children interested in creating games.
+
+
+    Coding is one of the most in-demand employment abilities, it''s no longer a mystery
+    that it makes for a solid career. Coding jobs pay well, and the work of a programmer
+    is widely visible across a variety of sectors, making it an all-around terrific
+    profession. Python offers a lot of intriguing and important applications ranging
+    from encryption to artificial intelligence to machine learning and much more.
+    Teaching your children Python programming will help them in the future.'
+  - '[PAGE 24]
+
+
+    # Chapter 5: History of Python Programming
+
+
+    Python is a popular, object-oriented, high-level programming language with dynamic
+    semantics. Python''s simple and concise syntax promotes readability, reducing
+    the cost of system maintenance. Python allows modules and packages, which promotes
+    program modularity and code reuse. The Python interpreter and the substantial
+    standard library are free to use and distribute in source or binary form for all
+    major platforms.
+
+
+    Python is frequently adopted by programmers because of the improved productivity
+    it offers. When the interpreter detects an error, it throws an exception. The
+    interpreter produces a stack trace if the program does not catch the exception.
+    The debugger is developed in Python, demonstrating the language''s capacity for
+    introspection.'
+  - '[PAGE 25]
+
+
+    # The Origin of Python
+
+
+    Guido van Rossum at Centrum Wiskunde & Informatica in the Netherlands invented
+    Python in the late 1980s as a successor to the ABC programming language, which
+    was influenced by SETL and capable of exceptional handling and interface with
+    the Amoeba operating system. Van Rossum was the project''s main developer until
+    July 12, 2018, when he announced his permanent vacation from his responsibilities
+    as Python''s "Benevolent Dictator For Life," a title bestowed upon him by the
+    Python community to reflect his long-term commitment as the project''s chief decision-maker.
+
+
+    # Impact of Python
+
+
+    While Python continues to draw new users at a rapid pace, some in the community
+    anticipate obstacles ahead, as well as a need for Python to develop to remain
+    relevant. At 2020 Python Language Summit, BeeWare co-founder Russell Keith-Magee
+    said, “We’re getting fairly close to this goal. Thanks to a recent grant from
+    the PSF, the Android back end, which has historically lagged behind, has undergone
+    rapid progress over the last few months. We’ve also had some really good recent
+    community contributions improving the Windows back end.”
+
+
+    Keith-Magee, whose BeeWare project intends to make it feasible to develop a single
+    Python program and have it run anywhere, reeled off a laundry list of Python''s
+    existing issues with supporting platforms other than ordinary x86 PCs. “I''m delighted
+    Eric is still working on it because I believe it''s vital to work. Even unsuccessful
+    initiatives that enable multi-threaded Python programs to function over many cores,
+    such as The Gilectomy, are teaching him valuable lessons about how Python might
+    improve at spreading workloads across cores.”
+
+
+    The Python community is also working to update the language''s standard library
+    of built-in code, recently publishing a proposal to remove old modules'
+  - '[PAGE 26]
+
+
+    from the library, addressing some recent comments about the status of Python''s
+    standard library. The library is widely regarded as one of Python''s strengths
+    since it can be used to do a wide range of everyday tasks, which is why Python
+    is referred to as having “batteries included.” A discussion in 2020 Python Language
+    Summit, however, questioned whether Python would be better served by allowing
+    individuals to choose code libraries from the PyPI repository rather than having
+    functionality included with the language as the standard library. There are also
+    concerns about whether the composition of the bodies overseeing the language''s
+    development, Python core developers, and the Python Steering Council will better
+    reflect the diverse user base of Python users in 2019.
+
+
+    “When we hear about Python or PyLadies, we think about individuals in North America
+    or Canada, when in reality, there are large user bases in other areas of the world,”
+    Nick Heath said. Nick stated that he wants to see it happen and that everyone
+    needs to do their part. Ultimately, despite the joking image of a benevolent dictator
+    overseeing things, the ideas that have molded Python in recent years, according
+    to Warsaw, have sprouted forth from the community and from individuals pushing
+    what''s possible with Python by opening the door to new uses. It''s coming up
+    from the community rather than being a top-down type of thing, he explains. When
+    you have numerous individuals working on massive codebases, having this extra
+    layer of security is more than just a good thing to have.
+
+
+    Van Rossum is certain that the community-driven growth of the language will continue
+    to be effective now that the steering committee is in place and there is a greater
+    user base than ever before. There is a robust core developer community that now
+    has a new governance framework, and so I think we''re better equipped for whatever
+    demands are made of Python as a language to adapt, he adds, citing the community''s
+    deep expertise in certain elements of Python. “If anybody has any concerns about
+    the Python community''s capacity to continue to uncover unanticipated new uses
+    for the language, Warsaw points to Python''s part in capturing the first ever
+    photograph of a black hole.” Nick Heath stated.'
+  - '[PAGE 27]
+
+
+    # Conclusion
+
+
+    Data is a critical component of every firm or corporation. To uncover information
+    that is helpful for corporate decision-making, it is necessary to gather, handle,
+    and evaluate data flow in a fast and correct manner. The data science sector is
+    developing at a rapid pace. The volume of data might be considerable, making information
+    management complicated and time-consuming. Python is a popular programming language
+    in scientific computing because it includes massive data-oriented feature packages
+    that help speed up and simplify data processing, saving time. Python is the best
+    programming language for data science, business, and machine learning, and it
+    is also simple to learn. Expand your knowledge by learning data science with Python,
+    it will open many doors.
+
+
+    # Your FREE Gift
+
+
+    You can grab Your copy by clicking on the following link and joining my mailing
+    list.
+
+
+    [FREE BOOKS](https://imris-kdp-publishing.com/)
+
+
+    # Our Other Titles'
+- md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_28_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_29_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_30_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_31_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_32_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_33_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_34_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](https://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_35_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_36_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_37_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_38_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_39_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_40_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_41_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_42_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ## CRAFT BUNDLE FOR ADULTS
+
+
+    LEATHER CRAFT AND CROCHET DOILIES
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_0.png)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_1.png)
+
+
+    MAGNUS D''JANGO
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](#)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_44_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_45_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_46_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_47_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://placeholder)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_48_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_49_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_50_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_51_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_52_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_53_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_54_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_55_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_56_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_57_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_58_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_59_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_60_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_61_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_62_0.png)
+
+
+    [CLICK HERE TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_63_0.png)
+
+
+    [CLICK HERE NOW TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_64_0.png)
+
+
+    [CLICK HERE NOW TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_65_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK.](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_66_0.png)
+
+
+    CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_67_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_68_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_69_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_70_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_71_0.png)
+
+
+    [CLICK HERE TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_72_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_73_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_74_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)
+
+
+    ## References
+
+
+    CodeWizardsHQ, T. (2021, August 10). *22 Best Free & Paid Coding Websites for
+    Kids*. CodeWizardsHQ. https://codewizardshq.com/coding-websites-for-kids/
+
+
+    freeCodeCamp.org. (2020, June 2). *Python for Data Science - Course for Beginners
+    (Learn Python, Pandas, NumPy, Matplotlib)* [Video]. YouTube. https://www.youtube.com/watch?v=LHBE6Q9XlzI&feature=youtu.be
+
+
+    Why is *Data Science So Famous*? (2021, October 20). Imarticus Learning. https://blog.imarticus.org/why-is-data-science-so-famous/
+
+
+    Machine Learning. (2021, June 29). IBM. https://www.ibm.com/za-en/cloud/learn/machine-learning
+
+
+    Machine Learning: *What it is and why it matters*. (n.d.). SAS Africa. https://www.sas.com/en_za/insights/analytics/machine-learning.html
+
+
+    Team, T. (2021, September 28). *Python Advantages and Disadvantages – Step in
+    the right direction*. TechVidvan. https://techvidvan.com/tutorials/python-advantages-and-disadvantages/
+
+
+    Adakkanmarveettil, J. (2021, April 21). *Benefits Of Learning Python: A Simplified
+    Guide For 2021*. Jigsaw Academy. https://www.jigsawacademy.com/blogs/career/benefits-of-learning-python'
+  mdcn: '![](img/b532255dd736d5afc755a8f5aa0a76d7_28_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_29_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_30_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_31_0.png)
+
+
+    立即点击此处获取您的有声书
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_32_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_33_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_34_0.png)
+
+
+    [立即点击此处获取您的有声书](https://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_35_0.png)
+
+
+    [立即点击此处获取您的有声书](http://)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_36_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_37_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_38_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_39_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_40_0.png)
+
+
+    立即点击此处获取您的有声书
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_41_0.png)
+
+
+    立即点击此处获取您的有声书
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_42_0.png)
+
+
+    [点击此处获取您的有声书](http://example.com)
+
+
+    ## 成人手工套装
+
+
+    皮革工艺与钩针编织桌垫
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_0.png)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_1.png)
+
+
+    MAGNUS D''JANGO
+
+
+    [点击此处获取您的有声书](#)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_44_0.png)
+
+
+    [点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_45_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_46_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_47_0.png)
+
+
+    [立即点击此处获取您的有声书](http://placeholder)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_48_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_49_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_50_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_51_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_52_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_53_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_54_0.png)
+
+
+    立即点击此处获取您的有声书
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_55_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_56_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_57_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_58_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_59_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_60_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_61_0.png)
+
+
+    [立即点击此处获取您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_62_0.png)
+
+
+    [点击此处下载您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_63_0.png)
+
+
+    [立即点击此处下载您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_64_0.png)
+
+
+    [立即点击此处下载您的有声书](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_65_0.png)
+
+
+    [立即点击此处获取您的有声书。](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_66_0.png)
+
+
+    立即点击此处获取您的有声书访问权限
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_67_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_68_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_69_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_70_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_71_0.png)
+
+
+    [点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_72_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_73_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_74_0.png)
+
+
+    [立即点击此处获取您的有声书访问权限](http://example.com)
+
+
+    ## 参考文献
+
+
+    CodeWizardsHQ, T. (2021, August 10). *22 Best Free & Paid Coding Websites for
+    Kids*. CodeWizardsHQ. https://codewizardshq.com/coding-websites-for-kids/
+
+
+    freeCodeCamp.org. (2020, June 2). *Python for Data Science - Course for Beginners
+    (Learn Python, Pandas, NumPy, Matplotlib)* [Video]. YouTube. https://www.youtube.com/watch?v=LHBE6Q9XlzI&feature=youtu.be
+
+
+    Why is *Data Science So Famous*? (2021, October 20). Imarticus Learning. https://blog.imarticus.org/why-is-data-science-so-famous/
+
+
+    Machine Learning. (2021, June 29). IBM. https://www.ibm.com/za-en/cloud/learn/machine-learning
+
+
+    Machine Learning: *What it is and why it matters*. (n.d.). SAS Africa. https://www.sas.com/en_za/insights/analytics/machine-learning.html
+
+
+    Team, T. (2021, September 28). *Python Advantages and Disadvantages – Step in
+    the right direction*. TechVidvan. https://techvidvan.com/tutorials/python-advantages-and-disadvantages/
+
+
+    Adakkanmarveettil, J. (2021, April 21). *Benefits Of Learning Python: A Simplified
+    Guide For 2021*. Jigsaw Academy. https://www.jigsawacademy.com/blogs/career/benefits-of-learning-python'
+  merge: 0
+  raw:
+  - '[PAGE 28]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_28_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 29]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_29_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 30]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_30_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 31]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_31_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  - '[PAGE 32]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_32_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 33]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_33_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 34]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_34_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](https://example.com)'
+  - '[PAGE 35]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_35_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://)'
+  - '[PAGE 36]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_36_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 37]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_37_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 38]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_38_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 39]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_39_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 40]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_40_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  - '[PAGE 41]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_41_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  - '[PAGE 42]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_42_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 43]
+
+
+    # # CRAFT BUNDLE FOR ADULTS
+
+
+    LEATHER CRAFT AND CROCHET DOILIES
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_0.png)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_1.png)
+
+
+    MAGNUS D''JANGO
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](#)'
+  - '[PAGE 44]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_44_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 45]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_45_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 46]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_46_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 47]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_47_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://placeholder)'
+  - '[PAGE 48]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_48_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 49]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_49_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 50]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_50_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 51]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_51_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 52]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_52_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 53]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_53_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 54]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_54_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  - '[PAGE 55]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_55_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  - '[PAGE 56]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_56_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  - '[PAGE 57]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_57_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  - '[PAGE 58]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_58_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  - '[PAGE 59]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_59_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 60]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_60_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 61]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_61_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 62]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_62_0.png)
+
+
+    [CLICK HERE TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 63]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_63_0.png)
+
+
+    [CLICK HERE NOW TO DOANLOAD YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 64]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_64_0.png)
+
+
+    [CLICK HERE NOW TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 65]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_65_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK.](http://example.com)'
+  - '[PAGE 66]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_66_0.png)
+
+
+    CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK'
+  - '[PAGE 67]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_67_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 68]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_68_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 69]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_69_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 70]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_70_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 71]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_71_0.png)
+
+
+    [CLICK HERE TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 72]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_72_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 73]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_73_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 74]
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_74_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  - '[PAGE 75]
+
+
+    # References
+
+
+    odeWizardsHQ, T. (2021, August 10). 22 *Best Free & Paid Coding Websites for Kids*.
+    CodeWizardsHQ. https://codewizardshq.com/coding-websites-for-kids/
+
+
+    eeCodeCamp.org. (2020, June 2). *Python for Data Science - Course for Beginners
+    (Learn Python, Pandas, NumPy, Matplotlib)* [Video]. YouTube. https://www.youtube.com/watch?v=LHBE6Q9XlzI&feature=youtu.be
+
+
+    hy is *Data Science So Famous*? (2021, October 20). Imarticus Learning. https://blog.imarticus.org/why-is-data-science-so-famous/
+
+
+    lachine Learning. (2021, June 29). IBM. https://www.ibm.com/za-en/cloud/learn/machine-learning
+
+
+    lachine Learning: *What it is and why it matters*. (n.d.). SAS Africa. https://www.sas.com/en_za/insights/analytics/machine-learning.htmlM
+
+
+    eam, T. (2021, September 28). *Python Advantages and Disadvantages – Step in the
+    right direction*. TechVidvan. https://techvidvan.com/tutorials/python-advantages-and-disadvantages/
+
+
+    adakkanmarveettil, J. (2021, April 21). *Benefits Of Learning Python: A Simplified
+    Guide For 2021*. Jigsaw Academy. https://www.jigsawacademy.com/blogs/career/benefits-of-learning-python'
+pages:
+- img_proc: true
+  md: '# DATA SCIENCE WITH PYTHON
+
+
+    # PYTHON
+
+
+    # FOR
+
+
+    # DATA SCIENCE
+
+
+    PYTHON DATA SCIENCE
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_0_0.png)
+
+
+    MAGNUS D''JANGO'
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_1_0.png)
+
+
+    # # Python for Data Science
+
+
+    Build Your Python Data Science Skills
+
+
+    Magnus D’Jango'
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: '# © Copyright 2021 - All rights reserved.
+
+
+    The content contained within this book may not be reproduced, duplicated or transmitted
+    without direct written permission from the author or the publisher.
+
+
+    Under no circumstances will any blame or legal responsibility be held against
+    the publisher, or author, for any damages, reparation, or monetary loss due to
+    the information contained within this book, either directly or indirectly.
+
+
+    # Legal Notice:
+
+
+    This book is copyright protected. It is only for personal use. You cannot amend,
+    distribute, sell, use, quote or paraphrase any part, or the content within this
+    book, without the consent of the author or publisher.
+
+
+    # Disclaimer Notice:
+
+
+    Please note the information contained within this document is for educational
+    and entertainment purposes only. All effort has been executed to present accurate,
+    up to date, reliable, complete information. No warranties of any kind are declared
+    or implied. Readers acknowledge that the author is not engaged in the rendering
+    of legal, financial, medical or professional advice. The content within this book
+    has been derived from various sources. Please consult a licensed professional
+    before attempting any techniques outlined in this book.
+
+
+    By reading this document, the reader agrees that under no circumstances is the
+    author responsible for any losses, direct or indirect, that are incurred as a
+    result of the use of the information contained within this document, including,
+    but not limited to, errors, omissions, or inaccuracies.'
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: "# Table of Contents\n\n+   - [Introduction](#)\n    - [Python for Data Science](#)\n\
+    \        - [Data Science and Data Analysis](#)\n- [Chapter 1: Data Science for\
+    \ Business](#)\n    - [Python Used in Businesses](#)\n        - [The Importance\
+    \ Using Python in Businesses](#)\n- [Chapter 2: Data Science Projects with Python](#)\n\
+    \    - [Ideas for Python Data Science Projects](#)\n- [Chapter 3: Data Science\
+    \ and Machine Learning](#)\n    - [Data Science vs. Machine Learning](#)\n   \
+    \     - [Python Machine Learning](#)\n- [Chapter 4: Python Programming for Kids](#)\n\
+    \    - [Benefits of Python Programming](#)\n        - [Python Software and Games](#)\n\
+    - [Chapter 5: History of Python Programming](#)\n    - [The Origin of Python](#)\n\
+    \        - [Impact of Python](#)\n- [Conclusion](#)\n- [References](#)\n\n# Your\
+    \ FREE Gift\n\nI have something for you. It won’t cost you a dime. This is a FREE\
+    \ 40-page PDF guide. I’d like you to have free copies with my compliments."
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: 'You can grab Your copy by clicking on the following link and joining my mailing
+    list.
+
+
+    # FREE BOOKS
+
+
+    https://imris-kdp-publishing.com/
+
+
+    Before we jump into this Book, I’d like to express my thanks. I realize there
+    are many books on this subject that you could otherwise spend your time reading.
+    You’re taking a chance on me. I appreciate it. Giving you a FREE PDF copy of this
+    amazing guide is my way of showing that appreciation.
+
+    On that note, let’s dig in. You’re going to love what’s coming your way in the
+    following pages.'
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: '# Introduction
+
+
+    Python has recently risen to prominence as one of the world''s most popular programming
+    languages. It''s utilized in everything from machine learning to website development
+    and software testing. It is suitable for both developers and non-developers. Python
+    is a computer programming language that is frequently used to create websites
+    and applications, automate operations, and undertake data analysis. Python is
+    a general-purpose programming language, which means it can be used to develop
+    a wide range of applications and isn''t specialized for any particular problem.
+    This versatility, along with its ease of use for beginners, has made it one of
+    the most popular programming languages today. According to a poll done by industry
+    analysis firm RedMonk, it will be the most popular programming language among
+    developers in 2020.'
+  merge: -1
+  pgno: 5
+- img_proc: true
+  md: '# Python for Data Science
+
+
+    Python is frequently used for website and software development, task automation,
+    data analysis, and data visualization. You can build programs for a variety of
+    purposes, such as making a career, solving a challenging data analysis challenge,
+    having fun, or assisting someone else in addressing a problem. Python has become
+    a data science industry standard, allowing data analysts and other professionals
+    to utilize the language to do complicated statistical computations, produce data
+    visualizations, design machine learning algorithms, handle and analyze data, and
+    accomplish other data-related activities. Python can create a broad variety of
+    data visualizations, including line and bar graphs, pie charts, histograms, and
+    3D plots.
+
+
+    TensorFlow and Keras are two Python frameworks that let coders develop programs
+    for data analysis and machine learning more rapidly and effectively. We will look
+    at why Python is so popular in the burgeoning data science field, as well as how
+    you might utilize it in your big data and machine learning projects.
+
+
+    # Data Science and Data Analysis
+
+
+    The primary distinction between a data analyst and a data scientist is that the
+    former seeks useful insights from existing data, whilst the latter is more concerned
+    with the hypotheticals, the what-ifs. Data analysts manage the day-to-day, utilizing
+    data to answer queries, whereas data scientists aim to forecast the future and
+    frame those predictions in new questions. To put it another way, data analysts
+    focus on the here and now, whereas data scientists extrapolate what could be.
+    The distinctions between the two specialties are frequently blurred, which is
+    why the benefits that Python bestows on data science might be the same ones obtained
+    by data analysis.
+
+
+    Data analysts, on the other hand, should be familiar with spreadsheet'
+  merge: -1
+  pgno: 6
+- img_proc: true
+  md: applications, such as Excel. Professionals working with data science applications
+    do not want to be mired down by complex programming requirements. Python is popular
+    among newer data scientists because of its ease of use, which makes it accessible.
+    Python is so popular that a surprising 48 percent of data scientists with five
+    or fewer years of expertise consider it their favorite programming language.
+  merge: -1
+  pgno: 7
+- img_proc: true
+  md: '# Chapter 1: Data Science for Business
+
+
+    Python simplifies things for everyone; it is widely used and is one of the top
+    programming languages for data analysis, web development, system administration,
+    developing automation scripts, and other applications. Python provides users with
+    the ability to save, read, and manipulate data immediately. It also features a
+    large and expanding ecosystem of open-source packages and libraries.
+
+
+    Python may be used in practically any area, including healthcare, finance, technology,
+    and consulting. Machine learning algorithms written in Python are being used in
+    the healthcare industry to prevent and diagnose disease, as well as to optimize
+    hospital operations. With the use of internet of things (IoT) technology, farmers
+    utilize Python to forecast agricultural yields and control crop diseases and pests.
+    Python is one of the most popular business analytics languages today, and it is
+    growing at an astounding rate. It is widely regarded as one of the easiest programming
+    languages to read and learn since its programming syntax is basic and its instructions
+    are similar to those of the English language.'
+  merge: -1
+  pgno: 8
+- img_proc: true
+  md: '# Python Used in Businesses
+
+
+    Python and other open-source programming languages, such as R, are rapidly replacing
+    Excel, which isn''t scalable for today''s corporate demands. For many years, Excel
+    has been the de facto decision engine for businesses. However, it was designed
+    for a world in which datasets were modest, real-time information was not required,
+    and cooperation was not as vital. Open-source programming languages may assist
+    businesses in making better use of their data, and many professions increasingly
+    demand coding ability to be data literate.
+
+
+    According to Chris Cardillo, in 2016, a data scientist, "if someone spends more
+    than four hours a day on Excel, they will surely profit from learning Python/R."
+    Evaluating your workforce via this perspective is beneficial because it compares
+    the requirement for programming to a readily apparent trend in the workplace.
+    Chris became a data scientist because of his ability to enhance job results using
+    open-source tools. One of the fundamental purposes of business analytics is to
+    describe what has occurred so that patterns and measurements can be evaluated
+    across time. This is known as descriptive analytics, and it is normally carried
+    out by data analysts.
+
+
+    Data analysts frequently use Python to describe and categorize existing data.
+    They do exploratory data analysis, which involves profiling the data, visualizing
+    the results, and making observations to determine the next steps in the investigation.
+    Python is used to manage data through libraries such as pandas, simplify operations,
+    and produce visualizations using Matplotlib.
+
+
+    # The Importance Using Python in Businesses
+
+
+    Another goal of business analytics is to plan for the future by forecasting what
+    will occur. This is referred to as predictive analytics. Python is increasingly
+    becoming the machine learning language of choice, and it is used to build models
+    for Bayesian networks, decision trees, and much more.'
+  merge: -1
+  pgno: 9
+- img_proc: true
+  md: 'TensorFlow is a prominent Python framework used by many data scientists to
+    easily access a variety of supervised and unsupervised machine learning methods.
+
+
+    Prescriptive analytics, also known as decision science, is the ultimate stage
+    of business analytics that predicts what, when, and why certain events will occur—and
+    then decides what to do with that knowledge. It employs data in the decision-making
+    process. Cassie Kozyrkov, Chief Data Scientist at Google Cloud, explores the connection
+    between decision intelligence and data science in her DataFramed podcast. Decision
+    scientists focus their data analysis around business concerns and employ many
+    of the same methodologies and tools as data scientists. Their purpose is to make
+    insights useful, as a result, their models and visualization approaches must be
+    designed to express those insights. Python is frequently used to construct predictive
+    analytics tools, such as deep learning, which employs artificial neural networks
+    to optimize results.'
+  merge: -1
+  pgno: 10
+- img_proc: true
+  md: '# Chapter 2: Data Science Projects with Python
+
+
+    With the exponential growth of artificial intelligence (AI), businesses are keen
+    to recruit experienced data scientists to help them develop. Doing projects on
+    data science is beneficial and develops your skills. Data science is a prospering
+    job path for this generation. More need for data scientists is increasing in the
+    industry. It has recently been estimated that demand will multiply several times
+    over in the following years. As a result, if you are new to data science, the
+    best thing you can do is work on some real-time data science project ideas. If
+    you want to know what it''s like to be a professional in data science after gaining
+    some solid theoretical knowledge, now is the time to conduct some practical tasks.
+
+
+    We promise you that the more you practice with data science projects, the faster
+    you will progress towards being a competent data scientist professional. As a
+    result, participating in actual data science projects will improve your knowledge,
+    technical abilities, and general confidence. Why is this so? Because the interviewer
+    will understand that you are serious about a data science job.
+
+
+    Your real-time experience on live data science projects will give you a firm grasp
+    of data science trends and technology. So, get your hands on real-time data science
+    projects and you will see how useful it will be for your rapid career progress.
+    The following steps will explain the process of a data science project.
+
+
+    **Step 1: Define a Problem Statement**
+
+    You must first describe the problem you''re attempting to address. At this point,
+    you should be clear on your project''s goals.
+
+
+    **Step 2: Gathering Data**
+
+    As the name implies, at this step you must collect all the data that is required
+    to answer the problem. Data collection is difficult since most of the time you
+    will not discover data ready for you in a database. Instead, you''ll have to go
+    out and get the data yourself or scrape it off the internet.'
+  merge: -1
+  pgno: 11
+- img_proc: true
+  md: '# Step 3: Clean Up the Data
+
+
+    If you ask a data scientist what their least favorite procedure in data science
+    is, they would most likely say data cleaning. The practice of deleting redundant,
+    missing, duplicate, and superfluous data is known as data cleansing. This stage
+    is regarded as one of the most time-consuming in data science. However, to avoid
+    incorrect predictions, any discrepancies in the data must be removed.
+
+
+    # Step 4: Data Exploration and Analysis
+
+
+    When you''ve finished cleaning up the data, it''s time to channel your inner Sherlock
+    Holmes. You must find patterns and trends in the data at this stage of the data
+    science life-cycle. This is where you may glean important information and investigate
+    the data''s behavior.
+
+
+    # Step 5: Data Modeling
+
+
+    This stage focuses on developing a model that best answers your challenge. This
+    stage is always preceded by a procedure known as data splicing, in which you divide
+    the whole data set into two proportions. The model is then built using the training
+    data set, and it is ultimately evaluated using the test data set.
+
+
+    # Step 6: Optimize and Deploy
+
+
+    This is the final phase of the data science life-cycle. At this point, you must
+    attempt to increase the data model''s efficiency so that it can generate more
+    accurate predictions. The model will eventually be deployed in a production or
+    production-like environment for final user acceptance.'
+  merge: -1
+  pgno: 12
+- img_proc: true
+  md: '# Ideas for Python Data Science Projects
+
+
+    Most real-world tasks you will solve in the future, as well as some of the projects
+    covered in this article, will necessitate an EDA (exploratory data analysis).
+    This stage is critical in any data science project since it allows you to make
+    sense of your data and gain meaningful insights using visualization tools.
+
+
+    EDA also aids in identifying unexpected outcomes and outliers in your data. Graphs
+    like the histogram, boxplot, and barplot, for example, will assist you in identifying
+    outliers so that you may eliminate them and do a better analysis. These are the
+    most popular data science ideas used to improve your skill.
+
+
+    1. Emotional Intelligence
+
+    The first job on this list will be to create a machine learning model that predicts
+    the emotion of a movie review. Sentiment analysis is a natural language processing
+    (NLP) approach used to detect whether the input is positive, negative, or neutral.
+    It is beneficial to businesses since it allows them to grasp their consumers''
+    overall thoughts.
+
+
+    2. Detection of Fake News
+
+    Fake news detection is likely the most user-friendly detection project. Fake news
+    is widely disseminated on the internet. This causes widespread concern and alarm
+    among the general public. This is why it is critical to determine the veracity
+    of the information. Fortunately, we can complete this data science assignment
+    using Python.
+
+
+    3. Conversational interfaces
+
+    A chatbot is just a program that mimics human interaction by using voice instructions
+    or text dialogues. Advanced chatbots are created using artificial intelligence
+    and are found in most messaging apps on your phone.
+
+
+    4. Prediction of Customer Churn'
+  merge: -1
+  pgno: 13
+- img_proc: true
+  md: 'Customer churn is the rate at which a company''s customers discontinue doing
+    business with it. This is the proportion of customers that cancel their memberships
+    within a specified period.
+
+
+    # 5. Identification of Credit Card Fraud
+
+
+    If you want to make this job a little more difficult, you might try credit card
+    fraud detection. Credit card fraud costs both consumers and businesses billions
+    of dollars each year, and fraudsters are constantly looking for new methods to
+    execute these illicit acts. As a result, fraud detection systems have become critical
+    for banks to reduce losses.'
+  merge: -1
+  pgno: 14
+- img_proc: true
+  md: '# Chapter 3: Data Science and Machine Learning
+
+
+    At its core, data science is a discipline of study that seeks to extract meaning
+    and insights from data using a scientific method. Data science, according to Dr.
+    Thomas Miller of Northwestern University, 2018, is "a blend of information technology,
+    modeling, and business management." Universities have recognized the value of
+    data science and have developed online data science degree programs. Machine learning,
+    on the other hand, refers to a collection of approaches used by data scientists
+    to teach computers to learn from data. These strategies generate products that
+    work well without the need for explicit rules to be programmed. Both data science
+    and machine learning are prominent buzzwords these days. These two phrases are
+    frequently used interchangeably, although they are not synonyms. Although machine
+    learning is included in data science, it is a large area with many distinct technologies.'
+  merge: -1
+  pgno: 15
+- img_proc: true
+  md: '# Data Science vs. Machine Learning
+
+
+    **Data Science:**
+
+
+    Massive volumes of data have been generated as a result of the proliferation of
+    smartphones and the digitalization of so many aspects of daily life. Simultaneously,
+    the persistence of Moore''s Law, the assumption that computer power will drastically
+    rise in power and relative cost over time, has made inexpensive computing power
+    broadly available. Data science serves as a bridge between these two technologies.
+    Data scientists may gain more insight from data than ever before by integrating
+    these components.
+
+
+    The study of data science necessitates a one-of-a-kind set of skills and expertise.
+    A good data scientist is proficient in programming languages such as R and Python,
+    understands statistical methodologies, and has the expertise to apply these abilities
+    to real-world situations. A master''s degree in data science will help you improve
+    your existing skill and prepare you for a lengthy career in this ever-growing
+    industry.
+
+
+    Though it may seem simple, data science is dependent on data. The availability
+    of enormous datasets and cheap computer power has fueled the tremendous expansion
+    of data science. Only with these resources can data science be productive. Small
+    datasets, unstructured data, and erroneous data can waste a lot of effort, resulting
+    in models that provide meaningless or misleading findings. Data science will fail
+    if the data does not capture the true source of variance.
+
+
+    **Machine Learning:**
+
+
+    While machine learning appears to be capable of answering every query, it is not
+    all powerful. Machine learning algorithms are now more capable than ever in producing
+    valuable outcomes with minimum human interaction. However, engineers and programmers
+    may still be required to limit and optimize these algorithms to function in new
+    challenges. There are also a slew of issues that machine learning isn''t especially
+    adept at resolving. If a traditional program or equation can solve a problem,
+    adding machine learning'
+  merge: -1
+  pgno: 16
+- img_proc: true
+  md: 'may complicate, rather than simplify, the process.
+
+
+    Machine learning is being used in a variety of sectors. Cutting expenses by allowing
+    a machine learning algorithm to make judgments can be a profitable solution to
+    a variety of issues. The use of these approaches in businesses, such as financing,
+    employment, and medical, raises serious ethical considerations.
+
+
+    These biases may be disguised because machine learning algorithms work without
+    clear guidelines. Some machine learning algorithms are currently “black boxes:”
+    We know what goes in and what comes out, but not how it got there. Google is researching
+    to improve understanding of how neural networks think. However, this research
+    may need to be expanded to address data bias and other ethical difficulties with
+    machine learning.
+
+
+    Data science is a broad, diverse discipline that uses vast volumes of data and
+    processing capacity to generate insights. Machine learning is one of the most
+    interesting tools in current data science.
+
+
+    # Python Machine Learning
+
+
+    Machine learning''s function is to detect patterns in data. A machine learning
+    engineer is in charge of obtaining, processing, refining, cleaning, organizing,
+    and interpreting data to create intelligent algorithms. Python is simple to learn.
+    Because linear algebra and calculus principles may be so hard, they need the greatest
+    amount of work. Python is easy to implement, which allows machine learning developers
+    to evaluate ideas rapidly.
+
+
+    Python is quickly becoming the most used programming language on the planet. Python
+    is the programming language of choice for many well-known organizations, like
+    Facebook, Google, Quora, Amazon, and Netflix, to mention a few. This is due to
+    its simplicity, adaptability, and ease of maintenance. It''s widely employed in
+    some of the most intriguing and cutting-edge technologies, including machine learning,
+    artificial intelligence, and robots. Furthermore, Python is becoming the most
+    popular introductory language at colleges. It''s also regularly acquired by experienced
+    developers looking to expand their skill set. The more businesses and individuals
+    that'
+  merge: -1
+  pgno: 17
+- img_proc: true
+  md: 'utilize Python, the more their business will be easier for them.
+
+
+    One of the primary reasons Python is the favored language for machine learning
+    is its extensive library support. A library is a collection of functions and procedures
+    that may be used by a computer language. Having access to diverse libraries enables
+    developers to do difficult tasks without having to rewrite several lines of code.
+    Because machine learning is strongly reliant on mathematical optimization, probability,
+    and statistics, Python modules make it easier for data scientists to conduct diverse
+    investigations. Here are some libraries that you can use with Python:
+
+
+    +   - Pandas is a high-level data structuring and analysis tool.
+
+    - Keras is a deep learning platform.
+
+    - Matplotlib is for creating 2D plots, histograms, charts, and so on.
+
+    - StatsModels is for statistical techniques, data exploration, and other purposes.
+
+
+    Testing is a crucial element of software development. Python for machine learning
+    can operate on virtually any platform, including Windows, macOS, Linux, Unix,
+    etc. Why is this important? It makes testing a breeze because you can run tests
+    on whatever platform you choose. All your developers need to do is utilize a tool
+    like PyInstaller to prepare their code to operate on multiple platforms. Python
+    for machine learning will save you a significant amount of time and money.
+
+
+    There is a global shortage of programmers. Python is a simple language to learn,
+    with a low entrance barrier. What does it imply? More data scientists can master
+    it quickly, and as a result, they can get involved in machine learning projects.
+    Python, believe it or not, is remarkably close to the English language, making
+    it easy to learn. You can comfortably work with complicated systems because of
+    their simple phrase structure.'
+  merge: -1
+  pgno: 18
+- img_proc: true
+  md: '# Chapter 4: Python Programming for Kids
+
+
+    The ability to code is becoming increasingly important in today''s environment.
+    Coding is no longer limited to computer scientists and programmers; it is now
+    available to everyone. It is also seen as a vital skill to have in any employment.
+    Kids who are thinking about their future and want to learn code may find choosing
+    which specific code to learn a daunting challenge. But one language is exactly
+    in the middle. Python is recommended for youngsters since it is both simple to
+    learn and extensively utilized in the real world. Python is suitable for children
+    since some languages employ a blend of symbols and acronyms. These are known as
+    “block” languages. A block programming language, such as Scratch, is an example.
+    Although Scratch is appropriate for primary school students, it is quickly outgrown.
+    That is not the case with Python, which drives YouTube, the world''s second-largest
+    search engine. Python is used by scientists to work with massive data collections.
+
+
+    Python is a wonderful choice for youngsters since it is surprisingly simple to
+    learn. It was designed to be more legible and intuitive than other back-end programming
+    languages.
+
+
+    Data types, variables, functions, loops, and modules are the five essential principles
+    that your youngster may master to develop a good foundation in Python.
+
+
+    A data type is a form of data categorization that instructs the compiler on how
+    to use a piece of data. It specifies the values that an object can have and the
+    operations that can be done on it. Most programming languages provide fundamental
+    data types like integers, characters, and booleans.
+
+
+    Variables are containers that contain a value, such as text or a number. You may
+    recall these from math class. Variables are useful because they can be readily
+    reused and altered.
+
+
+    When called, a function is a piece of code that acts. You may pass data into a
+    function by passing parameters. As a result, a function can return data.'
+  merge: -1
+  pgno: 19
+- img_proc: true
+  md: 'A loop is a section of code that repeats itself. There are two kinds of loops
+    in Python: For loops and while loops. A for loop, similar to a list, repeats a
+    set of commands over a sequence of data.'
+  merge: -1
+  pgno: 20
+- img_proc: true
+  md: '# Benefits of Python Programming
+
+
+    Richard Feynman, one of the twentieth century''s most talented scientists and
+    instructors, devised the Feynman Technique, an effective learning approach. The
+    Feynman Technique''s basic principle is that "to learn anything fully, you should
+    strive to teach it to someone else." As a result, topics that you don''t fully
+    understand become clear, allowing you to simply pinpoint areas that require improvement.
+    Kids may improve their coding abilities by educating others, whether they are
+    presenting ideas to their classmates or to teach adults. The whiteboard is an
+    excellent teaching tool.
+
+
+    Children who study Python can enhance and grow a variety of aspects of their educational
+    curriculum, including arithmetic, writing, and creativity. Python may also help
+    your youngsters enhance their writing abilities. This will help students build
+    a more concise and disciplined manner of delivering stories in English.
+
+
+    It will also help them solve problems. Python guides them through the process
+    of developing efficient and easy solutions through critical thinking. Coding helps
+    children to visualize more abstract ideas in a pleasant way that allows them to
+    apply mathematics to real-world issues, which will benefit them in arithmetic.
+
+
+    # Python Software and Games
+
+
+    There are several options for children to learn Python or any other language,
+    such as coding websites, applications, and games. With so many tools accessible,
+    it might be tough to select the most effective ones.
+
+
+    Motivation is an essential component of effective learning. Without the right
+    incentives, students might get bored and quit a topic before they''ve mastered
+    it. As a result, gamification is now widely used in both online and face-to-face
+    classes. Leader boards, competitions, and awards are excellent ways to keep children''s
+    attention while teaching them everything from algebra to'
+  merge: -1
+  pgno: 21
+- img_proc: true
+  md: 'Python programming. Look for gamification while looking for online Python classes,
+    boot camps, and live workshops for your youngster.
+
+
+    When learning about Python, some children become overwhelmed and frustrated. The
+    aim is to ease children into Python learning by introducing little amounts of
+    material at a time. It''s much better if the material is structured in a very
+    visual style. Children must practice gaining confidence. Python programming, like
+    any other talent, demands regular practice. Children who utilize their Python
+    abilities to construct projects and solve issues regularly will retain their knowledge.
+    Those who do not are likely to forget the majority of what they have learned in
+    a short period. It will also help them solve problems. Python guides them through
+    the process of developing efficient and easy solutions through critical thinking.
+    Coding helps children to visualize more abstract ideas in a pleasant way that
+    allows them to apply mathematics to real-world issues, which will benefit them
+    in arithmetic.
+
+
+    Kids can remember playing a game, and here are the best Python Programming games
+    for them:
+
+
+    # CheckIO:
+
+
+    In this browser-based game, children learn about Python before attempting to complete
+    "missions" using their code.
+
+
+    # CodeCombat:
+
+
+    Kids learn to write in Python by playing a game called CodeCombat. There is no
+    requirement for prior coding experience, however, gamers may begin programming
+    immediately. The game includes simple instructions for building code that moves
+    a character around on the screen. The visuals are on par with what youngsters
+    are used to seeing in other video games.
+
+
+    # PyGame:
+
+
+    In this collection of simple programming classes, aspiring coders may create a
+    game. All of the code is supplied in a step-by-step format for children to follow.
+    Inquisitive children may want to experiment with different portions of it to see
+    what occurs. Scary PyGame is introduced to students through the game Spot the
+    Difference. PyGame is a Python file library designed'
+  merge: -1
+  pgno: 22
+- img_proc: true
+  md: 'specifically for game development, for those children interested in creating
+    games.
+
+
+    Coding is one of the most in-demand employment abilities, it''s no longer a mystery
+    that it makes for a solid career. Coding jobs pay well, and the work of a programmer
+    is widely visible across a variety of sectors, making it an all-around terrific
+    profession. Python offers a lot of intriguing and important applications ranging
+    from encryption to artificial intelligence to machine learning and much more.
+    Teaching your children Python programming will help them in the future.'
+  merge: -1
+  pgno: 23
+- img_proc: true
+  md: '# Chapter 5: History of Python Programming
+
+
+    Python is a popular, object-oriented, high-level programming language with dynamic
+    semantics. Python''s simple and concise syntax promotes readability, reducing
+    the cost of system maintenance. Python allows modules and packages, which promotes
+    program modularity and code reuse. The Python interpreter and the substantial
+    standard library are free to use and distribute in source or binary form for all
+    major platforms.
+
+
+    Python is frequently adopted by programmers because of the improved productivity
+    it offers. When the interpreter detects an error, it throws an exception. The
+    interpreter produces a stack trace if the program does not catch the exception.
+    The debugger is developed in Python, demonstrating the language''s capacity for
+    introspection.'
+  merge: -1
+  pgno: 24
+- img_proc: true
+  md: '# The Origin of Python
+
+
+    Guido van Rossum at Centrum Wiskunde & Informatica in the Netherlands invented
+    Python in the late 1980s as a successor to the ABC programming language, which
+    was influenced by SETL and capable of exceptional handling and interface with
+    the Amoeba operating system. Van Rossum was the project''s main developer until
+    July 12, 2018, when he announced his permanent vacation from his responsibilities
+    as Python''s "Benevolent Dictator For Life," a title bestowed upon him by the
+    Python community to reflect his long-term commitment as the project''s chief decision-maker.
+
+
+    # Impact of Python
+
+
+    While Python continues to draw new users at a rapid pace, some in the community
+    anticipate obstacles ahead, as well as a need for Python to develop to remain
+    relevant. At 2020 Python Language Summit, BeeWare co-founder Russell Keith-Magee
+    said, “We’re getting fairly close to this goal. Thanks to a recent grant from
+    the PSF, the Android back end, which has historically lagged behind, has undergone
+    rapid progress over the last few months. We’ve also had some really good recent
+    community contributions improving the Windows back end.”
+
+
+    Keith-Magee, whose BeeWare project intends to make it feasible to develop a single
+    Python program and have it run anywhere, reeled off a laundry list of Python''s
+    existing issues with supporting platforms other than ordinary x86 PCs. “I''m delighted
+    Eric is still working on it because I believe it''s vital to work. Even unsuccessful
+    initiatives that enable multi-threaded Python programs to function over many cores,
+    such as The Gilectomy, are teaching him valuable lessons about how Python might
+    improve at spreading workloads across cores.”
+
+
+    The Python community is also working to update the language''s standard library
+    of built-in code, recently publishing a proposal to remove old modules'
+  merge: -1
+  pgno: 25
+- img_proc: true
+  md: 'from the library, addressing some recent comments about the status of Python''s
+    standard library. The library is widely regarded as one of Python''s strengths
+    since it can be used to do a wide range of everyday tasks, which is why Python
+    is referred to as having “batteries included.” A discussion in 2020 Python Language
+    Summit, however, questioned whether Python would be better served by allowing
+    individuals to choose code libraries from the PyPI repository rather than having
+    functionality included with the language as the standard library. There are also
+    concerns about whether the composition of the bodies overseeing the language''s
+    development, Python core developers, and the Python Steering Council will better
+    reflect the diverse user base of Python users in 2019.
+
+
+    “When we hear about Python or PyLadies, we think about individuals in North America
+    or Canada, when in reality, there are large user bases in other areas of the world,”
+    Nick Heath said. Nick stated that he wants to see it happen and that everyone
+    needs to do their part. Ultimately, despite the joking image of a benevolent dictator
+    overseeing things, the ideas that have molded Python in recent years, according
+    to Warsaw, have sprouted forth from the community and from individuals pushing
+    what''s possible with Python by opening the door to new uses. It''s coming up
+    from the community rather than being a top-down type of thing, he explains. When
+    you have numerous individuals working on massive codebases, having this extra
+    layer of security is more than just a good thing to have.
+
+
+    Van Rossum is certain that the community-driven growth of the language will continue
+    to be effective now that the steering committee is in place and there is a greater
+    user base than ever before. There is a robust core developer community that now
+    has a new governance framework, and so I think we''re better equipped for whatever
+    demands are made of Python as a language to adapt, he adds, citing the community''s
+    deep expertise in certain elements of Python. “If anybody has any concerns about
+    the Python community''s capacity to continue to uncover unanticipated new uses
+    for the language, Warsaw points to Python''s part in capturing the first ever
+    photograph of a black hole.” Nick Heath stated.'
+  merge: -1
+  pgno: 26
+- img_proc: true
+  md: '# Conclusion
+
+
+    Data is a critical component of every firm or corporation. To uncover information
+    that is helpful for corporate decision-making, it is necessary to gather, handle,
+    and evaluate data flow in a fast and correct manner. The data science sector is
+    developing at a rapid pace. The volume of data might be considerable, making information
+    management complicated and time-consuming. Python is a popular programming language
+    in scientific computing because it includes massive data-oriented feature packages
+    that help speed up and simplify data processing, saving time. Python is the best
+    programming language for data science, business, and machine learning, and it
+    is also simple to learn. Expand your knowledge by learning data science with Python,
+    it will open many doors.
+
+
+    # Your FREE Gift
+
+
+    You can grab Your copy by clicking on the following link and joining my mailing
+    list.
+
+
+    [FREE BOOKS](https://imris-kdp-publishing.com/)
+
+
+    # Our Other Titles'
+  merge: -1
+  pgno: 27
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_28_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 28
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_29_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 29
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_30_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 30
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_31_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  merge: -1
+  pgno: 31
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_32_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 32
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_33_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 33
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_34_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](https://example.com)'
+  merge: -1
+  pgno: 34
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_35_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://)'
+  merge: -1
+  pgno: 35
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_36_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 36
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_37_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 37
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_38_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 38
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_39_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 39
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_40_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  merge: -1
+  pgno: 40
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_41_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  merge: -1
+  pgno: 41
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_42_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 42
+- img_proc: true
+  md: '# # CRAFT BUNDLE FOR ADULTS
+
+
+    LEATHER CRAFT AND CROCHET DOILIES
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_0.png)
+
+
+    ![](img/b532255dd736d5afc755a8f5aa0a76d7_43_1.png)
+
+
+    MAGNUS D''JANGO
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](#)'
+  merge: -1
+  pgno: 43
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_44_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 44
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_45_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 45
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_46_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 46
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_47_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://placeholder)'
+  merge: -1
+  pgno: 47
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_48_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 48
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_49_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 49
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_50_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 50
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_51_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 51
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_52_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 52
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_53_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 53
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_54_0.png)
+
+
+    CLICK HERE NOW TO GET YOUR AUDIOBOOK'
+  merge: -1
+  pgno: 54
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_55_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  merge: -1
+  pgno: 55
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_56_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  merge: -1
+  pgno: 56
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_57_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  merge: -1
+  pgno: 57
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_58_0.png)
+
+
+    [CLICK HERE TO GET YOUR AUDIOBOOK NOW](http://example.com)'
+  merge: -1
+  pgno: 58
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_59_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 59
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_60_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 60
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_61_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 61
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_62_0.png)
+
+
+    [CLICK HERE TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 62
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_63_0.png)
+
+
+    [CLICK HERE NOW TO DOANLOAD YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 63
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_64_0.png)
+
+
+    [CLICK HERE NOW TO DOWNLOAD YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 64
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_65_0.png)
+
+
+    [CLICK HERE NOW TO GET YOUR AUDIOBOOK.](http://example.com)'
+  merge: -1
+  pgno: 65
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_66_0.png)
+
+
+    CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK'
+  merge: -1
+  pgno: 66
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_67_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 67
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_68_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 68
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_69_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 69
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_70_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 70
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_71_0.png)
+
+
+    [CLICK HERE TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 71
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_72_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 72
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_73_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 73
+- img_proc: true
+  md: '![](img/b532255dd736d5afc755a8f5aa0a76d7_74_0.png)
+
+
+    [CLICK HERE NOW TO GET ACCESS TO YOUR AUDIOBOOK](http://example.com)'
+  merge: -1
+  pgno: 74
+- img_proc: true
+  md: '# References
+
+
+    odeWizardsHQ, T. (2021, August 10). 22 *Best Free & Paid Coding Websites for Kids*.
+    CodeWizardsHQ. https://codewizardshq.com/coding-websites-for-kids/
+
+
+    eeCodeCamp.org. (2020, June 2). *Python for Data Science - Course for Beginners
+    (Learn Python, Pandas, NumPy, Matplotlib)* [Video]. YouTube. https://www.youtube.com/watch?v=LHBE6Q9XlzI&feature=youtu.be
+
+
+    hy is *Data Science So Famous*? (2021, October 20). Imarticus Learning. https://blog.imarticus.org/why-is-data-science-so-famous/
+
+
+    lachine Learning. (2021, June 29). IBM. https://www.ibm.com/za-en/cloud/learn/machine-learning
+
+
+    lachine Learning: *What it is and why it matters*. (n.d.). SAS Africa. https://www.sas.com/en_za/insights/analytics/machine-learning.htmlM
+
+
+    eam, T. (2021, September 28). *Python Advantages and Disadvantages – Step in the
+    right direction*. TechVidvan. https://techvidvan.com/tutorials/python-advantages-and-disadvantages/
+
+
+    adakkanmarveettil, J. (2021, April 21). *Benefits Of Learning Python: A Simplified
+    Guide For 2021*. Jigsaw Academy. https://www.jigsawacademy.com/blogs/career/benefits-of-learning-python'
+  merge: -1
+  pgno: 75
+toc:
+- - '#'
+  - 使用Python进行数据科学
+- - '##'
+  - Python
+- - '###'
+  - 用于
+- - '###'
+  - 数据科学
+- - '##'
+  - Python 数据科学
+- - '###'
+  - © 版权所有 2021 - 保留所有权利。
+- - '###'
+  - 法律声明：
+- - '###'
+  - 免责声明：
+- - '###'
+  - 目录
+- - '###'
+  - 你的免费礼物
+- - '###'
+  - 免费书籍
+- - '###'
+  - 引言
+- - '##'
+  - Python 数据科学
+- - '###'
+  - 数据科学与数据分析
+- - '##'
+  - 第1章：商业数据科学
+- - '###'
+  - 商业中使用的Python
+- - '###'
+  - 在商业中使用Python的重要性
+- - '##'
+  - 第 2 章：使用 Python 的数据科学项目
+- - '###'
+  - Python 数据科学项目创意
+- - '##'
+  - 第 3 章：数据科学与机器学习
+- - '###'
+  - 数据科学 vs. 机器学习
+- - '###'
+  - Python 机器学习
+- - '##'
+  - 第四章：儿童 Python 编程
+- - '###'
+  - Python 编程的好处
+- - '###'
+  - Python 软件和游戏
+- - '##'
+  - 第五章：Python编程的历史
+- - '###'
+  - Python的起源
+- - '###'
+  - Python的影响
+- - '###'
+  - 结论
+- - '###'
+  - 您的免费礼物
+- - '###'
+  - 我们的其他著作
+- - '##'
+  - 成人手工套装
+- - '###'
+  - 参考文献

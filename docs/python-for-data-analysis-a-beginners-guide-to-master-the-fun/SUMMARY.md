@@ -1,0 +1,2 @@
++   [Python 数据分析：使用 Pandas、Numpy 和 Ipython 掌握数据科学与数据分析基础的初学者指南](README.md)
++   [Python 数据分析：使用 Pandas、Numpy 和 Ipython 掌握数据科学与数据分析基础的初学者指南](python-for-data-analysis-a-beginners-guide-to-master-the-fun.md)
