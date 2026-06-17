@@ -1,29 +1,7 @@
 
 
-# 响应式出版
+# Python in Excel 高级指南：掌握 Excel 中 Python 自动化的数据分析与财务建模
 
-# 高级Excel中的Python
-
-海登·范德波斯特
-
-# 高级Excel中的Python
-
-海登·范德波斯特
-
-响应式出版
-
-# 目录
-
-- [扉页](Title Page)
-- [第1章：Python与Excel集成简介](Chapter 1: Introduction to Python and Excel Integration)
-- [第2章：环境设置](Chapter 2: Setting Up the Environment)
-- [第3章：高级数据操作](Chapter 3: Advanced Data Manipulation)
-- [第4章：Excel中的Py函数](Chapter 4: Py Function in Excel)
-- [第5章：使用数据库](Chapter 5: Working with Databases)
-- [第6章：在Excel中使用Python进行机器学习](Chapter 6: Machine Learning in Excel with Python)
-- [第7章：在Excel中使用Python进行财务分析](Chapter 7: Financial Analysis with Python in Excel)
-- [第8章：通过自定义函数提高生产力](Chapter 8: Enhancing Productivity with Custom Functions)
-- [第9章：使用API](Chapter 9: Working with APIs)
 
 # 第1章：Python与Excel集成简介
 

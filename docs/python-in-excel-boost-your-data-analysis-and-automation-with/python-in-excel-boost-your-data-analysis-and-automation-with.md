@@ -1,23 +1,6 @@
 
 
-# 响应式发布
-
-# Python 在 Excel 中的应用
-
-海登·范德波斯特
-
-# 目录
-
-- [扉页](Title Page)
-- [第1章：Python 与 Excel 集成简介](Chapter 1: Introduction to Python and Excel Integration)
-- [第2章：环境设置](Chapter 2: Setting Up the Environment)
-- [第3章：Excel 的基础 Python 脚本](Chapter 3: Basic Python Scripting for Excel)
-- [第4章：Excel 对象模型与 Python](Chapter 4: Excel Object Model and Python)
-- [第5章：在 Excel 中使用 Python 进行数据分析](Chapter 5: Data Analysis with Python in Excel)
-- [第6章：可视化工具与技术](Chapter 6: Visualization Tools and Techniques)
-- [第7章：高级数据操作](Chapter 7: Advanced Data Manipulation)
-- [第8章：自动化与脚本](Chapter 8: Automation and Scripting)
-- [第9章：Excel 中的 Py 函数](Chapter 9: Py Function in Excel)
+# Python in Excel：使用强大 Python 脚本提升数据分析与自动化
 
 # 第1章：Python 与 Excel 集成简介
 
