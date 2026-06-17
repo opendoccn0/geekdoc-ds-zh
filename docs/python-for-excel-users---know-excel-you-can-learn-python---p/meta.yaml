@@ -1,0 +1,1779 @@
+groups:
+- md: "# PYTHON FOR EXCEL USERS\n\nKNOW EXCEL? YOU CAN LEARN PYTHON\n\nTRACY STEPHENS\n\
+    \n![](img/44d098626087f5d91af603caf30f48d4_0_0.png)\n\n# PYTHON FOR EXCEL USERS\n\
+    \nKNOW EXCEL? YOU CAN LEARN PYTHON\n\nTRACY STEPHENS\n\n![](img/44d098626087f5d91af603caf30f48d4_1_0.png)\n\
+    \n# PYTHON FOR EXCEL USERS\n\n# Know Excel? You Can Learn Python\n\nby Tracy Stephens\n\
+    \n![](img/44d098626087f5d91af603caf30f48d4_2_0.png)\n\nno starch press®\n\nSan\
+    \ Francisco\n\n**PYTHON FOR EXCEL USERS.** Copyright © 2025 by Tracy Stephens.\n\
+    \nAll rights reserved. No part of this work may be reproduced or transmitted in\
+    \ any form or by any means, electronic or mechanical, including photocopying,\
+    \ recording, or by any information storage or retrieval system, without the prior\
+    \ written permission of the copyright owner and the publisher.\n\nFirst printing\n\
+    \n29 28 27 26 25 1 2 3 4 5\n\nISBN-13: 978-1-7185-0398-4 (print)\nISBN-13: 978-1-7185-0399-1\
+    \ (ebook)\n\n![](img/44d098626087f5d91af603caf30f48d4_3_0.png)\n\nPublished by\
+    \ No Starch Press®, Inc.\n245 8th Street, San Francisco, CA 94103\nphone: +1.415.863.9900\n\
+    www.nostarch.com; info@nostarch.com\n\nPublisher: William Pollock\nManaging Editor:\
+    \ ...\n\n> Start where you are. Use what you have. Do what you can.\n\n—Arthur\
+    \ Ashe\n\n# About the Author\n\nTracy Stephens is a quantitative developer based\
+    \ in New York City. Her experience includes building systematic trading strategies\
+    \ at some of the world’s top financial institutions. A long-time Python evangelist,\
+    \ she focuses on designing quantitative infrastructure that’s flexible, explainable,\
+    \ and efficient—when she can successfully keep her one-eyed tuxedo cat off her\
+    \ keyboard.\n\n# About the Technical Reviewer\n\nChris Lam is a software engineer\
+    \ based in Las Vegas with over 20 years of engineering experience in various industries\
+    \ such as fintech, healthtech, and gaming. He specializes in distributed systems,\
+    \ serverless architecture, and streaming data. He holds a bachelor’s degree in\
+    \ computer science from the University of California, Los Angeles.\n\n# BRIEF\
+    \ CONTENTS\n\nIntroduction\n\n# PART I: GETTING STARTED WITH PYTHON\n\n- Chapter\
+    \ 1: Setting Up Your Coding Environment\n- Chapter 2: Coding Fundamentals Explained\
+    \ Through Excel\n- Chapter 3: Automating Tasks with Python Scripts\n- Chapter\
+    \ 4: Tracking Changes with Version Control\n\n# PART II: WORKING WITH DATA\n\n\
+    - Chapter 5: Data Analysis Made Interactive\n- Chapter 6: Analyzing and Transforming\
+    \ Data\n- Chapter 7: Working with Databases\n- Chapter 8: Retrieving Data from\
+    \ the Internet\n- Chapter 9: Creating Charts and Visuals\n- Chapter 10: Building\
+    \ Interactive Reports\n\n# PART III: WRITING BETTER CODE\n\n- Chapter 11: Organizing\
+    \ Your Code with Classes\n- Chapter 12: Finding and Fixing Errors\n- Chapter 13:\
+    \ Three Good Coding Habits\n\nAfterword\n\nIndex\n\n# CONTENTS IN DETAIL\n\n#\
+    \ INTRODUCTION\n\n- Who This Book Is For\n- How Spreadsheets Can Hold You Back\n\
+    \    - Detecting Errors\n    - Documenting Your Work\n    - Collaborating with\
+    \ Others\n    - Integrating Modern AI Tools\n- The Benefits of Using Python vs.\
+    \ Excel\n    - Speed\n    - Modularity\n    - Automation\n    - Interoperability\n\
+    \    - Security\n- Alternatives to Python\n    - VBA\n    - Python in Excel\n\
+    - What’s in This Book\n\n# PART I\nGETTING STARTED WITH PYTHON\n\n# 1\nSETTING\
+    \ UP YOUR CODING ENVIRONMENT\n\n- Why a Well-Configured Installation Matters\n\
+    - Using the Command Line\n    - Navigating Directories and Subdirectories\n  \
+    \  - Manipulating Files\n- Customizing and Storing System Settings\n- Working\
+    \ Within Corporate IT Policies\n- Installing Python\n    - Running the Installer\n\
+    \    - Verifying the Installation\n    - Running Some Code\n    - Getting Started\
+    \ with Python Libraries\n- Tools ...\n\n# INTRODUCTION\n\n![](img/44d098626087f5d91af603caf30f48d4_10_0.png)\n\
+    \nWhen I started my first job in finance, Microsoft Excel was revered as a productivity\
+    \ tool, as it is in many other industries. I worked with many incredibly smart,\
+    \ highly skilled people who had spent decades-long careers performing high-stakes\
+    \ and highly complex work in Excel. Having spent hundreds or perhaps even thousands\
+    \ of hours wrangling data in Excel, these seasoned professionals knew virtually\
+    \ all there was to know about the software. They were familiar with all of Excel’s\
+    \ quirks, and they knew how to stretch Excel to its limits of size and complexity.\n\
+    \nAt some point, however, I started to notice that many of these brilliant, ...\n\
+    \n# PART I\nGETTING STARTED WITH PYTHON\n\n# 1\nSETTING UP YOUR CODING ENVIRONMENT\n\
+    \n![](img/44d098626087f5d91af603caf30f48d4_12_0.png)\n\nWhen you start working\
+    \ with Python, it’s important to correctly configure your coding environment.\
+    \ In this chapter, we’ll make sure the basic tools you need are installed in the\
+    \ right places and, more importantly, that you know where those places are. We’ll\
+    \ walk through installing Python and Visual Studio Code (VS Code), a popular code\
+    \ editor. We’ll also cover the basics of interacting with your computer via a\
+    \ command line interface, an essential skill for troubleshooting your setup if\
+    \ something goes wrong.\n\n## Why a Well-Configured Installation Matters\n\nIf\
+    \ you don’t take the time to correctly configure your ...\n\n# 2\nCODING FUNDAMENTALS\
+    \ EXPLAINED THROUGH EXCEL\n\n![](img/44d098626087f5d91af603caf30f48d4_13_0.png)\n\
+    \nIn this chapter, we’ll explore several fundamental Python concepts by explaining\
+    \ how they relate to Excel. We’ll start with the basics of writing and formatting\
+    \ code, and then we’ll cover the most common data types you’ll find in Python,\
+    \ including numbers, strings, dictionaries, lists, and dates. We’ll begin working\
+    \ with operators and functions and start using conditionals to make decisions\
+    \ in your code.\n\nLearning to code can be intimidating. You need to understand\
+    \ many unfamiliar concepts, and this can be hard for people starting from scratch\
+    \ because they don’t have an existing mental framework for ...\n\n# 3\nAUTOMATING\
+    \ TASKS WITH PYTHON SCRIPTS\n\n![](img/44d098626087f5d91af603caf30f48d4_14_0.png)\n\
+    \nIn this chapter, we’ll explore how to write Python scripts, a first step to\
+    \ automation and an essential skill to free your work from the confines of Excel.\
+    \ We’ll also cover two related programming concepts to help you write code that’s\
+    \ both useful and reusable: performing iteration with loops and creating user-defined\
+    \ functions. With the basics covered in this chapter, you’ll be able to build\
+    \ simple Python scripts from scratch, without needing to rely on a visual interface\
+    \ to assist you with developing logic.\n\n## What Are Scripts?\n\nIn Python, *scripts*\
+    \ are files with the *.py* extension that contain code for the ...\n\n# 4\nTRACKING\
+    \ CHANGES WITH VERSION CONTROL\n\n![](img/44d098626087f5d91af603caf30f48d4_15_0.png)\n\
+    \nIn this chapter, we’ll explore *version control*, a way of automatically tracking\
+    \ and managing changes to code files over time. We’ll focus on the most popular\
+    \ tool for version control, Git: what it is, why it exists, and what it can do\
+    \ for you. We’ll detail how to structure your Git workspaces, known as *repositories*,\
+    \ and then go over step-by-step instructions for getting started. You’ll learn\
+    \ basic skills like commits, merges, and working with local and remote repositories.\
+    \ By the chapter’s conclusion, you’ll be equipped with the knowledge and confidence\
+    \ you need to use Git to keep track of files and collaborate ...\n\n# PART II\n\
+    WORKING WITH DATA\n\n# 5\nDATA ANALYSIS MADE INTERACTIVE\n\n![](img/44d098626087f5d91af603caf30f48d4_17_0.png)\n\
+    \nThis chapter covers Jupyter Notebooks, an interactive alternative to scripts\
+    \ for writing and running Python code. We’ll discuss the basics of working with\
+    \ notebooks and will consider when it makes sense to use them rather than scripts.\
+    \ In the end, you’ll learn to use Jupyter Notebooks to improve the process of\
+    \ writing more exploratory and analytical code.\n\nPython scripts work great as\
+    \ a canvas for writing and running code, but many times it helps to work out your\
+    \ ideas in an interactive environment. It can often be helpful to see immediate\
+    \ feedback from your code, see how it reacts to changing specific variables, ..."
+  mdcn: "# 面向Excel用户的Python\n\n懂Excel？你就能学Python\n\n特蕾西·斯蒂芬斯\n\n![](img/44d098626087f5d91af603caf30f48d4_0_0.png)\n\
+    \n# 面向Excel用户的Python\n\n懂Excel？你就能学Python\n\n特蕾西·斯蒂芬斯\n\n![](img/44d098626087f5d91af603caf30f48d4_1_0.png)\n\
+    \n# 面向Excel用户的Python\n\n# 懂Excel？你就能学Python\n\n作者：特蕾西·斯蒂芬斯\n\n![](img/44d098626087f5d91af603caf30f48d4_2_0.png)\n\
+    \nno starch press®\n\n旧金山\n\n**《面向Excel用户的Python》** 版权所有 © 2025 特蕾西·斯蒂芬斯。\n\n\
+    保留所有权利。未经版权所有者和出版商事先书面许可，不得以任何形式或任何方式（电子或机械，包括影印、录制或通过任何信息存储或检索系统）复制或传播本作品的任何部分。\n\
+    \n首次印刷\n\n29 28 27 26 25 1 2 3 4 5\n\nISBN-13: 978-1-7185-0398-4 (印刷版)\nISBN-13:\
+    \ 978-1-7185-0399-1 (电子书)\n\n![](img/44d098626087f5d91af603caf30f48d4_3_0.png)\n\
+    \n由No Starch Press®, Inc.出版\n地址：245 8th Street, San Francisco, CA 94103\n电话：+1.415.863.9900\n\
+    www.nostarch.com; info@nostarch.com\n\n出版人：威廉·波洛克\n执行编辑：...\n\n> 从你所在的地方开始。利用你拥有的资源。做你能做的事。\n\
+    \n——阿瑟·阿什\n\n# 关于作者\n\n特蕾西·斯蒂芬斯是一位常驻纽约市的量化开发者。她的经验包括在一些世界顶级金融机构构建系统化交易策略。作为一名长期的Python布道者，她专注于设计灵活、可解释且高效的量化基础设施——当然，前提是她能成功地让她那只独眼的燕尾服猫远离她的键盘。\n\
+    \n# 关于技术审校\n\n克里斯·林是一位常驻拉斯维加斯的软件工程师，拥有超过20年的工程经验，涉及金融科技、健康科技和游戏等多个行业。他专攻分布式系统、无服务器架构和流数据。他拥有加州大学洛杉矶分校的计算机科学学士学位。\n\
+    \n# 简要目录\n\n引言\n\n# 第一部分：Python入门\n\n- 第1章：设置你的编码环境\n- 第2章：通过Excel解释编码基础\n- 第3章：使用Python脚本自动化任务\n\
+    - 第4章：使用版本控制跟踪更改\n\n# 第二部分：处理数据\n\n- 第5章：交互式数据分析\n- 第6章：分析和转换数据\n- 第7章：使用数据库\n\
+    - 第8章：从互联网检索数据\n- 第9章：创建图表和可视化\n- 第10章：构建交互式报告\n\n# 第三部分：编写更好的代码\n\n- 第11章：使用类组织你的代码\n\
+    - 第12章：查找和修复错误\n- 第13章：三个良好的编码习惯\n\n后记\n\n索引\n\n# 详细目录\n\n# 引言\n\n- 本书适合谁\n- 电子表格如何限制你\n\
+    \    - 检测错误\n    - 记录你的工作\n    - 与他人协作\n    - 集成现代AI工具\n- 使用Python相对于Excel的优势\n\
+    \    - 速度\n    - 模块化\n    - 自动化\n    - 互操作性\n    - 安全性\n- Python的替代方案\n    - VBA\n\
+    \    - Excel中的Python\n- 本书内容\n\n# 第一部分\nPython入门\n\n# 1\n设置你的编码环境\n\n- 为什么配置良好的安装很重要\n\
+    - 使用命令行\n    - 导航目录和子目录\n    - 操作文件\n- 自定义和存储系统设置\n- 在公司IT策略内工作\n- 安装Python\n\
+    \    - 运行安装程序\n    - 验证安装\n    - 运行一些代码\n    - Python库入门\n- 工具 ...\n\n# 引言\n\n\
+    ![](img/44d098626087f5d91af603caf30f48d4_10_0.png)\n\n当我开始在金融领域的第一份工作时，微软Excel被尊为生产力工具，就像在许多其他行业一样。我与许多极其聪明、技术高超的人共事，他们在Excel中进行了数十年高风险、高度复杂的工作。这些经验丰富的专业人士在Excel中处理数据花费了数百甚至数千小时，他们几乎了解关于这个软件的一切。他们熟悉Excel的所有特性，并且知道如何将Excel的规模和复杂性发挥到极限。\n\
+    \n然而，在某个时候，我开始注意到许多这些才华横溢的...\n\n# 第一部分\nPython入门\n\n# 1\n设置你的编码环境\n\n![](img/44d098626087f5d91af603caf30f48d4_12_0.png)\n\
+    \n当你开始使用Python时，正确配置你的编码环境非常重要。在本章中，我们将确保你需要的基本工具安装在正确的位置，更重要的是，你知道这些位置在哪里。我们将逐步介绍安装Python和Visual\
+    \ Studio Code (VS Code)，一个流行的代码编辑器。我们还将介绍通过命令行界面与计算机交互的基础知识，这是在设置出现问题时进行故障排除的一项必备技能。\n\
+    \n## 为什么配置良好的安装很重要\n\n如果你不花时间正确配置你的...\n\n# 2\n通过Excel解释编码基础\n\n![](img/44d098626087f5d91af603caf30f48d4_13_0.png)\n\
+    \n在本章中，我们将通过解释它们与Excel的关系来探索几个基本的Python概念。我们将从编写和格式化代码的基础开始，然后介绍你在Python中会遇到的最常见数据类型，包括数字、字符串、字典、列表和日期。我们将开始使用运算符和函数，并开始使用条件语句在代码中做出决策。\n\
+    \n学习编码可能令人生畏。你需要理解许多不熟悉的概念，这对于从零开始的人来说可能很难，因为他们没有现有的思维框架来...\n\n# 3\n使用Python脚本自动化任务\n\
+    \n![](img/44d098626087f5d91af603caf30f48d4_14_0.png)\n\n在本章中，我们将探索如何编写Python脚本，这是自动化的第一步，也是将你的工作从Excel的限制中解放出来的一项必备技能。我们还将介绍两个相关的编程概念，以帮助你编写既实用又可重用的代码：使用循环执行迭代和创建用户定义函数。掌握了本章的基础知识，你将能够从头开始构建简单的Python脚本，而无需依赖可视化界面来协助你开发逻辑。\n\
+    \n## 什么是脚本？\n\n在Python中，*脚本*是具有*.py*扩展名的文件，其中包含用于...\n\n# 4\n使用版本控制跟踪更改\n\n![](img/44d098626087f5d91af603caf30f48d4_15_0.png)\n\
+    \n在本章中，我们将探索*版本控制*，一种自动跟踪和管理代码文件随时间变化的方法。我们将重点介绍最流行的版本控制工具Git：它是什么，为什么存在，以及它能为你做什么。我们将详细介绍如何构建你的Git工作区，称为*仓库*，然后逐步介绍入门说明。你将学习基本技能，如提交、合并以及使用本地和远程仓库。在本章结束时，你将掌握使用Git跟踪文件和协作所需的知识和信心...\n\
+    \n# 第二部分\n处理数据\n\n# 5\n交互式数据分析\n\n![](img/44d098626087f5d91af603caf30f48d4_17_0.png)\n\
+    \n本章介绍Jupyter Notebooks，一种用于编写和运行Python代码的交互式替代方案。我们将讨论使用笔记本的基础知识，并考虑何时使用它们而不是脚本更有意义。最终，你将学会使用Jupyter\
+    \ Notebooks来改进编写更具探索性和分析性代码的过程。\n\nPython脚本作为编写和运行代码的画布非常出色，但很多时候在交互式环境中梳理你的想法会很有帮助。通常，看到代码的即时反馈，观察它对改变特定变量的反应，..."
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    # PYTHON FOR EXCEL USERS
+
+
+    KNOW EXCEL? YOU CAN LEARN PYTHON
+
+
+    TRACY STEPHENS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_0_0.png)'
+  - '[PAGE 1]
+
+
+    # PYTHON FOR EXCEL USERS
+
+
+    KNOW EXCEL? YOU CAN LEARN PYTHON
+
+
+    TRACY STEPHENS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_1_0.png)'
+  - '[PAGE 2]
+
+
+    # PYTHON FOR EXCEL USERS
+
+
+    # Know Excel?You Can Learn Python
+
+
+    by Tracy Stephens
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_2_0.png)
+
+
+    no starch press®
+
+
+    San Francisco'
+  - '[PAGE 3]
+
+
+    **PYTHON FOR EXCEL USERS.** Copyright © 2025 by Tracy Stephens.
+
+
+    All rights reserved. No part of this work may be reproduced or transmitted in
+    any form or by any means, electronic or mechanical, including photocopying, recording,
+    or by any information storage or retrieval system, without the prior written permission
+    of the copyright owner and the publisher.
+
+
+    First printing
+
+
+    29 28 27 26 25 1 2 3 4 5
+
+
+    ISBN-13: 978-1-7185-0398-4 (print)
+
+    ISBN-13: 978-1-7185-0399-1 (ebook)
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_3_0.png)
+
+
+    Published by No Starch Press®, Inc.
+
+    245 8th Street, San Francisco, CA 94103
+
+    phone: +1.415.863.9900
+
+    www.nostarch.com; info@nostarch.com
+
+
+    Publisher: William Pollock
+
+    Managing Editor: ...'
+  - '[PAGE 4]
+
+
+    > Start where you are. Use what you have. Do what you can.
+
+
+    —Arthur Ashe'
+  - '[PAGE 5]
+
+
+    # About the Author
+
+
+    Tracy Stephens is a quantitative developer based in New York City. Her experience
+    includes building systematic trading strategies at some of the world’s top financial
+    institutions. A long-time Python evangelist, she focuses on designing quantitative
+    infrastructure that’s flexible, explainable, and efficient—when she can successfully
+    keep her one-eyed tuxedo cat off her keyboard.'
+  - '[PAGE 6]
+
+
+    # About the Technical Reviewer
+
+
+    Chris Lam is a software engineer based in Las Vegas with over 20 years of engineering
+    experience in various industries such as fintech, healthtech, and gaming. He specializes
+    in distributed systems, serverless architecture, and streaming data. He holds
+    a bachelor’s degree in computer science from the University of California, Los
+    Angeles.'
+  - '[PAGE 7]
+
+
+    # BRIEF CONTENTS
+
+
+    Introduction
+
+
+    # PART I: GETTING STARTED WITH PYTHON
+
+
+    +   - Chapter 1: Setting Up Your Coding Environment
+
+    - Chapter 2: Coding Fundamentals Explained Through Excel
+
+    - Chapter 3: Automating Tasks with Python Scripts
+
+    - Chapter 4: Tracking Changes with Version Control
+
+
+    # PART II: WORKING WITH DATA
+
+
+    +   - Chapter 5: Data Analysis Made Interactive
+
+    - Chapter 6: Analyzing and Transforming Data
+
+    - Chapter 7: Working with Databases
+
+    - Chapter 8: Retrieving Data from the Internet
+
+    - Chapter 9: Creating Charts and Visuals
+
+    - Chapter 10: Building Interactive Reports
+
+
+    # PART III: WRITING BETTER CODE
+
+
+    +   - Chapter 11: Organizing Your Code with Classes
+
+    - Chapter 12: Finding and Fixing Errors
+
+    - Chapter 13: Three Good Coding Habits
+
+
+    Afterword
+
+
+    Index'
+  - "[PAGE 8]\n\n# CONTENTS IN DETAIL\n\n# INTRODUCTION\n\n+   - Who This Book Is\
+    \ For\n- How Spreadsheets Can Hold You Back\n    - Detecting Errors\n    - Documenting\
+    \ Your Work\n    - Collaborating with Others\n    - Integrating Modern AI Tools\n\
+    - The Benefits of Using Python vs. Excel\n    - Speed\n    - Modularity\n    -\
+    \ Automation\n    - Interoperability\n    - Security\n- Alternatives to Python\n\
+    \    - VBA\n    - Python in Excel\n- What’s in This Book\n\n# PART I\nGETTING\
+    \ STARTED WITH PYTHON\n\n# 1\nSETTING UP YOUR CODING ENVIRONMENT\n\n+   - Why\
+    \ a Well-Configured Installation Matters\n- Using the Command Line\n    - Navigating\
+    \ Directories and Subdirectories\n    - Manipulating Files"
+  - '[PAGE 9]
+
+
+    # Customizing and Storing System Settings
+
+
+    Working Within Corporate IT Policies
+
+
+    Installing Python
+
+
+    +   - Running the Installer
+
+    - Verifying the Installation
+
+    - Running Some Code
+
+    - Getting Started with Python Libraries
+
+
+    Tools ...'
+  - '[PAGE 10]
+
+
+    # INTRODUCTION
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_10_0.png)
+
+
+    When I started my first job in finance, Microsoft Excel was revered as a productivity
+    tool, as it is in many other industries. I worked with many incredibly smart,
+    highly skilled people who had spent decades-long careers performing high-stakes
+    and highly complex work in Excel. Having spent hundreds or perhaps even thousands
+    of hours wrangling data in Excel, these seasoned professionals knew virtually
+    all there was to know about the software. They were familiar with all of Excel’s
+    quirks, and they knew how to stretch Excel to its limits of size and complexity.
+
+
+    At some point, however, I started to notice that many of these brilliant, ...'
+  - '[PAGE 11]
+
+
+    # PART IGETTING STARTED WITH PYTHON'
+  - '[PAGE 12]
+
+
+    # # 1 SETTING UP YOUR CODING ENVIRONMENT
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_12_0.png)
+
+
+    When you start working with Python, it’s important to correctly configure your
+    coding environment. In this chapter, we’ll make sure the basic tools you need
+    are installed in the right places and, more importantly, that you know where those
+    places are. We’ll walk through installing Python and Visual Studio Code (VS Code),
+    a popular code editor. We’ll also cover the basics of interacting with your computer
+    via a command line interface, an essential skill for troubleshooting your setup
+    if something goes wrong.
+
+
+    # ## Why a Well-Configured Installation Matters
+
+
+    If you don’t take the time to correctly configure your ...'
+  - '[PAGE 13]
+
+
+    # 2CODING FUNDAMENTALS EXPLAINED THROUGH EXCEL
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_13_0.png)
+
+
+    In this chapter, we’ll explore several fundamental Python concepts by explaining
+    how they relate to Excel. We’ll start with the basics of writing and formatting
+    code, and then we’ll cover the most common data types you’ll find in Python, including
+    numbers, strings, dictionaries, lists, and dates. We’ll begin working with operators
+    and functions and start using conditionals to make decisions in your code.
+
+
+    Learning to code can be intimidating. You need to understand many unfamiliar concepts,
+    and this can be hard for people starting from scratch because they don’t have
+    an existing mental framework for ...'
+  - '[PAGE 14]
+
+
+    # 3AUTOMATING TASKS WITH PYTHON SCRIPTS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_14_0.png)
+
+
+    In this chapter, we’ll explore how to write Python scripts, a first step to automation
+    and an essential skill to free your work from the confines of Excel. We’ll also
+    cover two related programming concepts to help you write code that’s both useful
+    and reusable: performing iteration with loops and creating user-defined functions.
+    With the basics covered in this chapter, you’ll be able to build simple Python
+    scripts from scratch, without needing to rely on a visual interface to assist
+    you with developing logic.
+
+
+    # What Are Scripts?
+
+
+    In Python, *scripts* are files with the *.py* extension that contain code for
+    the ...'
+  - '[PAGE 15]
+
+
+    # # 4TRACKING CHANGES WITH VERSION CONTROL
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_15_0.png)
+
+
+    In this chapter, we’ll explore *version control*, a way of automatically tracking
+    and managing changes to code files over time. We’ll focus on the most popular
+    tool for version control, Git: what it is, why it exists, and what it can do for
+    you. We’ll detail how to structure your Git workspaces, known as *repositories*,
+    and then go over step-by-step instructions for getting started. You’ll learn basic
+    skills like commits, merges, and working with local and remote repositories. By
+    the chapter’s conclusion, you’ll be equipped with the knowledge and confidence
+    you need to use Git to keep track of files and collaborate ...'
+  - '[PAGE 16]
+
+
+    # PART II WORKING WITH DATA'
+  - '[PAGE 17]
+
+
+    # # 5DATA ANALYSIS MADE INTERACTIVE
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_17_0.png)
+
+
+    This chapter covers Jupyter Notebooks, an interactive alternative to scripts for
+    writing and running Python code. We’ll discuss the basics of working with notebooks
+    and will consider when it makes sense to use them rather than scripts. In the
+    end, you’ll learn to use Jupyter Notebooks to improve the process of writing more
+    exploratory and analytical code.
+
+
+    Python scripts work great as a canvas for writing and running code, but many times
+    it helps to work out your ideas in an interactive environment. It can often be
+    helpful to see immediate feedback from your code, see how it reacts to changing
+    specific variables, ...'
+- md: '## 6 ANALYZING AND TRANSFORMING DATA
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_18_0.png)
+
+
+    In this chapter, we’ll dive into pandas, a library that simplifies data analysis
+    in Python. We’ll focus on working with the tabular data structure in pandas called
+    a DataFrame, which you’ll learn to create, manipulate, and transform. You’ll see
+    how to conduct the same kinds of analyses you’re used to doing in Excel by using
+    Python, and you’ll learn a few more advanced techniques that Excel makes unnecessarily
+    difficult. With a Jupyter Notebook as your canvas and pandas as your medium, you’ll
+    find that Python makes the art of data analysis accurate, efficient, and user-friendly.
+
+
+    Many times in Excel, you’re forced ...
+
+
+    ## 7 WORKING WITH DATABASES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_19_0.png)
+
+
+    In this chapter, we’ll look at how to use databases to store, organize, and extract
+    data. Compared to using Excel for the same tasks, databases can make your workflow
+    more efficient and reduce the chance of errors. First, we’ll cover databases generally
+    and why they’re helpful. Next, we’ll create an example database and interact with
+    it using Structured Query Language (SQL), the primary programming language for
+    working with databases. Finally, we’ll integrate SQL commands into Python scripts.
+
+
+    Our emphasis in this chapter is on working with database infrastructure in a hands-on,
+    useful way. SQL itself is pretty intuitive ...
+
+
+    ## 8 RETRIEVING DATA FROM THE INTERNET
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_20_0.png)
+
+
+    The chapter focuses on APIs, which allow you to write scripts to retrieve data
+    from external sources across the internet. We’ll cover the basics of making API
+    requests and processing the responses, and we’ll consider some of the complexities
+    that come up when working with APIs, like pagination, error handling, and authentication.
+    In the end, we’ll show how to write code for making API requests in clean, organized,
+    and maintainable functions that you can use and reuse in whatever capacity you
+    may need.
+
+
+    In Excel, your work is siloed; it lives only within the Excel application and
+    the Microsoft applications that ...
+
+
+    ## 9 CREATING CHARTS AND VISUALS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_21_0.png)
+
+
+    This chapter covers charting in Python. We’ll examine the situations where creating
+    charts with Python code is superior to creating them in Excel. Then we’ll explore
+    how to work with Plotly, a powerful and relatively simple charting library. We’ll
+    start with basic line and bar charts, then move on to more complex, multidimensional
+    charts with custom styling, reusable themes, and interactive elements.
+
+
+    No matter the goal of your data analysis—spotting trends, seeing relationships,
+    making decisions, or communicating ideas—visualizations are one of the most powerful
+    tools you have. Creating these visualizations more ...
+
+
+    ## 10 BUILDING INTERACTIVE REPORTS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_22_0.png)
+
+
+    In this chapter, we’ll explore turning your charts into interactive reports with
+    a Python library called Dash. First, we’ll outline the basics of Dash and where
+    it fits in among other tools for creating interactive reports, including Microsoft
+    Power BI. Then we’ll cover the basics of two programming concepts necessary to
+    create applications with Dash: HTML and CSS. Finally, we’ll put this all together
+    in an application that allows a user to customize the data behind one of the Plotly
+    charts we created in the preceding chapter.
+
+
+    By the end of this chapter, you should understand how to use the Dash framework
+    to build ...
+
+
+    ## PART III WRITING BETTER CODE
+
+
+    ## 11 ORGANIZING YOUR CODE WITH CLASSES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_24_0.png)
+
+
+    This chapter introduces the basics of *object-oriented programming* (OOP), a style
+    of coding that revolves around creating and manipulating custom data types called
+    *classes*. We’ll start with a description of classes and how to create them. Then
+    we’ll look at some of the benefits of OOP through a series of both theoretical
+    and practical examples. By the end of the chapter, you should be able to recognize
+    when using classes in your code will improve both your scripts and your coding
+    workflow more broadly.
+
+
+    Much of this book has been about applying structure to your Python workflow so
+    that the tools do most of ...
+
+
+    ## 12 FINDING AND FIXING ERRORS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_25_0.png)
+
+
+    This chapter focuses on making sure your code works as expected and knowing what
+    to do when it doesn’t. We’ll walk through how to use the debugger in VS Code through
+    a simple example. This includes setting breakpoints and using the debugger commands
+    to step into and out of functions in order to isolate the source of an issue.
+    After that, we’ll cover a few basic examples of creating tests to make sure your
+    code is resilient regardless of the conditions where you might run it.
+
+
+    ### The Art of Debugging
+
+
+    *Debugging* means to identify and resolve errors or issues in your code. It’s
+    one of the most essential skills in coding ...
+
+
+    ## 13 THREE GOOD CODING HABITS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_26_0.png)
+
+
+    In this chapter, we’ll cover three good habits that can improve the quality of
+    your code. We’ll focus on best practices that champion progress over perfection.
+    In other words, these guidelines are more than just theoretically nice to have;
+    they bring real value to every project you aim to tackle with Python, particularly
+    the kinds of projects that evolve out of spreadsheets.
+
+
+    We’ll also explore how Excel can encourage less-than-ideal practices in each of
+    these areas, so as you shift more of your work to Python, you’ll be better equipped
+    to recognize and avoid them. These three habits for effective coding will allow
+    ...
+
+
+    ## AFTERWORD
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_27_0.png)
+
+
+    A common paradox, first articulated by Socrates in ancient Greece and revived
+    in 1999 by two psychologists at Cornell University, is familiar to anyone who’s
+    ever tried to master a new skill: The more you know, the more you realize you
+    don’t know. Just as you take your first steps toward mastery, you also begin to
+    understand exactly how much more there is to learn. As a result, confidence can
+    be elusive, even though you’ve come a long way.
+
+
+    Coding is certainly one of those skills where this paradox applies. The range
+    of concepts you can learn is practically infinite, and as your knowledge expands,
+    so does your awareness of what’s out ...
+
+
+    ## INDEX
+
+
+    Note: *Page numbers in italics refer to figures or tables*
+
+
+    ### Symbols
+
+
+    - +   > (angle bracket), 8–9
+
+    - * (asterisk), 122–123, 154
+
+    - @ (at sign), 226–227
+
+    - \ (backslash), 6
+
+    - : (colon), 119, 289
+
+    - {} (curly brackets), 33
+
+    - $ (dollar sign), 7
+
+    - == (equality operator), 35
+
+    - = (equal sign), 29
+
+    - / (forward slash), 6, 122–123
+
+    - > (greater than) operator, *149*
+
+    - >= (greater than or equal to) operator, *149*
+
+    - # (hash mark), 29
+
+    - < (less than) operator, *149*
+
+    - <= (less than or equal to) operator, *149*
+
+    - != (not equal to) operator, *149*
+
+    - < > (not equal to) operator, *149*
+
+    - - operator, 122
+
+    - % (percent sign), *149*
+
+    - + (plus sign), 122–123
+
+    - ; (semicolon), 141
+
+    - ~ (tilde), 7
+
+    - """ (triple quotes), 29
+
+    - _ (underscore), 149, 245
+
+
+    ### A
+
+
+    - accessor property, 124
+
+    - ACID (Atomicity, Consistency, Isolation, Durability), ...'
+  mdcn: '## 6 分析与转换数据
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_18_0.png)
+
+
+    在本章中，我们将深入探讨 pandas，这是一个简化 Python 数据分析的库。我们将重点介绍 pandas 中名为 DataFrame 的表格数据结构，你将学习如何创建、操作和转换它。你将看到如何使用
+    Python 进行与你在 Excel 中习惯做的相同类型的分析，并且你将学习一些 Excel 使其变得不必要地困难的更高级技术。以 Jupyter Notebook
+    为画布，pandas 为媒介，你会发现 Python 使数据分析的艺术变得精确、高效且用户友好。
+
+
+    很多时候在 Excel 中，你被迫……
+
+
+    ## 7 使用数据库
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_19_0.png)
+
+
+    在本章中，我们将探讨如何使用数据库来存储、组织和提取数据。与使用 Excel 执行相同任务相比，数据库可以使你的工作流程更高效，并减少出错的机会。首先，我们将概括介绍数据库及其有用之处。接下来，我们将创建一个示例数据库，并使用结构化查询语言（SQL）与之交互，SQL
+    是用于数据库操作的主要编程语言。最后，我们将把 SQL 命令集成到 Python 脚本中。
+
+
+    本章的重点是以一种实用、有用的方式操作数据库基础设施。SQL 本身相当直观……
+
+
+    ## 8 从互联网检索数据
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_20_0.png)
+
+
+    本章重点介绍 API，它允许你编写脚本从互联网上的外部源检索数据。我们将介绍发出 API 请求和处理响应的基础知识，并考虑使用 API 时出现的一些复杂性，如分页、错误处理和身份验证。最后，我们将展示如何编写代码，以清晰、有组织且可维护的函数形式发出
+    API 请求，你可以在任何需要的情况下使用和重用这些函数。
+
+
+    在 Excel 中，你的工作是孤立的；它只存在于 Excel 应用程序和 Microsoft 应用程序中……
+
+
+    ## 9 创建图表和可视化
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_21_0.png)
+
+
+    本章涵盖 Python 中的图表制作。我们将研究使用 Python 代码创建图表优于在 Excel 中创建图表的情况。然后，我们将探索如何使用 Plotly，一个强大且相对简单的图表库。我们将从基本的折线图和条形图开始，然后转向更复杂的、具有自定义样式、可重用主题和交互元素的多维图表。
+
+
+    无论你的数据分析目标是什么——发现趋势、查看关系、做出决策或传达想法——可视化都是你拥有的最强大的工具之一。创建这些可视化效果更加……
+
+
+    ## 10 构建交互式报告
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_22_0.png)
+
+
+    在本章中，我们将探索使用名为 Dash 的 Python 库将你的图表转换为交互式报告。首先，我们将概述 Dash 的基础知识以及它在其他创建交互式报告的工具（包括
+    Microsoft Power BI）中的定位。然后，我们将介绍使用 Dash 创建应用程序所需的两个编程概念的基础知识：HTML 和 CSS。最后，我们将把这些内容整合到一个应用程序中，该应用程序允许用户自定义我们在上一章创建的某个
+    Plotly 图表背后的数据。
+
+
+    在本章结束时，你应该了解如何使用 Dash 框架来构建……
+
+
+    ## 第三部分 编写更好的代码
+
+
+    ## 11 使用类组织代码
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_24_0.png)
+
+
+    本章介绍*面向对象编程*（OOP）的基础知识，这是一种围绕创建和操作称为*类*的自定义数据类型而展开的编码风格。我们将从类的描述以及如何创建它们开始。然后，我们将通过一系列理论和实践示例来探讨
+    OOP 的一些好处。在本章结束时，你应该能够认识到在代码中使用类将如何改进你的脚本以及更广泛的编码工作流程。
+
+
+    本书的大部分内容都是关于为你的 Python 工作流程应用结构，以便工具完成大部分……
+
+
+    ## 12 查找和修复错误
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_25_0.png)
+
+
+    本章重点介绍确保你的代码按预期工作以及当它不按预期工作时该怎么做。我们将通过一个简单的示例，逐步介绍如何在 VS Code 中使用调试器。这包括设置断点以及使用调试器命令进入和退出函数，以隔离问题的根源。之后，我们将介绍几个创建测试的基本示例，以确保你的代码无论在何种条件下运行都具有弹性。
+
+
+    ### 调试的艺术
+
+
+    *调试*意味着识别并解决代码中的错误或问题。它是编码中最基本的技能之一……
+
+
+    ## 13 三个良好的编码习惯
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_26_0.png)
+
+
+    在本章中，我们将介绍三个可以提高代码质量的良好习惯。我们将重点关注那些倡导进步而非完美的最佳实践。换句话说，这些准则不仅仅是理论上可有可无的；它们为你旨在用
+    Python 处理的每个项目带来真正的价值，特别是那些从电子表格演变而来的项目。
+
+
+    我们还将探讨 Excel 如何在每个这些领域鼓励不太理想的做法，因此，当你将更多工作转移到 Python 时，你将能更好地识别并避免它们。这三个有效编码的习惯将允许……
+
+
+    ## 后记
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_27_0.png)
+
+
+    一个常见的悖论，最早由古希腊的苏格拉底提出，并在 1999 年由康奈尔大学的两位心理学家重新提出，对于任何曾试图掌握一项新技能的人来说都很熟悉：你知道得越多，你就越意识到自己不知道的越多。就在你迈向精通的第一步时，你也开始确切地理解还有多少东西需要学习。因此，即使你已经走了很长一段路，信心也可能难以捉摸。
+
+
+    编码当然是这个悖论适用的技能之一。你可以学习的概念范围实际上是无限的，随着你知识的扩展，你对未知事物的认识也在扩展……
+
+
+    ## 索引
+
+
+    注意：*斜体页码指图表或表格*
+
+
+    ### 符号
+
+
+    - +   >（尖括号），8–9
+
+    - *（星号），122–123，154
+
+    - @（at 符号），226–227
+
+    - \（反斜杠），6
+
+    - :（冒号），119，289
+
+    - {}（花括号），33
+
+    - $（美元符号），7
+
+    - ==（相等运算符），35
+
+    - =（等号），29
+
+    - /（正斜杠），6，122–123
+
+    - >（大于）运算符，*149*
+
+    - >=（大于或等于）运算符，*149*
+
+    - #（井号），29
+
+    - <（小于）运算符，*149*
+
+    - <=（小于或等于）运算符，*149*
+
+    - !=（不等于）运算符，*149*
+
+    - < >（不等于）运算符，*149*
+
+    - - 运算符，122
+
+    - %（百分号），*149*
+
+    - +（加号），122–123
+
+    - ;（分号），141
+
+    - ~（波浪号），7
+
+    - """（三引号），29
+
+    - _（下划线），149，245
+
+
+    ### A
+
+
+    - 访问器属性，124
+
+    - ACID（原子性、一致性、隔离性、持久性），……'
+  merge: 0
+  raw:
+  - '[PAGE 18]
+
+
+    # 6ANALYZING AND TRANSFORMING DATA
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_18_0.png)
+
+
+    In this chapter, we’ll dive into pandas, a library that simplifies data analysis
+    in Python. We’ll focus on working with the tabular data structure in pandas called
+    a DataFrame, which you’ll learn to create, manipulate, and transform. You’ll see
+    how to conduct the same kinds of analyses you’re used to doing in Excel by using
+    Python, and you’ll learn a few more advanced techniques that Excel makes unnecessarily
+    difficult. With a Jupyter Notebook as your canvas and pandas as your medium, you’ll
+    find that Python makes the art of data analysis accurate, efficient, and user-friendly.
+
+
+    Many times in Excel, you’re forced ...'
+  - '[PAGE 19]
+
+
+    # # 7WORKING WITH DATABASES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_19_0.png)
+
+
+    In this chapter, we’ll look at how to use databases to store, organize, and extract
+    data. Compared to using Excel for the same tasks, databases can make your workflow
+    more efficient and reduce the chance of errors. First, we’ll cover databases generally
+    and why they’re helpful. Next, we’ll create an example database and interact with
+    it using Structured Query Language (SQL), the primary programming language for
+    working with databases. Finally, we’ll integrate SQL commands into Python scripts.
+
+
+    Our emphasis in this chapter is on working with database infrastructure in a hands-on,
+    useful way. SQL itself is pretty intuitive ...'
+  - '[PAGE 20]
+
+
+    # 8RETRIEVING DATA FROM THE INTERNET
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_20_0.png)
+
+
+    The chapter focuses on APIs, which allow you to write scripts to retrieve data
+    from external sources across the internet. We’ll cover the basics of making API
+    requests and processing the responses, and we’ll consider some of the complexities
+    that come up when working with APIs, like pagination, error handling, and authentication.
+    In the end, we’ll show how to write code for making API requests in clean, organized,
+    and maintainable functions that you can use and reuse in whatever capacity you
+    may need.
+
+
+    In Excel, your work is siloed; it lives only within the Excel application and
+    the Microsoft applications that ...'
+  - '[PAGE 21]
+
+
+    # 9CREATING CHARTS AND VISUALS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_21_0.png)
+
+
+    This chapter covers charting in Python. We’ll examine the situations where creating
+    charts with Python code is superior to creating them in Excel. Then we’ll explore
+    how to work with Plotly, a powerful and relatively simple charting library. We’ll
+    start with basic line and bar charts, then move on to more complex, multidimensional
+    charts with custom styling, reusable themes, and interactive elements.
+
+
+    No matter the goal of your data analysis—spotting trends, seeing relationships,
+    making decisions, or communicating ideas—visualizations are one of the most powerful
+    tools you have. Creating these visualizations more ...'
+  - '[PAGE 22]
+
+
+    # 10 BUILDING INTERACTIVE REPORTS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_22_0.png)
+
+
+    In this chapter, we’ll explore turning your charts into interactive reports with
+    a Python library called Dash. First, we’ll outline the basics of Dash and where
+    it fits in among other tools for creating interactive reports, including Microsoft
+    Power BI. Then we’ll cover the basics of two programming concepts necessary to
+    create applications with Dash: HTML and CSS. Finally, we’ll put this all together
+    in an application that allows a user to customize the data behind one of the Plotly
+    charts we created in the preceding chapter.
+
+
+    By the end of this chapter, you should understand how to use the Dash framework
+    to build ...'
+  - '[PAGE 23]
+
+
+    # PART IIIWRITING BETTER CODE'
+  - '[PAGE 24]
+
+
+    # # 11 ORGANIZING YOUR CODE WITH CLASSES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_24_0.png)
+
+
+    This chapter introduces the basics of *object-oriented programming* (OOP), a style
+    of coding that revolves around creating and manipulating custom data types called
+    *classes*. We’ll start with a description of classes and how to create them. Then
+    we’ll look at some of the benefits of OOP through a series of both theoretical
+    and practical examples. By the end of the chapter, you should be able to recognize
+    when using classes in your code will improve both your scripts and your coding
+    workflow more broadly.
+
+
+    Much of this book has been about applying structure to your Python workflow so
+    that the tools do most of ...'
+  - '[PAGE 25]
+
+
+    # 12FINDING AND FIXING ERRORS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_25_0.png)
+
+
+    This chapter focuses on making sure your code works as expected and knowing what
+    to do when it doesn’t. We’ll walk through how to use the debugger in VS Code through
+    a simple example. This includes setting breakpoints and using the debugger commands
+    to step into and out of functions in order to isolate the source of an issue.
+    After that, we’ll cover a few basic examples of creating tests to make sure your
+    code is resilient regardless of the conditions where you might run it.
+
+
+    # The Art of Debugging
+
+
+    *Debugging* means to identify and resolve errors or issues in your code. It’s
+    one of the most essential skills in coding ...'
+  - '[PAGE 26]
+
+
+    # 13THREE GOOD CODING HABITS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_26_0.png)
+
+
+    In this chapter, we’ll cover three good habits that can improve the quality of
+    your code. We’ll focus on best practices that champion progress over perfection.
+    In other words, these guidelines are more than just theoretically nice to have;
+    they bring real value to every project you aim to tackle with Python, particularly
+    the kinds of projects that evolve out of spreadsheets.
+
+
+    We’ll also explore how Excel can encourage less-than-ideal practices in each of
+    these areas, so as you shift more of your work to Python, you’ll be better equipped
+    to recognize and avoid them. These three habits for effective coding will allow
+    ...'
+  - '[PAGE 27]
+
+
+    # AFTERWORD
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_27_0.png)
+
+
+    A common paradox, first articulated by Socrates in ancient Greece and revived
+    in 1999 by two psychologists at Cornell University, is familiar to anyone who’s
+    ever tried to master a new skill: The more you know, the more you realize you
+    don’t know. Just as you take your first steps toward mastery, you also begin to
+    understand exactly how much more there is to learn. As a result, confidence can
+    be elusive, even though you’ve come a long way.
+
+
+    Coding is certainly one of those skills where this paradox applies. The range
+    of concepts you can learn is practically infinite, and as your knowledge expands,
+    so does your awareness of what’s out ...'
+  - '[PAGE 28]
+
+
+    # INDEX
+
+
+    Note: *Page numbers in italics refer to figures or tables*
+
+
+    # Symbols
+
+
+    +   > (angle bracket), 8–9
+
+    * (asterisk), 122–123, 154
+
+    @ (at sign), 226–227
+
+    \ (backslash), 6
+
+    : (colon), 119, 289
+
+    {} (curly brackets), 33
+
+    $ (dollar sign), 7
+
+    == (equality operator) , 35
+
+    = (equal sign), 29
+
+    / (forward slash), 6, 122–123
+
+    > (greater than) operator, *149*
+
+    >= (greater than or equal to) operator, *149*
+
+    # (hash mark), 29
+
+    < (less than) operator, *149*
+
+    <= (less than or equal to) operator, *149*
+
+    != (not equal to) operator, *149*
+
+    < > (not equal to) operator, *149*
+
+    - operator, 122
+
+    % (percent sign), *149*
+
+    + (plus sign), 122–123
+
+    ; (semicolon), 141
+
+    ~ (tilde), 7
+
+    """ (triple quotes), 29'
+  - '[PAGE 29]
+
+
+    _ (underscore), 149, 245
+
+
+    # A
+
+
+    accessor property, 124
+
+
+    ACID (Atomicity, Consistency, Isolation, Durability), ...'
+pages:
+- img_proc: true
+  md: '# PYTHON FOR EXCEL USERS
+
+
+    KNOW EXCEL? YOU CAN LEARN PYTHON
+
+
+    TRACY STEPHENS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_0_0.png)'
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: '# PYTHON FOR EXCEL USERS
+
+
+    KNOW EXCEL? YOU CAN LEARN PYTHON
+
+
+    TRACY STEPHENS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_1_0.png)'
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: '# PYTHON FOR EXCEL USERS
+
+
+    # Know Excel?You Can Learn Python
+
+
+    by Tracy Stephens
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_2_0.png)
+
+
+    no starch press®
+
+
+    San Francisco'
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: '**PYTHON FOR EXCEL USERS.** Copyright © 2025 by Tracy Stephens.
+
+
+    All rights reserved. No part of this work may be reproduced or transmitted in
+    any form or by any means, electronic or mechanical, including photocopying, recording,
+    or by any information storage or retrieval system, without the prior written permission
+    of the copyright owner and the publisher.
+
+
+    First printing
+
+
+    29 28 27 26 25 1 2 3 4 5
+
+
+    ISBN-13: 978-1-7185-0398-4 (print)
+
+    ISBN-13: 978-1-7185-0399-1 (ebook)
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_3_0.png)
+
+
+    Published by No Starch Press®, Inc.
+
+    245 8th Street, San Francisco, CA 94103
+
+    phone: +1.415.863.9900
+
+    www.nostarch.com; info@nostarch.com
+
+
+    Publisher: William Pollock
+
+    Managing Editor: ...'
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: '> Start where you are. Use what you have. Do what you can.
+
+
+    —Arthur Ashe'
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: '# About the Author
+
+
+    Tracy Stephens is a quantitative developer based in New York City. Her experience
+    includes building systematic trading strategies at some of the world’s top financial
+    institutions. A long-time Python evangelist, she focuses on designing quantitative
+    infrastructure that’s flexible, explainable, and efficient—when she can successfully
+    keep her one-eyed tuxedo cat off her keyboard.'
+  merge: -1
+  pgno: 5
+- img_proc: true
+  md: '# About the Technical Reviewer
+
+
+    Chris Lam is a software engineer based in Las Vegas with over 20 years of engineering
+    experience in various industries such as fintech, healthtech, and gaming. He specializes
+    in distributed systems, serverless architecture, and streaming data. He holds
+    a bachelor’s degree in computer science from the University of California, Los
+    Angeles.'
+  merge: -1
+  pgno: 6
+- img_proc: true
+  md: '# BRIEF CONTENTS
+
+
+    Introduction
+
+
+    # PART I: GETTING STARTED WITH PYTHON
+
+
+    +   - Chapter 1: Setting Up Your Coding Environment
+
+    - Chapter 2: Coding Fundamentals Explained Through Excel
+
+    - Chapter 3: Automating Tasks with Python Scripts
+
+    - Chapter 4: Tracking Changes with Version Control
+
+
+    # PART II: WORKING WITH DATA
+
+
+    +   - Chapter 5: Data Analysis Made Interactive
+
+    - Chapter 6: Analyzing and Transforming Data
+
+    - Chapter 7: Working with Databases
+
+    - Chapter 8: Retrieving Data from the Internet
+
+    - Chapter 9: Creating Charts and Visuals
+
+    - Chapter 10: Building Interactive Reports
+
+
+    # PART III: WRITING BETTER CODE
+
+
+    +   - Chapter 11: Organizing Your Code with Classes
+
+    - Chapter 12: Finding and Fixing Errors
+
+    - Chapter 13: Three Good Coding Habits
+
+
+    Afterword
+
+
+    Index'
+  merge: -1
+  pgno: 7
+- img_proc: true
+  md: "# CONTENTS IN DETAIL\n\n# INTRODUCTION\n\n+   - Who This Book Is For\n- How\
+    \ Spreadsheets Can Hold You Back\n    - Detecting Errors\n    - Documenting Your\
+    \ Work\n    - Collaborating with Others\n    - Integrating Modern AI Tools\n-\
+    \ The Benefits of Using Python vs. Excel\n    - Speed\n    - Modularity\n    -\
+    \ Automation\n    - Interoperability\n    - Security\n- Alternatives to Python\n\
+    \    - VBA\n    - Python in Excel\n- What’s in This Book\n\n# PART I\nGETTING\
+    \ STARTED WITH PYTHON\n\n# 1\nSETTING UP YOUR CODING ENVIRONMENT\n\n+   - Why\
+    \ a Well-Configured Installation Matters\n- Using the Command Line\n    - Navigating\
+    \ Directories and Subdirectories\n    - Manipulating Files"
+  merge: -1
+  pgno: 8
+- img_proc: true
+  md: '# Customizing and Storing System Settings
+
+
+    Working Within Corporate IT Policies
+
+
+    Installing Python
+
+
+    +   - Running the Installer
+
+    - Verifying the Installation
+
+    - Running Some Code
+
+    - Getting Started with Python Libraries
+
+
+    Tools ...'
+  merge: -1
+  pgno: 9
+- img_proc: true
+  md: '# INTRODUCTION
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_10_0.png)
+
+
+    When I started my first job in finance, Microsoft Excel was revered as a productivity
+    tool, as it is in many other industries. I worked with many incredibly smart,
+    highly skilled people who had spent decades-long careers performing high-stakes
+    and highly complex work in Excel. Having spent hundreds or perhaps even thousands
+    of hours wrangling data in Excel, these seasoned professionals knew virtually
+    all there was to know about the software. They were familiar with all of Excel’s
+    quirks, and they knew how to stretch Excel to its limits of size and complexity.
+
+
+    At some point, however, I started to notice that many of these brilliant, ...'
+  merge: -1
+  pgno: 10
+- img_proc: true
+  md: '# PART IGETTING STARTED WITH PYTHON'
+  merge: -1
+  pgno: 11
+- img_proc: true
+  md: '# # 1 SETTING UP YOUR CODING ENVIRONMENT
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_12_0.png)
+
+
+    When you start working with Python, it’s important to correctly configure your
+    coding environment. In this chapter, we’ll make sure the basic tools you need
+    are installed in the right places and, more importantly, that you know where those
+    places are. We’ll walk through installing Python and Visual Studio Code (VS Code),
+    a popular code editor. We’ll also cover the basics of interacting with your computer
+    via a command line interface, an essential skill for troubleshooting your setup
+    if something goes wrong.
+
+
+    # ## Why a Well-Configured Installation Matters
+
+
+    If you don’t take the time to correctly configure your ...'
+  merge: -1
+  pgno: 12
+- img_proc: true
+  md: '# 2CODING FUNDAMENTALS EXPLAINED THROUGH EXCEL
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_13_0.png)
+
+
+    In this chapter, we’ll explore several fundamental Python concepts by explaining
+    how they relate to Excel. We’ll start with the basics of writing and formatting
+    code, and then we’ll cover the most common data types you’ll find in Python, including
+    numbers, strings, dictionaries, lists, and dates. We’ll begin working with operators
+    and functions and start using conditionals to make decisions in your code.
+
+
+    Learning to code can be intimidating. You need to understand many unfamiliar concepts,
+    and this can be hard for people starting from scratch because they don’t have
+    an existing mental framework for ...'
+  merge: -1
+  pgno: 13
+- img_proc: true
+  md: '# 3AUTOMATING TASKS WITH PYTHON SCRIPTS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_14_0.png)
+
+
+    In this chapter, we’ll explore how to write Python scripts, a first step to automation
+    and an essential skill to free your work from the confines of Excel. We’ll also
+    cover two related programming concepts to help you write code that’s both useful
+    and reusable: performing iteration with loops and creating user-defined functions.
+    With the basics covered in this chapter, you’ll be able to build simple Python
+    scripts from scratch, without needing to rely on a visual interface to assist
+    you with developing logic.
+
+
+    # What Are Scripts?
+
+
+    In Python, *scripts* are files with the *.py* extension that contain code for
+    the ...'
+  merge: -1
+  pgno: 14
+- img_proc: true
+  md: '# # 4TRACKING CHANGES WITH VERSION CONTROL
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_15_0.png)
+
+
+    In this chapter, we’ll explore *version control*, a way of automatically tracking
+    and managing changes to code files over time. We’ll focus on the most popular
+    tool for version control, Git: what it is, why it exists, and what it can do for
+    you. We’ll detail how to structure your Git workspaces, known as *repositories*,
+    and then go over step-by-step instructions for getting started. You’ll learn basic
+    skills like commits, merges, and working with local and remote repositories. By
+    the chapter’s conclusion, you’ll be equipped with the knowledge and confidence
+    you need to use Git to keep track of files and collaborate ...'
+  merge: -1
+  pgno: 15
+- img_proc: true
+  md: '# PART II WORKING WITH DATA'
+  merge: -1
+  pgno: 16
+- img_proc: true
+  md: '# # 5DATA ANALYSIS MADE INTERACTIVE
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_17_0.png)
+
+
+    This chapter covers Jupyter Notebooks, an interactive alternative to scripts for
+    writing and running Python code. We’ll discuss the basics of working with notebooks
+    and will consider when it makes sense to use them rather than scripts. In the
+    end, you’ll learn to use Jupyter Notebooks to improve the process of writing more
+    exploratory and analytical code.
+
+
+    Python scripts work great as a canvas for writing and running code, but many times
+    it helps to work out your ideas in an interactive environment. It can often be
+    helpful to see immediate feedback from your code, see how it reacts to changing
+    specific variables, ...'
+  merge: -1
+  pgno: 17
+- img_proc: true
+  md: '# 6ANALYZING AND TRANSFORMING DATA
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_18_0.png)
+
+
+    In this chapter, we’ll dive into pandas, a library that simplifies data analysis
+    in Python. We’ll focus on working with the tabular data structure in pandas called
+    a DataFrame, which you’ll learn to create, manipulate, and transform. You’ll see
+    how to conduct the same kinds of analyses you’re used to doing in Excel by using
+    Python, and you’ll learn a few more advanced techniques that Excel makes unnecessarily
+    difficult. With a Jupyter Notebook as your canvas and pandas as your medium, you’ll
+    find that Python makes the art of data analysis accurate, efficient, and user-friendly.
+
+
+    Many times in Excel, you’re forced ...'
+  merge: -1
+  pgno: 18
+- img_proc: true
+  md: '# # 7WORKING WITH DATABASES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_19_0.png)
+
+
+    In this chapter, we’ll look at how to use databases to store, organize, and extract
+    data. Compared to using Excel for the same tasks, databases can make your workflow
+    more efficient and reduce the chance of errors. First, we’ll cover databases generally
+    and why they’re helpful. Next, we’ll create an example database and interact with
+    it using Structured Query Language (SQL), the primary programming language for
+    working with databases. Finally, we’ll integrate SQL commands into Python scripts.
+
+
+    Our emphasis in this chapter is on working with database infrastructure in a hands-on,
+    useful way. SQL itself is pretty intuitive ...'
+  merge: -1
+  pgno: 19
+- img_proc: true
+  md: '# 8RETRIEVING DATA FROM THE INTERNET
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_20_0.png)
+
+
+    The chapter focuses on APIs, which allow you to write scripts to retrieve data
+    from external sources across the internet. We’ll cover the basics of making API
+    requests and processing the responses, and we’ll consider some of the complexities
+    that come up when working with APIs, like pagination, error handling, and authentication.
+    In the end, we’ll show how to write code for making API requests in clean, organized,
+    and maintainable functions that you can use and reuse in whatever capacity you
+    may need.
+
+
+    In Excel, your work is siloed; it lives only within the Excel application and
+    the Microsoft applications that ...'
+  merge: -1
+  pgno: 20
+- img_proc: true
+  md: '# 9CREATING CHARTS AND VISUALS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_21_0.png)
+
+
+    This chapter covers charting in Python. We’ll examine the situations where creating
+    charts with Python code is superior to creating them in Excel. Then we’ll explore
+    how to work with Plotly, a powerful and relatively simple charting library. We’ll
+    start with basic line and bar charts, then move on to more complex, multidimensional
+    charts with custom styling, reusable themes, and interactive elements.
+
+
+    No matter the goal of your data analysis—spotting trends, seeing relationships,
+    making decisions, or communicating ideas—visualizations are one of the most powerful
+    tools you have. Creating these visualizations more ...'
+  merge: -1
+  pgno: 21
+- img_proc: true
+  md: '# 10 BUILDING INTERACTIVE REPORTS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_22_0.png)
+
+
+    In this chapter, we’ll explore turning your charts into interactive reports with
+    a Python library called Dash. First, we’ll outline the basics of Dash and where
+    it fits in among other tools for creating interactive reports, including Microsoft
+    Power BI. Then we’ll cover the basics of two programming concepts necessary to
+    create applications with Dash: HTML and CSS. Finally, we’ll put this all together
+    in an application that allows a user to customize the data behind one of the Plotly
+    charts we created in the preceding chapter.
+
+
+    By the end of this chapter, you should understand how to use the Dash framework
+    to build ...'
+  merge: -1
+  pgno: 22
+- img_proc: true
+  md: '# PART IIIWRITING BETTER CODE'
+  merge: -1
+  pgno: 23
+- img_proc: true
+  md: '# # 11 ORGANIZING YOUR CODE WITH CLASSES
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_24_0.png)
+
+
+    This chapter introduces the basics of *object-oriented programming* (OOP), a style
+    of coding that revolves around creating and manipulating custom data types called
+    *classes*. We’ll start with a description of classes and how to create them. Then
+    we’ll look at some of the benefits of OOP through a series of both theoretical
+    and practical examples. By the end of the chapter, you should be able to recognize
+    when using classes in your code will improve both your scripts and your coding
+    workflow more broadly.
+
+
+    Much of this book has been about applying structure to your Python workflow so
+    that the tools do most of ...'
+  merge: -1
+  pgno: 24
+- img_proc: true
+  md: '# 12FINDING AND FIXING ERRORS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_25_0.png)
+
+
+    This chapter focuses on making sure your code works as expected and knowing what
+    to do when it doesn’t. We’ll walk through how to use the debugger in VS Code through
+    a simple example. This includes setting breakpoints and using the debugger commands
+    to step into and out of functions in order to isolate the source of an issue.
+    After that, we’ll cover a few basic examples of creating tests to make sure your
+    code is resilient regardless of the conditions where you might run it.
+
+
+    # The Art of Debugging
+
+
+    *Debugging* means to identify and resolve errors or issues in your code. It’s
+    one of the most essential skills in coding ...'
+  merge: -1
+  pgno: 25
+- img_proc: true
+  md: '# 13THREE GOOD CODING HABITS
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_26_0.png)
+
+
+    In this chapter, we’ll cover three good habits that can improve the quality of
+    your code. We’ll focus on best practices that champion progress over perfection.
+    In other words, these guidelines are more than just theoretically nice to have;
+    they bring real value to every project you aim to tackle with Python, particularly
+    the kinds of projects that evolve out of spreadsheets.
+
+
+    We’ll also explore how Excel can encourage less-than-ideal practices in each of
+    these areas, so as you shift more of your work to Python, you’ll be better equipped
+    to recognize and avoid them. These three habits for effective coding will allow
+    ...'
+  merge: -1
+  pgno: 26
+- img_proc: true
+  md: '# AFTERWORD
+
+
+    ![](img/44d098626087f5d91af603caf30f48d4_27_0.png)
+
+
+    A common paradox, first articulated by Socrates in ancient Greece and revived
+    in 1999 by two psychologists at Cornell University, is familiar to anyone who’s
+    ever tried to master a new skill: The more you know, the more you realize you
+    don’t know. Just as you take your first steps toward mastery, you also begin to
+    understand exactly how much more there is to learn. As a result, confidence can
+    be elusive, even though you’ve come a long way.
+
+
+    Coding is certainly one of those skills where this paradox applies. The range
+    of concepts you can learn is practically infinite, and as your knowledge expands,
+    so does your awareness of what’s out ...'
+  merge: -1
+  pgno: 27
+- img_proc: true
+  md: '# INDEX
+
+
+    Note: *Page numbers in italics refer to figures or tables*
+
+
+    # Symbols
+
+
+    +   > (angle bracket), 8–9
+
+    * (asterisk), 122–123, 154
+
+    @ (at sign), 226–227
+
+    \ (backslash), 6
+
+    : (colon), 119, 289
+
+    {} (curly brackets), 33
+
+    $ (dollar sign), 7
+
+    == (equality operator) , 35
+
+    = (equal sign), 29
+
+    / (forward slash), 6, 122–123
+
+    > (greater than) operator, *149*
+
+    >= (greater than or equal to) operator, *149*
+
+    # (hash mark), 29
+
+    < (less than) operator, *149*
+
+    <= (less than or equal to) operator, *149*
+
+    != (not equal to) operator, *149*
+
+    < > (not equal to) operator, *149*
+
+    - operator, 122
+
+    % (percent sign), *149*
+
+    + (plus sign), 122–123
+
+    ; (semicolon), 141
+
+    ~ (tilde), 7
+
+    """ (triple quotes), 29'
+  merge: -1
+  pgno: 28
+- img_proc: true
+  md: '_ (underscore), 149, 245
+
+
+    # A
+
+
+    accessor property, 124
+
+
+    ACID (Atomicity, Consistency, Isolation, Durability), ...'
+  merge: -1
+  pgno: 29
+toc:
+- - '#'
+  - 面向Excel用户的Python
+- - '#'
+  - 懂Excel？你就能学Python
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于技术审校
+- - '#'
+  - 简要目录
+- - '#'
+  - 第一部分：Python入门
+- - '#'
+  - 第二部分：处理数据
+- - '#'
+  - 第三部分：编写更好的代码
+- - '#'
+  - 详细目录
+- - '#'
+  - 引言
+- - '#'
+  - 第一部分
+- - '##'
+  - 1 引言
+- - '##'
+  - 2 为什么配置良好的安装很重要
+- - '##'
+  - 3 什么是脚本？
+- - '##'
+  - '4'
+- - '#'
+  - 第二部分
+- - '##'
+  - '5'
+- - '##'
+  - 6 分析与转换数据
+- - '##'
+  - 7 使用数据库
+- - '##'
+  - 8 从互联网检索数据
+- - '##'
+  - 9 创建图表和可视化
+- - '##'
+  - 10 构建交互式报告
+- - '#'
+  - 第三部分 编写更好的代码
+- - '##'
+  - 11 使用类组织代码
+- - '##'
+  - 12 查找和修复错误
+- - '###'
+  - 调试的艺术
+- - '##'
+  - 13 三个良好的编码习惯
+- - '##'
+  - 后记
+- - '##'
+  - 索引
+- - '###'
+  - 符号
+- - '###'
+  - A
