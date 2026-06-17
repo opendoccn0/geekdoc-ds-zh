@@ -1,67 +1,7 @@
 
 
-# PYTHON 的优势
+# Python 优势：2024 年 Excel 的 Python 使用指南
 
-## 掌握在 EXCEL 中使用 PYTHON
-
-HAYDEN VAN DER POST
-
-## 面向 Excel 的 Python
-
-Hayden Van Der Post
-Johann Strauss
-
-Reactive Publishing
-
-# 目录
-
-- [书名页](Title Page)
-- [第 1 章：面向 Excel 用户的 Python 入门](Chapter 1: Introduction to Python for Excel Users)
-- [第 2 章：面向电子表格爱好者的 Python 基础——增强版](Chapter 2: Python Basics for Spreadsheet Enthusiasts – Enhanced)
-- [第 3 章：使用 Pandas 掌握高级 Excel 技术](Chapter 3: Mastering Advanced Excel Techniques with Pandas)
-- [第 4 章：深入数据分析与可视化](Chapter 4: Unraveling Data Analysis and Visualization)
-- [第 5 章：探索集成开发环境（IDE）](Chapter 5: Exploring Integrated Development Environments (IDEs))
-- [第 6 章：使用 Python 自动化简化 Excel 操作](Chapter 6: Streamlining Excel Operations with Python Automation)
-- [第 7 章：连接 Excel 与数据库及 Web API](Chapter 7: Bridging Excel with Databases and Web APIs)
-- [Excel 附加资源](Additional Resources for Excel)
-- [指南 1 - Excel 核心函数](Guide 1 - Essential Excel Functions)
-- [指南 2 - Excel 键盘快捷键](Guide 2 - Excel Keyboard Shortcuts)
-- [Python 编程指南](Python Programming Guides)
-- [指南 3 - Python 安装](Guide 3 - Python Installation)
-- [步骤 1：下载 Python](Step 1: Download Python)
-- [步骤 2：运行安装程序](Step 2: Run the Installer)
-- [步骤 3：安装设置](Step 3: Installation Setup)
-- [步骤 4：验证安装](Step 4: Verify Installation)
-- [步骤 5：安装 pip（如果未包含）](Step 5: Install pip (if not included))
-- [步骤 1：下载 Python](Step 1: Download Python)
-- [步骤 2：运行安装程序](Step 2: Run the Installer)
-- [步骤 3：按照安装步骤操作](Step 3: Follow Installation Steps)
-- [步骤 4：验证安装](Step 4: Verify Installation)
-- [步骤 5：安装 pip（如果未包含）](Step 5: Install pip (if not included))
-
-## 指南 4 - 在 Python 中创建预算程序
-
-- 步骤 1：设置你的 Python 环境
-- 步骤 2：创建一个新的 Python 文件
-- 步骤 3：编写 Python 脚本
-- 步骤 4：运行你的程序
-- 步骤 5：扩展和自定义
-
-## 指南 5 - 在 Python 中创建预测程序
-
-- 步骤 1：设置你的 Python 环境
-- 步骤 2：准备你的数据
-- 步骤 3：编写 Python 脚本
-- 步骤 4：运行你的程序
-- 步骤 5：扩展和自定义
-
-## 指南 6 - 在 Excel 中集成 Python
-
-- 步骤 1：设置你的 Python 环境
-- 步骤 2：准备你的 Excel 文件
-- 步骤 3：编写 Python 脚本
-- 步骤 4：运行你的程序
-- 步骤 5：扩展和自定义
 
 # 第 1 章：面向 EXCEL 用户的 PYTHON 入门
 

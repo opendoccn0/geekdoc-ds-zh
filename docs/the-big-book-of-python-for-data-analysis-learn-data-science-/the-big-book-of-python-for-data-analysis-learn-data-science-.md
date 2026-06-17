@@ -1,8 +1,7 @@
 
 
-# Python数据分析大全
+# Python 数据分析大全：学习数据科学与 Python 编程
 
-用Python学习数据科学与编程
 
 ## 引言
 
