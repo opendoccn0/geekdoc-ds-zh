@@ -1,8 +1,7 @@
 
 
-# NumPy 精通：150 个 Python 实用示例
+# NumPy 精通 150 个 Python 实用示例：数据科学、机器学习和科学计算的 NumPy 综合指南
 
-## 理解 NumPy 通用函数 (ufuncs)
 
 NumPy，全称 Numerical Python，是 Python 中用于数值计算的基础库。它提供了高效处理数组和矩阵数据的支持。通用函数，或称 ufuncs，是 NumPy 强大功能的核心，能够对数组进行逐元素操作。本文将深入探讨 ufuncs，涵盖其创建、不同类别以及具体用例。
 
