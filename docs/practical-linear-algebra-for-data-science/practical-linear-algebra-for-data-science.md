@@ -1,56 +1,7 @@
 
 
-# 数据科学实用线性代数
+# 数据科学实用线性代数指南
 
-从核心概念到Python应用
-
-Mike X Cohen
-
-# 数据科学实用线性代数
-
-作者：Mike X Cohen
-
-版权所有 © 2022 Syncxpress BV。保留所有权利。
-
-印刷于美国。
-
-由O'Reilly Media, Inc.出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O'Reilly图书可用于教育、商业或销售推广用途。大多数图书也提供在线版本（[http://oreilly.com](http://oreilly.com)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938或*corporate@oreilly.com*。
-
-组稿编辑：Jessica Haberman
-
-开发编辑：Shira Evans
-
-制作编辑：Jonathon Owen
-
-文字编辑：Piper Editorial Consulting, LLC
-
-校对：Shannon Turlington
-
-索引编制：Ellen Troutman
-
-内页设计：David Futato
-
-封面设计：Karen Montgomery
-
-插图：Kate Dullea
-
-2022年9月：第一版
-
-# 第一版修订历史
-
-- 2022-09-01：首次发布
-
-发布详情请参见[https://www.oreilly.com/catalog/errata.csp?isbn=0636920641025](https://www.oreilly.com/catalog/errata.csp?isbn=0636920641025)。
-
-O'Reilly标志是O'Reilly Media, Inc.的注册商标。*数据科学实用线性代数*、封面图片及相关商业外观是O'Reilly Media, Inc.的商标。
-
-本书所表达的观点为作者个人观点，不代表出版商观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的任何损害。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-12061-0
-
-[LSI]
 
 # 前言
 
