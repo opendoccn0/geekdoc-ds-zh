@@ -1,10 +1,6 @@
 
 
-# R与Python数据分析入门
-
-并行学习法
-
-泰勒·R·布朗
+# R 与 Python 数据分析入门指南：并行对比方法
 
 *《R与Python数据分析入门》*旨在帮助学生同时学习R和Python编程。由于R和Python的使用方式相似，同时学习两者既实用又高效，有助于师生在节省时间的同时，巩固两种系统的共同概念与差异。这种并行学习对学生极为有益，能帮助他们掌握两种语言，并在学业结束后发展实用技能。本书假定读者没有计算机经验，适用于不同背景的学生。本书的并行排版有助于研究生新生快速掌握R和Python的基础知识，练习部分则帮助他们自学课程结束时所需的技能——因为如今雇主要求求职者同时具备R和Python的能力。教师和讲师也会发现本书在教学中很有用，它提供了一本独特的著作，确保学生在两种计算机语言方面都得到良好训练。所有练习数据可在此处找到：[https://github.com/tbrown122387/r_and_python_book/tree/master/data](https://github.com/tbrown122387/r_and_python_book/tree/master/data)。
 
@@ -14,104 +10,6 @@
 - 面向研究生新生设计
 - 不假定任何数学基础
 
-泰勒-弗朗西斯出版社
-泰勒-弗朗西斯集团
-http://taylorandfrancis.com
-
-# R与Python数据分析入门
-
-并行学习法
-
-泰勒·R·布朗
-
-CRC出版社
-泰勒-弗朗西斯集团
-博卡拉顿 伦敦 纽约
-
-CRC出版社是
-泰勒-弗朗西斯集团旗下品牌，一家Informa公司
-查普曼与霍尔图书
-
-封面设计图片：© 泰勒·R·布朗
-
-MATLAB®是The MathWorks, Inc.的商标，经许可使用。The MathWorks不保证本书文本或练习的准确性。本书对MATLAB®软件或相关产品的使用或讨论不构成The MathWorks对特定教学方法或MATLAB®软件特定使用的认可或赞助。
-
-第一版于2023年出版
-由CRC出版社
-地址：6000 Broken Sound Parkway NW, Suite 300, Boca Raton, FL 33487-2742
-
-以及CRC出版社
-地址：4 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN
-
-*CRC出版社是Taylor & Francis Group, LLC旗下品牌*
-
-© 2023 泰勒·R·布朗
-
-我们已尽合理努力发布可靠的数据和信息，但作者和出版商无法对所有材料的有效性或其使用后果承担责任。作者和出版商已尽力追溯本出版物中所有复制材料的版权持有者，如果未获得以本形式出版的许可，特此向版权持有者致歉。如有任何版权材料未被确认，请来信告知，以便我们在任何未来版本中更正。
-
-除美国版权法允许的情况外，本书任何部分不得以任何形式（包括影印、缩微拍摄和录音）或任何电子、机械或其他方式（无论是目前已知的还是未来发明的）进行转载、复制、传播或利用，也不得用于任何信息存储或检索系统，除非获得出版商的书面许可。
-
-如需获得影印或以电子方式使用本作品材料的许可，请访问[www.copyright.com](http://www.copyright.com)或联系版权结算中心（CCC），地址：222 Rosewood Drive, Danvers, MA 01923，电话：978-750-8400。对于CCC未提供的作品，请联系[mpkbookspermissions@tandf.co.uk](mailto:mpkbookspermissions@tandf.co.uk)
-
-*商标声明：*产品或公司名称可能是商标或注册商标，仅用于识别和说明，无意侵权。
-
-ISBN: 978-1-032-20325-6 (精装)
-ISBN: 978-1-032-20338-6 (平装)
-ISBN: 978-1-003-26324-1 (电子书)
-
-DOI: [10.1201/9781003263241](https://doi.org/10.1201/9781003263241)
-
-由KnowledgeWorks Global Ltd.使用Latin Modern字体排版
-
-*出版商注：*本书由作者提供的可直接印刷副本编制而成。
-
-访问配套网站：[https://github.com/tbrown122387/r_and_python_book/tree/master/data](https://github.com/tbrown122387/r_and_python_book/tree/master/data)
-
-献给克莱尔
-
-# 泰勒-弗朗西斯
-
-泰勒-弗朗西斯集团
-
-http://taylorandfrancis.com
-
-# 目录
-
-图表列表
-
-### 3.8.1 浅拷贝与深拷贝
-
-浅拷贝与深拷贝
-
-## 7 分类数据
-
-## 7.1 R中的因子
-
-### 11.3.1 R 问题
-
-R 问题
-
-目录
-
-xi
-
-## 14.3.1 Python 问题
-
-# 泰勒与弗朗西斯
-
-泰勒与弗朗西斯集团
-
-http://taylorandfrancis.com
-
-## 图表列表
-
-- 1.1 RStudio.
-
-# Taylor & Francis
-
-Taylor & Francis Group
-
-http://taylorandfrancis.com
 
 # 欢迎
 
