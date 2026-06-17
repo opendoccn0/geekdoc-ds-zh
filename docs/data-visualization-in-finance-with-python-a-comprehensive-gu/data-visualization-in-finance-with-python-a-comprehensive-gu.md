@@ -1,43 +1,6 @@
 
 
-# 使用Python进行金融数据可视化
-
-## 响应式出版
-
-![](img/c0ecc3a75bc1a84dc02cb054c0d289f1_0_0.png)
-
-## 2024
-
-约翰·斯特拉斯
-文森特·比塞特
-海登·范德波斯特
-
-# 金融数据可视化
-
-使用Python
-
-海登·范德波斯特
-
-响应式出版
-
-![](img/c0ecc3a75bc1a84dc02cb054c0d289f1_1_0.png)
-
-# 目录
-
-- [书名页](Title Page)
-- [前言](Preface)
-- [数据可视化指南](Data Visualization Guide)
-- [理解色轮](Understanding the Color Wheel)
-- [第1章：Python编程入门](Chapter 1: Introduction to Python Programming)
-- [第3章：Python程序员的金融与会计基础](Chapter 3: Basics of Finance & Accounting for Python Programmers)
-- [第4章：创建有效的可视化](Chapter 4: Crafting Effective Visualizations)
-- [第5章：金融分析的可视化工具](Chapter 5: Visualization Tools for Financial Analysis)
-- [第6章：项目规划与管理：协调可视化成功](Chapter 6: Project Planning and Management: Orchestrating Visualization Success)
-- [第7章：高级可视化技术与应用](Chapter 7: Advanced Visualization Techniques and Applications)
-- [第8章：从可视化到决策](Chapter 8: From Visualization to Decision Making)
-- [附加资源](Additional Resources)
-- [如何安装Python](How to install python)
-- [用于金融的Python库](Python Libraries For Finance)
+# Python 金融数据可视化：财务规划与分析（FP&A）高效可视化综合指南
 
 # 前言
 

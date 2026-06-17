@@ -1,14 +1,5 @@
 
-
-SpringerBriefs in 信息安全与密码学
-
-Kwangjo Kim
-
-## 实用后量子签名
-
-基于 Python 的 FALCON 与 SOLMAE
-
-![](img/6485958b4bd395b99ad35b415d3a38d1_0_0.png)
+# Python 实用后量子签名：FALCON 与 SOLMAE
 
 ### SpringerBriefs in 信息安全与密码学
 
@@ -56,34 +47,6 @@ Jianying Zhou，新加坡科技设计大学
 
 Kwangjo Kim
 
-## 实用后量子签名
-
-基于 Python 的 FALCON 与 SOLMAE
-
-![](img/6485958b4bd395b99ad35b415d3a38d1_3_0.png)
-
-Kwangjo Kim
-计算学院
-韩国科学技术院 (KAIST) / 国际网络安全研究所 (IRCS)
-韩国大田
-
-ISSN 2731-9555
-ISSN 2731-9563 (电子版)
-SpringerBriefs in 信息安全与密码学
-ISBN 978-3-031-81249-1
-ISBN 978-3-031-81250-7 (电子书)
-https://doi.org/10.1007/978-3-031-81250-7
-
-© 编者（如适用）和作者，根据与 Springer Nature Switzerland AG 2025 的独家许可
-
-本作品受版权保护。所有权利均由出版商独家和完全许可，无论涉及材料的全部还是部分，特别是重印、插图重用、朗诵、广播、在微缩胶片或任何其他物理方式上复制，以及信息存储和检索、电子改编、计算机软件，或通过现在已知或将来开发的类似或不同方法进行传输的权利。
-在本出版物中使用通用描述性名称、注册名称、商标、服务标志等，即使没有具体声明，也不意味着这些名称不受相关保护性法律法规的约束，因此可以自由使用。
-出版商、作者和编辑有理由相信本书中的建议和信息在出版之日是真实和准确的。出版商、作者或编辑均不对本文所含材料或可能存在的任何错误或遗漏提供任何明示或暗示的保证。出版商对已出版地图和机构隶属关系中的管辖权主张保持中立。
-
-本 Springer 印记由注册公司 Springer Nature Switzerland AG 出版
-注册公司地址为：Gewerbestrasse 11, 6330 Cham, Switzerland
-
-如果处置本产品，请回收纸张。
 
 ## 前言
 

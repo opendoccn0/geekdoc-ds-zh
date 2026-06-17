@@ -1,30 +1,7 @@
 
 
-# 使用Python进行健康分析
+# Python 健康分析：2024 综合指南
 
-海登·范德波斯特
-
-反应出版社
-
-# 使用Python进行健康信息学
-
-海登·范德波斯特
-
-反应出版社
-
-# 目录
-
-- [书名页](Title Page)
-- [第1章：Python在医疗保健中的简介](Chapter 1: Introduction to Python in Healthcare)
-- [第2章：中级数据操作与分析](Chapter 2: Intermediate Data Manipulation and Analysis)
-- [第3章：医疗保健中的机器学习](Chapter 3: Machine Learning in Healthcare)
-- [第4章：使用Python进行基因组学与生物信息学](Chapter 4: Genomics and Bioinformatics with Python)
-- [第5章：互操作性与健康信息交换](Chapter 5: Interoperability and Health Information Exchange)
-- [第6章：医疗保健中的数据隐私与安全](Chapter 6: Data Privacy & Security in Healthcare)
-- [第7章：人群健康与流行病学](Chapter 7: Population Health and Epidemiology)
-- [第8章：临床试验与研究](Chapter 8: Clinical Trials and Research)
-- [后记](Epilogue)
-- [附加资源](Additional Resources)
 
 # 第1章：Python在医疗保健中的简介
 
