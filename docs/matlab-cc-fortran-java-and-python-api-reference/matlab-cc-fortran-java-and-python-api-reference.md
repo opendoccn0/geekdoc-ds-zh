@@ -1,30 +1,7 @@
 
 
-# MATLAB®
+# MATLAB C／C++、Fortran、Java 和 Python API 参考手册
 
-C/C++、Fortran、Java 和 Python API 参考
-
-# MATLAB®
-
-R2023a
-
-# 如何联系 MathWorks
-
-最新消息：www.mathworks.com
-销售与服务：www.mathworks.com/sales_and_services
-用户社区：www.mathworks.com/matlabcentral
-技术支持：www.mathworks.com/support/contact_us
-
-电话：508-647-7000
-
-The MathWorks, Inc.
-1 Apple Hill Drive
-Natick, MA 01760-2098
-
-MATLAB® C/C++、Fortran、Java® 和 Python® API 参考
-© 版权所有 1984-2023 The MathWorks, Inc.
-本文档中描述的软件根据许可协议提供。仅可在许可协议条款下使用或复制该软件。未经 The MathWorks, Inc. 事先书面同意，不得以任何形式影印或复制本手册的任何部分。
-联邦采购：本条款适用于美国联邦政府为、通过或代表其自身对程序和文档的所有采购。通过接受程序或文档的交付，政府特此同意本软件或文档符合 FAR 12.212、DFARS Part 227.72 和 DFARS 252.227-7014 中使用或定义的商业计算机软件或商业计算机软件文档的术语。因此，本协议的条款和条件，以及本协议中规定的权利，应适用于并管辖联邦政府（或为联邦政府或通过联邦政府采购的其他实体）对程序和文档的使用、修改、复制、发布、执行、显示和披露，并应取代任何冲突的合同条款或条件。如果本许可未能满足政府需求或在任何方面与联邦采购法不一致，政府同意将未使用的程序和文档退还给 The MathWorks, Inc.
 
 # 商标
 
@@ -86,7 +63,6 @@ MathWorks 产品受一项或多项美国专利保护。更多信息，请参见 
 | 2022年9月 | 仅在线 | 为 MATLAB 9.13（版本 2022b）修订 |
 | 2023年3月 | 仅在线 | 为 MATLAB 9.14（版本 2023a）修订 |
 
-# 目录
 
 ## 1 API 参考
 
