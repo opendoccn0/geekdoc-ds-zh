@@ -1,26 +1,6 @@
 
 
-# 友好的问答指南
-
-# Python 数据分析
-
-使用 NumPy 和 Pandas 掌握 Python 数据分析基础
-
-逐步解答您的所有问题
-
-![](img/8e73423c4a69093f7c295318d9b5a069_0_0.png)
-
-RYSHITH DOYLE
-
-# Python 数据分析：使用 Numpy 和 Pandas 掌握 Python 数据分析基础
-
-逐步解答您的所有问题
-
-RYSHITH DOYLE
-版权所有 © 2019 Ryshith Doyle
-保留所有权利。
-
-ISBN: 9781798484395
+# Python 数据分析：使用 Numpy 与 Pandas 掌握数据分析基础
 
 # 本书的目标与宗旨
 

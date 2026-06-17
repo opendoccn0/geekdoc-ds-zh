@@ -1,65 +1,6 @@
 
 
-# 面向数据科学的Python
-
-掌握Python编程，实现高效的数据分析、可视化与机器学习
-
-![](img/3c995a6afd612799322fa175f7e18042_0_0.png)
-
-# 丹泽尔·诺顿
-
-# 版权所有 © 2024 丹泽尔·诺顿 - 保留所有权利。
-
-本文档旨在就所涵盖的主题和问题提供准确可靠的信息。出版物的销售基于出版商无需提供会计、官方许可或其他合格服务的理念。如需法律或专业建议，应咨询该领域的专业人士。
-
-- 摘自美国律师协会委员会以及出版商与协会委员会共同接受并批准的原则声明。
-
-严禁以电子方式或印刷格式复制、翻印或传播本文档的任何部分。严禁录制本出版物，未经出版商书面许可，不得存储本文档。保留所有权利。
-
-本文提供的信息据称真实且一致，对于因疏忽或其他原因使用或滥用本文所含任何政策、流程或指示而产生的任何责任，均由读者独自承担。在任何情况下，出版商均不对因本文信息直接或间接造成的任何赔偿、损害或金钱损失承担任何法律责任或指责。
-
-相应作者拥有出版商未持有的所有版权。
-
-本文信息仅供参考，具有普遍性。
-
-信息的呈现不附带任何合同或任何形式的保证。
-
-所使用的商标未经任何同意，商标的发布未经商标所有者许可或支持。本书中的所有商标和品牌仅用于说明目的，归其各自所有者所有，与本文档无关。
-
-# 目录
-
-- [引言](Introduction)
-    - [Python在数据科学中的概述](Overview of Python in Data Science)
-    - [Python对数据分析的重要性](Importance of Python for Data Analysis)
-- [第1章：Python编程基础](Chapter 1: Foundations of Python Programming)
-    - [1.1 Python语法基础](1.1 Basics of Python Syntax)
-    - [1.2 数据类型与变量](1.2 Data Types and Variables)
-    - [1.3 控制流与循环](1.3 Control Flow and Loops)
-- [第2章：使用Python处理数据](Chapter 2: Data Handling with Python)
-    - [2.1 使用NumPy数组](2.1 Working with NumPy Arrays)
-    - [2.2 使用Pandas进行数据操作](2.2 Pandas for Data Manipulation)
-    - [2.3 数据清洗与预处理技术](2.3 Data Cleaning and Preprocessing Techniques)
-- [第3章：Python数据可视化](Chapter 3: Python for Data Visualization)
-    - [3.1 Matplotlib基础](3.1 Matplotlib Essentials)
-    - [3.2 使用Plotly进行交互式可视化](3.2 Plotly for Interactive Visualizations)
-    - [3.3 使用Seaborn进行统计数据可视化](3.3 Seaborn for Statistical Data Visualization)
-- [第4章：使用Python进行统计分析](Chapter 4: Statistical Analysis with Python)
-    - [4.1 描述性统计](4.1 Descriptive Statistics)
-    - [4.2 推断性统计](4.2 Inferential Statistics)
-    - [4.3 Python中的假设检验](4.3 Hypothesis Testing in Python)
-- [第5章：机器学习入门](Chapter 5: Introduction to Machine Learning)
-    - [5.1 机器学习基础](5.1 Machine Learning Fundamentals)
-    - [5.2 使用Scikit-Learn进行Python机器学习](5.2 Scikit-Learn for Machine Learning in Python)
-    - [5.3 构建与评估机器学习模型](5.3 Building and Evaluating Machine Learning Models)
-- [第6章：数据科学高级主题](Chapter 6: Advanced Topics in Data Science)
-    - [6.1 使用TensorFlow和Keras进行深度学习](6.1 Deep Learning with TensorFlow and Keras)
-    - [6.2 使用Python进行自然语言处理（NLP）](6.2 Natural Language Processing (NLP) with Python)
-    - [6.3 使用Python进行时间序列分析](6.3 Time Series Analysis using Python)
-- [第7章：综合项目](Chapter 7: Capstone Project)
-    - [7.1 项目概述](7.1 Project Overview)
-    - [7.2 实现与分析](7.2 Implementation and Analysis)
-    - [7.3 结果展示](7.3 Presentation of Results)
-- [结论：](Conclusion:)
+# 数据科学的 Python：精通 Python 编程以实现高效数据分析、可视化与机器学习
 
 # 引言
 

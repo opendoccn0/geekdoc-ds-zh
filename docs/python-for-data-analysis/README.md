@@ -1,4 +1,4 @@
-# 数据分析的 Python
+# Python 数据分析
 
 > 原文：[Python For Data Analysis]()
 > 

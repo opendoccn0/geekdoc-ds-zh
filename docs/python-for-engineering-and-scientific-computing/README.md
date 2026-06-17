@@ -1,4 +1,4 @@
-# 工程与科学计算的 Python
+# Python 工程与科学计算 
 
 > 原文：[Python for Engineering and Scientific Computing]()
 > 

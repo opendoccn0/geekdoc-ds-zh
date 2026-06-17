@@ -1,4 +1,4 @@
-# 数据科学的 Python
+# Python 数据科学
 
 > 原文：[Python for Data Science]()
 > 

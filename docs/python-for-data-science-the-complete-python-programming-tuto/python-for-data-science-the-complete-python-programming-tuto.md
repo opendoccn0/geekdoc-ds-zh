@@ -1,27 +1,6 @@
 
 
-# PYTHON
-
-# 数据科学
-
-IKE BECK
-
-# Python 数据科学
-
-完整的 Python 编程教程。成为大数据分析大师和机器学习大师（2022 年初学者速成课程）
-
-# Ike Beck
-
-# 目录
-
-- [引言](Introduction)
-- [第一章：什么是数据分析？](Chapter One: What is Data Analysis?)
-- [第二章：为什么选择 Python 进行数据分析？](Chapter Two: Why Python for Data Analysis?)
-- [第三章：数据分析的步骤](Chapter Three: The Steps of Data Analysis)
-- [第四章：Python 库](Chapter Four: Python Libraries)
-- [第五章：Pandas](Chapter Five: Pandas)
-- [第六章：Jupyter Notebook](Chapter Six: Jupyter Notebook)
-- [第七章：PyTorch 库](Chapter Seven: The PyTorch Library)
+# Python 数据科学：Python 编程完全教程
 
 # 引言
 

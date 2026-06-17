@@ -1,4 +1,4 @@
-# 商业分析的 Python
+# Python 商业分析
 
 > 原文：[Python for Business Analytics]()
 > 
