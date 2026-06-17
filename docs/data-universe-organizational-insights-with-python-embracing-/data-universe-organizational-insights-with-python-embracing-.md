@@ -1,28 +1,7 @@
 
 
-# 数据宇宙
+# 数据宇宙：用 Python 实现组织洞察
 
-## 利用Python进行组织洞察
-
-海登·范德波斯特
-
-反应式出版社
-
-# 目录
-
-- [书名页](Title Page)
-- [第一章：理解数据在决策中的重要性](Chapter 1: Understanding the Importance of Data in Decision Making)
-- [第二章：制定数据利用的战略框架](Chapter 2: Developing a Strategic Framework for Data Utilization)
-- [第三章：领导力在培养数据驱动文化中的作用](Chapter 3: The Role of Leadership in Fostering a Data-Driven Culture)
-- [第四章：数据收集与存储](Chapter 4: Data Collection and Storage)
-- [第五章：数据分析与解读](Chapter 5: Data Analysis and Interpretation)
-- [第六章：确保数据安全与合规](Chapter 6: Ensuring Data Security and Compliance)
-- [第七章：搭建Python数据科学环境](Chapter 7: Setting Up the Python Data Science Environment)
-- [第八章：使用Python开发数据应用](Chapter 8: Developing Data Applications with Python)
-- [第九章：利用大数据技术](Chapter 9: Leveraging Big Data Technologies)
-- [第十章：用数据变革组织：行业案例](Chapter 10: Transforming Organizations with Data: Industry-Specific Examples)
-- [第十一章：使用Python解决复杂业务问题](Chapter 11: Solving Complex Business Problems with Python)
-- [第十二章：经验教训与最佳实践](Chapter 12: Lessons Learned and Best Practices)
 
 # 第一章：理解数据在决策中的重要性
 
