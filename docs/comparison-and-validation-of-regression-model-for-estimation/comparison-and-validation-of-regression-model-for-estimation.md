@@ -1,42 +1,6 @@
 
 
-# 基于Python的全球太阳辐射估算回归模型比较与验证
-
-Mayank Kumar¹
-硕士研究生，
-电气工程系
-贾姆谢德普尔国家技术学院
-mayankumar3299@gmail.com
-
-Prabhat Kumar⁴
-硕士研究生，
-电气工程系
-贾姆谢德普尔国家技术学院
-prabhatkumarnc@gmail.com
-
-Soumyadeep Mukherjee²
-硕士研究生，
-电气工程系
-贾姆谢德普尔国家技术学院
-soumyadip.mukherjee41099@gmail.com
-
-Arunjyoti Priyadarshini⁵
-硕士研究生，
-电气工程系
-贾姆谢德普尔国家技术学院
-nickyarunjyoti@gmail.com
-
-Samyak Biswas³
-硕士研究生，
-电气工程系
-贾姆谢德普尔国家技术学院
-samyak.bhs@gmail.com
-
-Kumari Namrata⁶
-副教授，
-电气工程系
-贾姆谢德普尔国家技术学院
-namrata.ee@nitjsr.ac.in
+# Python 全球太阳辐射估算回归模型的比较与验证
 
 **摘要-** 本文的主要目的是比较用于估算全球太阳辐射的线性、二次和三次回归分析，并通过将计算数据与气象部门提供的标准测量数据进行比较来验证它们，从而为估算提供一个合适的模型。本文分析了Angstrom-Prescott模型、Ögleman模型和Samuel模型，这些模型被用于估算全球太阳辐射。在从上述模型收集实验数据后，使用平均绝对百分比误差、平均偏差误差、均方根误差和t统计量对数据进行验证。验证后，对上述模型进行了比较研究，最终提出了一个合适的模型。
 
