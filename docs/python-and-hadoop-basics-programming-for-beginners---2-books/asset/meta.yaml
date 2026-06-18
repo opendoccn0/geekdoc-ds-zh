@@ -1,0 +1,538 @@
+name: PYTHON AND HADOOP BASICS： PROGRAMMING FOR BEGINNERS - 2 BOOKS IN 1 - Learn Coding
+  Fast! PYTHON AND HADOOP Crash Course, A QuickStart Guide, Tutorial Book by Program
+  Examples, In Easy Steps!
+name_cn: Python 与 Hadoop 基础：初学者编程指南 - 二合一 - 快速学习编程！Python 与 Hadoop 速成课程，快速启动指南，通过编程示例轻松入门教程书！
+slug: python-and-hadoop-basics-programming-for-beginners---2-books
+toc:
+- - '#'
+  - 面向初学者的 PYTHON 与 HADOOP 基础编程
+- - '##'
+  - PYTHON 简介
+- - '##'
+  - HADOOP 简介
+- - '##'
+  - HADOOP 模块
+- - '#'
+  - 面向初学者的 PYTHON 基础编程
+- - '##'
+  - PYTHON 简介
+- - '###'
+  - Python 特性
+- - '###'
+  - Python 历史与版本
+- - '####'
+  - Python 版本列表
+- - '###'
+  - 第一个 Python 程序
+- - '#'
+  - 交互式解释器提示符
+- - '#'
+  - 使用脚本文件
+- - '#'
+  - Python 变量
+- - '##'
+  - 标识符命名
+- - '##'
+  - 声明变量和赋值
+- - '##'
+  - 对象引用
+- - '##'
+  - 对象标识
+- - '#'
+  - Reassigned variable a
+- - '##'
+  - 变量名
+- - '##'
+  - 多重赋值
+- - '###'
+  - 将单个值赋给多个变量
+- - '###'
+  - 将多个值赋给多个变量
+- - '#'
+  - Python 数据类型
+- - '##'
+  - 标准数据类型
+- - '#'
+  - 数字
+- - '#'
+  - 序列类型
+- - '##'
+  - 字符串
+- - '###'
+  - 示例 1
+- - '###'
+  - 示例 2
+- - '##'
+  - 列表
+- - '###'
+  - 示例
+- - '#'
+  - Checking type of given list
+- - '#'
+  - Printing the list1
+- - '#'
+  - List slicing
+- - '#'
+  - List slicing
+- - '#'
+  - List Concatenation using + operator
+- - '#'
+  - List repetation using * operator
+- - '##'
+  - 元组
+- - '###'
+  - 示例
+- - '#'
+  - Checking type of tup
+- - '#'
+  - Printing the tuple
+- - '#'
+  - Tuple slicing
+- - '#'
+  - Tuple concatenation using + operator
+- - '#'
+  - Tuple repatation using * operator
+- - '#'
+  - Adding value to tup. It will throw an error.
+- - '##'
+  - 字典
+- - '###'
+  - 示例
+- - '#'
+  - Printing dictionary
+- - '#'
+  - Accesing value using keys
+- - '##'
+  - 布尔值
+- - '###'
+  - 示例
+- - '#'
+  - Python program to check the boolean type
+- - '##'
+  - 集合
+- - '###'
+  - 示例
+- - '#'
+  - Creating Empty set
+- - '#'
+  - Printing Set value
+- - '#'
+  - Adding element to the set
+- - '#'
+  - Removing element from the set
+- - '#'
+  - Python 关键字
+- - '#'
+  - Python 关键字与字面量
+- - '##'
+  - Assert
+- - '##'
+  - def
+- - '##'
+  - Class
+- - '##'
+  - continue
+- - '##'
+  - break
+- - '##'
+  - elif
+- - '##'
+  - Python 字面量
+- - '###'
+  - 1. 字符串字面量
+- - '###'
+  - 2. 数字字面量
+- - '#'
+  - 浮点字面量
+- - '#'
+  - 复数字面量
+- - '###'
+  - 3. 布尔字面量
+- - '###'
+  - 4. 特殊字面量
+- - '###'
+  - 5. 字面量集合
+- - '##'
+  - Python 运算符
+- - '###'
+  - 算术运算符
+- - '###'
+  - 比较运算符
+- - '###'
+  - 赋值运算符
+- - '#'
+  - 位运算符
+- - '#'
+  - 逻辑运算符
+- - '#'
+  - 成员运算符
+- - '#'
+  - 身份运算符
+- - '#'
+  - 运算符优先级
+- - '#'
+  - Python 注释
+- - '##'
+  - 示例
+- - '#'
+  - 这是打印语句
+- - '##'
+  - 多行 Python 注释
+- - '#'
+  - 注释的第一行
+- - '#'
+  - 注释的第二行
+- - '#'
+  - 注释的第三行
+- - '##'
+  - 示例
+- - '#'
+  - 变量 a 保存值 5
+- - '#'
+  - 变量 b 保存值 10
+- - '#'
+  - 变量 c 保存 a 和 b 的和
+- - '#'
+  - 打印结果
+- - '##'
+  - 输出
+- - '##'
+  - 文档字符串 Python 注释
+- - '##'
+  - 示例
+- - '##'
+  - 输出
+- - '#'
+  - Python If-else 语句
+- - '#'
+  - Python 中的缩进
+- - '##'
+  - if 语句
+- - '###'
+  - 语法
+- - '###'
+  - 示例 1
+- - '###'
+  - 输出
+- - '###'
+  - 示例 2：打印三个数中最大值的程序。
+- - '###'
+  - 输出
+- - '##'
+  - if-else 语句
+- - '###'
+  - 语法
+- - '###'
+  - 示例 1：检查一个人是否有资格投票的程序。
+- - '###'
+  - 输出
+- - '###'
+  - 示例 2：检查一个数字是偶数还是奇数的程序。
+- - '###'
+  - 输出
+- - '##'
+  - elif 语句
+- - '###'
+  - 示例
+- - '###'
+  - 输出
+- - '###'
+  - 示例 2
+- - '##'
+  - Python 循环
+- - '###'
+  - 为什么使用循环
+- - '###'
+  - 循环的优势
+- - '#'
+  - Python for 循环
+- - '##'
+  - 使用序列的 for 循环
+- - '###'
+  - 示例-1：使用 for 循环迭代字符串
+- - '###'
+  - 示例-2：打印给定数字乘法表的程序
+- - '###'
+  - 示例-4：打印给定列表总和的程序
+- - '##'
+  - Python 中的嵌套 for 循环
+- - '###'
+  - 示例-1：嵌套 for 循环
+- - '#'
+  - User input for number of rows
+- - '#'
+  - Outer loop will print number of rows
+- - '###'
+  - 示例-2：数字金字塔程序
+- - '##'
+  - 在 for 循环中使用 else 语句
+- - '###'
+  - 示例 1
+- - '###'
+  - 示例 2
+- - '#'
+  - Python While 循环
+- - '###'
+  - 示例-1：使用 while 循环打印 1 到 10 的程序
+- - '###'
+  - 示例-2：打印给定数字乘法表的程序。
+- - '##'
+  - 无限 while 循环
+- - '###'
+  - 示例 1
+- - '###'
+  - 示例 2
+- - '##'
+  - 在 while 循环中使用 else
+- - '###'
+  - 示例 1
+- - '###'
+  - 示例 2
+- - '###'
+  - 示例-3 打印给定范围内斐波那契数的程序
+- - '#'
+  - first two intial terms
+- - '#'
+  - check if the number of terms is Zero or negative
+- - '#'
+  - Python break 语句
+- - '##'
+  - 语法
+- - '##'
+  - 示例 1
+- - '##'
+  - 示例 2
+- - '###'
+  - 示例 3：while 循环中的 break 语句
+- - '###'
+  - 示例 4
+- - '#'
+  - Python continue 语句
+- - '##'
+  - 语法
+- - '##'
+  - 流程图
+- - '###'
+  - 示例 1
+- - '###'
+  - 示例
+- - '#'
+  - Python 字符串
+- - '##'
+  - 在 Python 中创建字符串
+- - '##'
+  - 字符串运算符
+- - '#'
+  - Python 字符串操作符
+- - '##'
+  - 示例
+- - '#'
+  - Python 元组
+- - '##'
+  - 示例 1
+- - '##'
+  - 示例 2
+- - '##'
+  - 基本元组操作
+- - '##'
+  - Python 元组内置函数
+- - '#'
+  - HADOOP 基础编程入门
+- - '##'
+  - HADOOP 简介
+- - '##'
+  - 大数据
+- - '##'
+  - 大数据的用途
+- - '##'
+  - 3V 特征
+- - '##'
+  - 用例
+- - '##'
+  - 大数据面临的问题
+- - '##'
+  - 解决方案
+- - '##'
+  - 什么是 Hadoop
+- - '##'
+  - 模块
+- - '#'
+  - Hadoop Common
+- - '#'
+  - Map Reduce
+- - '#'
+  - Architecture
+- - '#'
+  - HDFS
+- - '##'
+  - DataNode
+- - '##'
+  - NameNode
+- - '##'
+  - Task Tracker
+- - '##'
+  - Job Tracker
+- - '#'
+  - MapReduce Layer
+- - '#'
+  - Advantages
+- - '#'
+  - History of Hadoop
+- - '#'
+  - HADOOP MODULES
+- - '##'
+  - Not to use HDFS
+- - '##'
+  - To use HDFS
+- - '##'
+  - HDFS Concepts
+- - '###'
+  - Blocks
+- - '###'
+  - Data Node
+- - '###'
+  - Name Node
+- - '###'
+  - Secondary Name Node
+- - '#'
+  - Starting HDFS
+- - '##'
+  - To Format
+- - '##'
+  - To Start
+- - '#'
+  - Basic File Operations- HDFS
+- - '##'
+  - 1. 将数据从本地文件系统放入 HDFS
+- - '##'
+  - 2. 将数据从 HDFS 复制到本地文件系统
+- - '##'
+  - HDFS 命令示例
+- - '###'
+  - 递归删除
+- - '###'
+  - HDFS 其他命令
+- - '#'
+  - 打印路径信息
+- - '##'
+  - HDFS 的特性与目标
+- - '###'
+  - HDFS 特性
+- - '###'
+  - HDFS 目标
+- - '##'
+  - YARN
+- - '###'
+  - YARN 的组件
+- - '###'
+  - 优势
+- - '##'
+  - HADOOP MapReduce
+- - '###'
+  - MapReduce 步骤
+- - '###'
+  - 排序与混洗
+- - '###'
+  - MapReduce 用途
+- - '###'
+  - MapReduce - 数据流
+- - '####'
+  - MapReduce 数据流阶段
+- - '##'
+  - MapReduce API
+- - '###'
+  - MapReduce Mapper 类
+- - '####'
+  - Mapper 类方法
+- - '###'
+  - MapReduce Reducer 类
+- - '####'
+  - Reducer 类方法
+- - '###'
+  - MapReduce Job 类
+- - '####'
+  - Job 类方法
+- - '##'
+  - MapReduce - 词频统计示例
+- - '#'
+  - MapReduce 字符计数示例
+- - '##'
+  - 步骤
+- - '##'
+  - MapReduce 字符计数示例
+- - '#'
+  - HBase
+- - '##'
+  - HBase 简介
+- - '##'
+  - HBase 用途
+- - '##'
+  - HBase 特性
+- - '##'
+  - HBase 读取
+- - '##'
+  - HBase 写入
+- - '##'
+  - HBase MemStore
+- - '##'
+  - RDBMS 与 HBase
+- - '##'
+  - HBase 示例
+- - '##'
+  - Jar 文件
+- - '#'
+  - Hive 简介
+- - '##'
+  - 特性
+- - '##'
+  - 局限性
+- - '##'
+  - Hive 与 Pig 的对比
+- - '#'
+  - Hive 架构
+- - '##'
+  - Hive 客户端
+- - '##'
+  - Hive 服务
+- - '#'
+  - HIVE 数据类型
+- - '##'
+  - 日期/时间类型
+- - '###'
+  - TIMESTAMP
+- - '###'
+  - DATEST
+- - '##'
+  - 字符串类型
+- - '###'
+  - STRING
+- - '###'
+  - VARCHAR
+- - '###'
+  - CHAR
+- - '##'
+  - 复杂类型
+- - '#'
+  - Hive - 创建数据库
+- - '#'
+  - Hive - 删除数据库
+- - '#'
+  - HiveQL - 运算符
+- - '##'
+  - 运算符示例
+- - '##'
+  - 算术运算符
+- - '#'
+  - HiveQL 运算符与函数
+- - '##'
+  - 算术运算符
+- - '##'
+  - 关系运算符
+- - '##'
+  - HiveQL 函数
+- - '###'
+  - 数学函数
+- - '###'
+  - 聚合函数
+- - '###'
+  - 其他内置函数
