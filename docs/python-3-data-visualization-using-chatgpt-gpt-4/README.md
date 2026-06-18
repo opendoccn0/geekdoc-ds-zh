@@ -1,6 +1,6 @@
 # Python 3 数据可视化实战：ChatGPT / GPT-4 应用指南
 
-> 原文：[Python 3 Data Visualization Using ChatGPT ／ GPT-4]()
+> 原文：[Python 3 data visualization using chatgpt ／ GPT-4]()
 > 
 > 译者：[飞龙](https://github.com/wizardforcel)
 > 
