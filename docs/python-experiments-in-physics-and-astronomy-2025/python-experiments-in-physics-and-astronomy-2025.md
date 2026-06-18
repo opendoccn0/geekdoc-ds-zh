@@ -1,8 +1,6 @@
 
 
-# 物理与天文学中的Python实验
-
-帕德里格·霍拉汉
+# Python 物理与天文学实验 2025
 
 *《物理与天文学中的Python实验》* 旨在为希望了解如何使用Python程序分析和模拟各种主题的科学与工程专业学生或教师提供资源。本书还提供了可供学习和根据需要修改的Python解决方案。本书主要面向本科生，但由于许多理科学生和教师对科学编程接触有限，拥有一系列涵盖曲线拟合、快速傅里叶变换、图像测光与图像对齐等众多主题的示例，不仅有助于学习，还能支持课堂项目和演示。
 
@@ -14,56 +12,6 @@
 
 **帕德里格·霍拉汉** 最近从横跨大学教学和IT管理的职业生涯中退休。他曾担任洛厄尔天文台IT总监近17年，在此之前是俄勒冈州立大学的系统分析师。在从事IT工作之前，霍拉汉曾是安柏瑞德航空大学的助理教授，在IT职业生涯结束后，他重返ERAU教授物理。
 
-CRC Press
-Taylor & Francis Group
-博卡拉顿 伦敦 纽约
-
-CRC Press是
-Taylor & Francis Group旗下品牌，一家Informa业务
-
-封面设计：帕德里格·霍拉汉
-第一版于2025年出版
-由CRC Press出版
-地址：佛罗里达州博卡拉顿西北行政中心大道2385号320室，邮编33431
-以及由CRC Press出版
-地址：英国牛津郡阿宾登米尔顿公园4号广场，邮编OX14 4RN
-*CRC Press是Taylor & Francis Group, LLC旗下品牌*
-© 2025 帕德里格·霍拉汉
-
-我们已尽合理努力发布可靠的数据和信息，但作者和出版商无法对所有材料的有效性或其使用后果承担责任。作者和出版商已尽力追溯本出版物中所有复制材料的版权所有者，如果未获得以这种形式出版的许可，我们向版权所有者致歉。如果任何版权材料未被确认，请写信告知我们，以便我们在任何未来的重印中予以更正。
-
-除非美国版权法允许，否则本书的任何部分不得以任何形式（无论是电子、机械或其他方式，无论是现在已知或未来发明的，包括影印、缩微拍摄和录音）或任何信息存储或检索系统进行转载、复制、传播或利用，除非获得出版商的书面许可。
-
-如需获得影印或以电子方式使用本作品材料的许可，请访问 [www.copyright.com](http://www.copyright.com) 或联系版权结算中心（CCC），地址：马萨诸塞州丹弗斯罗斯伍德大道222号，邮编01923，电话：978-750-8400。对于CCC上不可用的作品，请联系 [mpkbookspermissions@tandf.co.uk](mailto:mpkbookspermissions@tandf.co.uk)
-
-*商标声明*：产品或公司名称可能是商标或注册商标，仅用于识别和解释，无意侵权。
-
-ISBN: 978-1-032-98189-5 (精装)
-ISBN: 978-1-032-98699-9 (平装)
-ISBN: 978-1-003-60004-6 (电子书)
-DOI: [10.1201/9781003600046](https://doi.org/10.1201/9781003600046)
-使用Minion字体排版
-由SPi Technologies India Pvt Ltd (Straive)制作
-
-## 目录
-
-- [前言](Preface)
-- [引言](Introduction)
-- [第1章 Python与面向对象设计笔记](Chapter 1 Python and Object-Oriented Design Notes)
-- [第2章 探索数据](Chapter 2 Exploring Data)
-- [第3章 信号与趋势](Chapter 3 Signals and Trends)
-- [第4章 引力场与质量分布](Chapter 4 Gravity Fields and Mass Distributions)
-- [第5章 旋涡星系与暗物质](Chapter 5 Spiral Galaxies and Dark Matter)
-- [第6章 分布采样](Chapter 6 Sampling a Distribution)
-- [第7章 抛射物 - 德国88炮](Chapter 7 Projectiles - The German 88)
-- [第8章 火箭发射](Chapter 8 Rocket Launches)
-- [第9章 从图像构建星表](Chapter 9 Building a Star Catalog from an Image)
-- [第10章 测光：测量天体亮度](Chapter 10 Photometry: Measuring Object Brightness)
-- [第11章 图像对齐与目标搜寻](Chapter 11 Aligning Images and Finding Targets)
-- [第12章 萨哈方程与巴尔末光谱](Chapter 12 The Saha Equation and the Balmer Spectrum)
-- [第13章 等时线 - 岩石的年龄](Chapter 13 Isochrons - The Ages of Rocks)
-- [附录](Appendices)
-- [索引](Index)
 
 ## 前言
 

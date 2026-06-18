@@ -2,61 +2,6 @@
 
 # Python 图像处理
 
-使用 Pillow 库
-
-Martin McBride
-
-# Python 图像处理
-
-使用 Pillow 库处理光栅图像
-
-Martin McBride
-
-本书可在 http://leanpub.com/imageprocessinginpython 购买
-
-本版本发布于 2021-08-22
-
-![](img/b1bdfb4cabdfc36ca32a81cc2fea1996_1_0.png)
-
-这是一本 Leanpub 图书。Leanpub 通过精益出版流程赋能作者和出版商。精益出版是指使用轻量级工具和多次迭代来发布进行中的电子书，以获取读者反馈，不断调整直到找到合适的书籍，并在完成后建立影响力。
-
-© 2021 Martin McBride
-
-## 目录
-
-- 前言
-
-## 目录
-
-- 2.9 HSL 变体
-
-## 目录
-
-- 5.1 Pillow 与 PIL
-
-## 目录
-
-- 8.3 色彩效果
-
-## 目录
-
-10.5 定义你自己的过滤器
-
-## III 参考
-
-- 15. Pillow 颜色表示
-  - 15.1 十六进制颜色说明符
-  - 15.2 RGB 函数
-  - 15.3 HSL 函数
-  - 15.4 HSV 函数
-  - 15.5 命名颜色
-  - 15.6 示例
-  - 15.7 图像模式
-
-- 本作者的更多书籍
-  - Numpy Recipes
-  - Computer Graphics in Python with Pycairo
-  - Functional Programming in Python
 
 ## 前言
 

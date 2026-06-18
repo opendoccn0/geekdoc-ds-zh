@@ -1,38 +1,7 @@
 
 
-# 响应式发布
+# Python 在 Power BI 中的应用：释放 Python 在动态数据分析中的力量：数据可视化综合指南
 
-# POWER BI 中的 PYTHON
-
-Hayden Van Der Post
-
-响应式发布
-
-# 目录
-
-- [标题页](Title Page)
-- [第1章：Power BI 中的 Python 简介](Chapter 1: Introduction to Python in Power BI)
-- [第2章：使用 Python 进行数据导入与处理](Chapter 2: Data Import and Manipulation with Python)
-- [第3章：在 Power BI 中使用 Python 进行数据可视化](Chapter 3: Data Visualization with Python in Power BI)
-- [第4章：使用 Python 进行统计分析与机器学习](Chapter 4: Statistical Analysis and Machine Learning with Python)
-- [第5章：Power BI 中的高级 Python 脚本](Chapter 5: Advanced Python Scripting in Power BI)
-- [第6章：实际用例与项目](Chapter 6: Real-world Use Cases and Projects)
-- [第7章：趋势与资源](Chapter 7: Trends and Resources)
-- [数据可视化指南](Data Visualization Guide)
-- [时间序列图](Time Series Plot)
-- [相关性矩阵](Correlation Matrix)
-- [直方图](Histogram)
-- [散点图](Scatter Plot)
-- [条形图](Bar Chart)
-- [饼图](Pie Chart)
-- [箱线图](Box and Whisker Plot)
-- [风险热图](Risk Heatmaps)
-- [附加资源](Additional Resources)
-- [如何安装 Python](How to install python)
-- [Python 库](Python Libraries)
-- [关键 Python 编程概念](Key Python Programming Concepts)
-
-## 如何编写 Python 程序
 
 # 第1章：POWER BI 中的 PYTHON 简介
 

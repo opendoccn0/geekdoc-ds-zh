@@ -1,30 +1,7 @@
 
 
-## 描述性分析
+## 描述性分析：用 Python 描述：基于 Python 编程的描述性分析综合指南
 
-用Python描述
-
-Hayden Van Der Post
-
-Reactive Publishing
-
-![](img/9c07e83ed6070d0b7dde6ba2475c668e_2_0.png)
-
-## 目录
-
-- [书名页](Title Page)
-- [第1章：描述性分析简介](Chapter 1: Introduction to Descriptive Analytics)
-- [第2章：Python编程基础](Chapter 2: Basics of Python Programming)
-- [第3章：数据收集与预处理](Chapter 3: Data Collection and Pre-processing)
-- [第4章：理解与探索数据](Chapter 4: Understanding and Exploring Data)
-- [第5章：使用Pandas进行描述性分析](Chapter 5: Descriptive Analytics with Pandas)
-- [第6章：统计分析与推断](Chapter 6: Statistical Analysis and Inference)
-- [第7章：数据挖掘技术](Chapter 7: Data Mining Techniques)
-- [第8章：高级数据处理](Chapter 8: Advanced Data Handling)
-- [第9章：用于描述性分析的机器学习](Chapter 9: Machine Learning for Descriptive Analytics)
-- [第10章：数据报告与叙事](Chapter 10: Reporting and Storytelling with Data)
-- [第11章：描述性分析的实际应用](Chapter 11: Real-World Applications of Descriptive Analytics)
-- [第12章：描述性分析与Python的未来](Chapter 12: Future of Descriptive Analytics and Python)
 
 # 第1章：描述性分析简介
 
