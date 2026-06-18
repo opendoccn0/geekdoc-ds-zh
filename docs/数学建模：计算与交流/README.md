@@ -2,51 +2,6 @@
 
 # 数学建模：计算与交流
 
-- K. M. Bliss
-- B. J. Galluzzo
-- K. R. Kavanagh
-- R. Levy
-
-Karen M. Bliss
-应用数学系，
-弗吉尼亚军事学院，列克星敦，VA
-
-Benjamin J. Galluzzo
-数学系，
-希彭斯堡大学，希彭斯堡，PA
-
-Kathleen R. Kavanagh
-数学与计算机科学系，
-克拉克森大学，波茨坦，NY
-
-Rachel Levy
-数学系，
-哈维默德学院，克莱蒙特，CA
-
-版权所有 © 2018 年工业与应用数学学会
-
-10 9 8 7 6 5 4 3 2 1
-
-保留所有权利。在未经出版商书面许可的情况下，本书的任何部分均不得以任何方式复制、存储或传输。有关信息，请写信给工业与应用数学学会，3600大学城科学中心，费城，PA 19104-2688。
-
-MATLAB是The MathWorks, Inc.的注册商标。有关MATLAB产品信息，请联系The MathWorks, Inc., 3 Apple Hill Drive, Natick, MA 01760-2098 USA, 508-647-7000, 传真: 508-647-7101, info@mathworks.com, www.mathworks.com/
-
-设计
-PlusUs
-www.plusus.org
-
-制作
-2018年首版
-
-## 目录
-
-1.  介绍 6
-2.  统计学 15
-3.  可视化 39
-4.  计算 57
-5.  编程和模拟 75
-6.  资源：选择您的技术工具 88
-附录和参考文献 93
 
 ## 介绍
 

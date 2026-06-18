@@ -2,17 +2,6 @@
 
 # 算法设计与分析
 
-Dexter C. Kozen
-康奈尔大学
-
-十二月
-
-版权 Springer-Verlag 公司
-保留所有权利
-
-献给我的妻子 Fran
-和我的儿子
-Alexander, Geoffrey, 和 Timothy
 
 ## 前言
 
