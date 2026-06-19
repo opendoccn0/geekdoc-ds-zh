@@ -1,0 +1,2088 @@
+name: Data Driven Guide for Python Programming： Master Essentials to Advanced Data
+  Structures
+name_cn: Python 数据驱动编程指南：从基础到高级数据结构
+slug: data-driven-guide-for-python-programming-master-essentials-t
+toc:
+- - '#'
+  - Python 编程数据驱动指南：从基础到高级数据结构
+- - '##'
+  - 目录
+- - '###'
+  - 第一章：Python 基础抽象数据结构（列表、元组和集合）
+- - '###'
+  - 第二章：Python 编程中循环与迭代的力量：策略与示例
+- - '###'
+  - 第三章：字典
+- - '###'
+  - 第四章：精通 Python 集合模块以进行高级数据处理
+- - '###'
+  - 第五章：使用 Python NumPy 数组掌握数值数据
+- - '###'
+  - 第六章：Python 中 Series 与时间序列的精髓
+- - '###'
+  - 第七章：精通 Pandas DataFrame
+- - '###'
+  - 第八章：精通树结构：导航数据关系与洞察
+- - '###'
+  - 第九章：导航图结构：从创建到分析
+- - '##'
+  - 欢迎
+- - '##'
+  - 谁能从本书中获益：
+- - '##'
+  - 本书将带给你的收获
+- - '#'
+  - 第 1 章
+- - '##'
+  - Python 的基本抽象数据结构（列表、元组和集合）
+- - '###'
+  - 目录
+- - '##'
+  - 1.1 引言
+- - '##'
+  - 1.2 Python 列表、元组和集合
+- - '###'
+  - 元组：一种不可变且有序的序列数据结构
+- - '###'
+  - 集合：一种无序且不重复的集合序列数据结构
+- - '###'
+  - 与数组的比较
+- - '##'
+  - 1.2.1 初始化 Python 列表、元组和集合
+- - '##'
+  - 1.2.2 列表、元组和集合的主要区别
+- - '##'
+  - 1.2.3 对列表和元组执行的常见操作
+- - '##'
+  - 1.2.4 对列表和集合执行的常见修改操作
+- - '##'
+  - 1.2.5 集合运算符
+- - '###'
+  - 偏好的并集
+- - '###'
+  - 偏好的交集
+- - '###'
+  - 偏好差异
+- - '###'
+  - 偏好的对称差
+- - '###'
+  - 注册参加活动 A 的参与者集合
+- - '###'
+  - 注册参加活动 B 的参与者集合
+- - '###'
+  - 注册参加活动 C 的参与者集合
+- - '###'
+  - 注册参加活动 D 的参与者集合
+- - '###'
+  - 查找所有活动中的共同参与者（交集）
+- - '###'
+  - 查找活动 A 和 B 中的独特参与者（对称差）
+- - '###'
+  - 检查活动 A 是否是活动 C 的子集
+- - '###'
+  - 检查活动 C 是否是活动 D 的超集
+- - '##'
+  - 1.3 其他类型的集合
+- - '##'
+  - 1.3.1 冻结集
+- - '###'
+  - 初始化一个冻结集
+- - '###'
+  - 访问冻结集中的元素
+- - '###'
+  - 尝试修改冻结集（导致错误）
+- - '###'
+  - 使用冻结集执行集合操作
+- - '##'
+  - 1.3.2 幂集
+- - '###'
+  - call the function power_set()
+- - '##'
+  - 1.4 总结
+- - '#'
+  - 第 2 章
+- - '##'
+  - Python 编程中循环与迭代的力量：策略与示例
+- - '###'
+  - 目录
+- - '##'
+  - 2.1 简介
+- - '##'
+  - 2.2 Python 循环
+- - '##'
+  - 2.2.1 for 循环
+- - '###'
+  - 2.2.1.1 for 循环选项
+- - '###'
+  - 2.2.1.2 `range()` 方法的使用：
+- - '##'
+  - 2.2.2 while 循环
+- - '##'
+  - 2.3 列表推导式
+- - '##'
+  - 2.3.1 使用简单或嵌套循环表达式
+- - '##'
+  - 2.3.2 使用三元（即条件）运算符
+- - '###'
+  - For 循环与 While 循环
+- - '##'
+  - 2.3.3 列表推导式与 for 循环
+- - '###'
+  - 三元运算符：简单 if
+- - '###'
+  - 三元运算符：嵌套 if
+- - '###'
+  - 何时列表推导式是迭代最有效的方式？
+- - '##'
+  - 2.4 迭代与惰性求值
+- - '##'
+  - 2.4.1 急切求值与惰性求值
+- - '###'
+  - Python 中的求值策略与迭代器
+- - '###'
+  - 急切求值的适用场景
+- - '###'
+  - 惰性求值的适用场景
+- - '###'
+  - 急切求值与惰性求值在序列迭代中的关键区别
+- - '###'
+  - 使用列表推导式的急切求值
+- - '###'
+  - 使用 map() 的惰性求值
+- - '###'
+  - 什么是迭代器？
+- - '###'
+  - 使用迭代器
+- - '###'
+  - 使用列表
+- - '###'
+  - 第二次访问迭代器
+- - '###'
+  - 多次访问列表
+- - '###'
+  - 从生成器创建迭代器
+- - '###'
+  - 从迭代器获取下一个值
+- - '##'
+  - 2.4.3 使用 `map()` 函数进行迭代
+- - '##'
+  - 2.5 Itertools 模块
+- - '##'
+  - 2.5.1 使用 itertools 函数生成序列
+- - '###'
+  - Itertools Count 函数：
+- - '###'
+  - Itertools cycle 函数：
+- - '###'
+  - Itertools repeat 函数
+- - '##'
+  - 2.5.2 过滤迭代器
+- - '###'
+  - Define an iterator
+- - '###'
+  - Use a list comprehension to filter elements
+- - '###'
+  - Iterate over the filtered iterator
+- - '###'
+  - Define an iterator
+- - '###'
+  - Use a list comprehension to filter elements
+- - '###'
+  - Iterate over the filtered iterator
+- - '###'
+  - Define an iterator
+- - '###'
+  - Define a Boolean mask
+- - '###'
+  - Use compress() to create a filtered iterator
+- - '###'
+  - Iterate over the filtered iterator
+- - '##'
+  - 2.5.3 转换迭代器
+- - '##'
+  - 2.5.4 切片迭代器
+- - '###'
+  - Extract a 2x2 submatrix starting at (0, 1)
+- - '###'
+  - Convert the result to a list
+- - '###'
+  - Open the file
+- - '##'
+  - 2.5.5 使用 itertools 模块对项目进行分组
+- - '###'
+  - Define a list of numbers
+- - '###'
+  - Use groupby to group the numbers by value
+- - '###'
+  - Iterate over the groups and print them
+- - '###'
+  - group the names by the first letter, ignoring case
+- - '###'
+  - group the dates by month and year, ignoring the day
+- - '##'
+  - 2.5.6 生成组合与排列
+- - '###'
+  - Example set of items
+- - '###'
+  - All combinations of 2 items
+- - '###'
+  - All permutations of 2 items
+- - '##'
+  - 2.6 Python 生成器表达式
+- - '###'
+  - 2.6.1 主要用法和示例
+- - '###'
+  - Using a for-loop with an if-statement
+- - '###'
+  - Using a generator expression with an if-clause
+- - '###'
+  - 结合序列元素的过滤和映射：
+- - '###'
+  - 使用带有 if 语句的 for 循环和列表推导式
+- - '###'
+  - 使用带有过滤和映射操作的生成器表达式
+- - '###'
+  - 遍历嵌套序列：
+- - '###'
+  - 使用嵌套的 for 循环
+- - '###'
+  - 使用带有嵌套循环的生成器表达式
+- - '###'
+  - 使用三元运算符遍历序列：
+- - '###'
+  - 使用带有条件语句的 for 循环
+- - '###'
+  - 使用带有三元运算符的生成器表达式
+- - '###'
+  - 对序列元素进行分组：
+- - '###'
+  - 使用 for 循环和字典
+- - '###'
+  - 使用带有 itertools 模块中 groupby 函数的生成器表达式
+- - '##'
+  - 2.6.2 生成器表达式与 itertools 函数的区别
+- - '###'
+  - 使用生成器表达式过滤偶数
+- - '###'
+  - 使用 itertools 中的 filter() 函数过滤偶数
+- - '##'
+  - 2.7 总结
+- - '#'
+  - 第三章 字典
+- - '##'
+  - 3.1 简介
+- - '##'
+  - 3.2 在 Python 中创建和初始化字典
+- - '##'
+  - 3.2.1 初始化 Python 字典
+- - '##'
+  - 3.2.2 遍历 Python 字典
+- - '###'
+  - 遍历 Python 字典的最佳方式
+- - '###'
+  - 对字典进行惰性迭代
+- - '##'
+  - 3.3 Python 字典操作
+- - '##'
+  - 3.3.1 从字典中访问和检索数据
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 访问 "name" 键的值
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 使用 get() 检索 "name" 键的值
+- - '###'
+  - 如果键不存在，get() 返回 None
+- - '###'
+  - 我们可以指定一个默认值，当键不存在时返回该值
+- - '##'
+  - 3.3.1 检索键和值
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 获取所有键的列表
+- - '###'
+  - 获取所有值的列表
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 获取包含键值对的元组列表
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 检查 "name" 键是否存在
+- - '###'
+  - 检查 "country" 键是否存在
+- - '##'
+  - 3.3.2 字典的修改操作
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 移除并返回 "age" 键的值
+- - '###'
+  - '"age" 键现在已从字典中移除'
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 移除并返回字典中的最后一个键值对
+- - '###'
+  - 最后一个键值对现在已从字典中移除
+- - '###'
+  - 定义一个字典
+- - '###'
+  - 获取 "city" 键的值（该键不存在）
+- - '###'
+  - '"city" 键现在已添加到字典中'
+- - '###'
+  - 获取 "age" 键的值（该键已存在）
+- - '###'
+  - '"age" 键的值未改变'
+- - '##'
+  - 3.3.3 从字典中筛选数据
+- - '###'
+  - 筛选数据，仅包含值小于 35 的键
+- - '###'
+  - 定义一个筛选函数
+- - '###'
+  - 使用 filter() 函数筛选键
+- - '###'
+  - 使用筛选后的键和值创建一个新字典
+- - '##'
+  - 3.4 嵌套字典
+- - '###'
+  - 定义 student_records 字典
+- - '###'
+  - 访问学生信息
+- - '###'
+  - 修改学生信息
+- - '###'
+  - 添加新学生
+- - '##'
+  - 3.4.1 在 Python 字典中为单个键存储多个值
+- - '###'
+  - 访问单个键的值
+- - '###'
+  - 通过索引访问单个值
+- - '###'
+  - 遍历键的值
+- - '###'
+  - Accessing the values for a single key
+- - '###'
+  - Accessing individual values by key within the nested dictionary
+- - '###'
+  - Iterating over the values for a key
+- - '###'
+  - 3.4.1.1 使用嵌套字典创建和访问树
+- - '###'
+  - create the tree
+- - '###'
+  - access the tree
+- - '###'
+  - 3.4.1.2 使用嵌套字典创建和访问图
+- - '###'
+  - Accessing the neighbors of a vertex
+- - '###'
+  - Accessing the weight of an edge between two vertices
+- - '###'
+  - Accessing all vertices in the graph
+- - '##'
+  - 3.4.2 过滤嵌套字典
+- - '###'
+  - 使用 NumPy 数组过滤嵌套字典
+- - '###'
+  - Create a structured array from the nested dictionary
+- - '###'
+  - Calculate the average grade for each student
+- - '###'
+  - Filter out the students with an average grade below 80
+- - '###'
+  - Convert the filtered array back to a dictionary
+- - '##'
+  - 3.5 总结
+- - '#'
+  - 第 4 章
+- - '##'
+  - 掌握 Python 的集合模块以进行高级数据处理
+- - '###'
+  - 4.1 引言
+- - '###'
+  - 4.2 Python OrderedDict：保留键值对的顺序并允许可预测的迭代
+- - '####'
+  - 4.2.1 OrderedDict 的主要特征操作
+- - '####'
+  - 4.2.2 遍历 OrderedDict
+- - '####'
+  - 4.2.3 过滤 OrderedDict 的方法
+- - '####'
+  - 4.2.4 使用 OrderedDict 的示例
+- - '####'
+  - 4.2.5 嵌套 OrderedDict
+- - '####'
+  - 4.2.6 OrderedDict 的实现
+- - '###'
+  - 4.3 Python defaultdict：具有自动默认值的高效键值映射
+- - '####'
+  - 4.3.1 defaultdict 的初始化
+- - '####'
+  - 4.3.2 defaultdict 与普通字典的比较
+- - '####'
+  - 4.3.3 defaultdict 的使用示例
+- - '####'
+  - 4.3.4 defaultdict 的实现
+- - '###'
+  - 4.4 Python ChainMap：高效的字典组合与访问
+- - '####'
+  - 4.4.1 初始化 ChainMap
+- - '####'
+  - 4.4.2 ChainMap 对象的常用操作
+- - '####'
+  - 4.4.3 使用 ChainMap 创建嵌套字典
+- - '####'
+  - 4.4.4 ChainMap 的主要用途
+- - '####'
+  - 4.4.5 使用 ChainMap 的用例示例
+- - '####'
+  - 4.4.6 ChainMap 的实现
+- - '###'
+  - 4.5 Python Counter：轻松计数与频率分析
+- - '####'
+  - 4.5.1 初始化 Counter
+- - '####'
+  - 4.5.2 遍历 Counter
+- - '####'
+  - 4.5.3 Counter 的特征操作
+- - '####'
+  - 4.5.4 Counter 与 defaultdict 的比较
+- - '####'
+  - 4.5.5 Python Counter 的使用示例
+- - '####'
+  - 4.5.6 Counter 的实现与比较
+- - '###'
+  - 4.6 Python deque：高效的双端队列操作
+- - '####'
+  - 4.6.1 初始化 deque
+- - '####'
+  - 4.6.2 遍历 deque
+- - '####'
+  - 4.6.3 deque 的特征操作
+- - '####'
+  - 4.6.4 过滤 deque
+- - '####'
+  - 4.6.5 使用 deque 的示例
+- - '####'
+  - 4.6.6 deque 的实现
+- - '###'
+  - 4.7 Python namedtuple：管理结构化和不可变数据
+- - '####'
+  - 4.7.1 初始化 namedtuple
+- - '####'
+  - 4.7.2 遍历 namedtuple
+- - '####'
+  - 4.7.3 过滤 namedtuple
+- - '####'
+  - 4.7.4 namedtuple 的主要操作
+- - '####'
+  - 4.7.5 嵌套 namedtuple
+- - '####'
+  - 4.7.6 namedtuple 的用法
+- - '####'
+  - 4.7.7 namedtuple 的实现
+- - '##'
+  - 4.1 简介
+- - '##'
+  - 4.2 Python `OrderedDict`：保留键值对的顺序并允许可预测的迭代
+- - '###'
+  - 4.2.1 `OrderedDict` 的主要特征操作
+- - '###'
+  - 4.2.1 OrderedDict 的主要操作
+- - '###'
+  - 4.2.2 遍历 OrderedDict
+- - '###'
+  - 4.2.3 过滤 OrderedDict 的方法
+- - '###'
+  - 4.2.4 使用 OrderedDict 的示例
+- - '###'
+  - 4.2.5 嵌套 OrderedDict
+- - '###'
+  - 4.2.6 OrderedDict 的实现
+- - '##'
+  - 4.3 Python `defaultdict`：具有自动默认值的高效键值映射
+- - '###'
+  - 4.3.1 `defaultdict` 的初始化
+- - '###'
+  - 4.3.2 比较 `defaultdict` 与普通字典
+- - '###'
+  - 降低代码复杂度
+- - '###'
+  - 提升性能
+- - '###'
+  - 4.3.3 defaultdict 使用示例
+- - '###'
+  - 4.3.4 defaultdict 的实现
+- - '##'
+  - 4.4 Python ChainMap：高效的字典组合与访问
+- - '###'
+  - ChainMap
+- - '###'
+  - 4.4.1 初始化 ChainMap
+- - '###'
+  - 4.4.2 ChainMap 对象的常见操作
+- - '###'
+  - 4.4.3 使用 ChainMap 创建嵌套字典
+- - '###'
+  - 4.4.4 ChainMap 的主要用途
+- - '####'
+  - 合并多个字典
+- - '####'
+  - 覆盖值
+- - '####'
+  - 默认值
+- - '###'
+  - 4.4.5 使用 ChainMap 的用例示例
+- - '###'
+  - 4.4.6 ChainMap 的实现
+- - '##'
+  - 4.5 Python Counter：轻松实现计数与频率分析
+- - '###'
+  - 4.5.1 初始化 Counter
+- - '###'
+  - 4.5.2 遍历 Counter
+- - '###'
+  - 4.5.3 Counter 的主要操作
+- - '####'
+  - 计数器的交集与并集
+- - '####'
+  - 4.5.4 比较 Counter 与 defaultdict
+- - '###'
+  - 使用 defaultdict 统计列表中各项的出现次数
+- - '###'
+  - 使用 Counter 统计列表中各项的出现次数
+- - '####'
+  - 4.5.5 Python Counter 使用示例
+- - '###'
+  - 4.5.6 Counter 的实现与比较
+- - '###'
+  - 4.6 Python deque：高效的双端队列操作
+- - '##'
+  - 4.6.1 初始化双端队列
+- - '##'
+  - 4.6.2 遍历双端队列
+- - '##'
+  - 4.6.3 双端队列的特征操作
+- - '##'
+  - 4.6.4 过滤双端队列
+- - '###'
+  - 过滤大于 2 的元素
+- - '###'
+  - 过滤大于 2 的元素
+- - '###'
+  - 移除所有等于 2 的元素
+- - '##'
+  - 4.6.5 deque 使用示例
+- - '###'
+  - 创建一个 deque 用作队列
+- - '###'
+  - 向队列末尾添加元素
+- - '###'
+  - 从队列开头移除元素
+- - '##'
+  - 4.6.6 deque 的实现
+- - '###'
+  - deque 与内置列表
+- - '###'
+  - deque 与双向链表
+- - '##'
+  - 4.7 Python namedtuple：管理结构化和不可变数据
+- - '###'
+  - 4.7.1 初始化 namedtuple
+- - '###'
+  - 4.7.2 遍历 namedtuple
+- - '###'
+  - 4.7.3 过滤 namedtuple
+- - '###'
+  - 将 filtered_people 迭代器转换为列表
+- - '###'
+  - 4.7.4 namedtuple 的主要操作
+- - '###'
+  - 创建一个名为 Point 的 namedtuple，包含字段 x 和 y
+- - '###'
+  - 创建 Point namedtuple 的一个实例
+- - '###'
+  - 将 Point namedtuple 转换为字典
+- - '###'
+  - 创建一个字典
+- - '###'
+  - 从字典创建 Point namedtuple
+- - '###'
+  - 创建两个 Point namedtuple 实例
+- - '###'
+  - 比较两个 Point namedtuple
+- - '###'
+  - 解包 Point namedtuple 的字段
+- - '###'
+  - 遍历 Point namedtuple 的字段
+- - '###'
+  - 4.7.5 嵌套 namedtuple
+- - '###'
+  - 定义一个嵌套 namedtuple 类
+- - '###'
+  - 定义一个包含嵌套 namedtuple 的外部 namedtuple 类
+- - '###'
+  - 创建外部 namedtuple 类的一个实例
+- - '###'
+  - 访问嵌套 namedtuple 的字段
+- - '###'
+  - 定义一个包含嵌套数组和 namedtuple 实例的 namedtuple
+- - '###'
+  - 创建 namedtuple 的一个实例
+- - '###'
+  - 访问 namedtuple 的字段
+- - '###'
+  - 4.7.6 namedtuple 的用途
+- - '###'
+  - 序列化为 JSON：
+- - '###'
+  - 从 JSON 反序列化：
+- - '###'
+  - 尝试修改 namedtuple 将导致错误：
+- - '###'
+  - 4.7.7 Namedtuple 的实现
+- - '##'
+  - 4.8 扩展 Python 的核心数据类型：UserDict、UserList 和 UserString
+- - '###'
+  - 4.8.1 Python UserDict
+- - '###'
+  - 4.8.2 Python UserList
+- - '###'
+  - 4.8.3 Python UserString
+- - '##'
+  - 4.9 总结
+- - '##'
+  - 第五章：使用 Python NumPy 数组掌握数值数据
+- - '###'
+  - 目录
+- - '###'
+  - 5.1 简介
+- - '###'
+  - 5.2 初始化 NumPy 数组
+- - '###'
+  - NumPy 数组的初始化与迭代
+- - '##'
+  - 5.3 循环和迭代 NumPy 数组
+- - '###'
+  - 5.3.1 即时迭代 NumPy 数组
+- - '###'
+  - 5.3.2 惰性迭代 NumPy 数组
+- - '###'
+  - 创建一个二维 numpy 数组
+- - '###'
+  - 使用 numpy.nditer() 迭代数组以执行逐元素操作
+- - '###'
+  - Create two 1D numpy arrays
+- - '###'
+  - Create an iterator to iterate over both arrays simultaneously
+- - '###'
+  - Iterate over the arrays and perform operations on corresponding elements
+- - '###'
+  - Create a 2D numpy array
+- - '###'
+  - Iterate over the array using numpy.ndenumerate() to access index and value
+- - '###'
+  - Create a 3D numpy array
+- - '###'
+  - Iterate over the array using numpy.ndindex() to access and manipulate indices
+- - '##'
+  - 5.4 NumPy 数组的主要操作
+- - '##'
+  - 5.4.1 NumPy 数组的索引和切片
+- - '###'
+  - NumPy 数组切片与维度形状操作
+- - '###'
+  - 基本切片（冒号运算符 `:`）
+- - '###'
+  - 创建一维数组
+- - '###'
+  - 使用负索引切片
+- - '###'
+  - 创建二维数组
+- - '###'
+  - 创建整数索引数组
+- - '###'
+  - 使用索引选择元素
+- - '###'
+  - 创建三维数组
+- - '###'
+  - 使用布尔掩码切片
+- - '###'
+  - 创建一个整数数组
+- - '###'
+  - 基于条件创建布尔掩码
+- - '###'
+  - 使用掩码切片数组
+- - '###'
+  - 使用省略号表示法
+- - '###'
+  - 创建三维数组
+- - '###'
+  - 选择第二个数组第二行的第二个元素
+- - '###'
+  - 选择第二个数组第二列的所有元素
+- - '##'
+  - 5.4.2 维度和形状操作
+- - '###'
+  - 创建一维数组
+- - '###'
+  - 将数组重塑为 2x3 矩阵
+- - '###'
+  - NumPy 数组操作与广播
+- - '###'
+  - 使用 `flatten()` 或 `ravel()` 展平数组
+- - '###'
+  - 使用 `expand_dims()` 或 `np.newaxis()` 为数组添加新轴
+- - '###'
+  - 使用 `concatenate()` 连接两个或多个数组
+- - '###'
+  - 使用 `squeeze()` 从数组中移除大小为 1 的维度
+- - '###'
+  - 使用 `transpose()` 置换数组的轴
+- - '##'
+  - 5.4.3 广播
+- - '###'
+  - 标量和一维数组
+- - '###'
+  - 标量和二维数组
+- - '###'
+  - 示例 2：不同形状数组的广播
+- - '###'
+  - 3-D array and 1-D array
+- - '###'
+  - 2-D array and 1-D array
+- - '###'
+  - 3-D array and 2-D array
+- - '###'
+  - 示例 3：不同形状数组的广播，带前导维度填充
+- - '###'
+  - 2-D array and 1-D array with leading dimension padding
+- - '##'
+  - 5.4.4 NumPy 数组排序
+- - '###'
+  - 按升序和降序排序：
+- - '###'
+  - Create a 2D numpy array
+- - '###'
+  - 'Ex 1 : Sort the array along the last axis in ascending order using numpy.sort()'
+- - '###'
+  - 'Ex 2 : Get the indices that would sort the array along the last axis in ascending
+    order using numpy.argsort()'
+- - '###'
+  - 'Ex 3 : Sort the array along the last axis in descending order using numpy.sort()'
+- - '###'
+  - 'Ex 4 : Get the indices that would sort the array along the last axis in descending
+    order using numpy.argsort()'
+- - '###'
+  - 使用多个键进行排序：
+- - '###'
+  - 创建一个 2D numpy 数组
+- - '###'
+  - 根据第三列，然后第二列，然后第一列对数组进行排序
+- - '###'
+  - 使用索引对原始数组进行排序
+- - '###'
+  - NumPy 数组的分区
+- - '###'
+  - 创建一个 1D numpy 数组
+- - '###'
+  - 对数组进行分区，使得第三小的元素处于其最终排序位置
+- - '###'
+  - 创建一个 2D numpy 数组
+- - '###'
+  - 对数组的行进行分区，使得每行中第二小的元素处于其最终排序位置
+- - '###'
+  - 从 NumPy 数组中搜索和过滤信息
+- - '###'
+  - '`numpy.where()`方法'
+- - '###'
+  - '`numpy.extract()` 方法'
+- - '###'
+  - create an array of random integers
+- - '###'
+  - create a boolean mask to filter the array
+- - '###'
+  - use extract() to filter the array using the mask
+- - '###'
+  - print the original and filtered arrays
+- - '##'
+  - 5.6 使用排序和搜索方法的实际示例
+- - '###'
+  - array representing the number of likes and comments for a set of social media
+    posts
+- - '###'
+  - sort the data array in descending order based on the number of likes
+- - '###'
+  - find the indexes of posts with more than 100 likes
+- - '###'
+  - find the indexes of posts with more than 50 comments
+- - '###'
+  - load the MRI brain images data as a numpy array
+- - '###'
+  - calculate the brain volumes for each patient by summing the voxel values in each
+    image
+- - '###'
+  - sort the brain volumes in ascending order and get the indices
+- - '###'
+  - get the patient with the smallest and largest brain volumes
+- - '###'
+  - locate any abnormalities or lesions in the brain images of the selected patients
+- - '###'
+  - print the results
+- - '##'
+  - 5.7 Python 中 NumPy 数组的聚合操作
+- - '##'
+  - 5.7.1 常用聚合函数
+- - '###'
+  - Find the minimum and maximum values in the array
+- - '###'
+  - Find the minimum and maximum values in each row
+- - '###'
+  - Find the minimum and maximum values in each column
+- - '###'
+  - Sum and mean of all elements
+- - '###'
+  - Sum and mean of elements along axis 0
+- - '###'
+  - Sum of elements along axis 1
+- - '###'
+  - Variance of all elements
+- - '###'
+  - Variance of elements along axis 0
+- - '###'
+  - Variance of elements along axis 1
+- - '##'
+  - 5.7.2 自定义聚合函数
+- - '###'
+  - Vectorize the custom function
+- - '###'
+  - Create a numpy array
+- - '###'
+  - Apply the custom aggregation function element-wise to the array
+- - '###'
+  - 创建一个 numpy 数组
+- - '###'
+  - 应用自定义聚合函数
+- - '##'
+  - 5.7.3 使用聚合函数的真实世界示例
+- - '###'
+  - 生成随机考试分数数据
+- - '###'
+  - 计算每个科目的平均值和标准差
+- - '###'
+  - 按每个科目降序排序数据
+- - '###'
+  - 获取每个科目中排名前 5 和后 5 的学生
+- - '##'
+  - 5.8 Python 中 NumPy 数组的统计操作
+- - '###'
+  - 创建两个随机值的二维数组
+- - '###'
+  - 计算 x 和 y 列的相关矩阵
+- - '###'
+  - 5.8.1 使用统计操作的真实世界示例
+- - '###'
+  - read the CSV file into a numpy array
+- - '###'
+  - extract the age and blood pressure columns from the data
+- - '###'
+  - calculate the correlation between age and blood pressure
+- - '###'
+  - save the results to a new CSV file
+- - '##'
+  - 5.9 线性代数与矩阵运算
+- - '###'
+  - 5.9.1 使用统计函数的真实世界示例
+- - '###'
+  - load the dataset from a CSV file into a numpy array
+- - '###'
+  - calculate the mean returns and covariance matrix using numpy's built-in functions
+- - '###'
+  - set the weights of the portfolio
+- - '###'
+  - calculate the expected return of the portfolio using dot product
+- - '###'
+  - calculate the risk of the portfolio using matrix multiplication
+- - '###'
+  - print the expected return and risk of the portfolio
+- - '##'
+  - 5.10 总结
+- - '#'
+  - 第 6 章 Python 中 Series 与时间序列的精髓
+- - '##'
+  - 目录
+- - '##'
+  - 6.2.3 遍历 Pandas Series
+- - '##'
+  - 6.2.4 过滤与选择 Pandas Series
+- - '##'
+  - 6.2.5 排序 Pandas Series
+- - '##'
+  - 6.2.6 聚合 Pandas Series
+- - '##'
+  - 6.2.7 Pandas 窗口函数
+- - '##'
+  - 6.3 Pandas 时间序列
+- - '###'
+  - 6.3.1 选择与切片 Pandas 时间序列
+- - '###'
+  - 6.3.2 时间位移
+- - '###'
+  - 6.3.3 Pandas 时间序列的重采样
+- - '###'
+  - 6.3.4 处理时区
+- - '##'
+  - 6.4 总结
+- - '##'
+  - 6.1 引言
+- - '##'
+  - 6.2 Pandas 序列
+- - '###'
+  - 6.2.1 初始化 Pandas 序列
+- - '###'
+  - 6.2.1 创建 Pandas Series
+- - '####'
+  - 从标量值和范围创建
+- - '####'
+  - 从函数创建
+- - '###'
+  - 6.2.2 Pandas Series 的索引和切片
+- - '###'
+  - 使用 Python 列表创建 Pandas Series
+- - '###'
+  - 访问标签为 'C' 的元素
+- - '###'
+  - 使用 Python 列表创建 Pandas Series
+- - '###'
+  - 切片位置 2 到 4 的元素
+- - '###'
+  - 使用 Python 列表创建 Pandas Series
+- - '###'
+  - 切片标签 'B' 到 'D' 的元素
+- - '###'
+  - 使用 Python 列表创建 Pandas Series
+- - '###'
+  - 访问位置 1 和 3 的元素
+- - '###'
+  - 使用 Python 列表创建 Pandas Series
+- - '###'
+  - 选择大于 30 的元素
+- - '###'
+  - 6.2.3 遍历 Pandas Series
+- - '####'
+  - 使用即时迭代
+- - '###'
+  - 创建一个 Pandas Series
+- - '###'
+  - 使用即时迭代对每个元素执行计算
+- - '###'
+  - 打印结果
+- - '####'
+  - 使用惰性迭代
+- - '###'
+  - 创建一个 Pandas Series
+- - '###'
+  - 使用 iteritems() 进行惰性迭代
+- - '###'
+  - 使用 items() 进行惰性迭代
+- - '###'
+  - 打印结果
+- - '###'
+  - Create a Pandas Series
+- - '###'
+  - 'Example 1: Using map() for element-wise operation'
+- - '###'
+  - 'Example 2: Using apply() for element-wise operation'
+- - '###'
+  - 'Example 3: Using apply() for cumulative sum along the Series'
+- - '####'
+  - 使用向量化操作
+- - '###'
+  - Create two Series
+- - '###'
+  - 'Arithmetic operations:'
+- - '###'
+  - Add the two Series element-wise
+- - '###'
+  - 'Mathematical functions:'
+- - '###'
+  - Take the square root of each element
+- - '###'
+  - 'Logical operations:'
+- - '###'
+  - Perform logical negation on each element
+- - '###'
+  - 'String operations:'
+- - '###'
+  - Create a Series of strings
+- - '###'
+  - Convert each string to uppercase
+- - '###'
+  - 6.2.4 过滤和选择 Pandas 序列
+- - '####'
+  - 布尔索引
+- - '###'
+  - Creating a Pandas Series using a Python list
+- - '###'
+  - Filtering elements greater than 30
+- - '####'
+  - 使用 `loc[]` 方法
+- - '###'
+  - Creating a Pandas Series using a Python list
+- - '###'
+  - Filtering elements with labels 'B' and 'D'
+- - '####'
+  - 使用 `iloc[]` 方法
+- - '###'
+  - Creating a Pandas Series using a Python list
+- - '###'
+  - Filtering elements at positions 1 and 3
+- - '####'
+  - 使用 `isin()` 方法
+- - '###'
+  - Creating a Pandas Series using a Python list
+- - '###'
+  - Filtering elements with values 20 and 50
+- - '###'
+  - 过滤 Series 以仅选择包含子字符串 'an' 的值
+- - '###'
+  - 6.2.5 排序 Pandas Series
+- - '###'
+  - 按升序排序
+- - '###'
+  - 按降序排序
+- - '###'
+  - 按索引升序排序
+- - '###'
+  - 按索引降序排序
+- - '###'
+  - 获取 3 个最大值
+- - '###'
+  - 获取 3 个最小值
+- - '###'
+  - 6.2.6 Pandas Series 上的聚合
+- - '###'
+  - 创建一个以日期为索引的示例 Pandas Series
+- - '###'
+  - 按月对 Series 进行分组
+- - '###'
+  - 计算每个组的平均值
+- - '###'
+  - 创建一个示例 Series
+- - '###'
+  - 创建一个示例类别映射
+- - '###'
+  - 使用类别映射将索引转换为类别
+- - '###'
+  - 按类别对 Series 进行分组并计算总和
+- - '###'
+  - 按自定义函数分组
+- - '###'
+  - Create a sample Pandas series
+- - '###'
+  - Define a custom function to group the series
+- - '###'
+  - Group the series using the custom function
+- - '###'
+  - Compute the mean of each group
+- - '###'
+  - 6.2.7 Pandas 窗口函数
+- - '####'
+  - rolling
+- - '###'
+  - Create a sample Pandas series of daily stock prices
+- - '###'
+  - Calculate the 3-day moving average using the rolling function
+- - '####'
+  - expanding
+- - '###'
+  - Create a Series with random data
+- - '###'
+  - Calculate the cumulative sum
+- - '###'
+  - Create a Series with random data
+- - '###'
+  - Calculate the exponential moving average over a window of size 3
+- - '###'
+  - Create a sample Pandas series representing daily temperature
+- - '###'
+  - Define a custom function to calculate temperature range
+- - '###'
+  - Apply the custom function to a rolling window of size 3
+- - '##'
+  - 6.3 Pandas 时间序列
+- - '###'
+  - Create a Pandas time series using a DatetimeIndex
+- - '###'
+  - 6.3.1 选择和切片 Pandas 时间序列
+- - '###'
+  - Create a sample time series with DateTimeIndex
+- - '###'
+  - Selecting a specific date
+- - '###'
+  - Selecting a range of dates
+- - '###'
+  - 选择特定月份的数据
+- - '###'
+  - 选择特定年份的数据
+- - '###'
+  - 基于索引位置进行切片
+- - '##'
+  - 6.3.2 时间偏移
+- - '###'
+  - 创建一个示例时间序列
+- - '###'
+  - 原始时间序列
+- - '###'
+  - 时间向前偏移 2 天
+- - '###'
+  - 时间向后偏移 3 天
+- - '###'
+  - 时间向后偏移 3 小时
+- - '##'
+  - 6.3.3 Pandas 时间序列的重采样
+- - '###'
+  - 6.3.3 重采样
+- - '###'
+  - 创建一个包含每小时数据的示例时间序列
+- - '###'
+  - 将数据重采样为每日频率，取平均值
+- - '###'
+  - 将数据重采样为每周频率，求和
+- - '###'
+  - 将数据重采样为每月频率，使用自定义聚合函数
+- - '###'
+  - 将数据重采样为每季度频率，插值缺失值
+- - '##'
+  - 6.3.4 处理时区
+- - '###'
+  - 创建一个带有时区信息的 DatetimeIndex
+- - '###'
+  - 创建一个带有随机数据和时区感知索引的 Series
+- - '###'
+  - 打印原始 Series
+- - '###'
+  - 将 Series 的时区转换为 UTC
+- - '###'
+  - 打印转换为新时区的 Series
+- - '###'
+  - 将 Series 的时区转换为 US/Pacific
+- - '###'
+  - 打印转换为新时区的 Series
+- - '##'
+  - 6.4 总结
+- - '#'
+  - 第 7 章
+- - '##'
+  - 掌握 Pandas DataFrame
+- - '###'
+  - 目录
+- - '##'
+  - 7.1 简介
+- - '##'
+  - 7.2 操作和查询 DataFrame
+- - '###'
+  - 7.2.1 初始化 DataFrame
+- - '##'
+  - 7.2.2 遍历 DataFrame
+- - '###'
+  - 使用 apply() 的示例
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 使用列表推导式遍历 DataFrame
+- - '###'
+  - 打印 ages 列表
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 遍历列
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 遍历列
+- - '##'
+  - 7.2.3 从 DataFrame 中筛选和选择
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 基于一个条件筛选 DataFrame
+- - '###'
+  - 基于多个条件筛选 DataFrame
+- - '###'
+  - 打印筛选后的 DataFrame
+- - '###'
+  - Pandas DataFrame 过滤方法
+- - '###'
+  - 使用 `loc[]`
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 1. 选择特定行
+- - '###'
+  - 2. 选择特定列
+- - '###'
+  - 3. 选择特定行和列
+- - '###'
+  - 4. 基于条件过滤
+- - '###'
+  - 使用 `isin()`
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 情况 1：基于多个值选择行
+- - '###'
+  - 情况 2：使用列表或数组变量进行过滤
+- - '###'
+  - 情况 3：对多列应用 `isin()`
+- - '###'
+  - 使用 `between()`
+- - '###'
+  - 基于 'Values' 列在 2 到 5 之间（两端都包含）过滤 DataFrame
+- - '###'
+  - 基于 'Values' 列在 2 到 5 之间（仅包含左端点）过滤 DataFrame
+- - '###'
+  - 基于 'Values' 列在 2 列 5 之间（仅包含右端点）过滤 DataFrame
+- - '###'
+  - 使用列表推导式
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 使用列表推导式过滤 DataFrame
+- - '###'
+  - 从过滤后的行创建一个新的 DataFrame
+- - '###'
+  - 打印过滤后的 DataFrame
+- - '###'
+  - 选择多列
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 选择 Name 和 Gender 列
+- - '###'
+  - 打印 Name 和 Gender 列
+- - '###'
+  - 使用 `query()` 方法
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 基本过滤
+- - '###'
+  - 复杂过滤：使用逻辑运算符组合多个条件
+- - '###'
+  - 引用变量
+- - '###'
+  - 使用 `where()` 方法
+- - '###'
+  - 参数说明
+- - '###'
+  - 创建示例 DataFrame
+- - '###'
+  - 基本用法示例
+- - '###'
+  - 'Case 1: 基于条件过滤'
+- - '###'
+  - 'Case 2: 选择性过滤行'
+- - '###'
+  - 'Case 3: 处理缺失值'
+- - '###'
+  - 'Case 4: 使用逻辑运算符过滤'
+- - '###'
+  - 使用 `where()` 对不同属性应用不同条件
+- - '###'
+  - 情况 1：两个条件之间的逻辑语句是 'AND'
+- - '###'
+  - 情况 2：两个条件之间的逻辑语句是 'OR'
+- - '###'
+  - 结合 Lambda 函数与 `where()` 进行 DataFrame 过滤
+- - '###'
+  - 创建示例 DataFrame
+- - '###'
+  - 使用 lambda 函数和复杂条件过滤 DataFrame
+- - '###'
+  - 创建一个新属性，其替换值由使用 lambda 函数的公式定义。
+- - '###'
+  - 打印过滤后的 DataFrame
+- - '###'
+  - '`axis` 参数的重要性'
+- - '###'
+  - 结合 `apply()` 函数与 `where()` 进行 DataFrame 过滤
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 使用 apply 函数和自定义函数，通过 if 逻辑根据 'Salary' 标记为 'High' 或 'Low'
+- - '###'
+  - 使用 apply 函数和 lambda 函数，通过 if 逻辑根据 'Salary' 标记为 'High' 或 'Low'
+- - '###'
+  - 7.2.4 对 DataFrame 进行排序
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按 'salary' 列降序排序
+- - '###'
+  - 先按 'age' 列排序，然后按 'salary' 列排序
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按索引降序排序
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按前 2 个最高薪资排序
+- - '###'
+  - 按前 2 个最低薪资排序
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 为 'Score' 列分配排名
+- - '###'
+  - 打印结果
+- - '###'
+  - 7.2.5 过滤和排序 DataFrame 的示例
+- - '###'
+  - 将 JSON 数据加载到 DataFrame
+- - '###'
+  - 过滤 DataFrame 以仅包含过去 10 年内上映的电影
+- - '###'
+  - 按导演的字母顺序对过滤后的 DataFrame 进行排序
+- - '###'
+  - 显示结果 DataFrame
+- - '###'
+  - 示例 2
+- - '###'
+  - load CSV data into DataFrame
+- - '###'
+  - filter DataFrame to only include movies directed by Quentin Tarantino or Martin
+    Scorsese released
+- - '###'
+  - between 1990 and 2020 with box office revenue of at least $100 million
+- - '###'
+  - sort filtered DataFrame by Rotten Tomatoes rating in descending order
+- - '###'
+  - display resulting DataFrame
+- - '###'
+  - 示例 3
+- - '###'
+  - Create a sample numpy array
+- - '###'
+  - Convert the numpy array into a pandas DataFrame
+- - '###'
+  - Filter the DataFrame to only include stocks with a P/E ratio under 50
+- - '###'
+  - Sort the filtered DataFrame by volume in descending order
+- - '##'
+  - 7.3 重塑 DataFrame
+- - '###'
+  - create a sample DataFrame
+- - '###'
+  - print original DataFrame
+- - '###'
+  - pivot the DataFrame
+- - '###'
+  - print pivoted DataFrame
+- - '###'
+  - create a sample DataFrame
+- - '###'
+  - pivot the DataFrame
+- - '###'
+  - create a sample DataFrame
+- - '###'
+  - print original DataFrame
+- - '###'
+  - melt the DataFrame
+- - '###'
+  - print melted DataFrame
+- - '###'
+  - create a DataFrame
+- - '###'
+  - Print original DataFrame
+- - '###'
+  - Print stacked DataFrame
+- - '###'
+  - create a sample DataFrame
+- - '###'
+  - transpose the DataFrame
+- - '###'
+  - 使用 `combine()` 方法
+- - '###'
+  - 创建第一个 DataFrame
+- - '###'
+  - 创建第二个 DataFrame
+- - '###'
+  - 使用 df1 中的值（如果可用）来组合两个 DataFrame
+- - '###'
+  - 打印组合后的 DataFrame
+- - '###'
+  - 使用 combine()将两个 DataFrame 相加
+- - '###'
+  - 使用 `concat()` 方法
+- - '###'
+  - 创建第一个 DataFrame
+- - '###'
+  - 创建第二个 DataFrame
+- - '###'
+  - 垂直连接两个 DataFrame
+- - '###'
+  - 打印连接后的 DataFrame
+- - '###'
+  - 使用 `merge()` 方法
+- - '###'
+  - 创建第一个 DataFrame
+- - '###'
+  - 创建第二个 DataFrame
+- - '###'
+  - 基于'Name'列合并两个 DataFrame
+- - '###'
+  - 打印合并后的 DataFrame
+- - '###'
+  - 使用 `join()` 方法
+- - '###'
+  - create the first DataFrame
+- - '###'
+  - create the second DataFrame
+- - '###'
+  - set the 'Name' column as the index for both DataFrames
+- - '###'
+  - join the two DataFrames based on the index (i.e., the 'Name' column)
+- - '###'
+  - print the joined DataFrame
+- - '###'
+  - 使用 `merge_asof()` 方法
+- - '###'
+  - create the first DataFrame
+- - '###'
+  - create the second DataFrame
+- - '###'
+  - merge the two DataFrames based on the nearest values of the 'time' column
+- - '###'
+  - print the merged DataFrame
+- - '###'
+  - 使用 `append()` 方法
+- - '###'
+  - create the first DataFrame
+- - '###'
+  - create the second DataFrame
+- - '###'
+  - append the second DataFrame to the first DataFrame
+- - '###'
+  - print the appended DataFrame
+- - '###'
+  - 比较 1：`append()` 与 `concat()`
+- - '###'
+  - 比较 2：`join()` 与 `merge()`
+- - '##'
+  - 7.5 DataFrame 的高级转换
+- - '##'
+  - 7.5.1 DataFrame 的分组和聚合
+- - '##'
+  - 7.5.2 窗口函数
+- - '###'
+  - 滚动函数
+- - '###'
+  - 创建示例 DataFrame
+- - '###'
+  - 使用窗口大小为 3 计算列 A 和 B 的滚动平均值
+- - '###'
+  - 使用窗口大小为 3 计算列 A 和 B 之间的滚动相关性
+- - '###'
+  - 将滚动统计量作为列添加到 DataFrame
+- - '###'
+  - 打印更新后的 DataFrame
+- - '###'
+  - 创建示例 DataFrame
+- - '###'
+  - 定义自定义函数以计算序列的范围
+- - '###'
+  - 使用窗口大小为 3 计算列 A 的滚动范围
+- - '###'
+  - 将滚动范围作为列添加到 DataFrame
+- - '###'
+  - 打印更新后的 DataFrame
+- - '###'
+  - 扩展函数
+- - '###'
+  - 通过应用自定义函数进行扩展窗口计算：
+- - '###'
+  - 定义一个计算累计平均值的函数
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 将函数应用于扩展窗口
+- - '###'
+  - 打印结果
+- - '###'
+  - 使用 groupby() 的窗口函数
+- - '###'
+  - 1. 滚动平均值：
+- - '###'
+  - 创建 DataFrame
+- - '###'
+  - 按 'group' 分组，并计算 3 天窗口内的滚动平均值
+- - '###'
+  - 2. 扩展求和：
+- - '###'
+  - 创建 DataFrame
+- - '###'
+  - 按 'group' 分组并计算扩展求和
+- - '###'
+  - 3. 指数加权移动平均：
+- - '###'
+  - 创建 DataFrame
+- - '###'
+  - 按 'group' 分组，并计算衰减因子为 0.5 的指数加权移动平均
+- - '##'
+  - 7.5.3 使用 apply() 函数转换 DataFrame
+- - '###'
+  - 1. 将函数应用于列的每个元素：
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 定义一个将数字加 10 的函数
+- - '###'
+  - 将 add_ten 函数应用于 age 列
+- - '###'
+  - 2. 将函数应用于多列：
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 定义要应用的函数
+- - '###'
+  - 将函数应用于 A 和 B 列
+- - '###'
+  - 显示修改后的 DataFrame
+- - '###'
+  - 3. 将函数应用于 DataFrame 的每一行：
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 定义一个连接 name 和 age 列的函数
+- - '###'
+  - 将 concat_name_age 函数应用于每一行
+- - '###'
+  - 创建一个包含字符串的 DataFrame
+- - '###'
+  - 应用一个将所有字符串转换为大写的函数
+- - '###'
+  - 打印原始和新的 DataFrame
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 定义一个计算每个分数与组均值之差的函数
+- - '###'
+  - 将 group_diff 函数应用于 DataFrame 中的每个分组
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按 category 分组并计算每个分组的均值
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按 category 分组并对每个分组进行归一化
+- - '###'
+  - 创建一个示例 DataFrame
+- - '###'
+  - 按 category 分组并过滤掉均值小于 25 的分组
+- - '##'
+  - 7.6 管理 DataFrame 的索引
+- - '###'
+  - 创建一个带有索引的 DataFrame
+- - '##'
+  - 7.6.1 set_index() 方法
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 将 'Name' 列设置为索引
+- - '###'
+  - 打印结果
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 将 'Name' 和 'Color' 列设置为索引
+- - '###'
+  - 打印结果
+- - '###'
+  - 创建一个带有默认索引的 DataFrame
+- - '###'
+  - 创建一个新索引
+- - '###'
+  - 设置新索引
+- - '###'
+  - 打印结果
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 将 'Year' 和 'Quarter' 列设置为索引
+- - '###'
+  - 打印结果
+- - '##'
+  - 7.6.2 `reset_index()` 方法
+- - '###'
+  - 创建一个具有非默认索引的 DataFrame
+- - '###'
+  - 重置索引并将定义的索引转换为普通列
+- - '###'
+  - 将索引属性从列更改为索引
+- - '###'
+  - 重置索引以创建默认整数索引并删除定义的索引
+- - '###'
+  - 创建一个 DataFrame
+- - '###'
+  - 重置索引并重命名列
+- - '###'
+  - 打印更新后的 DataFrame
+- - '###'
+  - 创建一个具有层次索引的 DataFrame
+- - '###'
+  - 对数据进行分组并计算值的总和
+- - '###'
+  - 打印分组后的 DataFrame
+- - '###'
+  - 重置索引以创建扁平索引
+- - '###'
+  - 创建一个多级索引 DataFrame
+- - '###'
+  - 基于两列设置多级索引
+- - '###'
+  - 重置索引并将 'Quarter' 索引级别转换为列
+- - '##'
+  - 7.7 多级索引 DataFrame
+- - '##'
+  - 7.7.1 创建多级索引 DataFrame 的方法
+- - '##'
+  - 7.7.2 访问多索引 DataFrame
+- - '###'
+  - create a multi-indexed DataFrame
+- - '###'
+  - access data at the Product level
+- - '###'
+  - access data at the Product and Store levels
+- - '###'
+  - access data at the Region level
+- - '###'
+  - Year Quarter Sales
+- - '###'
+  - Set the index of the DataFrame to 'Year' and 'Quarter'
+- - '###'
+  - Print the result
+- - '###'
+  - Access the 'Sales' column of the normal DataFrame for the year 2019, quarter Q2
+- - '###'
+  - Access the 'Sales' column of the multi-indexed DataFrame for the year 2019, quarter
+    Q2
+- - '###'
+  - Print the results
+- - '##'
+  - 7.7.3 多索引 DataFrame 的分析与操作场景
+- - '###'
+  - 1. 数据分组与聚合
+- - '###'
+  - 'group and aggregate the data by state : get the total population by state'
+- - '###'
+  - 'use the multi-index to filter the data : get the population of Los Angeles'
+- - '###'
+  - 2. 时间序列分析
+- - '###'
+  - create the DataFrame
+- - '###'
+  - set the multi-index
+- - '###'
+  - calculate the average monthly sales for each product
+- - '###'
+  - calculate the rolling average of sales for each product over a 2-month period
+- - '###'
+  - 3. 横截面数据分析
+- - '###'
+  - create the DataFrame
+- - '###'
+  - set the multi-index
+- - '###'
+  - calculate the total sales for each product in each region
+- - '###'
+  - 重塑数据以便可视化
+- - '###'
+  - 4. 合并与连接数据
+- - '###'
+  - 创建销售数据集
+- - '###'
+  - 创建库存数据集
+- - '###'
+  - 为每个 DataFrame 设置多级索引
+- - '###'
+  - 基于 'Region' 和 'Product' 列合并两个数据集
+- - '###'
+  - 5. 重塑与透视数据
+- - '###'
+  - 创建一个多级索引 DataFrame
+- - '###'
+  - 重塑 DataFrame 以按地区和产品显示销售额
+- - '###'
+  - 打印结果
+- - '##'
+  - 7.8 总结
+- - '#'
+  - 第 8 章
+- - '##'
+  - 掌握树结构：导航数据关系与洞察
+- - '###'
+  - 目录
+- - '##'
+  - 8.1 引言
+- - '##'
+  - 8.2 创建和渲染树数据结构
+- - '###'
+  - 创建根节点
+- - '###'
+  - 创建以 root 为父节点的子节点
+- - '###'
+  - 创建以 child1 为父节点的子节点
+- - '###'
+  - 创建以 child2 为父节点的子节点
+- - '###'
+  - 显示树
+- - '##'
+  - 8.3 树遍历
+- - '###'
+  - 树的遍历方法
+- - '###'
+  - 创建根节点
+- - '###'
+  - 创建以 root 为父节点的节点
+- - '###'
+  - 创建以 child1 为父节点的节点
+- - '###'
+  - 创建以 child2 为父节点的节点
+- - '###'
+  - 显示树结构
+- - '###'
+  - 前序遍历
+- - '###'
+  - 后序遍历
+- - '###'
+  - 层序遍历 (广度优先)
+- - '##'
+  - 8.4 树的主要特征
+- - '###'
+  - Create the tree nodes
+- - '###'
+  - Print the tree structure
+- - '###'
+  - Root Node
+- - '###'
+  - Parent and Child Nodes
+- - '###'
+  - 'Children of Root Node: [''Node 1'', ''Node 2'']'
+- - '###'
+  - Siblings
+- - '###'
+  - 'Siblings of Node 3: [''Node 4'']'
+- - '###'
+  - Leaf Nodes
+- - '###'
+  - 'Leaf Nodes: [''Node 3'', ''Node 4'', ''Node 5'', ''Node 6'']'
+- - '###'
+  - Depth
+- - '###'
+  - Height
+- - '###'
+  - Degree
+- - '###'
+  - Ancestors and Descendants
+- - '###'
+  - 'Ancestors of Node 4: [''Root'', ''Node 1'']'
+- - '###'
+  - 'Descendants of Root Node: [''Node 1'', ''Node 3'', ''Node 4'', ''Node 2'', ''Node
+    5'', ''Node 6'']'
+- - '###'
+  - Subtree
+- - '###'
+  - Node 2
+- - '###'
+  - '----Node 5'
+- - '###'
+  - '----Node 6'
+- - '###'
+  - Forest
+- - '###'
+  - Print the forest structure
+- - '###'
+  - Forest Root
+- - '###'
+  - '----Forest Node 1'
+- - '###'
+  - '----Forest Node 2'
+- - '##'
+  - 8.5 访问和搜索节点
+- - '###'
+  - Create the tree nodes
+- - '###'
+  - Print the tree structure
+- - '###'
+  - Accessing by Node
+- - '###'
+  - Accessing by Path
+- - '###'
+  - Find a specific node by name
+- - '###'
+  - Define a class representing a person
+- - '###'
+  - 创建带有相关人物信息的树节点
+- - '###'
+  - 打印树结构
+- - '###'
+  - 根据年龄搜索人物
+- - '###'
+  - 检查人物年龄是否匹配目标年龄的函数
+- - '###'
+  - 搜索具有目标年龄的人物
+- - '###'
+  - 打印搜索结果
+- - '##'
+  - 8.6 树的修改操作
+- - '###'
+  - 创建初始树结构
+- - '###'
+  - 打印初始树结构
+- - '###'
+  - 添加节点
+- - '###'
+  - 删除节点
+- - '###'
+  - 更新节点属性
+- - '###'
+  - 重新排列节点
+- - '###'
+  - 重组树结构
+- - '###'
+  - 修改关系
+- - '##'
+  - 8.7 二叉搜索树（BST）
+- - '##'
+  - 8.7.1 在二叉搜索树中创建和搜索
+- - '###'
+  - 创建 bst 插入函数
+- - '###'
+  - 二叉搜索树（BST）的搜索与平衡
+- - '###'
+  - 二叉搜索树的搜索
+- - '###'
+  - 示例用法
+- - '###'
+  - 创建二叉搜索树
+- - '###'
+  - 打印 BST 结构
+- - '###'
+  - 搜索具有给定键的节点
+- - '##'
+  - 8.7.2 二叉搜索树的平衡问题
+- - '###'
+  - 创建一个二叉树
+- - '###'
+  - 向树中插入节点
+- - '###'
+  - 执行搜索操作
+- - '###'
+  - 打印树结构
+- - '###'
+  - 删除一个节点
+- - '###'
+  - 打印更新后的树结构
+- - '###'
+  - 创建一个空的 AVL 树
+- - '###'
+  - 向 AVL 树中插入节点
+- - '###'
+  - 检索与特定键关联的值
+- - '###'
+  - 检查键是否存在于 AVL 树中
+- - '###'
+  - 从 AVL 树中删除一个节点
+- - '###'
+  - 按顺序遍历 AVL 树
+- - '##'
+  - 8.8 使用树进行数据分析的高级示例
+- - '###'
+  - 示例 1：分析组织层级结构
+- - '###'
+  - 创建组织层级结构
+- - '###'
+  - 打印组织层级结构
+- - '###'
+  - 高级分析 1：确定指挥链
+- - '###'
+  - 高级分析 2：识别部门结构
+- - '###'
+  - 高级分析 3：计算员工数量
+- - '###'
+  - 示例 2：使用 AVL 树分析股票市场数据
+- - '###'
+  - 为股票市场数据创建一个 AVL 树
+- - '###'
+  - 将股票数据插入 AVL 树
+- - '###'
+  - 高级分析 1：计算移动平均线
+- - '###'
+  - 高级分析 2：识别价格波动性
+- - '##'
+  - 8.9 总结
+- - '#'
+  - 第 9 章
+- - '##'
+  - 导航图结构：从创建到分析
+- - '###'
+  - 目录
+- - '##'
+  - 9.1 简介
+- - '##'
+  - 9.2 创建和渲染图
+- - '###'
+  - Create an empty graph
+- - '###'
+  - Add nodes to the graph
+- - '###'
+  - Add edges to the graph
+- - '###'
+  - Draw the graph
+- - '###'
+  - Show the graph
+- - '##'
+  - 9.3 图的特征
+- - '###'
+  - 创建一个空图
+- - '###'
+  - 向图中添加节点
+- - '###'
+  - 向图中添加边
+- - '###'
+  - 打印图的节点和边
+- - '###'
+  - 检查图是有向图还是无向图
+- - '###'
+  - 检查图是连通图还是非连通图
+- - '###'
+  - 检查图是否是非循环图
+- - '###'
+  - 获取每个节点的度
+- - '###'
+  - 计算图的密度
+- - '###'
+  - 计算图的直径
+- - '###'
+  - 计算图的聚类系数
+- - '##'
+  - 9.4 图的遍历
+- - '##'
+  - 9.4.1 深度优先遍历与广度优先遍历
+- - '###'
+  - 创建一个图
+- - '###'
+  - 深度优先遍历 (DFS)
+- - '###'
+  - 广度优先遍历 (BFS)
+- - '###'
+  - 执行 DFS 遍历
+- - '###'
+  - 执行 BFS 遍历
+- - '##'
+  - 9.4.2 寻找最短路径
+- - '###'
+  - 创建一个有向加权图
+- - '###'
+  - 使用 Dijkstra 算法寻找最短路径
+- - '###'
+  - 打印最短路径和路径长度
+- - '##'
+  - 9.5 访问和搜索图中的节点
+- - '###'
+  - 创建一个加权图
+- - '###'
+  - 访问节点属性
+- - '###'
+  - 访问节点度
+- - '###'
+  - 访问边属性
+- - '###'
+  - 访问边权重
+- - '###'
+  - 访问节点的邻居
+- - '###'
+  - Create a weighted graph with attributes
+- - '###'
+  - Add attributes to nodes
+- - '###'
+  - Search nodes by attribute value
+- - '###'
+  - 'Nodes with attribute ''color'' equal to ''red'': [''A'', ''C'']'
+- - '###'
+  - Search nodes by degree
+- - '###'
+  - 'Nodes with degree greater than or equal to 2: [''A'', ''B'', ''C'', ''D'', ''E'']'
+- - '###'
+  - Search nodes using custom criteria
+- - '###'
+  - 'Nodes matching the custom search criteria: [''B'', ''E'']'
+- - '##'
+  - 9.6 图的修改
+- - '###'
+  - Create a graph
+- - '###'
+  - Add nodes
+- - '###'
+  - Add edges
+- - '###'
+  - Print the initial graph
+- - '###'
+  - Add a new node
+- - '###'
+  - Add a new edge
+- - '###'
+  - Remove a node
+- - '###'
+  - Remove an edge
+- - '###'
+  - Update node attribute
+- - '###'
+  - Update edge attribute
+- - '###'
+  - Print the modified graph
+- - '##'
+  - 9.7 图分析的用例
+- - '###'
+  - Create a co-authorship network graph
+- - '###'
+  - Add nodes (authors)
+- - '###'
+  - Add edges (co-authorships) with weights (number of collaborations)
+- - '###'
+  - Calculate degree centrality
+- - '###'
+  - Calculate clustering coefficient
+- - '###'
+  - Identify important authors using betweenness centrality
+- - '###'
+  - Visualize the co-authorship network
+- - '###'
+  - Load the road network graph
+- - '###'
+  - Basic Information
+- - '###'
+  - Shortest Path Analysis
+- - '###'
+  - 中心性度量
+- - '###'
+  - 可视化
+- - '##'
+  - 9.8 总结
+- - '##'
+  - 最终反思与下一步
+- - '##'
+  - 不要错过！
+- - '##'
+  - 关于作者
