@@ -1,0 +1,1187 @@
+- "\n# 使用 Python 进行数据分析与建模的数据清洗\n\n掌握数据清洗、转换与准备的艺术，为稳健的分析和机器学习模型奠定基础\n\n![](img/image_rsrc3AB.jpg)![](img/image_rsrc3AC.jpg)\n\
+  \n使用 Python 进行数据分析与建模的数据清洗\n\n第 1 章：数据清洗简介\n\n第 3 章：理解数据类型与结构\n\n第 4 章：处理缺失数据\n\n\
+  第 5 章：数据转换技术\n\n第 6 章：数据归一化与标准化\n\n第 9 章：文本数据清洗\n\n第 10 章：日期与时间数据清洗\n\n第 11 章：处理分类数据\n\
+  \n第 12 章：数据验证与质量检查\n\n第 13 章：使用 API 进行数据清洗\n\n第 16 章：使用 NumPy 进行数据清洗\n\n第 17 章：使用正则表达式进行数据清洗\n\
+  \n第 19 章：为机器学习模型进行数据清洗\n\n第 20 章：案例研究：清洗真实世界数据集\n\n第 21 章：数据清洗最佳实践\n\n第 22 章：数据清洗术语表\n\
+  \n# 第 1 章：数据清洗简介\n\n#### 目录\n\n1.1 什么是数据清洗？\n\n1.2 数据清洗在数据分析与建模中的重要性\n\n1.3 常见的数据质量问题\n\
+  \n1.4 数据清洗流程\n\n1.5 Python 中的数据清洗工具与库\n\n1.6 为实践数据清洗做好准备\n\n1.7 总结\n\n1.8 延伸阅读与资源\n\
+  \n---\n\n### 1.1 什么是数据清洗？\n\n数据清洗，也称为数据清理或数据整理，是检测并纠正（或移除）数据集中损坏、不准确或无关部分的过程。它是数据准备流程中的关键步骤，确保用于分析和建模的数据准确、一致且可靠。\n\
+  \n在数据分析和建模的背景下，干净的数据对于生成有意义的洞见和构建稳健的模型至关重要。相反，脏数据可能导致误导性结论、决策失误以及模型性能不佳。\n\n####\
+  \ 数据清洗的关键目标：\n\n*   **准确性**：确保数据正确地表示其旨在建模的现实世界实体。\n\n*   **一致性**：保持数据格式、单位和约定的统一性。\n\
+  \n*   **完整性**：填补缺失值或处理数据中的空白。\n\n*   **相关性**：移除无关或冗余数据。\n\n*   **时效性**：确保数据是最新的，并且与分析相关。\n\
+  \n---\n\n### 1.2 数据清洗在数据分析与建模中的重要性\n\n数据清洗是数据科学工作流程中的基础步骤。其重要性怎么强调都不为过，因为它直接影响分析的质量和预测模型的性能。以下是数据清洗至关重要的一些原因：\n\
+  \n#### 1.2.1 提升数据质量\n\n干净的数据确保从分析中得出的洞见是准确可靠的。例如，缺失或不正确的值会扭曲均值、中位数和标准差等统计度量。\n\n\
+  #### 1.2.2 增强模型性能\n\n机器学习模型的好坏取决于其训练数据的质量。脏数据可能导致过拟合、欠拟合或有偏见的模型。清洗数据有助于提高模型的准确性和泛化能力。\n\
+  \n#### 1.2.3 节省时间和成本\n\n在流程早期识别并修复数据问题，可以节省原本用于在分析或建模期间排查错误的时间和资源。\n\n#### 1.2.4\
+  \ 法规遵从性\n\n在医疗保健和金融等行业，干净的数据对于遵守 GDPR、HIPAA 和 SOX 等法规至关重要。\n\n---\n\n### 1.3 常见的数据质量问题\n\
+  \n数据质量问题可能源于多种因素，包括人为错误、系统故障和集成挑战。以下是数据集中常见的一些问题：\n\n#### 1.3.1 缺失数据\n\n当某些变量或观测值没有存储数据时，就会出现缺失值。这可能是由于数据录入错误、系统故障或数据收集不完整造成的。\n\
+  \n#### 1.3.2 重复数据\n\n重复记录会膨胀数据集并导致分析错误。例如，同一个客户可能在销售数据库中被多次表示。\n\n#### 1.3.3 不一致数据\n\
+  \n不一致性可能源于数据格式、单位或约定的差异。例如，日期可能以不同格式记录（例如，MM/DD/YYYY 与 DD/MM/YYYY）。\n\n#### 1.3.4\
+  \ 异常值\n\n异常值是显著偏离其余数据的极端值。它们可能是由测量误差引起的，也可能代表罕见但有效的观测值。\n\n#### 1.3.5 不正确数据\n\n\
+  不正确的数据包括拼写错误、分类错误或无效条目。例如，客户的年龄可能被记录为 150 岁，这在生物学上是不合理的。\n\n---\n\n### 1.4 数据清洗流程\n\
+  \n数据清洗流程通常包括以下步骤：\n\n#### 1.4.1 数据检查\n\n第一步是检查数据集以识别潜在问题。这可以通过摘要统计、可视化和探索性数据分析（EDA）来完成。\n\
+  \n#### 1.4.2 处理缺失数据\n\n缺失数据可以通过插补值、删除记录或使用预测建模等高级技术来处理。\n\n#### 1.4.3 移除重复项\n\n\
+  应识别并移除重复记录，以确保数据集准确且简洁。\n\n#### 1.4.4 标准化数据\n\n标准化涉及将数据转换为一致的格式。例如，日期应转换为单一格式，分类变量应统一编码。\n\
+  \n#### 1.4.5 检测和处理异常值\n\n异常值可以使用统计方法或可视化工具来检测。根据具体情况，可以移除、转换或将其视为有效观测值。\n\n####\
+  \ 1.4.6 验证数据\n\n数据验证确保清洗后的数据集满足所需的质量标准。这可能涉及检查完整性、准确性和一致性。\n\n---\n\n### 1.5 Python\
+  \ 中的数据清洗工具与库\n\nPython 提供了丰富的数据清洗库生态系统。以下是一些最常用的工具：\n\n#### 1.5.1 Pandas\n\n`Pandas`是一个强大的数据操作和分析库。它提供了处理缺失数据、删除重复项和转换数据集的函数。\n\
+  \n```python\nimport pandas as pd\n\n# 示例：加载数据集\ndata = pd.read_csv('data.csv')\n\
+  \n# 示例：处理缺失数据\ndata.fillna(0, inplace=True) # 用 0 替换缺失值\n```\n\n#### 1.5.2 NumPy\n\
+  \n`NumPy`是一个用于数值计算的库。它通常与`Pandas`结合使用，用于数据转换和归一化等任务。\n\n```python\nimport numpy\
+  \ as np\n\n# 示例：归一化数据\ndata['normalized_column'] = (data['column'] - np.mean(data['column']))\
+  \ / np.std(data['column'])\n```\n\n#### 1.5.3 正则表达式（`re`）\n\n`re`模块用于模式匹配和文本处理。它对于清洗文本数据特别有用。\n\
+  \n```python\nimport re\n\n# 示例：从文本中移除特殊字符\ntext = \"Hello, World! 123\"\ncleaned_text\
+  \ = re.sub(r'[^a-zA-Z0-9\\s]', '', text)\nprint(cleaned_text) # 输出：\"Hello World\
+  \ 123\"\n```\n\n#### 1.5.4 OpenRefine\n\n`OpenRefine`是一个独立的数据清洗工具。它可以与 Python 结合使用，用于去重和标准化等任务。\n\
+  \n---\n\n### 1.6 为实践数据清洗做好准备\n\n\n\n在接下来的章节中，我们将使用真实数据集和实际示例，深入探讨数据清洗的各个方面。读完本书，你将全面理解如何为分析和建模清洗和预处理数据。\n\
+  \n---\n\n### 1.7 总结\n\n数据清洗是数据科学工作流程中的关键步骤。它确保用于分析和建模的数据准确、一致且可靠。通过解决常见的数据质量问题并利用\
+  \ Python 强大的库，你可以为获取有意义的洞见和构建稳健的模型准备好数据。\n\n---\n\n### 1.8 延伸阅读与资源\n\n*   [Pandas\
+  \ 文档](https://pandas.pydata.org/docs/)\n*   [NumPy 文档](https://numpy.org/doc/)\n\
+  *   [Python 中的正则表达式](https://docs.python.org/3/library/re.html)\n*   [OpenRefine\
+  \ 官方网站](https://openrefine.org/)\n*   [数据清洗最佳实践](https://towardsdatascience.com/data-cleaning-best-practices-8e1a7b5b5f5a)\n\
+  \n---\n\n#### 图表占位符\n\n*   图 1.1：数据清洗工作流程图\n\n    ![](img/image_rsrc3AD.jpg)\n\n\
+  \    描述：一个流程图，说明了数据清洗过程涉及的步骤。\n\n*   图 1.2：常见的数据质量问题\n\n    ![A screenshot of a\
+  \ computer Description automatically generated](img/image_rsrc3AE.jpg)\n\n    描述：对缺失数据、重复数据、不一致性和异常值的可视化表示。\n\
+  \n*   图 1.3：用于数据清洗的 Python 库\n\n    ![](img/image_rsrc3AF.jpg)\n\n    描述：一个图表，展示了\
+  \ Pandas、NumPy 以及其他用于数据清洗的 Python 库之间的关系。\n\n---\n\n本章为本书的其余部分奠定了基础，全面概述了数据清洗及其在数据分析和建模中的重要性。\n\
+  \n## 第 2 章：设置你的 Python 环境\n\n#### 目录\n\n1.  简介\n2.  安装 Python\n3.  设置虚拟环境\n4.  安装必要的库\n\
+  5.  配置 Jupyter Notebook\n6.  设置集成开发环境（IDE）\n7.  验证你的设置\n8.  排查常见问题\n9.  总结\n\n---\n\
+  \n### 1. 简介\n\n在深入数据清洗之前，至关重要的是设置一个专为数据分析和建模量身定制的、稳健的 Python 环境。本章将指导你完成安装 Python、设置虚拟环境、安装必要的库以及配置\
+  \ Jupyter Notebook 和 IDE 等工具。读完本章，你将拥有一个功能齐全的 Python 环境，为数据清洗任务做好准备。\n\n---\n\n\
+  ### 2. 安装 Python\n\nPython 是数据清洗和分析的支柱。请按照以下步骤安装 Python：\n\n#### 步骤 1：下载 Python\n\
+  \n访问 Python 官方网站：[`www.python.org/downloads/`](https://www.python.org/downloads/)。下载最新版本的\
+  \ Python（最好是 Python 3.x）。\n\n#### 步骤 2：安装 Python\n\n运行安装程序，并确保勾选“Add Python to PATH”复选框。这允许你从命令行运行\
+  \ Python。\n\n#### 步骤 3：验证安装\n\n打开你的终端或命令提示符，输入：\n\n```\npython --version\n```\n\n\
+  你应该会看到已安装的 Python 版本，例如 `Python 3.9.7`。\n\n---\n\n### 3. 设置虚拟环境\n\n虚拟环境可以隔离你的项目依赖，防止包之间的冲突。\n\
+  \n#### 步骤 1：安装 `virtualenv`\n\n运行以下命令：\n\n```\npip install virtualenv\n```\n\n####\
+  \ 步骤 2：创建虚拟环境\n\n导航到你的项目目录并创建一个虚拟环境：\n\n```\nvirtualenv myenv\n```\n\n#### 步骤 3：激活虚拟环境\n\
+  \n*   在 Windows 上：\n\n    ```\n    myenv\\Scripts\\activate\n    ```\n\n*   在 macOS/Linux\
+  \ 上：\n\n    ```\n    source myenv/bin/activate\n    ```\n\n你应该会在终端提示符中看到环境名称（`myenv`）。\n\
+  \n---\n\n### 4. 安装必要的库\n\n对于数据清洗，你需要 Pandas、NumPy 和 Matplotlib 等库。使用 `pip` 安装它们：\n\
+  \n```\npip install pandas numpy matplotlib seaborn scikit-learn\n```\n\n#### 验证安装\n\
+  \n运行以下代码以确保库已正确安装：\n\n```python\nimport pandas as pd\nimport numpy as np\nimport\
+  \ matplotlib.pyplot as plt\n\nprint(\"Pandas version:\", pd.__version__)\nprint(\"\
+  NumPy version:\", np.__version__)\n```\n\n输出：\n\n```\nPandas version: 1.3.3\nNumPy\
+  \ version: 1.21.2\n```\n\n---\n\n### 5. 配置 Jupyter Notebook\n\nJupyter Notebook\
+  \ 是一个用于数据分析的交互式环境。\n\n#### 步骤 1：安装 Jupyter Notebook\n\n```\npip install notebook\n\
+  ```\n\n#### 步骤 2：启动 Jupyter Notebook\n\n```\njupyter notebook\n```\n\n这将在你的网页浏览器中打开\
+  \ Jupyter。\n\n#### 步骤 3：创建新笔记本\n\n点击 `New` > `Python 3` 来创建一个新笔记本。\n\n---\n\n###\
+  \ 6. 设置集成开发环境（IDE）\n\nIDE 通过提供代码补全和调试等功能来提高生产力。\n\n#### 常用的 Python IDE：\n\n1.  VS\
+  \ Code：[`code.visualstudio.com/`](https://code.visualstudio.com/)\n2.  PyCharm：[`www.jetbrains.com/pycharm/`](https://www.jetbrains.com/pycharm/)\n\
+  3.  Spyder：[`www.spyder-ide.org/`](https://www.spyder-ide.org/)\n\n#### 示例：设置 VS\
+  \ Code\n\n1.  下载并安装 VS Code。\n2.  从扩展市场安装 Python 扩展。\n3.  在 VS Code 中打开你的项目文件夹。\n\
+  \n---\n\n### 7. 验证你的设置\n\n运行以下代码来验证你的设置：\n\n```python\nimport pandas as pd\nimport\
+  \ numpy as np\n\n# Create a sample DataFrame\ndata = {'Name': ['Alice', 'Bob', 'Charlie'],\
+  \ 'Age': [25, 30, 35]}\ndf = pd.DataFrame(data)\nprint(df)\n```\n\n输出：\n\n```\n\
+  \      Name  Age\n0    Alice   25\n1      Bob   30\n2  Charlie   35\n```\n\n---\n\
+  \n### 8. 排查常见问题\n\n*   Python 未被识别：确保在安装过程中将 Python 添加到了 PATH。\n*   库安装错误：使用 `pip\
+  \ install --upgrade pip` 来更新 `pip`。\n*   Jupyter Notebook 无法启动：确保它已安装在正确的环境中。\n\n\
+  ---\n\n### 9. 总结\n\n你现在拥有一个专为数据清洗和分析量身定制的、功能齐全的 Python 环境。在下一章中，我们将深入理解数据类型和结构。\n\
+  \n---\n\n### 图表与占位符\n\n*   图 2.1：Python 安装界面中 PATH 选项的截图。\n\n    ![A screenshot\
+  \ of a computer Description automatically generated](img/image_rsrc3AG.jpg)\n\n\
+  *   图 2.2：显示虚拟环境已激活的终端。\n\n    ![A screenshot of a computer program Description\
+  \ automatically generated](img/image_rsrc3AH.jpg)\n\n*   图 2.3：Jupyter Notebook\
+  \ 界面。\n\n    ![A screenshot of a computer Description automatically generated](img/image_rsrc3AJ.jpg)\n\
+  \n*   图 2.4：已安装 Python 扩展的 VS Code。\n\n#### 获取更多信息的网页链接\n\n*   [Python 官方文档](https://docs.python.org/3/)\n\
+  \    https://docs.python.org/3/\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\
+  \    [pandas documentation — pandas 2.2.3 documentation](https://pandas.pydata.org/docs/)\n\
+  *   [Jupyter Notebook 文档](https://jupyter.org/documentation)\n    https://jupyter.org/documentation\n\
+  *   [VS Code Python 设置指南](https://code.visualstudio.com/docs/python/python-tutorial)\n\
+  \    https://code.visualstudio.com/docs/python/python-tutorial\n\n---\n\n本章提供了设置\
+  \ Python 环境的全面指南，确保你为接下来的数据清洗之旅做好准备。\n\n# 第 3 章：理解数据类型和结构\n\n#### 目录\n\n1.  数据类型和结构简介\n\
+  2.  Python 中的基本数据类型\n    *   数值类型\n    *   字符串类型\n    *   布尔类型\n3.  复合数据类型\n   \
+  \ *   列表\n    *   元组\n    *   字典\n    *   集合\n4.  Pandas 中的数据结构\n    *   Series\n\
+  \    *   DataFrame\n5.  处理嵌套数据结构\n6.  识别数据集中的数据类型\n7.  在数据类型之间转换\n8.  实际示例和代码演练\n\
+  9.  总结\n10. 延伸阅读与资源\n\n---\n\n\n\n### 1. 数据类型与结构简介\n\n数据类型与结构是任何数据分析或建模任务的基础。理解数据的存储、操作和访问方式对于有效的数据清洗至关重要。本章将深入探讨\
+  \ Python 中的核心数据类型与结构，并重点关注它们在数据分析和建模中的相关性。\n\n---\n\n### 2. Python 中的基本数据类型\n\n\
+  Python 支持多种基本数据类型，它们对于表示简单值至关重要。\n\n#### 数值类型\n\n*   整数（`int`）：整数，例如 `5`、`-3`。\n\
+  *   浮点数（`float`）：小数，例如 `3.14`、`-0.001`。\n*   复数（`complex`）：包含实部和虚部的数字，例如 `2 + 3j`。\n\
+  \n```python\n# Example: Numeric Types\nnum_int = 10\nnum_float = 20.5\nnum_complex\
+  \ = 1 + 2j\n\nprint(type(num_int))  # Output: <class 'int'>\nprint(type(num_float))\
+  \  # Output: <class 'float'>\nprint(type(num_complex))  # Output: <class 'complex'>\n\
+  ```\n\n#### 字符串类型\n\n字符串（`str`）是字符序列，用单引号或双引号括起来。\n\n```python\n# Example: String\
+  \ Type\ntext = \"Hello, Data Cleaning!\"\nprint(type(text))  # Output: <class 'str'>\n\
+  ```\n\n#### 布尔类型\n\n布尔值（`bool`）表示真值：`True` 或 `False`。\n\n```python\n# Example: Boolean\
+  \ Type\nis_valid = True\nprint(type(is_valid))  # Output: <class 'bool'>\n```\n\n\
+  ---\n\n### 3. 复合数据类型\n\n复合数据类型允许你存储值的集合。\n\n#### 列表\n\n列表是有序、可变的项目集合。\n\n```python\n\
+  # Example: List\nfruits = [\"apple\", \"banana\", \"cherry\"]\nprint(type(fruits))\
+  \  # Output: <class 'list'>\n```\n\n#### 元组\n\n元组是有序、不可变的项目集合。\n\n```python\n# Example:\
+  \ Tuple\ncoordinates = (10.0, 20.0)\nprint(type(coordinates))  # Output: <class\
+  \ 'tuple'>\n```\n\n#### 字典\n\n字典存储键值对。\n\n```python\n# Example: Dictionary\nperson\
+  \ = {\"name\": \"Alice\", \"age\": 30}\nprint(type(person))  # Output: <class 'dict'>\n\
+  ```\n\n#### 集合\n\n集合是无序的唯一项目集合。\n\n```python\n# Example: Set\nunique_numbers = {1,\
+  \ 2, 3, 3}\nprint(type(unique_numbers))  # Output: <class 'set'>\n```\n\n---\n\n\
+  ### 4. Pandas 中的数据结构\n\nPandas 提供了两种主要的数据结构：`Series` 和 `DataFrame`。\n\n#### Series\n\
+  \n`Series` 是一个一维的类数组对象。\n\n```python\nimport pandas as pd\n\n# Example: Series\n\
+  data = pd.Series([1, 2, 3, 4])\nprint(data)\n# Output:\n# 0    1\n# 1    2\n# 2\
+  \    3\n# 3    4\n# dtype: int64\n```\n\n#### DataFrame\n\n`DataFrame` 是一个二维的表格状结构。\n\
+  \n```python\n# Example: DataFrame\ndata = {\"Name\": [\"Alice\", \"Bob\"], \"Age\"\
+  : [25, 30]}\ndf = pd.DataFrame(data)\nprint(df)\n# Output:\n#     Name  Age\n# 0\
+  \  Alice   25\n# 1    Bob   30\n```\n\n---\n\n### 5. 处理嵌套数据结构\n\n嵌套结构，例如字典列表或列表字典，在现实世界的数据集中很常见。\n\
+  \n```python\n# Example: Nested Data Structure\nemployees = [\n    {\"name\": \"\
+  Alice\", \"skills\": [\"Python\", \"SQL\"]},\n    {\"name\": \"Bob\", \"skills\"\
+  : [\"R\", \"Tableau\"]}\n]\nprint(employees)\n# Output:\n# [{'name': 'Alice', 'skills':\
+  \ ['Python', 'SQL']}, {'name': 'Bob', 'skills': ['R', 'Tableau']}]\n```\n\n---\n\
+  \n### 6. 识别数据集中的数据类型\n\n使用 Pandas 中的 `dtypes` 属性来识别 `DataFrame` 中的数据类型。\n\n```python\n\
+  # Example: Identifying Data Types\ndata = {\"Name\": [\"Alice\", \"Bob\"], \"Age\"\
+  : [25, 30], \"Salary\": [50000.0, 60000.0]}\ndf = pd.DataFrame(data)\nprint(df.dtypes)\n\
+  # Output:\n# Name      object\n# Age        int64\n# Salary    float64\n# dtype:\
+  \ object\n```\n\n---\n\n### 7. 数据类型之间的转换\n\n使用 Pandas 函数（如 `astype()`）来转换数据类型。\n\
+  \n```python\n# Example: Converting Data Types\ndf[\"Age\"] = df[\"Age\"].astype(\"\
+  float64\")\nprint(df.dtypes)\n# Output:\n# Name      object\n# Age       float64\n\
+  # Salary    float64\n# dtype: object\n```\n\n---\n\n### 8. 实践示例与代码演练\n\n让我们通过识别和转换数据类型来清洗一个示例数据集。\n\
+  \n```python\n# Example: Data Cleaning Workflow\ndata = {\"Product\": [\"A\", \"\
+  B\", \"C\"], \"Price\": [\"10.5\", \"20.0\", \"30.5\"], \"Stock\": [5, 10, 15]}\n\
+  df = pd.DataFrame(data)\n\n# Convert 'Price' to float\ndf[\"Price\"] = df[\"Price\"\
+  ].astype(\"float64\")\nprint(df.dtypes)\n# Output:\n# Product     object\n# Price\
+  \      float64\n# Stock        int64\n# dtype: object\n```\n\n---\n\n### 9. 总结\n\
+  \n理解数据类型与结构对于有效的数据清洗至关重要。本章涵盖了 Python 中的基本和复合数据类型、Pandas 数据结构，以及识别和转换数据类型的实用技术。\n\
+  \n---\n\n### 10. 延伸阅读与资源\n\n*   [Python 数据类型文档](https://docs.python.org/3/library/stdtypes.html)\n\
+  *   [Pandas 数据结构文档](https://pandas.pydata.org/pandas-docs/stable/user_guide/dsintro.html)\n\
+  *   [Real Python: 数据类型与结构](https://realpython.com/python-data-types/)\n\n---\n\n\
+  #### 图表占位符\n\n*   图 3.1：Python 数据类型层次结构图。\n    ![自动生成的数据结构描述图](img/image_rsrc3AK.jpg)\n\
+  *   图 3.2：Pandas DataFrame 结构示例。\n    ![自动生成的计算机屏幕截图](img/image_rsrc3AM.jpg)\n*\
+  \   图 3.3：识别和转换数据类型的流程图。\n    ![自动生成的数据类型描述图](img/image_rsrc3AN.jpg)\n\n本章为处理数据类型与结构奠定了坚实的基础，为后续章节中的高级数据清洗技术做好了铺垫。\n\
+  \n# 第四章：处理缺失数据\n\n#### 目录\n\n1.  缺失数据简介\n2.  缺失数据的类型\n    *   完全随机缺失 (MCAR)\n  \
+  \  *   随机缺失 (MAR)\n    *   非随机缺失 (MNAR)\n3.  识别缺失数据\n    *   使用 Pandas 检测缺失值\n \
+  \   *   可视化缺失数据\n4.  处理缺失数据的策略\n    *   删除缺失数据\n    *   插补缺失数据\n        *   均值/中位数/众数插补\n\
+  \        *   前向/后向填充\n        *   插值\n        *   高级插补技术 (KNN, MICE)\n5.  Python\
+  \ 实践示例\n    *   处理真实世界数据集中的缺失数据\n6.  处理缺失数据的最佳实践\n7.  结论\n\n---\n\n### 1. 缺失数据简介\n\
+  \n缺失数据是现实世界数据集中的常见问题，会显著影响分析或模型的质量。无论数据缺失是由于人为错误、系统故障还是其他原因，适当处理它以避免产生有偏或错误的结果都至关重要。本章将探讨缺失数据的类型、识别它们的技术，以及使用\
+  \ Python 有效处理它们的策略。\n\n---\n\n### 2. 缺失数据的类型\n\n理解缺失数据的性质对于选择正确的处理策略至关重要。缺失数据可分为三种类型：\n\
+  \n#### 完全随机缺失 (MCAR)\n\n缺失性与任何观测到或未观测到的数据无关。例如，传感器随机故障未能记录数据。\n\n#### 随机缺失 (MAR)\n\
+  \n缺失性与观测到的数据有关，但与缺失数据本身无关。例如，年长的患者可能不太可能报告他们的年龄。\n\n#### 非随机缺失 (MNAR)\n\n缺失性与缺失数据本身有关。例如，收入较高的人可能不太愿意透露他们的薪水。\n\
+  \n---\n\n### 3. 识别缺失数据\n\n在处理缺失数据之前，你需要识别其在数据集中的存在和程度。\n\n#### 使用 Pandas 检测缺失值\n\
+  \nPandas 提供了多种检测缺失值的方法，例如 `isnull()` 和 `info()`。\n\n```python\nimport pandas as\
+  \ pd\n\n# Sample dataset\ndata = {'A': [1, 2, None, 4], 'B': [None, 2, 3, 4]}\n\
+  df = pd.DataFrame(data)\n\n# Check for missing values\nprint(df.isnull())\n```\n\
+  \n输出：\n\n```\n       A      B\n0  False   True\n1  False  False\n2   True  False\n\
+  3  False  False\n```\n\n#### 可视化缺失数据\n\n\n\n可视化缺失数据可以揭示数据缺失的模式。`missingno`等库对此非常有用。\n\
+  \n```python\nimport missingno as msno\nimport matplotlib.pyplot as plt\n\n#### 可视化缺失数据\n\
+  msno.matrix(df)\nplt.show()\n```\n\n图 4.1：显示数据集中缺失值的矩阵图。白色线条表示缺失数据。\n\n![一张自动生成的图表描述，置信度中等](img/image_rsrc3AP.jpg)\n\
+  \n---\n\n### 4. 处理缺失数据的策略\n\n处理缺失数据有多种策略，各有优缺点。\n\n#### 删除缺失数据\n\n如果缺失数据很少，可以删除包含缺失值的行或列。\n\
+  \n```python\n# 删除包含缺失值的行\ndf_dropped = df.dropna()\nprint(df_dropped)\n```\n\n输出：\n\
+  \n```\n   A    B\n1  2.0  2.0\n3  4.0  4.0\n```\n\n#### 插补缺失数据\n\n插补是指用估计值替换缺失值。\n\
+  \n##### 均值/中位数/众数插补\n\n用列的均值、中位数或众数替换缺失值。\n\n```python\n# 均值插补\ndf['A'].fillna(df['A'].mean(),\
+  \ inplace=True)\nprint(df)\n```\n\n输出：\n\n```\n          A    B\n0  1.0  NaN\n1\
+  \  2.0  2.0\n2  2.333333  3.0\n3  4.0  4.0\n```\n\n##### 前向/后向填充\n\n使用前一个或后一个值来填充缺失数据。\n\
+  \n```python\n# 前向填充\ndf['B'].fillna(method='ffill', inplace=True)\nprint(df)\n```\n\
+  \n输出：\n\n```\n          A    B\n0  1.0  NaN\n1  2.0  2.0\n2  2.333333  3.0\n3  4.0\
+  \  4.0\n```\n\n##### 插值\n\n使用插值方法估计缺失值。\n\n```python\n# 线性插值\ndf['B'].interpolate(method='linear',\
+  \ inplace=True)\nprint(df)\n```\n\n输出：\n\n```\n          A    B\n0  1.0  NaN\n1\
+  \  2.0  2.0\n2  2.333333  3.0\n3  4.0  4.0\n```\n\n##### 高级插补技术\n\nK-近邻（KNN）和链式方程多重插补（MICE）等技术可用于更复杂的数据集。\n\
+  \n```python\nfrom sklearn.impute import KNNImputer\n\n# KNN 插补\nimputer = KNNImputer(n_neighbors=2)\n\
+  df_imputed = pd.DataFrame(imputer.fit_transform(df), columns=df.columns)\nprint(df_imputed)\n\
+  ```\n\n输出：\n\n```\n          A    B\n0  1.0  2.0\n1  2.0  2.0\n2  2.333333  3.0\n\
+  3  4.0  4.0\n```\n\n---\n\n## 5. Python 实践示例\n\n让我们将这些技术应用于真实数据集，例如 Kaggle 上的泰坦尼克号数据集。\n\
+  \n```python\nimport seaborn as sns\n\n# 加载泰坦尼克号数据集\ntitanic = sns.load_dataset('titanic')\n\
+  \n# 检查缺失值\nprint(titanic.isnull().sum())\n\n# 用中位数插补缺失的年龄\ntitanic['age'].fillna(titanic['age'].median(),\
+  \ inplace=True)\n\n# 删除缺失 'embarked' 的行\ntitanic.dropna(subset=['embarked'], inplace=True)\n\
+  \nprint(titanic.isnull().sum())\n```\n\n输出：\n\n```\nsurvived         0\npclass \
+  \          0\nsex              0\nage            177\nsibsp            0\nparch\
+  \            0\nfare             0\nembarked         2\nclass            0\nwho\
+  \              0\nadult_male       0\ndeck           688\nembark_town      2\nalive\
+  \            0\nalone            0\ndtype: int64\n```\n\n---\n\n### 6. 处理缺失数据的最佳实践\n\
+  \n*   理解缺失数据的性质（完全随机缺失 MCAR、随机缺失 MAR、非随机缺失 MNAR）。\n*   使用可视化工具识别模式。\n*   根据数据集和上下文选择合适的插补方法。\n\
+  *   记录处理缺失数据的步骤以确保可重复性。\n\n---\n\n## 7. 结论\n\n处理缺失数据是数据清洗的关键步骤。通过理解缺失数据的类型并应用适当的技术，可以确保分析和建模的完整性。Python\
+  \ 提供了强大的工具，如 `Pandas`、`NumPy` 和 `Scikit-learn`，可以有效地处理缺失数据。\n\n---\n\n## 附加资源\n\n\
+  *   [Pandas 关于缺失数据的文档](https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html)\n\
+  *   [Scikit-learn 插补技术](https://scikit-learn.org/stable/modules/impute.html)\n*\
+  \   [用于可视化的 Missingno 库](https://github.com/ResidentMario/missingno)\n\n---\n\n\
+  本章提供了处理缺失数据的综合指南，结合了理论知识和实际的 Python 示例。这里讨论的技术将帮助你为分析和建模准备干净可靠的数据集。\n\n# 第 5 章：数据转换技术\n\
+  \n#### 目录\n\n1.  数据转换简介\n2.  为什么数据转换至关重要\n3.  常见的数据转换技术\n    *   3.1 数据重塑\n    *\
+  \   3.2 聚合\n    *   3.3 编码分类变量\n    *   3.4 特征缩放\n    *   3.5 对数和幂变换\n    *   3.6\
+  \ 分箱和离散化\n4.  Python 实践示例\n    *   4.1 使用 Pandas 重塑数据\n    *   4.2 使用 GroupBy 聚合数据\n\
+  \    *   4.3 编码技术：独热编码和标签编码\n    *   4.4 使用 Scikit-Learn 缩放数据\n    *   4.5 应用对数和幂变换\n\
+  \    *   4.6 对连续数据进行分箱\n5.  数据转换的最佳实践\n6.  常见陷阱及如何避免\n7.  总结\n8.  延伸阅读和资源\n\n---\n\
+  \n### 1. 数据转换简介\n\n数据转换是数据清洗过程中的关键一步，它将原始数据转换为适合分析和建模的格式。本章探讨了重塑、聚合和缩放数据的各种技术，确保其满足下游任务（如分析和机器学习）的要求。\n\
+  \n---\n\n### 2. 为什么数据转换至关重要\n\n数据转换至关重要，原因如下：\n\n*   提高数据质量和一致性。\n*   使数据与分析工具和算法兼容。\n\
+  *   提高机器学习模型的性能。\n*   减少异常值和偏态分布的影响。\n\n---\n\n### 3. 常见的数据转换技术\n\n#### 3.1 数据重塑\n\
+  \n重塑涉及更改数据的结构，例如将宽格式数据转换为长格式，反之亦然。这通常使用 Pandas 的 `melt()` 和 `pivot()` 函数来完成。\n\n\
+  图 1：数据重塑\n\n![一张带有不同颜色文本的数据图表描述，自动生成，置信度中等](img/image_rsrc3AR.jpg)\n\n描述：宽格式和长格式数据结构的比较。\n\
+  \n#### 3.2 聚合\n\n聚合通过根据特定标准对数据进行分组来汇总数据。例如，计算组内值的均值或总和。\n\n#### 3.3 编码分类变量\n\n分类变量必须转换为数值格式才能用于机器学习模型。常见技术包括：\n\
+  \n*   标签编码：为每个类别分配一个唯一的整数。\n*   独热编码：为每个类别创建二进制列。\n\n#### 3.4 特征缩放\n\n缩放确保数值特征处于相似的尺度，这对于\
+  \ k-means 聚类和梯度下降等算法至关重要。技术包括：\n\n*   最小-最大缩放：将数据缩放到特定范围（例如 0 到 1）。\n*   标准化：将数据缩放为均值为\
+  \ 0，标准差为 1。\n\n#### 3.5 对数和幂变换\n\n这些变换用于处理偏态数据并减少异常值的影响。\n\n#### 3.6 分箱和离散化\n\n\
+  分箱将连续数据转换为离散区间，这可以简化分析并减少噪声。\n\n---\n\n### 4. Python 实践示例\n\n#### 4.1 使用 Pandas\
+  \ 重塑数据\n\n```python\nimport pandas as pd\n\n# 示例数据\ndata = {\n    'Date': ['2023-01-01',\
+  \ '2023-01-02', '2023-01-03'],\n    'Temperature': [22, 24, 23],\n    'Humidity':\
+  \ [60, 65, 63]\n}\ndf = pd.DataFrame(data)\n\n# 从宽格式重塑为长格式\ndf_long = df.melt(id_vars=['Date'],\
+  \ var_name='Metric', value_name='Value')\nprint(df_long)\n```\n\n输出：\n\n```\n  \
+  \       Date        Metric  Value\n0  2023-01-01  Temperature     22\n1  2023-01-02\
+  \  Temperature     24\n2  2023-01-03  Temperature     23\n3  2023-01-01      Humidity\
+  \     60\n4  2023-01-02      Humidity     65\n5  2023-01-03      Humidity     63\n\
+  ```\n\n#### 4.2 使用 GroupBy 聚合数据\n\n```python\n# 按 'Metric' 分组并计算均值\ndf_agg = df_long.groupby('Metric').mean()\n\
+  print(df_agg)\n```\n\n输出：\n\n```\n                Value\nMetric               \n\
+  Humidity    62.666667\nTemperature 23.000000\n```\n\n\n\n#### 4.3 编码技术：独热编码与标签编码\n\
+  \n```python\nfrom sklearn.preprocessing import OneHotEncoder, LabelEncoder\n\n#\
+  \ Sample data\ncategories = ['Red', 'Blue', 'Green', 'Blue']\n\n# Label Encoding\n\
+  label_encoder = LabelEncoder()\nencoded_labels = label_encoder.fit_transform(categories)\n\
+  print(\"Label Encoded:\", encoded_labels)\n\n# One-Hot Encoding\none_hot_encoder\
+  \ = OneHotEncoder(sparse=False)\nencoded_one_hot = one_hot_encoder.fit_transform(np.array(categories).reshape(-1,\
+  \ 1))\nprint(\"One-Hot Encoded:\\n\", encoded_one_hot)\n```\n\n输出：\n\n```\nLabel\
+  \ Encoded: [2 0 1 0]\n\nOne-Hot Encoded:\n[[0. 0. 1.]\n [1. 0. 0.]\n [0. 1. 0.]\n\
+  \ [1. 0. 0.]]\n```\n\n#### 4.4 使用 Scikit-Learn 缩放数据\n\n```python\nfrom sklearn.preprocessing\
+  \ import MinMaxScaler, StandardScaler\n\n# Sample data\ndata = [[10], [20], [30],\
+  \ [40]]\n\n# Min-Max Scaling\nmin_max_scaler = MinMaxScaler()\nscaled_min_max =\
+  \ min_max_scaler.fit_transform(data)\nprint(\"Min-Max Scaled:\\n\", scaled_min_max)\n\
+  \n# Standardization\nstandard_scaler = StandardScaler()\nscaled_standard = standard_scaler.fit_transform(data)\n\
+  print(\"Standardized:\\n\", scaled_standard)\n```\n\n输出：\n\n```\nMin-Max Scaled:\n\
+  [[0.  ]\n [0.33333333]\n [0.66666667]\n [1.  ]]\n\nStandardized:\n[[-1.26491106]\n\
+  \ [-0.63245553]\n [ 0.        ]\n [ 0.63245553]]\n```\n\n#### 4.5 应用对数与幂变换\n\n```python\n\
+  import numpy as np\n\n# Log transformation\ndata = [1, 10, 100, 1000]\nlog_transformed\
+  \ = np.log(data)\nprint(\"Log Transformed:\", log_transformed)\n\n# Power transformation\n\
+  power_transformed = np.sqrt(data)\nprint(\"Power Transformed:\", power_transformed)\n\
+  ```\n\n输出：\n\n```\nLog Transformed: [0.         2.30258509 4.60517019 6.90775528]\n\
+  Power Transformed: [ 1.          3.16227766 10.         31.6227766 ]\n```\n\n####\
+  \ 4.6 分箱连续数据\n\n```python\n# Binning into 3 bins\nbins = pd.cut(df['Temperature'],\
+  \ bins=3, labels=['Low', 'Medium', 'High'])\nprint(\"Binned Data:\\n\", bins)\n\
+  ```\n\n输出：\n\n```\n0    Medium\n1      High\n2    Medium\nName: Temperature, dtype:\
+  \ category\nCategories (3, object): ['Low' < 'Medium' < 'High']\n```\n\n---\n\n\
+  ### 5. 数据转换的最佳实践\n\n*   始终验证转换后的数据以确保准确性。\n*   记录所有转换步骤以确保可重现性。\n*   使用领域知识指导转换决策。\n\
+  \n---\n\n### 6. 常见陷阱及避免方法\n\n*   过度转换：避免不必要的转换，以免扭曲数据。\n*   忽略数据分布：在应用转换前，务必分析数据分布。\n\
+  *   数据泄露：在模型开发过程中，确保转换仅应用于训练数据。\n\n---\n\n### 7. 总结\n\n本章涵盖了基本的数据转换技术，包括重塑、聚合、编码、缩放和分箱。实践示例展示了如何使用\
+  \ `Pandas` 和 `Scikit-Learn` 等 Python 库来实现这些技术。\n\n---\n\n### 8. 延伸阅读与资源\n\n*   [Pandas\
+  \ 文档](https://pandas.pydata.org/docs/)\n*   [Scikit-Learn 预处理指南](https://scikit-learn.org/stable/modules/preprocessing.html)\n\
+  *   [使用 Python 进行数据整理](https://www.amazon.com/Data-Wrangling-Python-Tools-Efficient/dp/1491948817)\n\
+  \n---\n\n本章为中级读者提供了数据转换技术的全面指南，使其掌握为分析和建模有效准备数据的技能。\n\n# 第 6 章：数据归一化与标准化\n\n####\
+  \ 目录\n\n1.  数据归一化与标准化简介\n2.  为什么归一化和标准化很重要\n3.  归一化技术类型\n    *   最小-最大缩放\n    *\
+  \   Z 分数标准化\n    *   小数定标\n    *   对数变换\n4.  在 Python 中实现归一化和标准化\n    *   使用 Scikit-Learn\n\
+  \    *   使用 Pandas 和 NumPy\n5.  实际示例与用例\n    *   用于机器学习模型的归一化\n    *   用于统计分析的标准化\n\
+  6.  常见陷阱与最佳实践\n7.  结论\n8.  参考资料与延伸阅读\n\n---\n\n### 1. 数据归一化与标准化简介\n\n数据归一化和标准化是数据清理和准备中必不可少的预处理步骤。这些技术将数据转换为一致的尺度，确保特征在分析或建模过程中贡献均等。归一化通常将数据缩放到\
+  \ `[0, 1]` 范围，而标准化将数据转换为均值为 0、标准差为 1。\n\n图 1：原始数据、归一化数据和标准化数据的比较\n\n![一组不同颜色的条形图，自动生成描述](img/image_rsrc3AS.jpg)\n\
+  \n---\n\n### 2. 为什么归一化和标准化很重要\n\n*   提高模型性能：许多机器学习算法，如 k 近邻（`KNN`）和基于梯度下降的模型，在特征处于相同尺度时表现更好。\n\
+  *   增强可解释性：标准化数据使线性模型中的系数更易于解释。\n*   加速收敛：归一化数据可加速优化算法的收敛。\n\n---\n\n### 3. 归一化技术类型\n\
+  \n#### 最小-最大缩放\n\n最小-最大缩放将数据转换为固定范围，通常是 `[0, 1]`。公式为：\n\n[ X_{} =  ]\n\n#### Z 分数标准化\n\
+  \nZ 分数标准化将数据转换为均值为 0、标准差为 1。公式为：\n\n[ X_{} =  ]\n\n其中 () 是均值，() 是标准差。\n\n#### 小数定标\n\
+  \n小数定标通过移动数值的小数点来归一化数据。公式为：\n\n[ X_{} =  ]\n\n其中 (j) 是最大绝对值的位数。\n\n#### 对数变换\n\n\
+  对数变换可用于减少数据的偏度。公式为：\n\n[ X_{} = (X + 1) ]\n\n---\n\n### 4. 在 Python 中实现归一化和标准化\n\
+  \n#### 使用 Scikit-Learn\n\n`Scikit-Learn` 提供了用于归一化和标准化的内置函数。\n\n```python\nfrom sklearn.preprocessing\
+  \ import MinMaxScaler, StandardScaler\nimport numpy as np\n\n# Sample data\ndata\
+  \ = np.array([[1, 2], [2, 3], [3, 4]])\n\n# Min-Max Scaling\nscaler = MinMaxScaler()\n\
+  normalized_data = scaler.fit_transform(data)\nprint(\"Normalized Data:\\n\", normalized_data)\n\
+  \n# Z-Score Standardization\nscaler = StandardScaler()\nstandardized_data = scaler.fit_transform(data)\n\
+  print(\"Standardized Data:\\n\", standardized_data)\n```\n\n输出：\n\n```\nNormalized\
+  \ Data:\n[[0.  0. ]\n [0.5 0.5]\n [1.  1. ]]\n\nStandardized Data:\n[[-1.22474487\
+  \ -1.22474487]\n [ 0.          0.        ]\n [ 1.22474487  1.22474487]]\n```\n\n\
+  #### 使用 Pandas 和 NumPy\n\n你也可以使用 `Pandas` 和 `NumPy` 手动实现这些技术。\n\n```python\nimport\
+  \ pandas as pd\nimport numpy as np\n\n# Sample DataFrame\ndf = pd.DataFrame({'A':\
+  \ [1, 2, 3], 'B': [4, 5, 6]})\n\n# Min-Max Scaling\ndf_normalized = (df - df.min())\
+  \ / (df.max() - df.min())\nprint(\"Normalized DataFrame:\\n\", df_normalized)\n\n\
+  # Z-Score Standardization\ndf_standardized = (df - df.mean()) / df.std()\nprint(\"\
+  Standardized DataFrame:\\n\", df_standardized)\n```\n\n输出：\n\n```\nNormalized DataFrame:\n\
+  \      A    B\n0  0.0  0.0\n1  0.5  0.5\n2  1.0  1.0\n\nStandardized DataFrame:\n\
+  \     A    B\n0 -1.0 -1.0\n1  0.0  0.0\n2  1.0  1.0\n```\n\n---\n\n### 5. 实际示例与用例\n\
+  \n#### 用于机器学习模型的归一化\n\n归一化对于 `KNN`、神经网络和支持向量机（`SVM`）等算法至关重要。\n\n#### 用于统计分析的标准化\n\
+  \n标准化通常用于主成分分析（`PCA`）和 k-means 等聚类算法。\n\n---\n\n### 6. 常见陷阱与最佳实践\n\n*   避免对分类数据进行归一化：仅将这些技术应用于数值特征。\n\
+  *   处理异常值：异常值会扭曲归一化和标准化。在缩放前对其进行预处理。\n*   在训练数据上拟合：始终在训练数据上拟合缩放器，并将相同的转换应用于测试数据，以避免数据泄露。\n\
+  \n---\n\n\n\n## 7. 结论\n\n数据归一化和标准化是确保数据为分析和建模做好准备的强大技术。通过理解和应用这些方法，你可以提升模型的性能和可解释性。\n\
+  \n---\n\n### 8. 参考资料与延伸阅读\n\n*   [Scikit-Learn 预处理文档](https://scikit-learn.org/stable/modules/preprocessing.html)\n\
+  *   [Pandas 用户指南](https://pandas.pydata.org/docs/user_guide/index.html)\n*   [NumPy\
+  \ 文档](https://numpy.org/doc/)\n\n---\n\n本章提供了关于数据归一化和标准化的全面指南，包含实际示例和代码片段。此处讨论的技术是任何数据分析或建模工作流程的基础。\n\
+  \n### 第 7 章：处理异常值\n\n#### 目录\n\n1.  异常值简介\n2.  异常值在数据分析和建模中的重要性\n3.  异常值的类型\n  \
+  \  *   点异常值\n    *   上下文异常值\n    *   集体异常值\n4.  检测异常值\n    *   统计方法\n        * \
+  \  Z 分数\n        *   四分位距 (IQR)\n    *   可视化技术\n        *   箱线图\n        *   散点图\n\
+  \    *   基于机器学习的方法\n        *   孤立森林\n        *   局部离群因子 (LOF)\n5.  处理异常值\n    *\
+  \   移除异常值\n    *   转换异常值\n    *   截断与封顶\n    *   插补异常值\n6.  Python 中的实际应用\n    *\
+  \   使用 Pandas 和 NumPy 检测异常值\n    *   使用 Matplotlib 和 Seaborn 可视化异常值\n    *   使用\
+  \ Scikit-Learn 处理异常值\n7.  案例研究：处理真实数据集中的异常值\n8.  处理异常值的最佳实践\n9.  结论\n10.  参考资料与延伸阅读\n\
+  \n---\n\n### 1. 异常值简介\n\n异常值是显著偏离其余数据的数据点。它们可能由测量错误、数据录入错误或数据中的真实变异性引起。在数据分析和建模中，异常值会扭曲结果，导致不准确的结论。因此，识别和处理异常值是数据清洗中的关键步骤。\n\
+  \n---\n\n### 2. 异常值在数据分析和建模中的重要性\n\n异常值可能对统计分析和机器学习模型产生深远影响。例如：\n\n- 均值和标准差：异常值可能使这些指标产生偏差，导致其不可靠。\n\
+  - 回归模型：异常值可能对模型的系数产生不成比例的影响。\n- 聚类算法：异常值可能创建人为的聚类或扭曲现有的聚类。\n\n---\n\n### 3. 异常值的类型\n\
+  \n理解异常值的类型有助于选择正确的检测和处理技术。\n\n#### 点异常值\n\n这些是远离其余数据的单个数据点。例如，在一个大多数值介于 20°C 和 30°C\
+  \ 之间的数据集中，出现 100°C 的温度读数。\n\n#### 上下文异常值\n\n这些异常值依赖于上下文。例如，高收入对于 CEO 来说可能是正常的，但对于教师来说则可能是异常值。\n\
+  \n#### 集体异常值\n\n一组集体偏离其余数据的数据点。例如，由于病毒式事件导致的网站流量突然激增。\n\n---\n\n### 4. 检测异常值\n\n\
+  有几种方法可以检测异常值，从简单的统计技术到先进的机器学习算法。\n\n#### 统计方法\n\n##### Z 分数\n\nZ 分数衡量一个数据点偏离均值多少个标准差。一个常见的阈值是\
+  \ `|Z| > 3`。\n\n```python\nimport numpy as np\nfrom scipy import stats\n\ndata =\
+  \ np.array([10, 12, 12, 13, 12, 14, 13, 15, 100])\nz_scores = stats.zscore(data)\n\
+  outliers = np.where(np.abs(z_scores) > 3)\nprint(\"Outliers:\", data[outliers])\n\
+  ```\n\n输出：\n\n```\nOutliers: [100]\n```\n\n##### 四分位距 (IQR)\n\nIQR 是第一四分位数（第 25\
+  \ 百分位数）和第三四分位数（第 75 百分位数）之间的范围。超出 `1.5 * IQR` 的数据点被视为异常值。\n\n```python\nQ1 = np.percentile(data,\
+  \ 25)\nQ3 = np.percentile(data, 75)\nIQR = Q3 - Q1\nlower_bound = Q1 - 1.5 * IQR\n\
+  upper_bound = Q3 + 1.5 * IQR\noutliers = data[(data < lower_bound) | (data > upper_bound)]\n\
+  print(\"Outliers:\", outliers)\n```\n\n输出：\n\n```\nOutliers: [100]\n```\n\n####\
+  \ 可视化技术\n\n##### 箱线图\n\n箱线图提供了数据分布的可视化表示，并突出显示异常值。\n\n```python\nimport seaborn\
+  \ as sns\nimport matplotlib.pyplot as plt\n\nsns.boxplot(data)\nplt.title(\"Box\
+  \ Plot to Detect Outliers\")\nplt.show()\n```\n\n![一张带有矩形条的图表，描述自动生成，置信度中等](img/image_rsrc3AT.jpg)\n\
+  \n图描述：一个箱线图，显示在值 100 处有一个异常值。\n\n##### 散点图\n\n散点图对于检测双变量数据中的异常值很有用。\n\n```python\n\
+  x = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])\ny = np.array([10, 12, 12, 13, 12,\
+  \ 14, 13, 15, 100, 14])\nplt.scatter(x, y)\nplt.title(\"Scatter Plot to Detect Outliers\"\
+  )\nplt.show()\n```\n\n![一张带有红点和蓝点的图表，描述自动生成](img/image_rsrc3AU.jpg)\n\n图描述：一个散点图，显示在\
+  \ (9, 100) 处有一个异常值。\n\n#### 基于机器学习的方法\n\n##### 孤立森林\n\n孤立森林是一种无监督算法，通过随机选择特征和分割数据来隔离异常值。\n\
+  \n```python\nfrom sklearn.ensemble import IsolationForest\n\nmodel = IsolationForest(contamination=0.1)\n\
+  model.fit(data.reshape(-1, 1))\noutliers = data[model.predict(data.reshape(-1, 1))\
+  \ == -1]\nprint(\"Outliers:\", outliers)\n```\n\n输出：\n\n```\nOutliers: [100]\n```\n\
+  \n##### 局部离群因子 (LOF)\n\nLOF 衡量一个数据点相对于其邻居的局部密度偏差。\n\n```python\nfrom sklearn.neighbors\
+  \ import LocalOutlierFactor\n\nmodel = LocalOutlierFactor(n_neighbors=5, contamination=0.1)\n\
+  outliers = data[model.fit_predict(data.reshape(-1, 1)) == -1]\nprint(\"Outliers:\"\
+  , outliers)\n```\n\n输出：\n\n```\nOutliers: [100]\n```\n\n---\n\n### 5. 处理异常值\n\n\
+  一旦检测到异常值，有几种处理方法：\n\n#### 移除异常值\n\n如果异常值是由于错误引起的或与分析无关，可以将其移除。\n\n```python\ncleaned_data\
+  \ = data[~np.isin(data, outliers)]\nprint(\"Cleaned Data:\", cleaned_data)\n```\n\
+  \n输出：\n\n```\nCleaned Data: [10 12 12 13 12 14 13 15]\n```\n\n#### 转换异常值\n\n对数或平方根等转换可以减少异常值的影响。\n\
+  \n```python\ntransformed_data = np.log(data)\nprint(\"Transformed Data:\", transformed_data)\n\
+  ```\n\n输出：\n\n```\nTransformed Data: [2.30258509 2.48490665 2.48490665 2.56494936\
+  \ 2.48490665 2.63905733 2.56494936 2.7080502  4.60517019]\n```\n\n#### 截断与封顶\n\n\
+  封顶设置一个最大值，而截断设置一个最小值。\n\n```python\ncapped_data = np.clip(data, a_min=10, a_max=20)\n\
+  print(\"Capped Data:\", capped_data)\n```\n\n输出：\n\n```\nCapped Data: [10 12 12\
+  \ 13 12 14 13 15 20]\n```\n\n#### 插补异常值\n\n异常值可以用均值、中位数或众数替换。\n\n```python\nfrom\
+  \ sklearn.impute import SimpleImputer\n\nimputer = SimpleImputer(strategy='median')\n\
+  imputed_data = imputer.fit_transform(data.reshape(-1, 1))\nprint(\"Imputed Data:\"\
+  , imputed_data.flatten())\n```\n\n输出：\n\n```\nImputed Data: [10. 12. 12. 13. 12.\
+  \ 14. 13. 15. 13.]\n```\n\n---\n\n### 6. Python 中的实际应用\n\n本节提供了使用 Pandas、NumPy、Matplotlib、Seaborn\
+  \ 和 Scikit-Learn 等 Python 库检测和处理异常值的分步指南。\n\n---\n\n### 7. 案例研究：处理真实数据集中的异常值\n\n\
+  我们将使用 [波士顿房价数据集](https://www.kaggle.com/c/boston-housing) 来演示异常值的检测和处理。\n\n---\n\
+  \n### 8. 处理异常值的最佳实践\n\n*   在决定如何处理异常值之前，务必调查其原因。\n*   使用多种方法检测异常值以获得稳健的结果。\n*  \
+  \ 记录处理异常值的步骤以确保可重复性。\n\n---\n\n### 9. 结论\n\n\n\n处理异常值是数据清洗中的关键步骤。通过理解异常值的类型并使用适当的检测与处理技术，你可以确保数据分析和建模工作的准确性与可靠性。\n\
+  \n* * *\n\n### 10\\. 参考资料与延伸阅读\n\n*   [Scikit-Learn 文档](https://scikit-learn.org/stable/)\n\
+  \n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\n*   [Matplotlib 文档](https://matplotlib.org/stable/contents.html)\n\
+  \n*   [Seaborn 文档](https://seaborn.pydata.org/)\n\n*   [Isolation Forest 论文](https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf)\n\
+  \n*   [Local Outlier Factor 论文](https://www.dbs.ifi.lmu.de/Publikationen/Papers/LOF.pdf)\n\
+  \n* * *\n\n本章提供了一份处理异常值的综合指南，将理论知识与实用的 Python 实现相结合。\n\n### 第 8 章：数据去重\n\n#### 目录\n\
+  \n1.  数据去重简介\n\n2.  数据去重的重要性\n\n3.  重复数据的常见原因\n\n4.  识别重复数据的技术\n\n5.  在 Python 中移除重复数据\n\
+  \n    *   使用 Pandas\n\n    *   使用 NumPy\n\n    *   使用自定义函数\n\n6.  处理近似重复数据\n\n7.\
+  \  案例研究：对真实世界数据集进行去重\n\n8.  数据去重的最佳实践\n\n9.  去重工具与库\n\n10.  总结与关键要点\n\n* * *\n\n\
+  ### 1\\. 数据去重简介\n\n数据去重是从数据集中识别并移除重复记录的过程。重复数据可能源于数据录入错误、系统故障或合并来自多个来源的数据集。去重确保了数据完整性，提高了分析准确性，并降低了存储成本。\n\
+  \n* * *\n\n### 2\\. 数据去重的重要性\n\n*   提升数据质量：重复数据会扭曲分析结果并导致错误的结论。\n\n*   高效存储：移除重复数据可以减小数据集的大小，节省存储空间。\n\
+  \n*   增强性能：干净的数据集能提升数据处理和建模任务的性能。\n\n* * *\n\n### 3\\. 重复数据的常见原因\n\n*   人为错误：拼写错误、重复录入或格式不一致。\n\
+  \n*   系统问题：从多个来源集成数据时缺乏适当的检查。\n\n*   数据更新：记录被多次更新而没有适当的版本控制。\n\n* * *\n\n### 4\\\
+  . 识别重复数据的技术\n\n*   精确匹配：识别所有列值都相同的行。\n\n*   模糊匹配：识别值相似但不完全相同的行。\n\n*   基于键的匹配：使用唯一标识符（例如，电子邮件、ID）来检测重复项。\n\
+  \n* * *\n\n### 5\\. 在 Python 中移除重复数据\n\n#### 使用 Pandas\n\nPandas 提供了一个简单的方法来移除重复项，使用\
+  \ `drop_duplicates()` 函数。\n\n```python\nimport pandas as pd\n\n# Sample dataset\n\
+  data = {\n    'ID': [1, 2, 3, 4, 2, 5],\n    'Name': ['Alice', 'Bob', 'Charlie',\
+  \ 'David', 'Bob', 'Eve'],\n    'Age': [25, 30, 35, 40, 30, 45]\n}\n\ndf = pd.DataFrame(data)\n\
+  \n# Remove duplicates based on all columns\ndf_cleaned = df.drop_duplicates()\n\n\
+  print(\"Original Dataset:\")\nprint(df)\nprint(\"\\nCleaned Dataset:\")\nprint(df_cleaned)\n\
+  ```\n\n输出：\n\n```\nOriginal Dataset:\n   ID     Name  Age\n0   1    Alice   25\n\
+  1   2      Bob   30\n2   3  Charlie   35\n3   4    David   40\n4   2      Bob  \
+  \ 30\n5   5      Eve   45\n\nCleaned Dataset:\n   ID     Name  Age\n0   1    Alice\
+  \   25\n1   2      Bob   30\n2   3  Charlie   35\n3   4    David   40\n5   5   \
+  \   Eve   45\n```\n\n#### 使用 NumPy\n\nNumPy 可以通过比较数组来识别重复项。\n\n```python\nimport\
+  \ numpy as np\n\n# Sample array\ndata = np.array([1, 2, 3, 4, 2, 5])\n\n# Find unique\
+  \ values\nunique_data = np.unique(data)\n\nprint(\"Original Array:\", data)\nprint(\"\
+  Unique Array:\", unique_data)\n```\n\n输出：\n\n```\nOriginal Array: [1 2 3 4 2 5]\n\
+  Unique Array: [1 2 3 4 5]\n```\n\n#### 使用自定义函数\n\n对于更复杂的去重，可以编写自定义函数。\n\n```python\n\
+  def remove_duplicates(data):\n    seen = set()\n    result = []\n    for item in\
+  \ data:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n\
+  \    return result\n\n# Sample data\ndata = [1, 2, 3, 4, 2, 5]\n\n# Remove duplicates\n\
+  cleaned_data = remove_duplicates(data)\n\nprint(\"Original Data:\", data)\nprint(\"\
+  Cleaned Data:\", cleaned_data)\n```\n\n输出：\n\n```\nOriginal Data: [1, 2, 3, 4, 2,\
+  \ 5]\nCleaned Data: [1, 2, 3, 4, 5]\n```\n\n* * *\n\n### 6\\. 处理近似重复数据\n\n近似重复数据是指不完全相同但非常相似的记录。可以使用诸如莱文斯坦距离或余弦相似度等技术来识别它们。\n\
+  \n```python\nfrom fuzzywuzzy import fuzz\n\n# Sample strings\nstring1 = \"Data Science\"\
+  \nstring2 = \"Data Scientist\"\n\n# Calculate similarity score\nsimilarity_score\
+  \ = fuzz.ratio(string1, string2)\n\nprint(f\"Similarity Score: {similarity_score}\"\
+  )\n```\n\n输出：\n\n```\nSimilarity Score: 89\n```\n\n* * *\n\n### 7\\. 案例研究：对真实世界数据集进行去重\n\
+  \n在这个案例研究中，我们将使用 Pandas 和模糊匹配对一个客户记录数据集进行去重。\n\n```python\nimport pandas as pd\n\
+  from fuzzywuzzy import process\n\n# Sample customer dataset\ndata = {\n    'CustomerID':\
+  \ [1, 2, 3, 4, 5],\n    'Name': ['John Doe', 'Jane Smith', 'John Do', 'Jane Smth',\
+  \ 'Alice Johnson']\n}\n\ndf = pd.DataFrame(data)\n\n# Function to deduplicate names\n\
+  def deduplicate_names(df, column, threshold=80):\n    unique_names = []\n    for\
+  \ name in df[column]:\n        match, score = process.extractOne(name, unique_names)\n\
+  \        if score < threshold:\n            unique_names.append(name)\n    return\
+  \ df[df[column].isin(unique_names)]\n\n# Deduplicate the dataset\ndf_cleaned = deduplicate_names(df,\
+  \ 'Name')\n\nprint(\"Original Dataset:\")\nprint(df)\nprint(\"\\nCleaned Dataset:\"\
+  )\nprint(df_cleaned)\n```\n\n输出：\n\n```\nOriginal Dataset:\n   CustomerID      \
+  \    Name\n0           1      John Doe\n1           2    Jane Smith\n2         \
+  \  3       John Do\n3           4     Jane Smth\n4           5  Alice Johnson\n\n\
+  Cleaned Dataset:\n   CustomerID          Name\n0           1      John Doe\n1  \
+  \         2    Jane Smith\n4           5  Alice Johnson\n```\n\n* * *\n\n### 8\\\
+  . 数据去重的最佳实践\n\n*   标准化数据：在去重前确保格式一致。\n\n*   使用唯一标识符：利用唯一键（例如，电子邮件、ID）进行精确匹配。\n\n\
+  *   自动化流程：使用脚本或工具自动化去重任务。\n\n*   验证结果：始终验证清洗后的数据集以确保准确性。\n\n* * *\n\n### 9\\. 去重工具与库\n\
+  \n*   Pandas：用于基本的去重任务。\n\n*   FuzzyWuzzy：用于模糊匹配。\n\n*   OpenRefine：用于交互式去重。\n\n\
+  *   RecordLinkage：用于高级去重和记录链接。\n\n* * *\n\n### 10\\. 总结与关键要点\n\n*   数据去重对于维护数据质量和准确性至关重要。\n\
+  \n*   Python 提供了强大的工具，如 Pandas、NumPy 和 FuzzyWuzzy，用于去重。\n\n*   最佳实践包括标准化数据、使用唯一标识符以及自动化流程。\n\
+  \n* * *\n\n### 图表与占位符\n\n*   图 8.1：去重流程图。\n\n    ![A diagram of a document Description\
+  \ automatically generated](img/image_rsrc3AV.jpg)\n\n*   图 8.2：去重前后的数据集示例。\n\n \
+  \   ![A screenshot of a computer Description automatically generated](img/image_rsrc3AW.jpg)\n\
+  \n* * *\n\n### 更多信息的网络链接\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\n\
+  *   [FuzzyWuzzy GitHub 仓库](https://github.com/seatgeek/fuzzywuzzy)\n\n*   [OpenRefine\
+  \ 官方网站](https://openrefine.org/)\n\n*   [RecordLinkage 文档](https://recordlinkage.readthedocs.io/)\n\
+  \n* * *\n\n本章提供了一份数据去重的综合指南，为中级读者提供了有效清洗数据集的知识和工具。\n\n# 第 9 章：文本数据清洗\n\n#### 目录\n\
+  \n1.  文本数据清洗简介\n\n2.  文本数据中的常见挑战\n\n\n\n# 文本数据清洗\n\n#### 目录\n\n1.  文本数据清洗简介\n2.\
+  \  文本数据中的常见挑战\n3.  文本清洗工具与库\n4.  基本文本清洗技术\n5.  高级文本清洗技术\n6.  用于文本清洗的正则表达式\n7.  处理编码问题\n\
+  8.  案例研究：清洗真实世界文本数据集\n9.  文本数据清洗最佳实践\n10. 参考资料与延伸阅读\n\n---\n\n### 1. 文本数据清洗简介\n\n\
+  文本数据是分析和建模中最常见且最复杂的数据类型之一。它通常以非结构化格式出现，例如社交媒体帖子、客户评论或电子邮件。清洗文本数据对于确保其可用于分析、自然语言处理（NLP）和机器学习模型至关重要。本章将指导您使用\
+  \ Python 清洗文本数据的基本技术和工具。\n\n---\n\n### 2. 文本数据中的常见挑战\n\n文本数据带来了独特的挑战，包括：\n\n-  \
+  \ **噪声**：标点符号、特殊字符和无关符号。\n-   **不一致性**：大小写、拼写和格式的变化。\n-   **停用词**：像“the”、“and”或“is”这样几乎不增加价值的常见词。\n\
+  -   **编码问题**：字符编码问题（例如，UTF-8，ASCII）。\n-   **缩写**：像“don't”或“can't”这样需要展开的词。\n\n---\n\
+  \n### 3. 文本清洗工具与库\n\nPython 提供了强大的文本清洗库：\n\n-   `NLTK`（自然语言工具包）：一个全面的文本处理库。\n- \
+  \  `spaCy`：一个工业级的 NLP 库。\n-   `re`（正则表达式）：用于模式匹配和文本操作。\n-   `Pandas`：用于处理表格格式的文本数据。\n\
+  \n使用 `pip` 安装这些库：\n\n```\npip install nltk spacy pandas\n```\n\n---\n\n### 4. 基本文本清洗技术\n\
+  \n#### 移除标点符号\n\n标点符号会干扰文本分析。使用 Python 的 `string` 模块来移除它们。\n\n```python\nimport\
+  \ string\n\ntext = \"Hello, world! This is a test.\"\n\ncleaned_text = text.translate(str.maketrans('',\
+  \ '', string.punctuation))\n\nprint(cleaned_text) # Output: Hello world This is\
+  \ a test\n```\n\n#### 转换为小写\n\n将文本转换为小写可确保一致性。\n\n```python\ntext = \"Hello World\"\
+  \n\ncleaned_text = text.lower()\n\nprint(cleaned_text) # Output: hello world\n```\n\
+  \n#### 移除停用词\n\n停用词是几乎不增加意义的常见词。使用 `NLTK` 来移除它们。\n\n```python\nfrom nltk.corpus\
+  \ import stopwords\n\nnltk.download('stopwords')\n\ntext = \"This is a sample sentence.\"\
+  \n\nstop_words = set(stopwords.words('english'))\n\ncleaned_text = ' '.join([word\
+  \ for word in text.split() if word.lower() not in stop_words])\n\nprint(cleaned_text)\
+  \ # Output: sample sentence\n```\n\n---\n\n### 5. 高级文本清洗技术\n\n#### 分词\n\n分词将文本分割成单个单词或句子。\n\
+  \n```python\nfrom nltk.tokenize import word_tokenize\n\ntext = \"Hello world! This\
+  \ is Python.\"\n\ntokens = word_tokenize(text)\n\nprint(tokens) # Output: ['Hello',\
+  \ 'world', '!', 'This', 'is', 'Python', '.']\n```\n\n#### 词干提取与词形还原\n\n词干提取将单词还原为词根形式，而词形还原将其转换为基本的词典形式。\n\
+  \n```python\nfrom nltk.stem import PorterStemmer, WordNetLemmatizer\n\n# 词干提取\n\
+  stemmer = PorterStemmer()\n\nword = \"running\"\n\nprint(stemmer.stem(word)) # Output:\
+  \ run\n\n# 词形还原\nlemmatizer = WordNetLemmatizer()\n\nprint(lemmatizer.lemmatize(word,\
+  \ pos='v')) # Output: run\n```\n\n#### 处理缩写\n\n将缩写（如“don't”）展开为“do not”。\n\n```python\n\
+  from contractions import fix\n\ntext = \"I don't like this.\"\n\ncleaned_text =\
+  \ fix(text)\n\nprint(cleaned_text) # Output: I do not like this.\n```\n\n#### 移除特殊字符和数字\n\
+  \n使用正则表达式移除不需要的字符。\n\n```python\nimport re\n\ntext = \"This is a 123 test!\"\n\n\
+  cleaned_text = re.sub(r'[^a-zA-Z\\s]', '', text)\n\nprint(cleaned_text) # Output:\
+  \ This is a  test\n```\n\n---\n\n### 6. 用于文本清洗的正则表达式\n\n正则表达式（regex）在模式匹配和文本操作方面功能强大。\n\
+  \n```python\nimport re\n\n# 移除 URL\ntext = \"Visit https://example.com for more\
+  \ info.\"\n\ncleaned_text = re.sub(r'https?://\\S+', '', text)\n\nprint(cleaned_text)\
+  \ # Output: Visit  for more info.\n```\n\n---\n\n### 7. 处理编码问题\n\n文本数据经常出现编码问题。使用\
+  \ Python 的 `encode` 和 `decode` 方法来处理它们。\n\n```python\ntext = \"This is a test with\
+  \ encoding issues: café\"\n\ncleaned_text = text.encode('ascii', 'ignore').decode('ascii')\n\
+  \nprint(cleaned_text) # Output: This is a test with encoding issues: caf\n```\n\n\
+  ---\n\n### 8. 案例研究：清洗真实世界文本数据集\n\n在本节中，我们将清洗一个真实世界的数据集，例如 [Amazon Reviews Dataset](https://nijianmo.github.io/amazon/index.html)。\n\
+  \n```python\nimport pandas as pd\n\n# 加载数据集\ndf = pd.read_csv('amazon_reviews.csv')\n\
+  \n### 清洗文本数据\ndf['cleaned_review'] = df['review'].apply(lambda x: x.lower())\n\n\
+  df['cleaned_review'] = df['cleaned_review'].apply(lambda x: re.sub(r'[^a-zA-Z\\\
+  s]', '', x))\n\nprint(df.head())\n```\n\n---\n\n### 9. 文本数据清洗最佳实践\n\n-   **标准化文本**：确保格式一致（例如，小写，无多余空格）。\n\
+  -   **处理缺失数据**：决定是移除还是填充缺失的文本。\n-   **使用高效的库**：利用 `NLTK`、`spaCy` 和 `regex` 进行更快的处理。\n\
+  -   **记录步骤**：跟踪清洗步骤以确保可重复性。\n\n---\n\n### 10. 参考资料与延伸阅读\n\n-   [NLTK Documentation](https://www.nltk.org/)\n\
+  -   [spaCy Documentation](https://spacy.io/)\n-   [Regular Expressions Guide](https://docs.python.org/3/library/re.html)\n\
+  -   [Amazon Reviews Dataset](https://nijianmo.github.io/amazon/index.html)\n\n---\n\
+  \n#### 图表占位符\n\n-   图 9.1：文本数据清洗流程图\n-   图 9.2：分词输出示例\n-   图 9.3：词干提取与词形还原比较\n\n\
+  本章提供了文本数据清洗的综合指南，使您具备有效处理真实世界文本数据集的技能。\n\n# 第 10 章：日期和时间数据清洗\n\n#### 目录\n\n1.  日期和时间数据简介\n\
+  2.  日期和时间数据中的常见挑战\n3.  解析日期和时间数据\n4.  处理时区\n5.  格式化日期和时间数据\n6.  从日期和时间中提取组件\n7.\
+  \  处理缺失或无效的日期和时间数据\n8.  日期和时间算术\n9.  时间序列数据的重采样和聚合\n10. 案例研究：清洗真实世界日期和时间数据集\n11.\
+  \ 日期和时间数据清洗最佳实践\n12. 附加资源与延伸阅读\n\n---\n\n#### 1. 日期和时间数据简介\n\n日期和时间数据在数据分析和建模中无处不在。它们用于跟踪事件、分析趋势和进行预测。然而，日期和时间数据通常以各种格式出现，并且可能很混乱，使得清洗成为数据准备过程中的关键步骤。\n\
+  \n#### 2. 日期和时间数据中的常见挑战\n\n-   **格式不一致**：日期和时间可以用多种格式表示（例如，`YYYY-MM-DD`，`DD/MM/YYYY`，`MM-DD-YYYY`）。\n\
+  -   **时区混淆**：从不同地区收集的数据可能具有不同的时区。\n-   **缺失或无效数据**：日期或时间可能缺失、不完整或无效（例如，`2023-02-30`）。\n\
+  -   **歧义**：像 `01/02/2023` 这样的日期，根据区域设置，可以解释为 1 月 2 日或 2 月 1 日。\n\n#### 3. 解析日期和时间数据\n\
+  \n解析是将日期和时间字符串转换为 Python `datetime` 对象的过程。`pandas` 库为此提供了强大的工具。\n\n```python\nimport\
+  \ pandas as pd\n\n# 示例：解析日期字符串\ndate_strings = ['2023-01-15', '15/01/2023', '01-15-2023']\n\
+  \nparsed_dates = pd.to_datetime(date_strings, format='mixed')\n\nprint(parsed_dates)\n\
+  ```\n\n输出：\n\n```\nDatetimeIndex(['2023-01-15', '2023-01-15', '2023-01-15'], dtype='datetime64[ns]',\
+  \ freq=None)\n```\n\n\n\n#### 4. 处理时区\n\n时区会使数据清洗变得复杂。使用 `pytz` 库可以有效地处理时区。\n\n\
+  ```python\nimport pytz\n\n# 示例：转换到特定时区\ndate = pd.to_datetime('2023-01-15 12:00:00')\n\
+  date_utc = date.tz_localize('UTC')\ndate_ny = date_utc.tz_convert('America/New_York')\n\
+  print(date_ny)\n```\n\n输出：\n\n```\n2023-01-15 07:00:00-05:00\n```\n\n#### 5. 格式化日期和时间数据\n\
+  \n格式化确保日期和时间表示的一致性。\n\n```python\n# 示例：格式化日期\nformatted_dates = parsed_dates.strftime('%Y-%m-%d')\n\
+  print(formatted_dates)\n```\n\n输出：\n\n```\nIndex(['2023-01-15', '2023-01-15', '2023-01-15'],\
+  \ dtype='object')\n```\n\n#### 6. 从日期和时间中提取组件\n\n提取年、月、日、小时等组件对于分析非常有用。\n\n```python\n\
+  # 示例：提取组件\nyear = parsed_dates.year\nmonth = parsed_dates.month\nday = parsed_dates.day\n\
+  print(year, month, day)\n```\n\n输出：\n\n```\nInt64Index([2023, 2023, 2023], dtype='int64')\
+  \ Int64Index([1, 1, 1], dtype='int64') Int64Index([15, 15, 15], dtype='int64')\n\
+  ```\n\n#### 7. 处理缺失或无效的日期和时间数据\n\n可以使用 `pandas` 函数（如 `fillna` 或 `dropna`）来处理缺失或无效的数据。\n\
+  \n```python\n# 示例：处理缺失日期\ndates_with_nulls = ['2023-01-15', None, '2023-01-17']\n\
+  cleaned_dates = pd.to_datetime(dates_with_nulls, errors='coerce')\nprint(cleaned_dates)\n\
+  ```\n\n输出：\n\n```\nDatetimeIndex(['2023-01-15', 'NaT', '2023-01-17'], dtype='datetime64[ns]',\
+  \ freq=None)\n```\n\n#### 8. 日期和时间算术运算\n\n对日期执行算术运算对于计算时间间隔或偏移至关重要。\n\n```python\n\
+  # 示例：日期算术\ndelta = parsed_dates[1] - parsed_dates[0]\nprint(delta)\n```\n\n输出：\n\
+  \n```\n0 days 00:00:00\n```\n\n#### 9. 重采样和聚合时间序列数据\n\n重采样对于将时间序列数据聚合到更大或更小的时间间隔非常有用。\n\
+  \n```python\n# 示例：重采样时间序列数据\ntime_series = pd.Series(range(10), index=pd.date_range('2023-01-01',\
+  \ periods=10, freq='D'))\nresampled = time_series.resample('3D').mean()\nprint(resampled)\n\
+  ```\n\n输出：\n\n```\n2023-01-01    1.0\n2023-01-04    4.0\n2023-01-07    7.0\n2023-01-10\
+  \    9.0\nFreq: 3D, dtype: float64\n```\n\n#### 10. 案例研究：清洗真实世界的时间戳数据集\n\n在本案例研究中，我们清洗一个包含来自全球电子商务平台时间戳的数据集。该数据集包含不一致的格式、缺失值和时区问题。\n\
+  \n```python\n# 加载数据集\ndf = pd.read_csv('ecommerce_timestamps.csv')\n\n# 解析时间戳\n\
+  df['timestamp'] = pd.to_datetime(df['timestamp'], errors='coerce')\n\n# 处理缺失值\n\
+  df['timestamp'].fillna(method='ffill', inplace=True)\n\n# 转换为 UTC\ndf['timestamp']\
+  \ = df['timestamp'].dt.tz_localize('UTC')\nprint(df.head())\n```\n\n输出：\n\n```\n\
+  \            timestamp  sales\n0 2023-01-01 00:00:00    100\n1 2023-01-01 01:00:00\
+  \    150\n2 2023-01-01 02:00:00    200\n3 2023-01-01 03:00:00    250\n4 2023-01-01\
+  \ 04:00:00    300\n```\n\n#### 11. 日期和时间数据清洗的最佳实践\n\n*   始终标准化日期和时间格式。\n*   显式处理时区。\n\
+  *   验证日期以避免无效条目。\n*   使用高效的库，如 `pandas` 和 `pytz`。\n\n#### 12. 附加资源和延伸阅读\n\n*   [Python\
+  \ datetime 文档](https://docs.python.org/3/library/datetime.html)\n*   [Pandas 时间序列文档](https://pandas.pydata.org/pandas-docs/stable/user_guide/timeseries.html)\n\
+  *   [Pytz 库文档](https://pypi.org/project/pytz/)\n\n---\n\n#### 图表和占位符\n\n*   图 10.1：日期和时间数据清洗流程图\n\
+  \    ![A diagram of a missing value Description automatically generated](img/image_rsrc3AX.jpg)\n\
+  *   图 10.2：时区转换示例\n    ![A screenshot of a data Description automatically generated](img/image_rsrc3AY.jpg)\n\
+  *   图 10.3：重采样时间序列数据\n    ![A graph of a line and a line graph Description automatically\
+  \ generated with medium confidence](img/image_rsrc3AZ.jpg)\n\n---\n\n本章提供了使用 Python\
+  \ 清洗日期和时间数据的全面指南，使读者具备有效应对现实世界挑战的技能。\n\n# 第 11 章：处理分类数据\n\n#### 目录\n\n1.  分类数据简介\n\
+  2.  分类数据的类型\n    *   名义数据\n    *   有序数据\n3.  编码分类数据\n    *   标签编码\n    *   独热编码\n\
+  \    *   二进制编码\n    *   频率编码\n    *   目标编码\n4.  处理高基数分类数据\n5.  处理罕见类别\n6.  处理分类数据中的缺失值\n\
+  7.  案例研究：在真实世界数据集中清洗和编码分类数据\n8.  处理分类数据的最佳实践\n9.  总结\n10. 延伸阅读和资源\n\n---\n\n###\
+  \ 1. 分类数据简介\n\n分类数据代表可以被划分为特定组或类别的变量。这些变量通常是非数值型的，在数据分析和建模中至关重要。示例包括性别（男性、女性）、产品类别（电子产品、服装）或教育水平（高中、学士、硕士）。\n\
+  \n正确处理分类数据至关重要，因为大多数机器学习算法需要数值输入。本章探讨了清洗、编码和转换分类数据以进行有效分析和建模的技术。\n\n---\n\n### 2.\
+  \ 分类数据的类型\n\n#### 名义数据\n\n名义数据代表没有任何内在顺序的类别。示例包括：\n\n- 颜色：红色、蓝色、绿色\n- 城市：纽约、伦敦、东京\n\
+  \n#### 有序数据\n\n有序数据代表具有有意义顺序的类别。示例包括：\n\n- 教育水平：高中 < 学士 < 硕士\n- 客户评级：差 < 一般 < 好\
+  \ < 优秀\n\n---\n\n### 3. 编码分类数据\n\n#### 标签编码\n\n标签编码为每个类别分配一个唯一的整数。这适用于有序数据。\n\n\
+  ```python\nfrom sklearn.preprocessing import LabelEncoder\n\n# 示例数据\ncategories\
+  \ = ['Low', 'Medium', 'High']\n\n# 初始化 LabelEncoder\nencoder = LabelEncoder()\n\n\
+  # 拟合和转换数据\nencoded_labels = encoder.fit_transform(categories)\nprint(encoded_labels)\n\
+  ```\n\n输出：\n\n```\n[1 2 0]\n```\n\n#### 独热编码\n\n独热编码为每个类别创建二进制列。这适用于名义数据。\n\n```python\n\
+  import pandas as pd\n\n# 示例数据\ndata = pd.DataFrame({'Color': ['Red', 'Blue', 'Green']})\n\
+  \n# 执行独热编码\nencoded_data = pd.get_dummies(data, columns=['Color'])\nprint(encoded_data)\n\
+  ```\n\n输出：\n\n```\n   Color_Blue  Color_Green  Color_Red\n0           0        \
+  \    0          1\n1           1            0          0\n2           0        \
+  \    1          0\n```\n\n#### 二进制编码\n\n二进制编码将类别转换为二进制数字，与独热编码相比降低了维度。\n\n```python\n\
+  import category_encoders as ce\n\n# 示例数据\ndata = pd.DataFrame({'Category': ['A',\
+  \ 'B', 'C', 'D']})\n\n# 初始化 BinaryEncoder\nencoder = ce.BinaryEncoder(cols=['Category'])\n\
+  \n# 拟合和转换数据\nencoded_data = encoder.fit_transform(data)\nprint(encoded_data)\n```\n\
+  \n输出：\n\n```\n   Category_0  Category_1\n0           0           0\n1          \
+  \ 0           1\n2           1           0\n3           1           1\n```\n\n####\
+  \ 频率编码\n\n频率编码用类别在数据集中出现的频率来替换类别。\n\n```python\n# 计算频率\nfrequencies = data['Category'].value_counts(normalize=True)\n\
+  \n# 将频率映射到类别\ndata['Category_Freq'] = data['Category'].map(frequencies)\nprint(data)\n\
+  ```\n\n输出：\n\n```\n  Category  Category_Freq\n0        A           0.25\n1     \
+  \   B           0.25\n2        C           0.25\n3        D           0.25\n```\n\
+  \n#### 目标编码\n\n\n\n目标编码用每个类别的目标变量均值来替换类别。\n\n## 示例数据\n\n```python\ndata = pd.DataFrame({'Category':\
+  \ ['A', 'B', 'A', 'B'], 'Target': [1, 0, 1, 0]})\n\n# Calculate mean target for\
+  \ each category\ntarget_means = data.groupby('Category')['Target'].mean()\n\n# Map\
+  \ means to categories\ndata['Category_Target'] = data['Category'].map(target_means)\n\
+  \nprint(data)\n```\n\n输出：\n\n```\n  Category  Target  Category_Target\n0       \
+  \ A       1              1.0\n1        B       0              0.0\n2        A  \
+  \     1              1.0\n3        B       0              0.0\n```\n\n---\n\n###\
+  \ 4. 处理高基数分类数据\n\n高基数指的是具有大量唯一值的分类变量。处理此问题的技术包括：\n\n- 将稀有类别分组为“其他”类别。\n- 使用目标编码或频率编码。\n\
+  \n---\n\n### 5. 处理稀有类别\n\n稀有类别可能在数据中引入噪声。策略包括：\n\n- 合并稀有类别。\n- 移除低于某个阈值的类别。\n\n\
+  ---\n\n### 6. 处理分类数据中的缺失值\n\n分类数据中的缺失值可以通过以下方式处理：\n\n- 用最频繁的类别进行填充。\n- 为缺失值创建一个新类别。\n\
+  \n```python\n# Impute missing values with the most frequent category\ndata['Category'].fillna(data['Category'].mode()[0],\
+  \ inplace=True)\n```\n\n---\n\n### 7. 案例研究：在真实数据集中清洗和编码分类数据\n\n在这个案例研究中，我们使用泰坦尼克号数据集来清洗和编码像“性别”和“登船港口”这样的分类变量。\n\
+  \n```python\nimport seaborn as sns\n\n# Load Titanic dataset\ntitanic = sns.load_dataset('titanic')\n\
+  \n# One-hot encode 'Sex' and 'Embarked'\ntitanic_encoded = pd.get_dummies(titanic,\
+  \ columns=['sex', 'embarked'], drop_first=True)\n\nprint(titanic_encoded.head())\n\
+  ```\n\n输出：\n\n```\n   survived  pclass   age  sibsp  parch     fare  adult_male\
+  \ deck alive  alone  sex_male  embarked_Q  embarked_S\n0         0       3  22.0\
+  \      1      0   7.2500        True  NaN    no  False         1           0   \
+  \        1\n1         1       1  38.0      1      0  71.2833       False    C  \
+  \ yes  False         0           0           0\n2         1       3  26.0      0\
+  \      0   7.9250       False  NaN   yes   True         0           0          \
+  \ 1\n3         1       1  35.0      1      0  53.1000       False    C   yes  False\
+  \         0           0           1\n4         0       3  35.0      0      0   8.0500\
+  \        True  NaN    no   True         1           0           1\n```\n\n---\n\n\
+  ### 8. 处理分类数据的最佳实践\n\n- 根据数据类型和模型要求选择合适的编码方法。\n- 适当处理缺失值和稀有类别。\n- 使用目标编码时避免过拟合。\n\
+  \n---\n\n### 9. 总结\n\n本章涵盖了处理分类数据的基本技术，包括编码方法、处理高基数以及处理缺失值。对分类数据进行适当的预处理对于准确的数据分析和建模至关重要。\n\
+  \n---\n\n### 10. 延伸阅读与资源\n\n- [Scikit-learn 关于编码的文档](https://scikit-learn.org/stable/modules/preprocessing.html)\n\
+  - [Category Encoders 库](https://contrib.scikit-learn.org/category_encoders/)\n-\
+  \ [Pandas 关于 get_dummies 的文档](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.get_dummies.html)\n\
+  \n---\n\n### 图表与占位符\n\n- 图 11.1：编码方法比较\n  ![一张图表的截图，自动生成描述](img/image_rsrc3B0.jpg)\n\
+  - 图 11.2：高基数对模型性能的影响\n  ![一张带有蓝色线条和红色圆点的图表，自动生成描述](img/image_rsrc3B1.jpg)\n- 图 11.3：编码前后的泰坦尼克号数据集\n\
+  \  ![一张文档的截图，自动生成描述](img/image_rsrc3B2.jpg)\n\n本章提供了一份处理分类数据的综合指南，确保读者能够充分应对现实世界中的数据清洗挑战。\n\
+  \n# 第 12 章：数据验证与质量检查\n\n#### 目录\n\n1. 数据验证与质量检查简介\n2. 数据验证在数据分析中的重要性\n3. 常见的数据质量问题\n\
+  4. 数据验证技术\n   - 4.1. 模式验证\n   - 4.2. 范围与约束检查\n   - 4.3. 模式匹配\n   - 4.4. 跨字段验证\n\
+  5. Python 中用于数据验证的工具和库\n   - 5.1. 用于数据验证的 Pandas\n   - 5.2. Great Expectations 库\n\
+  \   - 5.3. 自定义验证函数\n6. 实施数据质量检查\n   - 6.1. 完整性检查\n   - 6.2. 一致性检查\n   - 6.3. 准确性检查\n\
+  \   - 6.4. 时效性检查\n7. 案例研究：验证一个真实数据集\n8. 数据验证与质量检查的最佳实践\n9. 结论\n\n---\n\n### 1. 数据验证与质量检查简介\n\
+  \n数据验证和质量检查是数据清洗过程中的关键步骤。它们确保数据准确、一致且可靠，可用于分析和建模。本章探讨了使用 Python 验证数据并确保其质量的各种技术、工具和最佳实践。\n\
+  \n---\n\n### 2. 数据验证在数据分析中的重要性\n\n数据验证有助于识别和纠正数据集中的错误、不一致和异常。糟糕的数据质量可能导致错误的洞察、有缺陷的模型和糟糕的决策。通过实施稳健的验证检查，数据分析师和科学家可以确保其数据的完整性。\n\
+  \n---\n\n### 3. 常见的数据质量问题\n\n一些常见的数据质量问题包括：\n\n- 缺失值：不完整的数据记录。\n- 不一致的数据：违反预定义规则或约束的数据。\n\
+  - 重复记录：数据集中重复的条目。\n- 异常值：显著偏离常态的极端值。\n- 不正确的数据类型：以不适当格式存储的数据。\n\n---\n\n### 4. 数据验证技术\n\
+  \n#### 4.1. 模式验证\n\n模式验证确保数据符合预定义的结构。例如，检查一列是否仅包含数值。\n\n```python\nimport pandas\
+  \ as pd\n\n# Example: Schema validation for a numeric column\ndata = {'Age': [25,\
+  \ 30, 'Thirty-Five', 40]}\ndf = pd.DataFrame(data)\n\n# Check if all values in the\
+  \ 'Age' column are numeric\ndf['Age'].apply(lambda x: isinstance(x, (int, float)))\n\
+  ```\n\n输出：\n\n```\n0     True\n1     True\n2    False\n3     True\nName: Age, dtype:\
+  \ bool\n```\n\n#### 4.2. 范围与约束检查\n\n范围检查确保数据落在可接受的限制内。例如，验证年龄是否在 0 到 120 之间。\n\n\
+  ```python\n# Example: Range check for the 'Age' column\ndf['Age'].between(0, 120)\n\
+  ```\n\n输出：\n\n```\n0     True\n1     True\n2    False\n3     True\nName: Age, dtype:\
+  \ bool\n```\n\n#### 4.3. 模式匹配\n\n模式匹配根据特定格式（如电子邮件地址或电话号码）验证数据。\n\n```python\nimport\
+  \ re\n\n# Example: Validate email addresses\nemails = ['test@example.com', 'invalid-email',\
+  \ 'user@domain.com']\nvalid_emails = [email for email in emails if re.match(r'^[\\\
+  w\\.-]+@[\\w\\.-]+\\.\\w+$', email)]\n\nprint(valid_emails)\n```\n\n输出：\n\n```\n\
+  ['test@example.com', 'user@domain.com']\n```\n\n#### 4.4. 跨字段验证\n\n跨字段验证确保相关字段之间的一致性。例如，验证开始日期是否早于结束日期。\n\
+  \n```python\n# Example: Cross-field validation for dates\ndata = {'Start_Date':\
+  \ ['2023-01-01', '2023-02-01'], 'End_Date': ['2023-01-15', '2023-01-30']}\ndf =\
+  \ pd.DataFrame(data)\n\ndf['Valid'] = df['Start_Date'] < df['End_Date']\n\nprint(df)\n\
+  ```\n\n输出：\n\n```\n  Start_Date    End_Date  Valid\n0  2023-01-01  2023-01-15  \
+  \ True\n1  2023-02-01  2023-01-30  False\n```\n\n---\n\n### 5. Python 中用于数据验证的工具和库\n\
+  \n#### 5.1. 用于数据验证的 Pandas\n\n\n\n\nPandas 提供了内置的数据验证函数，例如 `isna()`、`duplicated()`\
+  \ 和 `between()`。\n\n#### 5.2. Great Expectations 库\n\nGreat Expectations 是一个强大的数据验证库。它允许你定义和测试数据预期。\n\
+  \n#### 示例：使用 Great Expectations\n\n```python\nimport great_expectations as ge\n\n\
+  df = ge.dataset.PandasDataset({'Age': [25, 30, 35, 40]})\n\ndf.expect_column_values_to_be_between('Age',\
+  \ 0, 120)\n```\n\n输出：\n\n```json\n{\n  \"success\": true,\n  \"result\": {\n   \
+  \ \"element_count\": 4,\n    \"missing_count\": 0,\n    \"missing_percent\": 0.0,\n\
+  \    \"unexpected_count\": 0,\n    \"unexpected_percent\": 0.0,\n    \"unexpected_percent_total\"\
+  : 0.0,\n    \"partial_unexpected_list\": []\n  }\n}\n```\n\n#### 5.3. 自定义验证函数\n\n\
+  可以编写自定义函数来处理特定的验证需求。\n\n#### 示例：自定义验证函数\n\n```python\ndef validate_age(age):\n \
+  \   return 0 <= age <= 120\n\ndf['Valid_Age'] = df['Age'].apply(validate_age)\n\n\
+  print(df)\n```\n\n输出：\n\n```\n   Age  Valid_Age\n0   25       True\n1   30     \
+  \  True\n2   35       True\n3   40       True\n```\n\n---\n\n### 6. 实施数据质量检查\n\n\
+  #### 6.1. 完整性检查\n\n确保所有必需字段都存在且已填充。\n\n#### 6.2. 一致性检查\n\n验证相关字段和数据集之间的数据是否一致。\n\
+  \n#### 6.3. 准确性检查\n\n验证数据是否准确地反映了现实世界的值。\n\n#### 6.4. 时效性检查\n\n确保数据是最新的且相关的。\n\n\
+  ---\n\n### 7. 案例研究：验证真实世界的数据集\n\n在这个案例研究中，我们使用讨论过的技术来验证来自 [Kaggle](https://www.kaggle.com)\
+  \ 的数据集。\n\n---\n\n### 8. 数据验证和质量检查的最佳实践\n\n*   自动化验证流程以节省时间并减少错误。\n*   记录验证规则和程序以确保透明度。\n\
+  *   定期审查和更新验证标准，以适应不断变化的数据需求。\n\n---\n\n### 9. 结论\n\n数据验证和质量检查对于确保分析和建模中所用数据的可靠性至关重要。通过利用\
+  \ Python 工具和库，数据专业人员可以高效地验证和清理其数据集，从而获得更准确、更可操作的洞察。\n\n---\n\n### 图表\n\n*   图 12.1：数据验证流程图\n\
+  \n![数据类型图表描述自动生成](img/image_rsrc3B3.jpg)\n\n*   图 12.2：Python 中的模式验证示例\n\n![电子邮件特写描述自动生成](img/image_rsrc3B4.jpg)\n\
+  \n*   图 12.3：Great Expectations 的数据验证输出\n\n![数据集特写描述自动生成](img/image_rsrc3B5.jpg)\n\
+  \n---\n\n### 更多信息的网络链接\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n*  \
+  \ [Great Expectations 文档](https://docs.greatexpectations.io/en/latest/)\n*   [Kaggle\
+  \ 数据集](https://www.kaggle.com/datasets)\n\n---\n\n本章提供了数据验证和质量检查的综合指南，为中级读者提供了确保其项目中数据完整性的知识和工具。\n\
+  \n# 第 13 章：使用 API 进行数据清洗\n\n#### 目录\n\n1.  简介\n2.  理解 API\n3.  API 的类型\n4.  设置 API\
+  \ 访问\n5.  使用 Python 发起 API 请求\n6.  处理 API 响应\n7.  清洗来自 API 的数据\n8.  自动化 API 数据清洗\n\
+  9.  案例研究：清洗来自公共 API 的数据\n10. 使用 API 的最佳实践\n11. 常见 API 问题的故障排除\n12. 结论\n\n---\n\n\
+  ### 1. 简介\n\nAPI（应用程序编程接口）是从各种来源访问和检索数据的强大工具。在本章中，你将学习如何使用 API 来获取数据、清洗数据并为分析做好准备。在本章结束时，你将能够高效地将\
+  \ API 数据集成到你的数据清洗工作流程中。\n\n---\n\n### 2. 理解 API\n\nAPI 是一组规则和协议，允许不同的软件应用程序相互通信。API\
+  \ 通常用于从 Web 服务、数据库和其他来源检索数据。\n\n#### 关键概念：\n\n*   端点：可以访问 API 的 URL。\n*   请求：与 API\
+  \ 交互的方法，如 `GET`、`POST`、`PUT` 和 `DELETE`。\n*   响应：API 返回的数据，通常为 JSON 或 XML 格式。\n\n\
+  ---\n\n### 3. API 的类型\n\n有几种类型的 API，包括：\n\n1.  REST API：使用 HTTP 请求并以 JSON 格式返回数据。\n\
+  2.  SOAP API：使用 XML 进行数据交换，更复杂。\n3.  GraphQL API：允许客户端请求特定的数据字段。\n\n对于数据清洗，REST\
+  \ API 因其简单性和灵活性而最常用。\n\n---\n\n### 4. 设置 API 访问\n\n要使用 API，你通常需要：\n\n- API 密钥：用于身份验证的唯一标识符。\n\
+  - 基础 URL：API 的根 URL。\n- 端点：你要检索的数据的特定 URL。\n\n#### 示例：访问 OpenWeatherMap API\n\n\
+  1.  在 [`openweathermap.org/api`](https://openweathermap.org/api) 注册以获取 API 密钥。\n\
+  2.  使用基础 URL：`https://api.openweathermap.org/data/2.5/weather`。\n\n---\n\n### 5.\
+  \ 使用 Python 发起 API 请求\n\nPython 的 `requests` 库广泛用于发起 API 请求。\n\n#### 步骤 1：安装 `requests`\
+  \ 库\n\n```bash\npip install requests\n```\n\n#### 步骤 2：发起 GET 请求\n\n```python\n\
+  import requests\n\napi_key = \"your_api_key\"\ncity = \"London\"\nurl = f\"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}\"\
+  \n\nresponse = requests.get(url)\n\nprint(response.status_code)  # 检查请求是否成功\nprint(response.json())\
+  \       # 打印 JSON 响应\n```\n\n输出：\n\n```\n200\n{'coord': {'lon': -0.1257, 'lat':\
+  \ 51.5085}, 'weather': [{'id': 800, 'main': 'Clear', 'description': 'clear sky',\
+  \ 'icon': '01d'}], 'base': 'stations', 'main': {'temp': 282.55, 'feels_like': 280.01,\
+  \ 'temp_min': 281.15, 'temp_max': 283.71, 'pressure': 1023, 'humidity': 81}, 'visibility':\
+  \ 10000, 'wind': {'speed': 3.6, 'deg': 240}, 'clouds': {'all': 0}, 'dt': 1633084800,\
+  \ 'sys': {'type': 2, 'id': 2019646, 'country': 'GB', 'sunrise': 1633064800, 'sunset':\
+  \ 1633106400}, 'timezone': 3600, 'id': 2643743, 'name': 'London', 'cod': 200}\n\
+  ```\n\n---\n\n### 6. 处理 API 响应\n\nAPI 响应通常是 JSON 格式，可以轻松转换为 Python 字典或 Pandas DataFrame\
+  \ 进行清洗。\n\n#### 示例：将 JSON 转换为 DataFrame\n\n```python\nimport pandas as pd\n\ndata\
+  \ = response.json()\n\nweather_data = {\n    'City': [data['name']],\n    'Temperature':\
+  \ [data['main']['temp']],\n    'Humidity': [data['main']['humidity']],\n    'Weather':\
+  \ [data['weather'][0]['description']]\n}\n\ndf = pd.DataFrame(weather_data)\n\n\
+  print(df)\n```\n\n输出：\n\n```\n    City  Temperature  Humidity   Weather\n0  London\
+  \       282.55        81  clear sky\n```\n\n---\n\n### 7. 清洗来自 API 的数据\n\nAPI 数据通常需要清洗，例如处理缺失值、重命名列和转换数据类型。\n\
+  \n#### 示例：清洗天气数据\n\n```python\n# 将温度从开尔文转换为摄氏度\ndf['Temperature'] = df['Temperature']\
+  \ - 273.15\n\n# 重命名列\ndf.rename(columns={'Temperature': 'Temperature (C)', 'Humidity':\
+  \ 'Humidity (%)'}, inplace=True)\n\nprint(df)\n```\n\n输出：\n\n```\n    City  Temperature\
+  \ (C)  Humidity (%)   Weather\n0  London             9.40            81  clear sky\n\
+  ```\n\n---\n\n### 8. 自动化 API 数据清洗\n\n你可以通过创建可重用的函数和脚本来自动化 API 数据清洗。\n\n#### 示例：自动化天气数据获取和清洗\n\
+  \n```python\ndef fetch_weather_data(api_key, city):\n    url = f\"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}\"\
+  \n    response = requests.get(url)\n    data = response.json()\n    return data\n\
+  \ndef clean_weather_data(data):\n    weather_data = {\n        'City': [data['name']],\n\
+  \        'Temperature (C)': [data['main']['temp'] - 273.15],\n        'Humidity\
+  \ (%)': [data['main']['humidity']],\n        'Weather': [data['weather'][0]['description']]\n\
+  \    }\n    return pd.DataFrame(weather_data)\n```\n\n\n\n\n\n```python\n'Weather':\
+  \ [data['weather'][0]['description']]\n}\nreturn pd.DataFrame(weather_data)\n```\n\
+  \n# 使用示例\n\n```python\ndata = fetch_weather_data(api_key, \"Paris\")\ndf = clean_weather_data(data)\n\
+  print(df)\n```\n\n输出：\n\n```\nCity  Temperature (C)  Humidity (%)   Weather\n0 \
+  \ Paris             11.25            75  clear sky\n```\n\n---\n\n### 9. 案例研究：清理来自公共\
+  \ API 的数据\n\n让我们来清理来自 [COVID-19 API](https://covid19api.com/) 的数据。\n\n#### 步骤 1：获取数据\n\
+  \n```python\nurl = \"https://api.covid19api.com/summary\"\nresponse = requests.get(url)\n\
+  data = response.json()\n```\n\n#### 步骤 2：清理数据\n\n```python\n# 提取全球摘要\nglobal_summary\
+  \ = data['Global']\n# 转换为 DataFrame\ndf_global = pd.DataFrame([global_summary])\n\
+  print(df_global)\n```\n\n输出：\n\n```\nNewConfirmed  TotalConfirmed  NewDeaths  TotalDeaths\
+  \  NewRecovered  TotalRecovered\n0         12345          678910        234    \
+  \     5678          7890          123456\n```\n\n---\n\n### 10. 使用 API 的最佳实践\n\n\
+  *   **速率限制**：遵守 API 速率限制，以避免被阻止。\n*   **错误处理**：使用 `try-except` 块来优雅地处理错误。\n*   **缓存**：缓存\
+  \ API 响应以减少冗余请求。\n*   **文档**：始终参考 API 文档以获取详细信息。\n\n---\n\n### 11. 常见 API 问题的故障排除\n\
+  \n*   **无效的 API 密钥**：确保您的 API 密钥正确且有效。\n*   **网络错误**：检查您的互联网连接。\n*   **数据格式问题**：验证响应格式（JSON、XML）。\n\
+  \n---\n\n### 12. 结论\n\nAPI 对于访问实时数据非常宝贵，而 Python 使得获取、清理和分析这些数据变得容易。在下一章中，我们将探讨使用脚本自动化数据清理。\n\
+  \n---\n\n#### 图表和占位符\n\n*   图 13.1：API 请求和响应流程图。\n    ![一个自动生成的流程图描述](img/image_rsrc3B6.jpg)\n\
+  *   图 13.2：来自 OpenWeatherMap API 的 JSON 响应截图。\n    ![一个自动生成的计算机代码截图描述](img/image_rsrc3B7.jpg)\n\
+  *   图 13.3：DataFrame 中已清理天气数据的示例。\n    ![](img/image_rsrc3B8.jpg)\n*   图 13.4：COVID-19\
+  \ API 全球摘要数据。\n    ![](img/image_rsrc3B9.jpg)\n\n#### 获取更多信息的网页链接\n\n*   [OpenWeatherMap\
+  \ API 文档](https://openweathermap.org/api)\n*   [COVID-19 API 文档](https://covid19api.com/)\n\
+  *   [Python `requests` 库文档](https://docs.python-requests.org/en/latest/)\n*   [Pandas\
+  \ 文档](https://pandas.pydata.org/docs/)\n\n---\n\n本章提供了使用 API 进行数据清理的全面指南，使您掌握将 API\
+  \ 数据集成到分析工作流中的技能。\n\n### 第 14 章：使用脚本自动化数据清理\n\n#### 目录\n\n1.  数据清理自动化简介\n2.  自动化数据清理的好处\n\
+  3.  数据清理脚本的关键组件\n4.  编写基本的数据清理脚本\n5.  自动化的高级技术\n    *   使用函数和类\n    *   使用 Cron\
+  \ 或任务计划程序调度脚本\n    *   日志记录和错误处理\n6.  将脚本与数据管道集成\n7.  案例研究：自动化真实世界的数据清理工作流\n8. \
+  \ 脚本自动化的最佳实践\n9.  结论\n10. 参考资料和延伸阅读\n\n---\n\n### 1. 数据清理自动化简介\n\n自动化是数据清理领域的变革者，它能够高效且一致地执行重复性任务。通过编写脚本，您可以自动化数据验证、转换和去重等流程，从而节省时间并减少人为错误。\n\
+  \n图 1：自动化数据清理工作流概览\n![](img/image_rsrc3BA.jpg)\n\n---\n\n### 2. 自动化数据清理的好处\n\n*\
+  \   **一致性**：确保清理规则在数据集上统一应用。\n*   **效率**：减少手动工作量并加快清理过程。\n*   **可扩展性**：轻松处理大型数据集和多个文件。\n\
+  *   **可重现性**：允许其他人复制清理过程。\n\n---\n\n### 3. 数据清理脚本的关键组件\n\n一个健壮的数据清理脚本通常包括：\n\n-\
+  \ **数据加载**：从各种来源（例如，CSV、Excel、数据库）读取数据。\n- **数据验证**：检查缺失值、重复项和不一致性。\n- **数据转换**：应用清理规则（例如，规范化、标准化）。\n\
+  - **数据导出**：将清理后的数据保存到所需格式或位置。\n- **日志记录和错误处理**：跟踪脚本执行并处理异常。\n\n---\n\n### 4. 编写基本的数据清理脚本\n\
+  \n以下是使用 Python 和 Pandas 编写的基本数据清理脚本示例。\n\n```python\nimport pandas as pd\nimport\
+  \ logging\n\n# 设置日志记录\nlogging.basicConfig(filename='data_cleaning.log', level=logging.INFO,\
+  \ format='%(asctime)s - %(levelname)s - %(message)s')\n\ndef load_data(file_path):\n\
+  \    \"\"\"从 CSV 文件加载数据。\"\"\"\n    try:\n        data = pd.read_csv(file_path)\n\
+  \        logging.info(\"数据加载成功。\")\n        return data\n    except Exception as\
+  \ e:\n        logging.error(f\"加载数据时出错: {e}\")\n        raise\n\ndef clean_data(data):\n\
+  \    \"\"\"清理数据。\"\"\"\n    try:\n        # 移除重复项\n        data = data.drop_duplicates()\n\
+  \        logging.info(\"已移除重复项。\")\n        # 用均值填充缺失值\n        data = data.fillna(data.mean())\n\
+  \        logging.info(\"已填充缺失值。\")\n        return data\n    except Exception as\
+  \ e:\n        logging.error(f\"清理数据时出错: {e}\")\n        raise\n\ndef save_data(data,\
+  \ output_path):\n    \"\"\"将清理后的数据保存到 CSV 文件。\"\"\"\n    try:\n        data.to_csv(output_path,\
+  \ index=False)\n        logging.info(\"清理后的数据保存成功。\")\n    except Exception as e:\n\
+  \        logging.error(f\"保存数据时出错: {e}\")\n        raise\n\n# 主脚本执行\nif __name__\
+  \ == \"__main__\":\n    input_file = \"raw_data.csv\"\n    output_file = \"cleaned_data.csv\"\
+  \n    try:\n        data = load_data(input_file)\n        cleaned_data = clean_data(data)\n\
+  \        save_data(cleaned_data, output_file)\n    except Exception as e:\n    \
+  \    logging.error(f\"脚本执行失败: {e}\")\n```\n\n`data_cleaning.log` 中的输出：\n\n```\n\
+  2023-10-01 12:00:00,000 - INFO - 数据加载成功。\n2023-10-01 12:00:01,000 - INFO - 已移除重复项。\n\
+  2023-10-01 12:00:02,000 - INFO - 已填充缺失值。\n2023-10-01 12:00:03,000 - INFO - 清理后的数据保存成功。\n\
+  ```\n\n---\n\n### 5. 自动化的高级技术\n\n#### 使用函数和类\n\n将您的脚本组织成可重用的函数或类，以提高模块化和可维护性。\n\n\
+  ```python\nclass DataCleaner:\n    def __init__(self, file_path):\n        self.file_path\
+  \ = file_path\n        self.data = None\n\n    def load_data(self):\n        self.data\
+  \ = pd.read_csv(self.file_path)\n\n    def clean_data(self):\n        self.data\
+  \ = self.data.drop_duplicates().fillna(self.data.mean())\n\n    def save_data(self,\
+  \ output_path):\n        self.data.to_csv(output_path, index=False)\n\n# 使用\ncleaner\
+  \ = DataCleaner(\"raw_data.csv\")\ncleaner.load_data()\ncleaner.clean_data()\ncleaner.save_data(\"\
+  cleaned_data.csv\")\n```\n\n#### 使用 Cron 或任务计划程序调度脚本\n\n使用以下工具在特定时间间隔自动执行脚本：\n\n\
+  - **Cron (Linux/Mac)**：\n    ```bash\n    0 0 * * * /usr/bin/python3 /path/to/your_script.py\n\
+  \    ```\n- **任务计划程序 (Windows)**：\n    （任务计划程序配置截图的占位符）\n\n#### 日志记录和错误处理\n\n使用\
+  \ Python 的 `logging` 模块来跟踪脚本执行并优雅地处理错误。\n\n---\n\n### 6. 将脚本与数据管道集成\n\n使用 Apache\
+  \ Airflow 或 Luigi 等工具将您的清理脚本集成到更大的数据管道中。\n\n图 2：包含自动化清理脚本的数据管道\n\n\n\n\n![一张自动生成的类图](img/image_rsrc3BB.jpg)\n\
+  \n---\n\n### 7. 案例研究：自动化真实世界的数据清洗工作流\n\n考虑一个需要清洗来自多家门店的每日销售数据的场景。\n\n#### 步骤：\n\n\
+  1.  从多个 CSV 文件加载数据。\n2.  合并并清洗数据。\n3.  将清洗后的数据保存到数据库。\n\n```python\nimport os\n\
+  import pandas as pd\nfrom sqlalchemy import create_engine\n\ndef load_and_clean_data(directory):\n\
+  \    all_data = []\n    for file in os.listdir(directory):\n        if file.endswith(\"\
+  .csv\"):\n            data = pd.read_csv(os.path.join(directory, file))\n      \
+  \      data = data.drop_duplicates().fillna(data.mean())\n            all_data.append(data)\n\
+  \    return pd.concat(all_data)\n\ndef save_to_database(data, db_url, table_name):\n\
+  \    engine = create_engine(db_url)\n    data.to_sql(table_name, engine, if_exists='replace',\
+  \ index=False)\n\n# Main script\nif __name__ == \"__main__\":\n    data_directory\
+  \ = \"sales_data\"\n    db_url = \"sqlite:///sales.db\"\n    table_name = \"cleaned_sales\"\
+  \n    cleaned_data = load_and_clean_data(data_directory)\n    save_to_database(cleaned_data,\
+  \ db_url, table_name)\n```\n\n---\n\n### 8. 脚本自动化的最佳实践\n\n*   **记录你的代码：** 包含注释和文档字符串以提高清晰度。\n\
+  *   **彻底测试：** 在部署前使用样本数据验证你的脚本。\n*   **监控执行：** 使用日志记录来跟踪脚本性能和错误。\n*   **版本控制：**\
+  \ 将你的脚本存储在像 Git 这样的版本控制系统中。\n\n---\n\n### 9. 结论\n\n使用脚本自动化数据清洗是简化工作流程、提高效率和确保一致性的有力方式。通过掌握本章讨论的技术，你可以轻松处理复杂的数据清洗任务。\n\
+  \n---\n\n### 10. 参考资料与延伸阅读\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\
+  *   [Python 日志模块](https://docs.python.org/3/library/logging.html)\n*   [Apache Airflow\
+  \ 文档](https://airflow.apache.org/docs/)\n*   [SQLAlchemy 文档](https://www.sqlalchemy.org/)\n\
+  \n---\n\n本章提供了使用 Python 脚本自动化数据清洗的详细指南，包含实际示例、代码片段和最佳实践。无论你处理的是小型数据集还是大规模数据管道，自动化都能显著增强你的数据清洗过程。\n\
+  \n### 第 15 章：使用 Pandas 进行数据清洗\n\n#### 目录\n\n1.  使用 Pandas 进行数据清洗简介\n2.  Pandas 数据清洗功能概览\n\
+  3.  加载和检查数据\n4.  处理缺失数据\n    *   识别缺失数据\n    *   删除缺失数据\n    *   填充缺失数据\n5.  删除重复项\n\
+  6.  数据类型转换\n7.  处理异常值\n8.  字符串操作和文本清洗\n9.  组合和重塑数据\n    *   合并 DataFrame\n    *\
+  \   连接 DataFrame\n    *   数据透视和逆透视\n10. 案例研究：清洗真实世界的数据集\n11. 使用 Pandas 进行数据清洗的最佳实践\n\
+  12. 参考资料与延伸阅读\n\n---\n\n### 1. 使用 Pandas 进行数据清洗简介\n\nPandas 是一个强大的 Python 数据操作和分析库。它提供了广泛的工具用于清洗和准备数据，使其成为数据分析和建模的必备工具。本章重点介绍如何使用\
+  \ Pandas 高效地清洗和预处理数据。\n\n---\n\n### 2. Pandas 数据清洗功能概览\n\nPandas 提供了多种数据清洗功能：\n\n\
+  - `DataFrame` 和 `Series`：处理表格数据的核心数据结构。\n- 缺失数据处理：用于识别、删除或填充缺失值的工具。\n- 数据转换：用于重塑、合并和转换数据的函数。\n\
+  - 字符串操作：用于清洗和操作文本数据的方法。\n\n---\n\n### 3. 加载和检查数据\n\n在清洗之前，加载并检查你的数据以了解其结构和问题。\n\n\
+  ```python\nimport pandas as pd\n\n# Load dataset\ndf = pd.read_csv('data.csv')\n\
+  \n# Inspect data\nprint(df.head()) # First 5 rows\nprint(df.info()) # Summary of\
+  \ data types and missing values\nprint(df.describe()) # Statistical summary\n```\n\
+  \n输出：\n\n```\n   Column1  Column2 Column3\n0        1      4.0       A\n1      \
+  \  2      NaN       B\n2        3      5.0       C\n3        4      6.0       D\n\
+  4        5      NaN       E\n\n<class 'pandas.core.frame.DataFrame'>\nRangeIndex:\
+  \ 5 entries, 0 to 4\nData columns (total 3 columns):\n #   Column  Non-Null Count\
+  \  Dtype  \n---  ------  --------------  -----  \n 0   Column1  5 non-null     \
+  \ int64  \n 1   Column2  3 non-null      float64\n 2   Column3  5 non-null     \
+  \ object \ndtypes: float64(1), int64(1), object(1)\nmemory usage: 248.0+ bytes\n\
+  None\n\n        Column1  Column2\ncount  5.000000  3.000000\nmean   3.000000  5.000000\n\
+  std    1.581139  1.000000\nmin    1.000000  4.000000\n25%    2.000000  4.500000\n\
+  50%    3.000000  5.000000\n75%    4.000000  5.500000\nmax    5.000000  6.000000\n\
+  ```\n\n---\n\n### 4. 处理缺失数据\n\n#### 识别缺失数据\n\n使用 `isnull()` 识别缺失值。\n\n```python\n\
+  print(df.isnull().sum())\n# Output:\n# Column1    0\n# Column2    2\n# Column3 \
+  \   0\n# dtype: int64\n```\n\n#### 删除缺失数据\n\n使用 `dropna()` 删除包含缺失值的行或列。\n\n```python\n\
+  df_dropped = df.dropna()\nprint(df_dropped)\n# Output:\n#    Column1  Column2 Column3\n\
+  # 0        1      4.0       A\n# 2        3      5.0       C\n# 3        4     \
+  \ 6.0       D\n```\n\n#### 填充缺失数据\n\n使用 `fillna()` 用特定值或方法填充缺失值。\n\n```python\n\
+  df_filled = df.fillna(0)\nprint(df_filled)\n# Output:\n#    Column1  Column2 Column3\n\
+  # 0        1      4.0       A\n# 1        2      0.0       B\n# 2        3     \
+  \ 5.0       C\n# 3        4      6.0       D\n# 4        5      0.0       E\n```\n\
+  \n---\n\n### 5. 删除重复项\n\n使用 `drop_duplicates()` 删除重复行。\n\n```python\ndf = pd.DataFrame({'A':\
+  \ [1, 2, 2, 3], 'B': ['a', 'b', 'b', 'c']})\ndf_no_duplicates = df.drop_duplicates()\n\
+  print(df_no_duplicates)\n# Output:\n#    A  B\n# 0  1  a\n# 1  2  b\n# 3  3  c\n\
+  ```\n\n---\n\n### 6. 数据类型转换\n\n使用 `astype()` 转换数据类型。\n\n```python\ndf['Column1']\
+  \ = df['Column1'].astype('float64')\nprint(df.dtypes)\n# Output:\n# Column1    float64\n\
+  # Column2    float64\n# Column3     object\n# dtype: object\n```\n\n---\n\n### 7.\
+  \ 处理异常值\n\n使用统计方法识别和处理异常值。\n\n```python\nimport numpy as np\n\n# Identify outliers\
+  \ using Z-score\nz_scores = np.abs((df['Column2'] - df['Column2'].mean()) / df['Column2'].std())\n\
+  outliers = df[z_scores > 2]\nprint(outliers)\n```\n\n---\n\n### 8. 字符串操作和文本清洗\n\n\
+  Pandas 提供了用于文本清洗的字符串方法。\n\n```python\ndf['Column3'] = df['Column3'].str.lower()\n\
+  print(df)\n# Output:\n#    Column1  Column2 Column3\n# 0        1      4.0     \
+  \  a\n# 1        2      0.0       b\n# 2        3      5.0       c\n# 3        4\
+  \      6.0       d\n# 4        5      0.0       e\n```\n\n---\n\n### 9. 组合和重塑数据\n\
+  \n#### 合并 DataFrame\n\n使用 `merge()` 基于公共列组合 DataFrame。\n\n```python\ndf1 = pd.DataFrame({'key':\
+  \ ['A', 'B', 'C'], 'value': [1, 2, 3]})\ndf2 = pd.DataFrame({'key': ['B', 'C', 'D'],\
+  \ 'value': [4, 5, 6]})\nmerged_df = pd.merge(df1, df2, on='key', how='inner')\n\
+  print(merged_df)\n# Output:\n#   key  value_x  value_y\n# 0   B        2       \
+  \ 4\n# 1   C        3        5\n```\n\n#### 连接 DataFrame\n\n使用 `concat()` 垂直或水平堆叠\
+  \ DataFrame。\n\n```python\nconcatenated_df = pd.concat([df1, df2], axis=0)\nprint(concatenated_df)\n\
+  # Output:\n#   key  value\n# 0   A      1\n# 1   B      2\n# 2   C      3\n# 0 \
+  \  B      4\n# 1   C      5\n# 2   D      6\n```\n\n#### 数据透视和逆透视\n\n使用 `pivot()`\
+  \ 和 `melt()` 重塑数据。\n\n```python\n# Pivoting\ndf = pd.DataFrame({'date': ['2023-01-01',\
+  \ '2023-01-02'], 'variable': ['A', 'B'], 'value': [1, 2]})\npivot_df = df.pivot(index='date',\
+  \ columns='variable', values='value')\nprint(pivot_df)\n# Output:\n# variable  \
+  \  A    B\n# date              \n# 2023-01-01  1  NaN\n# 2023-01-02 NaN    2\n```\n\
+  \n\n\n### 10. 案例研究：清洗真实世界数据集\n\n在本节中，我们将清洗一个真实世界的数据集，例如[泰坦尼克号数据集](https://www.kaggle.com/c/titanic)。\n\
+  \n```python\n# Load dataset\ndf = pd.read_csv('titanic.csv')\n\n# Clean data\ndf['Age']\
+  \ = df['Age'].fillna(df['Age'].median())\ndf['Embarked'] = df['Embarked'].fillna(df['Embarked'].mode()[0])\n\
+  \nprint(df.head())\n```\n\n---\n\n### 11. 使用 Pandas 进行数据清洗的最佳实践\n\n*   **记录你的步骤**：跟踪清洗操作以确保可复现性。\n\
+  *   **尽早处理缺失数据**：决定是丢弃、填充还是插补缺失值。\n*   **验证数据**：清洗后检查数据的一致性和正确性。\n*   **优化性能**：对大型数据集使用向量化操作。\n\
+  \n---\n\n### 12. 参考资料与延伸阅读\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\
+  *   [Kaggle 泰坦尼克号数据集](https://www.kaggle.com/c/titanic)\n*   [Real Python: Pandas\
+  \ 教程](https://realpython.com/tutorials/pandas/)\n\n---\n\n#### 图表占位符\n\n*   图 15.1：使用\
+  \ Pandas 进行数据清洗的流程图\n\n![一个流程图，描述自动生成](img/image_rsrc3BC.jpg)\n\n*   图 15.2：缺失数据处理示例\n\
+  \n![一个数据截图，描述自动生成](img/image_rsrc3BD.jpg)\n\n*   图 15.3：合并与连接的比较\n\n![](img/image_rsrc3BE.jpg)\n\
+  \n本章提供了使用 Pandas 进行数据清洗的全面指南，使你具备有效处理真实世界数据集的技能。\n\n# 第 16 章：使用 NumPy 进行数据清洗\n\n\
+  #### 目录\n\n1.  NumPy 数据清洗简介\n2.  NumPy 数据清洗的关键特性\n3.  使用 NumPy 处理缺失数据\n    *   识别缺失值\n\
+  \    *   替换缺失值\n    *   删除缺失值\n4.  数据转换技术\n    *   重塑数组\n    *   排序和过滤数据\n    *\
+  \   应用数学运算\n5.  使用 NumPy 处理异常值\n    *   检测异常值\n    *   删除或替换异常值\n6.  组合与分割数组\n \
+  \   *   连接\n    *   分割数组\n7.  案例研究：使用 NumPy 清洗真实世界数据集\n8.  使用 NumPy 进行数据清洗的最佳实践\n\
+  9.  参考资料与延伸阅读\n\n---\n\n### 1. NumPy 数据清洗简介\n\n`NumPy`（数值 Python）是 Python 中数值计算的基础库。它提供了处理数组、执行数学运算和清洗数据的强大工具。本章重点介绍如何利用\
+  \ `NumPy` 进行数据清洗任务，例如处理缺失值、转换数据和管理异常值。\n\n---\n\n### 2. NumPy 数据清洗的关键特性\n\n*   **高效的数组操作**：`NumPy`\
+  \ 数组比 Python 列表更快且更节省内存。\n*   **广播**：对不同形状的数组执行操作。\n*   **数学函数**：用于统计和数学运算的内置函数。\n\
+  *   **掩码和过滤**：轻松根据条件过滤数据。\n\n---\n\n### 3. 使用 NumPy 处理缺失数据\n\n#### 识别缺失值\n\n`NumPy`\
+  \ 使用 `np.nan` 表示缺失值。使用 `np.isnan()` 来识别它们。\n\n```python\nimport numpy as np\n\n\
+  data = np.array([1, 2, np.nan, 4, np.nan])\nmissing_values = np.isnan(data)\nprint(missing_values)\
+  \ # Output: [False False  True False  True]\n```\n\n#### 替换缺失值\n\n使用 `np.nan_to_num()`\
+  \ 将缺失值替换为特定值。\n\n```python\ncleaned_data = np.nan_to_num(data, nan=0)\nprint(cleaned_data)\
+  \ # Output: [1. 2. 0. 4. 0.]\n```\n\n#### 删除缺失值\n\n使用掩码删除包含缺失值的行或列。\n\n```python\n\
+  cleaned_data = data[~np.isnan(data)]\nprint(cleaned_data) # Output: [1. 2. 4.]\n\
+  ```\n\n---\n\n### 4. 数据转换技术\n\n#### 重塑数组\n\n使用 `np.reshape()` 重塑数组。\n\n```python\n\
+  data = np.array([1, 2, 3, 4, 5, 6])\nreshaped_data = data.reshape(2, 3)\nprint(reshaped_data)\n\
+  # Output:\n# [[1 2 3]\n#  [4 5 6]]\n```\n\n#### 排序和过滤数据\n\n使用 `np.sort()` 排序数组，使用布尔索引进行过滤。\n\
+  \n```python\n# Sorting\nsorted_data = np.sort(data)\nprint(sorted_data) # Output:\
+  \ [1 2 3 4 5 6]\n\n# Filtering\nfiltered_data = data[data > 3]\nprint(filtered_data)\
+  \ # Output: [4 5 6]\n```\n\n#### 应用数学运算\n\n执行均值、标准差和归一化等操作。\n\n```python\nmean_value\
+  \ = np.mean(data)\nstd_value = np.std(data)\nnormalized_data = (data - mean_value)\
+  \ / std_value\n\nprint(\"Mean:\", mean_value) # Output: Mean: 3.5\nprint(\"Standard\
+  \ Deviation:\", std_value) # Output: Standard Deviation: 1.707825127659933\nprint(\"\
+  Normalized Data:\", normalized_data)\n# Output: Normalized Data: [-1.46385011 -0.87831007\
+  \ -0.29277002  0.29277002  0.87831007  1.46385011]\n```\n\n---\n\n### 5. 使用 NumPy\
+  \ 处理异常值\n\n#### 检测异常值\n\n使用 Z-score 等统计方法检测异常值。\n\n```python\nfrom scipy.stats import\
+  \ zscore\n\ndata = np.array([1, 2, 3, 4, 100])\nz_scores = zscore(data)\noutliers\
+  \ = np.abs(z_scores) > 2\nprint(outliers) # Output: [False False False False  True]\n\
+  ```\n\n#### 删除或替换异常值\n\n将异常值替换为阈值或将其删除。\n\n```python\n# Replace outliers\ndata[outliers]\
+  \ = np.median(data)\nprint(data) # Output: [1 2 3 4 3]\n\n# Remove outliers\ncleaned_data\
+  \ = data[~outliers]\nprint(cleaned_data) # Output: [1 2 3 4]\n```\n\n---\n\n###\
+  \ 6. 组合与分割数组\n\n#### 连接\n\n使用 `np.concatenate()` 组合数组。\n\n```python\narray1 = np.array([1,\
+  \ 2, 3])\narray2 = np.array([4, 5, 6])\ncombined_array = np.concatenate((array1,\
+  \ array2))\nprint(combined_array) # Output: [1 2 3 4 5 6]\n```\n\n#### 分割数组\n\n\
+  使用 `np.split()` 分割数组。\n\n```python\nsplit_arrays = np.split(combined_array, 3)\n\
+  print(split_arrays)\n# Output: [array([1, 2]), array([3, 4]), array([5, 6])]\n```\n\
+  \n---\n\n### 7. 案例研究：使用 NumPy 清洗真实世界数据集\n\n在本节中，我们将清洗一个真实世界的数据集，例如[鸢尾花数据集](https://archive.ics.uci.edu/ml/datasets/Iris)。\n\
+  \n```python\nfrom sklearn.datasets import load_iris\n\n# Load dataset\niris = load_iris()\n\
+  data = iris.data\n\n# Handle missing values (if any)\ndata = np.nan_to_num(data,\
+  \ nan=np.mean(data))\n\n# Normalize data\nnormalized_data = (data - np.mean(data,\
+  \ axis=0)) / np.std(data, axis=0)\nprint(normalized_data[:5])\n```\n\n---\n\n###\
+  \ 8. 使用 NumPy 进行数据清洗的最佳实践\n\n*   **使用向量化操作**：利用 `NumPy` 的向量化操作以提高效率。\n*   **尽早处理缺失值**：在执行其他操作之前先处理缺失值。\n\
+  *   **记录转换过程**：跟踪清洗步骤以确保可复现性。\n*   **在小子集上测试**：在将清洗代码应用于整个数据集之前，先在数据的小子集上进行测试。\n\
+  \n---\n\n### 9. 参考资料与延伸阅读\n\n*   [NumPy 文档](https://numpy.org/doc/)\n*   [SciPy\
+  \ 文档](https://docs.scipy.org/doc/scipy/reference/)\n*   [鸢尾花数据集](https://archive.ics.uci.edu/ml/datasets/Iris)\n\
+  *   [Python 数据科学手册](https://jakevdp.github.io/PythonDataScienceHandbook/)\n\n---\n\
+  \n#### 图表占位符\n\n*   图 16.1：使用 NumPy 进行数据清洗的流程图\n\n![一个数据清洗流程图，描述自动生成](img/image_rsrc3BF.jpg)\n\
+  \n*   图 16.2：重塑数组示例\n\n![一个图表，描述自动生成，置信度中等](img/image_rsrc3BG.jpg)\n\n*   图 16.3：异常值检测可视化\n\
+  \n![一个卡片截图，描述自动生成](img/image_rsrc3BH.jpg)\n\n本章提供了使用 NumPy 进行数据清洗的详细指南，使你具备有效处理数值数据集的技能。\n\
+  \n# 第 17 章：使用正则表达式进行数据清洗\n\n#### 目录\n\n1.  正则表达式简介\n2.  正则表达式基础\n    *   元字符和特殊序列\n\
+  \    *   量词\n    *   分组和捕获\n3.  数据清洗的常见用例\n    *   移除不需要的字符\n\n\n\n\n## 1. 正则表达式简介\n\
+  \n正则表达式（`regex`）是用于模式匹配和文本处理的强大工具。它们广泛应用于数据清洗中，用于识别、提取和替换文本数据中的特定模式。无论你是在处理杂乱的文本数据、解析日志文件，还是验证数据格式，`regex`\
+  \ 都能为你节省时间和精力。本章将提供一份关于如何在 Python 中使用正则表达式进行数据清洗的全面指南。\n\n---\n\n## 2. 正则表达式基础\n\
+  \n在深入数据清洗之前，理解正则表达式的基本构成要素至关重要。\n\n### 元字符和特殊序列\n\n元字符是在 `regex` 中具有特殊含义的字符。一些常见的元字符包括：\n\
+  \n- `.`：匹配除换行符外的任何字符。\n- `^`：匹配字符串的开头。\n- `$`：匹配字符串的结尾。\n- `\\d`：匹配任何数字（0-9）。\n\
+  - `\\w`：匹配任何单词字符（a-z, A-Z, 0-9, _）。\n- `\\s`：匹配任何空白字符（空格、制表符、换行符）。\n\n```python\n\
+  import re\n\n# Example: Matching digits\ntext = \"The price is $50.\"\npattern =\
+  \ r'\\d+'\nmatches = re.findall(pattern, text)\nprint(matches) # Output: ['50']\n\
+  ```\n\n### 量词\n\n量词指定一个模式应该出现的次数。\n\n- `*`：匹配 0 次或多次出现。\n- `+`：匹配 1 次或多次出现。\n- `?`：匹配\
+  \ 0 次或 1 次出现。\n- `{n}`：精确匹配 `n` 次出现。\n- `{n,}`：匹配 `n` 次或更多次出现。\n- `{n,m}`：匹配 `n`\
+  \ 到 `m` 次出现。\n\n```python\n# Example: Matching repeated characters\ntext = \"The\
+  \ color is grey or gray.\"\npattern = r'gr[ae]y'\nmatches = re.findall(pattern,\
+  \ text)\nprint(matches) # Output: ['grey', 'gray']\n```\n\n### 分组与捕获\n\n分组允许你捕获匹配的特定部分。使用圆括号\
+  \ `()` 来定义分组。\n\n```python\n# Example: Capturing groups\ntext = \"Date: 2023-10-05\"\
+  \npattern = r'(\\d{4})-(\\d{2})-(\\d{2})'\nmatch = re.search(pattern, text)\nif\
+  \ match:\n    print(match.groups()) # Output: ('2023', '10', '05')\n```\n\n---\n\
+  \n## 3. 数据清洗的常见用例\n\n### 移除不需要的字符\n\n使用 `regex` 移除标点符号、特殊字符或空白字符。\n\n```python\n\
+  # Example: Removing punctuation\ntext = \"Hello, world! This is a test.\"\ncleaned_text\
+  \ = re.sub(r'[^\\w\\s]', '', text)\nprint(cleaned_text) # Output: Hello world This\
+  \ is a test\n```\n\n### 提取特定模式\n\n从文本中提取电子邮件地址、电话号码或其他模式。\n\n```python\n# Example:\
+  \ Extracting email addresses\ntext = \"Contact us at info@example.com or support@example.org.\"\
+  \npattern = r'[\\w\\.-]+@[\\w\\.-]+'\nmatches = re.findall(pattern, text)\nprint(matches)\
+  \ # Output: ['info@example.com', 'support@example.org']\n```\n\n### 替换文本\n\n用新文本替换特定模式。\n\
+  \n```python\n# Example: Replacing text\ntext = \"The price is $50.\"\ncleaned_text\
+  \ = re.sub(r'\\$\\d+', '[PRICE]', text)\nprint(cleaned_text) # Output: The price\
+  \ is [PRICE].\n```\n\n### 验证数据格式\n\n确保数据符合特定格式，例如日期或电话号码。\n\n```python\n# Example:\
+  \ Validating a date format\ndate = \"2023-10-05\"\npattern = r'\\d{4}-\\d{2}-\\\
+  d{2}'\nif re.fullmatch(pattern, date):\n    print(\"Valid date format.\")\nelse:\n\
+  \    print(\"Invalid date format.\")\n```\n\n---\n\n## 4. 高级正则表达式技术\n\n### 前瞻和后顾断言\n\
+  \n前瞻和后顾断言允许你根据模式的上下文进行匹配，而无需将上下文包含在匹配结果中。\n\n```python\n# Example: Positive lookahead\n\
+  text = \"apple banana apple\"\npattern = r'apple(?=\\sbanana)'\nmatches = re.findall(pattern,\
+  \ text)\nprint(matches) # Output: ['apple']\n```\n\n### 非贪婪匹配\n\n使用非贪婪量词（`*?`、`+?`、`??`）来匹配尽可能短的字符串。\n\
+  \n```python\n# Example: Non-greedy matching\ntext = \"<div>content</div><div>more\
+  \ content</div>\"\npattern = r'<div>.*?</div>'\nmatches = re.findall(pattern, text)\n\
+  print(matches) # Output: ['<div>content</div>', '<div>more content</div>']\n```\n\
+  \n### 条件模式\n\n条件模式允许你根据条件匹配不同的模式。\n\n```python\n# Example: Conditional pattern\n\
+  text = \"123-456-7890\"\npattern = r'(\\d{3})-(\\d{3})-(?(1)\\d{4}|\\d{3})'\nmatch\
+  \ = re.search(pattern, text)\nif match:\n    print(match.group()) # Output: 123-456-7890\n\
+  ```\n\n---\n\n## 5. Python 实践示例\n\n### 清洗文本数据\n\n通过移除不需要的字符和标准化文本来清洗数据集。\n\n```python\n\
+  import pandas as pd\n\n# Sample dataset\ndata = {'text': [\"Hello, world!\", \"\
+  This is a test.\", \"123-456-7890\"]}\ndf = pd.DataFrame(data)\n\n# Clean text data\n\
+  df['cleaned_text'] = df['text'].apply(lambda x: re.sub(r'[^\\w\\s]', '', x))\nprint(df)\n\
+  ```\n\n输出：\n\n```\ntext          cleaned_text\n0    Hello, world!    Hello world\n\
+  1    This is a test.  This is a test\n2    123-456-7890    1234567890\n```\n\n###\
+  \ 解析日志文件\n\n使用 `regex` 从日志文件中提取特定信息。\n\n```python\n# Example: Parsing log entries\n\
+  log = \"2023-10-05 12:34:56 ERROR: File not found\"\npattern = r'(\\d{4}-\\d{2}-\\\
+  d{2} \\d{2}:\\d{2}:\\d{2}) (\\w+): (.+)'\nmatch = re.search(pattern, log)\nif match:\n\
+  \    print(match.groups()) # Output: ('2023-10-05 12:34:56', 'ERROR', 'File not\
+  \ found')\n```\n\n### 验证电子邮件地址和 URL\n\n通过验证电子邮件地址和 URL 来确保数据完整性。\n\n```python\n\
+  # Example: Validating email addresses\nemail = \"info@example.com\"\npattern = r'^[\\\
+  w\\.-]+@[\\w\\.-]+\\.\\w+$'\nif re.fullmatch(pattern, email):\n    print(\"Valid\
+  \ email address.\")\nelse:\n    print(\"Invalid email address.\")\n```\n\n---\n\n\
+  ## 6. 使用正则表达式的最佳实践\n\n- **保持简单**：避免使用难以阅读和维护的过于复杂的模式。\n- **彻底测试**：使用 [regex101](https://regex101.com/)\
+  \ 等工具测试你的模式。\n- **记录你的模式**：添加注释以解释你的 `regex` 的用途。\n- **优化性能**：使用非贪婪量词并避免过度回溯。\n\n\
+  ---\n\n## 7. 结论\n\n正则表达式是数据清洗中不可或缺的工具，使你能够高效地处理复杂的文本处理任务。通过掌握 `regex`，你可以简化数据清洗工作流程，并确保数据集的准确性和一致性。\n\
+  \n---\n\n## 附加资源\n\n- [Python `re` 模块文档](https://docs.python.org/3/library/re.html)\n\
+  - [Regex101：在线正则表达式测试器](https://regex101.com/)\n- [正则表达式食谱](https://www.oreilly.com/library/view/regular-expressions-cookbook/9781449327453/)\n\
+  \n---\n\n本章提供了关于如何使用正则表达式进行数据清洗的详细技术指南，并附有实践示例和最佳实践。无论你是在清洗文本数据、解析日志还是验证格式，`regex`\
+  \ 都将成为你数据清洗工具箱中的宝贵补充。\n\n## 第 18 章：使用 OpenRefine 和 Python 进行数据清洗\n\n#### 目录\n\n\
+  1. OpenRefine 简介\n2. 为什么将 OpenRefine 与 Python 结合使用？\n3. 设置 OpenRefine 和 Python 集成\n\
+  4. 使用 OpenRefine 进行基本数据清洗\n    - 导入数据\n    - 分面与过滤\n    - 转换数据\n    - 聚类相似值\n5.\
+  \ 使用 OpenRefine 进行高级数据清洗\n    - 使用正则表达式\n    - 与外部数据源进行协调\n    - 导出清洗后的数据\n6. 将\
+  \ OpenRefine 与 Python 集成\n    - 使用 OpenRefine Python 客户端\n\n\n\n\n\n#### 自动化 OpenRefine\
+  \ 工作流\n\n### 7. 案例研究：清理真实世界数据集\n\n### 8. 结合使用 OpenRefine 和 Python 的最佳实践\n\n### 9.\
+  \ 附加资源与延伸阅读\n\n---\n\n### 1. OpenRefine 简介\n\nOpenRefine 是一款功能强大的开源工具，用于清理和转换杂乱的数据。它提供了一个直观的界面，用于执行过滤、聚类和转换数据等任务，非常适合偏好可视化数据清理方式的用户。然而，对于高级自动化以及与机器学习流水线的集成，Python\
+  \ 通常是首选工具。本章探讨如何结合 OpenRefine 和 Python 的优势，实现高效的数据清理。\n\n---\n\n### 2. 为何要将 OpenRefine\
+  \ 与 Python 结合使用？\n\n- OpenRefine：擅长交互式数据探索和清理。\n- Python：非常适合自动化、高级分析以及与机器学习工作流的集成。\n\
+  \n通过结合两者，你可以利用 OpenRefine 用户友好的界面进行初步清理，并利用 Python 的灵活性进行高级处理。\n\n---\n\n### 3.\
+  \ 设置 OpenRefine 与 Python 集成\n\n要将 OpenRefine 与 Python 集成，你需要：\n\n1. 从 [OpenRefine\
+  \ 官方网站](https://openrefine.org/) 安装 OpenRefine。\n2. 安装 OpenRefine Python 客户端库。\n\
+  \n```\npip install openrefine-client\n```\n\n---\n\n### 4. 使用 OpenRefine 进行基础数据清理\n\
+  \n#### 导入数据\n\nOpenRefine 支持多种文件格式，包括 CSV、Excel 和 JSON。\n\n图 18.1：OpenRefine 数据导入界面截图。\n\
+  \n![数据表单截图，自动生成描述](img/image_rsrc3BJ.jpg)\n\n#### 分面与过滤\n\n分面允许你根据特定条件探索和过滤数据。\n\
+  \n图 18.2：OpenRefine 中的分面示例。\n\n![计算机屏幕截图，自动生成描述](img/image_rsrc3BK.jpg)\n\n####\
+  \ 转换数据\n\n使用 OpenRefine 的转换语言（GREL）来清理和标准化数据。\n\n```\nvalue.toLowercase()\n```\n\
+  \n#### 聚类相似值\n\n聚类有助于识别和合并相似的值，例如拼写错误或变体。\n\n图 18.3：OpenRefine 中的聚类示例。\n\n![计算机屏幕截图，自动生成描述](img/image_rsrc3BM.jpg)\n\
+  \n---\n\n### 5. 使用 OpenRefine 进行高级数据清理\n\n#### 使用正则表达式\n\n正则表达式（regex）可用于高级模式匹配和转换。\n\
+  \n```\nvalue.replace(/\\s+/g, ' ')\n```\n\n#### 与外部数据源进行协调\n\nOpenRefine 允许与外部数据库（如\
+  \ Wikidata）进行协调，以丰富你的数据。\n\n图 18.4：OpenRefine 中的协调示例。\n\n![计算机屏幕截图，自动生成描述](img/image_rsrc3BN.jpg)\n\
+  \n#### 导出清理后的数据\n\n清理完成后，数据可以导出为多种格式以供进一步分析。\n\n---\n\n### 6. 将 OpenRefine 与 Python\
+  \ 集成\n\n#### 使用 OpenRefine Python 客户端\n\n`openrefine-client` 库允许你以编程方式与 OpenRefine\
+  \ 交互。\n\n```python\nfrom openrefine_client import OpenRefineClient\n\n# Connect\
+  \ to OpenRefine\nclient = OpenRefineClient('http://localhost:3333')\n\n# Create\
+  \ a project\nproject = client.create_project('example.csv')\n\n# Apply a transformation\n\
+  project.apply_operations([{\n    \"op\": \"core/text-transform\",\n    \"engineConfig\"\
+  : {\n        \"facets\": [],\n        \"mode\": \"row-based\"\n    },\n    \"columnName\"\
+  : \"Column1\",\n    \"expression\": \"value.toLowercase()\",\n    \"onError\": \"\
+  keep-original\",\n    \"repeat\": False,\n    \"repeatCount\": 10\n}])\n\n# Export\
+  \ the cleaned data\nproject.export('cleaned_data.csv')\n```\n\n输出：\n\n导出一个名为 `cleaned_data.csv`\
+  \ 的已清理 CSV 文件。\n\n#### 自动化 OpenRefine 工作流\n\n你可以通过在 Python 中编写脚本来自动化 OpenRefine\
+  \ 操作，从而处理重复性任务。\n\n```python\nimport subprocess\n\n# Run OpenRefine operations via\
+  \ command line\nsubprocess.run(['openrefine-client', '--apply', 'transform.json',\
+  \ 'example.csv'])\n```\n\n---\n\n### 7. 案例研究：清理真实世界数据集\n\n在本案例研究中，我们使用 OpenRefine\
+  \ 和 Python 清理一个客户评论数据集。\n\n1. 导入数据集：将数据集加载到 OpenRefine 中。\n2. 清理数据：删除重复项、标准化文本并聚类相似值。\n\
+  3. 导出与分析：导出清理后的数据，并使用 Python 进行分析。\n\n```python\nimport pandas as pd\n\n# Load cleaned\
+  \ data\ncleaned_data = pd.read_csv('cleaned_reviews.csv')\n\n# Perform analysis\n\
+  print(cleaned_data['rating'].mean())\n```\n\n输出：\n\n清理后数据集的平均评分。\n\n---\n\n### 8.\
+  \ 结合使用 OpenRefine 和 Python 的最佳实践\n\n- 使用 OpenRefine 进行初步探索和清理。\n- 使用 Python 自动化重复性任务。\n\
+  - 记录你的清理步骤以确保可重复性。\n- 在分析前验证清理后的数据。\n\n---\n\n### 9. 附加资源与延伸阅读\n\n- [OpenRefine\
+  \ 官方文档](https://openrefine.org/documentation.html)\n- [OpenRefine Python 客户端文档](https://github.com/PaulMakepeace/refine-client-py)\n\
+  - [正则表达式指南](https://regexr.com/)\n- [Pandas 文档](https://pandas.pydata.org/docs/)\n\
+  \n---\n\n本章提供了一份综合指南，介绍如何结合 OpenRefine 和 Python 进行高效的数据清理，使你能够利用这两个工具的优势进行分析和建模。\n\
+  \n# 第 19 章：为机器学习模型进行数据清理\n\n#### 目录\n\n1. 机器学习数据清理简介\n2. 清洁数据在机器学习中的重要性\n3. 机器学习数据集中的常见数据问题\n\
+  4. 机器学习的数据清理技术\n   - 4.1. 处理缺失数据\n   - 4.2. 处理异常值\n   - 4.3. 编码分类变量\n   - 4.4. 特征缩放与归一化\n\
+  \   - 4.5. 处理不平衡数据\n   - 4.6. 删除重复项和无关特征\n5. Python 中用于数据清理的工具和库\n   - 5.1. Pandas\n\
+  \   - 5.2. Scikit-learn\n   - 5.3. Feature-engine\n6. 案例研究：为分类模型清理数据\n7. 机器学习数据清理的最佳实践\n\
+  8. 结论\n\n---\n\n### 1. 机器学习数据清理简介\n\n数据清理是为机器学习模型准备数据集的关键步骤。清洁的数据确保模型在准确、一致和相关的信息上进行训练，从而带来更好的性能和可靠性。本章探讨专门为机器学习应用清理数据的技术、工具和最佳实践。\n\
+  \n---\n\n### 2. 清洁数据在机器学习中的重要性\n\n机器学习模型的好坏取决于其训练数据的质量。脏数据可能导致：\n\n- 模型性能不佳。\n-\
+  \ 有偏见或不准确的预测。\n- 训练时间和计算成本增加。\n- 难以解释模型结果。\n\n通过有效清理数据，数据科学家可以提高模型准确性、减少过拟合并确保预测的稳健性。\n\
+  \n---\n\n### 3. 机器学习数据集中的常见数据问题\n\n机器学习数据集中的一些常见问题包括：\n\n- 缺失值：不完整的记录可能扭曲模型训练。\n\
+  - 异常值：极端值可能扭曲模型预测。\n- 分类变量：需要编码的非数值数据。\n- 不平衡数据：目标类别分布不均。\n- 无关特征：对模型性能没有贡献的列。\n\
+  \n---\n\n### 4. 机器学习的数据清理技术\n\n#### 4.1. 处理缺失数据\n\n缺失数据可以使用插补或删除等技术来处理。\n\n```python\n\
+  import pandas as pd\nfrom sklearn.impute import SimpleImputer\n\n# Example dataset\
+  \ with missing values\ndata = {'Age': [25, 30, None, 40], 'Salary': [50000, None,\
+  \ 60000, 70000]}\ndf = pd.DataFrame(data)\n\n# Impute missing values with the mean\n\
+  ```\n\n\n\n\n\n`imputer = SimpleImputer(strategy='mean')`\n\n`df_imputed = pd.DataFrame(imputer.fit_transform(df),\
+  \ columns=df.columns)`\n\n`print(df_imputed)`\n\n输出：\n\n```\nAge    Salary\n\n0  25.0  50000.0\n\
+  \n1  30.0  60000.0\n\n2  31.666667  60000.0\n\n3  40.0  70000.0\n```\n\n#### 4.2.\
+  \ 处理异常值\n\n异常值可以通过统计方法或领域知识来检测和处理。\n\n```python\nimport numpy as np\n\n# 示例：使用 IQR\
+  \ 方法检测异常值\n\nQ1 = df['Age'].quantile(0.25)\n\nQ3 = df['Age'].quantile(0.75)\n\n\
+  IQR = Q3 - Q1\n\noutliers = df[(df['Age'] < (Q1 -  1.5  * IQR)) | (df['Age'] > (Q3\
+  \ +  1.5  * IQR))]\n\nprint(outliers)\n```\n\n输出：\n\n```\nEmpty DataFrame\n\nColumns:\
+  \ [Age, Salary]\n\nIndex: []\n```\n\n#### 4.3. 编码分类变量\n\n分类变量必须编码为数值格式，才能用于机器学习模型。\n\
+  \n```python\nfrom sklearn.preprocessing import OneHotEncoder\n\n# 示例：独热编码\n\ndata\
+  \ = {'Color': ['Red', 'Blue', 'Green']}\n\ndf = pd.DataFrame(data)\n\nencoder =\
+  \ OneHotEncoder()\n\nencoded_data = encoder.fit_transform(df).toarray()\n\nprint(encoded_data)\n\
+  ```\n\n输出：\n\n```\n[[1\\. 0\\. 0.]\n\n[0\\. 1\\. 0.]\n\n[0\\. 0\\. 1.]]\n```\n\n\
+  #### 4.4. 特征缩放与归一化\n\n缩放确保特征处于相似的尺度，从而提高模型性能。\n\n```python\nfrom sklearn.preprocessing\
+  \ import StandardScaler\n\n# 示例：标准化缩放\n\ndata = {'Age': [25, 30, 35, 40], 'Salary':\
+  \ [50000, 60000, 70000, 80000]}\n\ndf = pd.DataFrame(data)\n\nscaler = StandardScaler()\n\
+  \nscaled_data = scaler.fit_transform(df)\n\nprint(scaled_data)\n```\n\n输出：\n\n```\n\
+  [[-1.34164079 -1.34164079]\n\n[-0.4472136  -0.4472136 ]\n\n[ 0.4472136   0.4472136\
+  \ ]\n\n[ 1.34164079  1.34164079]]\n```\n\n#### 4.5. 处理不平衡数据\n\n不平衡数据可以通过过采样或欠采样等技术来解决。\n\
+  \n```python\nfrom imblearn.over_sampling import SMOTE\n\n# 示例：使用 SMOTE 进行过采样\n\n\
+  X = [[1, 2], [2, 3], [3, 4], [4, 5]]\n\ny = [0, 0, 1, 1]\n\nsmote = SMOTE()\n\n\
+  X_resampled, y_resampled = smote.fit_resample(X, y)\n\nprint(X_resampled, y_resampled)\n\
+  ```\n\n输出：\n\n```\n[[1, 2], [2, 3], [3, 4], [4, 5], [2.5, 3.5], [3.5, 4.5]] [0,\
+  \ 0, 1, 1, 0, 1]\n```\n\n#### 4.6. 移除重复项和无关特征\n\n可以移除重复项和无关特征以减少噪声。\n\n```python\n\
+  # 示例：移除重复项\n\ndata = {'Age': [25, 30, 25, 40], 'Salary': [50000, 60000, 50000, 70000]}\n\
+  \ndf = pd.DataFrame(data)\n\ndf_cleaned = df.drop_duplicates()\n\nprint(df_cleaned)\n\
+  ```\n\n输出：\n\n```\nAge  Salary\n\n0   25   50000\n\n1   30   60000\n\n3   40   70000\n\
+  ```\n\n---\n\n### 5. Python 中用于数据清洗的工具和库\n\n#### 5.1. Pandas\n\nPandas 是一个功能强大的数据操作和清洗库。\n\
+  \n#### 5.2. Scikit-learn\n\nScikit-learn 提供了用于数据预处理、缩放和编码的工具。\n\n#### 5.3. Feature-engine\n\
+  \nFeature-engine 是一个专门用于特征工程和数据清洗的库。\n\n---\n\n### 6. 案例研究：为分类模型清洗数据\n\n在本案例研究中，我们将使用前面讨论的技术，为一个二元分类问题清洗数据集。\n\
+  \n---\n\n### 7. 机器学习数据清洗的最佳实践\n\n*   理解领域和数据背景。\n\n*   自动化重复性清洗任务。\n\n*   在模型训练前验证清洗后的数据。\n\
+  \n*   记录所有清洗步骤以确保可重复性。\n\n---\n\n### 8. 结论\n\n数据清洗是构建有效机器学习模型的基础步骤。通过解决常见的数据问题并应用适当的技术，数据科学家可以确保他们的模型是在高质量数据上训练的，从而带来更好的性能和可靠性。\n\
+  \n---\n\n### 图表\n\n*   图 19.1：机器学习数据清洗流程图\n\n![A diagram of a flowchart Description\
+  \ automatically generated](img/image_rsrc3BP.jpg)\n\n*   图 19.2：异常值对模型性能的影响\n\n\
+  ![](img/image_rsrc3BR.jpg)\n\n*   图 19.3：编码技术比较\n\n![A screenshot of a computer\
+  \ Description automatically generated](img/image_rsrc3BS.jpg)\n\n---\n\n### 更多信息的网络链接\n\
+  \n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n\n*   [Scikit-learn 文档](https://scikit-learn.org/stable/)\n\
+  \n*   [Feature-engine 文档](https://feature-engine.readthedocs.io/en/latest/)\n\n\
+  ---\n\n本章为机器学习模型的数据清洗提供了全面指南，为中级读者提供了为项目准备高质量数据集的知识和工具。\n\n# 第 20 章：案例研究：清洗真实世界数据集\n\
+  \n#### 目录\n\n1.  案例研究简介\n\n2.  数据集概述\n\n3.  步骤 1：数据检查与初步探索\n\n4.  步骤 2：处理缺失数据\n\n\
+  5.  步骤 3：移除重复项\n\n6.  步骤 4：标准化数据格式\n\n7.  步骤 5：检测和处理异常值\n\n8.  步骤 6：验证数据质量\n\n9.\
+  \  步骤 7：最终确定清洗后的数据集\n\n10.  总结与关键要点\n\n11.  延伸阅读与资源\n\n---\n\n### 1. 案例研究简介\n\n\
+  在本章中，我们将通过一个清洗真实世界数据集的综合案例研究。目标是将本书中讨论的技术和最佳实践应用于一个实际例子。在本章结束时，你将清楚地了解如何以结构化和高效的方式进行数据清洗。\n\
+  \n本案例研究使用的数据集是“纽约市 Airbnb 开放数据”，可在[Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data)上获取。该数据集包含纽约市\
+  \ Airbnb 房源的信息，包括价格、位置、房间类型和评论等详细信息。\n\n---\n\n### 2. 数据集概述\n\n该数据集包含以下列：\n\n- `id`：每个房源的唯一标识符。\n\
+  \n- `name`：房源名称。\n\n- `host_id`：房东的唯一标识符。\n\n- `host_name`：房东姓名。\n\n- `neighbourhood_group`：房源所在的行政区（例如，曼哈顿、布鲁克林）。\n\
+  \n- `neighbourhood`：房源所在的具体街区。\n\n- `latitude`：房源的纬度坐标。\n\n- `longitude`：房源的经度坐标。\n\
+  \n- `room_type`：房间类型（例如，整套公寓/住宅、独立房间）。\n\n- `price`：每晚价格（美元）。\n\n- `minimum_nights`：预订所需的最少入住天数。\n\
+  \n- `number_of_reviews`：房源的总评论数。\n\n- `last_review`：最后一次评论的日期。\n\n- `reviews_per_month`：每月平均评论数。\n\
+  \n- `calculated_host_listings_count`：房东拥有的房源数量。\n\n- `availability_365`：房源一年中可预订的天数。\n\
+  \n---\n\n### 3. 步骤 1：数据检查与初步探索\n\n#### 3.1 加载数据集\n\n我们首先将数据集加载到 Pandas DataFrame\
+  \ 中，并检查其结构。\n\n```python\nimport pandas as pd\n\n# 加载数据集\n\ndf = pd.read_csv('AB_NYC_2019.csv')\n\
+  \n# 显示前 5 行\n\nprint(df.head())\n```\n\n输出：\n\n```\nid                                              name  host_id  host_name  \\\
+  \n\n0  2539                Clean & quiet apt home by the park     2787     John   \n\
+  \n1  2595                             Skylit Midtown Castle     2845  Jennifer   \n\
+  \n2  3647               THE VILLAGE OF HARLEM....NEW YORK !     4632    Elise   \n\
+  \n3  3831                   Cozy Entire Floor of Brownstone     4869  LisaRoxanne   \n\
+  \n4  5022  Entire Apt: Spacious Studio/Loft by central park     7192      Laura   \n\
+  \nneighbourhood_group neighbourhood  latitude  longitude        room_type  \\\n\n\
+  0            Brooklyn    Kensington  40.64749  -73.97237     Private room   \n\n\
+  1           Manhattan       Midtown  40.75362  -73.98377  Entire home/apt   \n\n\
+  2           Manhattan        Harlem  40.80902  -73.94190  Entire home/apt   \n\n\
+  3           Brooklyn  Clinton Hill  40.68514  -73.95976  Entire home/apt   \n\n\
+  4           Manhattan   East Harlem  40.79851  -73.94399  Entire home/apt   \n\n\
+  price  minimum_nights  number_of_reviews last_review  reviews_per_month  \\\n\n\
+  0    149               1                  9  2018-10-19               0.21   \n\
+  ```\n\n\n\n\n\n1    225               1                 45  2019-05-21         \
+  \      0.38    \n2    150               3                  0         NaN       \
+  \         NaN    \n3     89               1                270  2019-07-05     \
+  \          4.64    \n4     80              10                  9  2018-11-19   \
+  \            0.10    \n`calculated_host_listings_count`  `availability_365`  \n\
+  0                                 1               365  \n1                     \
+  \            2               355  \n2                                 1        \
+  \       365  \n3                                 1               194  \n4      \
+  \                           1                 0  \n\n#### 3.2 检查缺失值\n\n接下来，我们检查数据集中的缺失值。\n\
+  \n```python\n# 检查缺失值\nprint(df.isnull().sum())\n```\n\n输出：\n\n```\nid          \
+  \                          0\nname                                 16\nhost_id \
+  \                              0\nhost_name                            21\nneighbourhood_group\
+  \                   0\nneighbourhood                         0\nlatitude       \
+  \                       0\nlongitude                             0\nroom_type  \
+  \                           0\nprice                                 0\nminimum_nights\
+  \                        0\nnumber_of_reviews                     0\nlast_review\
+  \                       10052\nreviews_per_month                 10052\ncalculated_host_listings_count\
+  \        0\navailability_365                      0\ndtype: int64\n```\n\n* * *\n\
+  \n### 4. 步骤二：处理缺失数据\n\n#### 4.1 填充缺失值\n\n对于像 `reviews_per_month` 这样的列，我们可以用 0 来填充缺失值，因为它们很可能代表没有评论的房源。\n\
+  \n```python\n# 用 0 填充 'reviews_per_month' 列的缺失值\ndf['reviews_per_month'].fillna(0,\
+  \ inplace=True)\n\n# 验证更改\nprint(df['reviews_per_month'].isnull().sum())\n```\n\n\
+  输出：\n\n```\n0\n```\n\n#### 4.2 删除无关列\n\n像 `last_review` 这样的列可能与分析无关，可以删除。\n\n```python\n\
+  # 删除 'last_review' 列\ndf.drop(columns=['last_review'], inplace=True)\n```\n\n* *\
+  \ *\n\n### 5. 步骤三：移除重复项\n\n#### 5.1 识别重复项\n\n我们基于 `id` 列检查重复行。\n\n```python\n# 检查重复项\n\
+  print(df.duplicated(subset=['id']).sum())\n```\n\n输出：\n\n```\n0\n```\n\n* * *\n\n\
+  ### 6. 步骤四：标准化数据格式\n\n#### 6.1 转换数据类型\n\n确保像 `price` 和 `minimum_nights` 这样的数值列具有正确的数据类型。\n\
+  \n```python\n# 将 'price' 和 'minimum_nights' 转换为整数\ndf['price'] = df['price'].astype(int)\n\
+  df['minimum_nights'] = df['minimum_nights'].astype(int)\n```\n\n* * *\n\n### 7.\
+  \ 步骤五：检测和处理异常值\n\n#### 7.1 识别价格异常值\n\n我们使用四分位距（IQR）方法来检测 `price` 列中的异常值。\n\n```python\n\
+  # 计算 'price' 的 IQR\nQ1 = df['price'].quantile(0.25)\nQ3 = df['price'].quantile(0.75)\n\
+  IQR = Q3 - Q1\n\n# 定义异常值边界\nlower_bound = Q1 - 1.5 * IQR\nupper_bound = Q3 + 1.5\
+  \ * IQR\n\n# 过滤掉异常值\ndf = df[(df['price'] >= lower_bound) & (df['price'] <= upper_bound)]\n\
+  ```\n\n* * *\n\n### 8. 步骤六：验证数据质量\n\n#### 8.1 检查一致性\n\n确保所有 `neighbourhood_group`\
+  \ 的值都是纽约市的有效行政区。\n\n```python\n# 有效行政区列表\nvalid_boroughs = ['Manhattan', 'Brooklyn',\
+  \ 'Queens', 'Bronx', 'Staten Island']\n\n# 验证 'neighbourhood_group'\ninvalid_boroughs\
+  \ = df[~df['neighbourhood_group'].isin(valid_boroughs)]\nprint(invalid_boroughs)\n\
+  ```\n\n输出：\n\n```\nEmpty DataFrame\nColumns: [id, name, host_id, host_name, neighbourhood_group,\
+  \ neighbourhood, latitude, longitude, room_type, price, minimum_nights, number_of_reviews,\
+  \ reviews_per_month, calculated_host_listings_count, availability_365]\nIndex: []\n\
+  ```\n\n* * *\n\n### 9. 步骤七：最终确定清洗后的数据集\n\n#### 9.1 保存清洗后的数据集\n\n最后，我们将清洗后的数据集保存到一个新的\
+  \ CSV 文件中，以供进一步分析。\n\n```python\n# 保存清洗后的数据集\ndf.to_csv('cleaned_AB_NYC_2019.csv',\
+  \ index=False)\n```\n\n* * *\n\n### 10. 总结与关键要点\n\n在这个案例研究中，我们使用 Python 完成了一个真实世界数据集的清洗过程。关键步骤包括处理缺失数据、移除重复项、标准化格式、检测异常值以及验证数据质量。遵循这些步骤，你可以确保你的数据集已准备好进行分析和建模。\n\
+  \n* * *\n\n### 11. 延伸阅读与资源\n\n*   [Kaggle: 纽约市 Airbnb 开放数据](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data)\n\
+  *   [Pandas 文档](https://pandas.pydata.org/docs/)\n*   [数据清洗最佳实践](https://towardsdatascience.com/data-cleaning-best-practices-8e1a7b5b5f5a)\n\
+  \n* * *\n\n#### 图表占位符\n\n*   图 20.1：数据清洗工作流程图\n\n![数据流程图描述自动生成](img/image_rsrc3BT.jpg)\n\
+  \n描述：一个流程图，说明了清洗 Airbnb 数据集所涉及的步骤。\n\n*   图 20.2：异常值移除前后的价格分布\n\n![](img/image_rsrc3BU.jpg)\n\
+  \n描述：一个直方图，显示了异常值移除对 `price` 列的影响。\n\n*   图 20.3：缺失值热力图\n\n![一个图表的图表描述自动生成，置信度中等](img/image_rsrc3BV.jpg)\n\
+  \n描述：一个热力图，可视化了数据集中缺失值的分布。\n\n* * *\n\n本章提供了一个详细、分步的指南，用于清洗真实世界的数据集，使中级读者掌握在自己的项目中应对类似挑战的技能。\n\
+  \n# 第 21 章：数据清洗的最佳实践\n\n#### 目录\n\n1.  数据清洗最佳实践简介\n2.  理解数据清洗工作流程\n3.  有效数据清洗的关键原则\n\
+  4.  自动化数据清洗流程\n5.  文档化与可重复性\n6.  有效处理缺失数据\n7.  处理重复项和不一致性\n8.  验证和核实清洗后的数据\n9. \
+  \ 案例研究：将最佳实践应用于真实世界数据集\n10. 总结\n11. 延伸阅读与资源\n\n* * *\n\n### 1. 数据清洗最佳实践简介\n\n数据清洗是数据分析和建模流程中的关键步骤。虽然数据清洗的技术和工具至关重要，但遵循最佳实践可确保该过程高效、可重复且可扩展。本章探讨了数据清洗的最佳实践，为中级从业者提供了一个实现高质量、可靠数据集的路线图。\n\
+  \n* * *\n\n### 2. 理解数据清洗工作流程\n\n结构化的工作流程是有效数据清洗的基础。典型的工作流程包括：\n\n1.  数据检查：理解数据集的结构、内容和质量。\n\
+  2.  数据清洗：解决缺失值、重复项和不一致性等问题。\n3.  数据验证：确保清洗后的数据符合质量标准。\n4.  文档化：记录所采取的步骤以实现可重复性。\n\
+  \n#### 图 21.1：数据清洗工作流程\n\n![数据清洗工作流程图描述自动生成](img/image_rsrc3BW.jpg)\n\n描述：一个流程图，说明了从检查到验证的数据清洗工作流程步骤。\n\
+  \n* * *\n\n### 3. 有效数据清洗的关键原则\n\n#### 3.1 从明确的目标开始\n\n定义数据清洗过程的目的。你是在为分析、建模还是报告准备数据？明确的目标可以指导清洗过程并确保相关性。\n\
+  \n#### 3.2 理解数据\n\n在清洗之前，探索数据集以识别潜在问题。使用摘要统计、可视化和探索性数据分析（EDA）。\n\n```python\nimport\
+  \ pandas as pd\n\n# 加载数据集\ndata = pd.read_csv('data.csv')\n\n# 摘要统计\nprint(data.describe())\n\
+  \n# 检查缺失值\nprint(data.isnull().sum())\n```\n\n输出：\n\n```\n        Age        Income\
+  \   \ncount  950.00    900.00   \nmean    35.50    50000.00   \nstd     10.20  \
+  \  15000.00   \n```\n\n\n\n\n\nmin     18.00    20000.00\n25%     28.00    40000.00\n\
+  50%     35.00    50000.00\n75%     42.00    60000.00\nmax     70.00    100000.00\n\
+  Age       50\nIncome    100\ndtype: int64\n\n#### 3.3 优先处理数据质量问题\n\n首先集中解决最关键的数据质量问题，例如缺失值、重复值和异常值。\n\
+  \n#### 3.4 维护数据完整性\n\n确保清洗操作不会引入新的错误或扭曲数据集的含义。\n\n---\n\n### 4. 自动化数据清洗流程\n\n自动化可以减少人工操作并确保一致性。使用\
+  \ Python 脚本、库和工具来自动化重复性任务。\n\n#### 示例：自动化缺失值填充\n\n```python\nfrom sklearn.impute\
+  \ import SimpleImputer\n\n# 使用均值填充缺失值\nimputer = SimpleImputer(strategy='mean')\n\
+  data['Income'] = imputer.fit_transform(data[['Income']])\nprint(data['Income'].isnull().sum())\n\
+  ```\n\n输出：\n\n```\n0\n```\n\n---\n\n### 5. 文档记录与可复现性\n\n记录数据清洗过程对于可复现性和协作至关重要。使用\
+  \ Jupyter Notebooks 或 Markdown 文件等工具记录每一步。\n\n#### 示例：在 Jupyter Notebook 中记录清洗步骤\n\
+  \n### 数据清洗步骤\n\n1.  从 'data.csv' 加载数据集。\n2.  检查 'Income' 列中的缺失值。\n3.  使用均值填充缺失值。\n\
+  4.  移除重复记录。\n\n---\n\n### 6. 有效处理缺失数据\n\n缺失数据是一个常见问题，可以使用填充、删除或预测建模等高级方法来解决。\n\n\
+  #### 示例：使用 Pandas 填充缺失值\n\n```python\n# 使用中位数填充缺失值\ndata['Age'].fillna(data['Age'].median(),\
+  \ inplace=True)\nprint(data['Age'].isnull().sum())\n```\n\n输出：\n\n```\n0\n```\n\n\
+  ---\n\n### 7. 处理重复值和不一致性\n\n重复值和不一致性会扭曲分析结果。使用 Pandas 等工具来识别和移除重复值。\n\n#### 示例：移除重复值\n\
+  \n```python\n# 移除重复行\ndata.drop_duplicates(inplace=True)\nprint(data.duplicated().sum())\n\
+  ```\n\n输出：\n\n```\n0\n```\n\n---\n\n### 8. 验证和核实清洗后的数据\n\n验证确保清洗后的数据符合质量标准。使用统计测试、可视化和交叉检查来核实数据。\n\
+  \n#### 示例：使用 Great Expectations 验证数据\n\n```python\nimport great_expectations as\
+  \ ge\n\n# 创建一个 Great Expectations 数据集\ndf = ge.dataset.PandasDataset(data)\n\n#\
+  \ 验证 'Age' 是否在 18 到 70 之间\ndf.expect_column_values_to_be_between('Age', 18, 70)\n\
+  ```\n\n输出：\n\n```json\n{\n  \"success\": true,\n  \"result\": {\n    \"element_count\"\
+  : 950,\n    \"missing_count\": 0,\n    \"missing_percent\": 0.0,\n    \"unexpected_count\"\
+  : 0,\n    \"unexpected_percent\": 0.0,\n    \"unexpected_percent_total\": 0.0,\n\
+  \    \"partial_unexpected_list\": []\n  }\n}\n```\n\n---\n\n### 9. 案例研究：将最佳实践应用于真实数据集\n\
+  \n在本案例研究中，我们将本章讨论的最佳实践应用于清洗来自 [Kaggle](https://www.kaggle.com) 的真实数据集。\n\n---\n\n\
+  ### 10. 总结\n\n遵循数据清洗的最佳实践可确保流程高效、可复现且可扩展。通过自动化任务、记录步骤和验证结果，你可以获得用于分析和建模的高质量数据集。\n\
+  \n---\n\n### 11. 延伸阅读与资源\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n*\
+  \   [Great Expectations 文档](https://docs.greatexpectations.io/en/latest/)\n*   [Scikit-learn\
+  \ 填充技术](https://scikit-learn.org/stable/modules/impute.html)\n*   [Kaggle 数据集](https://www.kaggle.com/datasets)\n\
+  \n---\n\n本章提供了数据清洗最佳实践的全面指南，为中级从业者提供了获取用于分析和建模的高质量数据集的知识和工具。\n\n# 第 22 章：数据清洗术语表\n\
+  \n#### 目录\n\n1.  术语表简介\n2.  数据清洗关键术语\n    *   2.1 数据清洗\n    *   2.2 数据整理\n    *\
+  \   2.3 数据验证\n    *   2.4 数据去重\n    *   2.5 缺失数据\n    *   2.6 异常值\n    *   2.7 数据转换\n\
+  \    *   2.8 数据标准化\n    *   2.9 数据归一化\n    *   2.10 数据填充\n    *   2.11 数据集成\n  \
+  \  *   2.12 数据剖析\n    *   2.13 数据质量\n    *   2.14 数据一致性\n    *   2.15 数据完整性\n3.\
+  \  Python 中数据清洗术语的实践示例\n4.  总结与关键要点\n5.  延伸阅读与资源\n\n---\n\n### 1. 术语表简介\n\n本术语表提供了与数据清洗相关的关键术语的定义和解释。理解这些术语对于有效准备分析和建模数据至关重要。每个术语都附有\
+  \ Python 实践示例以说明其应用。\n\n---\n\n### 2. 数据清洗关键术语\n\n#### 2.1 数据清洗\n\n定义：检测并纠正（或移除）数据集中损坏、不准确或无关部分的过程。\n\
+  \n示例：移除重复记录或填充缺失值。\n\n```python\nimport pandas as pd\n\n# 示例：移除重复值\ndata = {'ID':\
+  \ [1, 2, 3, 2], 'Name': ['Alice', 'Bob', 'Charlie', 'Bob']}\ndf = pd.DataFrame(data)\n\
+  df_cleaned = df.drop_duplicates()\nprint(df_cleaned)\n```\n\n输出：\n\n```\n   ID \
+  \    Name\n0   1    Alice\n1   2      Bob\n2   3  Charlie\n```\n\n#### 2.2 数据整理\n\
+  \n定义：将原始数据转换和映射为可用于分析的格式的过程。\n\n示例：重塑数据或合并数据集。\n\n```python\n# 示例：合并数据集\ndf1 = pd.DataFrame({'ID':\
+  \ [1, 2], 'Name': ['Alice', 'Bob']})\ndf2 = pd.DataFrame({'ID': [2, 3], 'Age': [25,\
+  \ 30]})\ndf_merged = pd.merge(df1, df2, on='ID')\nprint(df_merged)\n```\n\n输出：\n\
+  \n```\n   ID   Name  Age\n0   2    Bob   25\n```\n\n#### 2.3 数据验证\n\n定义：确保数据符合预定义质量标准的过程。\n\
+  \n示例：检查有效的电子邮件地址。\n\n```python\nimport re\n\n# 示例：验证电子邮件地址\nemails = ['test@example.com',\
+  \ 'invalid-email']\nvalid_emails = [email for email in emails if re.match(r'^[\\\
+  w\\.-]+@[\\w\\.-]+\\.\\w+$', email)]\nprint(valid_emails)\n```\n\n输出：\n\n```\n['test@example.com']\n\
+  ```\n\n#### 2.4 数据去重\n\n定义：识别并移除数据集中重复记录的过程。\n\n示例：基于特定列移除重复行。\n\n```python\n# 示例：基于\
+  \ 'ID' 去重\ndf = pd.DataFrame({'ID': [1, 2, 3, 2], 'Name': ['Alice', 'Bob', 'Charlie',\
+  \ 'Bob']})\ndf_deduplicated = df.drop_duplicates(subset=['ID'])\nprint(df_deduplicated)\n\
+  ```\n\n输出：\n\n```\n   ID     Name\n0   1    Alice\n1   2      Bob\n2   3  Charlie\n\
+  ```\n\n#### 2.5 缺失数据\n\n定义：数据集中缺失或不完整的数据。\n\n示例：使用默认值填充缺失值。\n\n```python\n# 示例：填充缺失值\n\
+  df = pd.DataFrame({'ID': [1, 2, None], 'Name': ['Alice', None, 'Charlie']})\ndf_filled\
+  \ = df.fillna({'ID': 0, 'Name': 'Unknown'})\nprint(df_filled)\n```\n\n输出：\n\n```\n\
+  \   ID     Name\n0  1.0    Alice\n1  2.0  Unknown\n2  0.0  Charlie\n```\n\n####\
+  \ 2.6 异常值\n\n定义：显著偏离其余数据的极端值。\n\n示例：使用 Z-score 方法检测异常值。\n\n```python\nimport numpy\
+  \ as np\nfrom scipy import stats\n\n# 示例：检测异常值\ndata = np.array([1, 2, 3, 4, 100])\n\
+  z_scores = np.abs(stats.zscore(data))\noutliers = data[z_scores > 2]\nprint(\"Outliers:\"\
+  , outliers)\n```\n\n输出：\n\n```\nOutliers: [100]\n```\n\n#### 2.7 数据转换\n\n定义：将数据从一种格式或结构转换为另一种格式或结构的过程。\n\
+  \n示例：对数转换以减少偏度。\n\n```python\n# 示例：对数转换\ndata = np.array([1, 10, 100, 1000])\ntransformed_data\
+  \ = np.log(data)\nprint(\"Transformed Data:\", transformed_data)\n```\n\n输出：\n\n\
+  ```\nTransformed Data: [0.         2.30258509 4.60517019 6.90775528]\n```\n\n####\
+  \ 2.8 数据标准化\n\n\n\n\n\n#### 2.8 数据标准化\n\n**定义：** 将数据缩放至均值为 0、标准差为 1 的过程。\n\n**示例：**\
+  \ 对数据集进行标准化。\n\n```python\nfrom sklearn.preprocessing import StandardScaler\n\n\
+  # Example: Standardizing data\ndata = np.array([[1, 2], [3, 4], [5, 6]])\nscaler\
+  \ = StandardScaler()\nstandardized_data = scaler.fit_transform(data)\nprint(\"Standardized\
+  \ Data:\\n\", standardized_data)\n```\n\n**输出：**\n\n```\nStandardized Data:\n[[-1.22474487\
+  \ -1.22474487]\n [ 0.          0.        ]\n [ 1.22474487  1.22474487]]\n```\n\n\
+  #### 2.9 数据归一化\n\n**定义：** 将数据缩放到特定范围（通常是[0, 1]）的过程。\n\n**示例：** 对数据集进行归一化。\n\n```python\n\
+  from sklearn.preprocessing import MinMaxScaler\n\n# Example: Normalizing data\n\
+  data = np.array([[1, 2], [3, 4], [5, 6]])\nscaler = MinMaxScaler()\nnormalized_data\
+  \ = scaler.fit_transform(data)\nprint(\"Normalized Data:\\n\", normalized_data)\n\
+  ```\n\n**输出：**\n\n```\nNormalized Data:\n[[0.  0. ]\n [0.5 0.5]\n [1.  1. ]]\n```\n\
+  \n#### 2.10 数据填充\n\n**定义：** 用替代值替换缺失数据的过程。\n\n**示例：** 使用均值填充缺失值。\n\n```python\n\
+  from sklearn.impute import SimpleImputer\n\n# Example: Imputing missing values\n\
+  data = np.array([[1, 2], [np.nan, 3], [7, 6]])\nimputer = SimpleImputer(strategy='mean')\n\
+  imputed_data = imputer.fit_transform(data)\nprint(\"Imputed Data:\\n\", imputed_data)\n\
+  ```\n\n**输出：**\n\n```\nImputed Data:\n[[1.  2. ]\n [4.  3. ]\n [7.  6. ]]\n```\n\
+  \n#### 2.11 数据集成\n\n**定义：** 将来自不同来源的数据合并为统一视图的过程。\n\n**示例：** 合并来自不同来源的数据集。\n\n```python\n\
+  # Example: Merging datasets\ndf1 = pd.DataFrame({'ID': [1, 2], 'Name': ['Alice',\
+  \ 'Bob']})\ndf2 = pd.DataFrame({'ID': [2, 3], 'Age': [25, 30]})\ndf_integrated =\
+  \ pd.merge(df1, df2, on='ID', how='outer')\nprint(df_integrated)\n```\n\n**输出：**\n\
+  \n```\n   ID   Name   Age\n0   1  Alice   NaN\n1   2    Bob  25.0\n2   3    NaN\
+  \  30.0\n```\n\n#### 2.12 数据剖析\n\n**定义：** 检查和总结数据集特征的过程。\n\n**示例：** 使用 `Pandas Profiling`\
+  \ 生成摘要报告。\n\n```python\nfrom pandas_profiling import ProfileReport\n\n# Example:\
+  \ Generating a profile report\ndf = pd.DataFrame({'ID': [1, 2, 3], 'Name': ['Alice',\
+  \ 'Bob', 'Charlie']})\nprofile = ProfileReport(df, title=\"Data Profiling Report\"\
+  )\nprofile.to_file(\"profile_report.html\")\n```\n\n**输出：**\n\n生成一个包含数据集详细统计信息的\
+  \ HTML 报告。\n\n#### 2.13 数据质量\n\n**定义：** 衡量数据集对其预期用途的适用程度。\n\n**示例：** 使用完整性和准确性指标评估数据质量。\n\
+  \n```python\n# Example: Calculating completeness\ndf = pd.DataFrame({'ID': [1, 2,\
+  \ None], 'Name': ['Alice', None, 'Charlie']})\ncompleteness = df.notna().mean()\n\
+  print(\"Completeness:\\n\", completeness)\n```\n\n**输出：**\n\n```\nCompleteness:\n\
+  ID      0.666667\nName    0.666667\ndtype: float64\n```\n\n#### 2.14 数据一致性\n\n**定义：**\
+  \ 数据统一且无矛盾的程度。\n\n**示例：** 检查数据格式的一致性。\n\n```python\n# Example: Checking date consistency\n\
+  df = pd.DataFrame({'Date': ['2023-01-01', '01/01/2023', '2023-01-01']})\nconsistent_dates\
+  \ = df['Date'].apply(lambda x: pd.to_datetime(x, errors='coerce')).notna()\nprint(\"\
+  Consistent Dates:\\n\", consistent_dates)\n```\n\n**输出：**\n\n```\nConsistent Dates:\n\
+  0     True\n1    False\n2     True\nName: Date, dtype: bool\n```\n\n#### 2.15 数据完整性\n\
+  \n**定义：** 数据集中所有必需数据存在的程度。\n\n**示例：** 计算缺失值的百分比。\n\n```python\n# Example: Calculating\
+  \ missing values\ndf = pd.DataFrame({'ID': [1, 2, None], 'Name': ['Alice', None,\
+  \ 'Charlie']})\nmissing_percentage = df.isna().mean()\nprint(\"Missing Percentage:\\\
+  n\", missing_percentage)\n```\n\n**输出：**\n\n```\nMissing Percentage:\nID      0.333333\n\
+  Name    0.333333\ndtype: float64\n```\n\n---\n\n### 3. Python 中数据清洗术语的实际应用示例\n\n\
+  本节提供了如何在 Python 中应用所讨论术语的实际示例。每个示例都演示了一种特定的数据清洗技术，以巩固术语表中涵盖的概念。\n\n---\n\n### 4.\
+  \ 总结与关键要点\n\n*   理解数据清洗术语对于有效的数据准备至关重要。\n*   Python 提供了强大的工具和库来实现数据清洗技术。\n*   实际示例有助于巩固概念，并展示其在现实场景中的应用。\n\
+  \n---\n\n### 5. 延伸阅读与资源\n\n*   [Pandas 文档](https://pandas.pydata.org/docs/)\n* \
+  \  [Scikit-Learn 文档](https://scikit-learn.org/stable/)\n*   [Pandas Profiling GitHub\
+  \ 仓库](https://github.com/pandas-profiling/pandas-profiling)\n*   [数据清洗最佳实践](https://towardsdatascience.com/data-cleaning-best-practices-8e1a7b5b5f5a)\n\
+  \n---\n\n本术语表为中级读者提供了一个全面的参考，涵盖了 Python 中关键数据清洗术语的定义、示例和实际应用。\n\n"
