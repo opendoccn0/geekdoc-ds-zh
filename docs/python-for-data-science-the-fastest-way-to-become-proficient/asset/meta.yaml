@@ -1,0 +1,382 @@
+name: Python For Data Science： The Fastest Way to Become Proficient in Data Analysis,
+  Machine Learning, and Artificial Intelligence
+name_cn: Python 数据科学：精通数据分析、机器学习与人工智能的最快途径
+slug: python-for-data-science-the-fastest-way-to-become-proficient
+toc:
+- - '#'
+  - Python 数据科学
+- - '##'
+  - 目录
+- - '##'
+  - 引言
+- - '##'
+  - 你为何想学习 Python？
+- - '#'
+  - 第 1 章 入门
+- - '##'
+  - Windows 系统
+- - '###'
+  - 安装过程
+- - '###'
+  - 文本编辑器安装
+- - '###'
+  - 图 1. Windows 上的 Python 安装。
+- - '##'
+  - Mac OS X 系统
+- - '###'
+  - 安装文本编辑器
+- - '##'
+  - Linux 系统
+- - '###'
+  - 安装文本编辑器
+- - '##'
+  - 运行 Hello world 程序
+- - '###'
+  - 运行`getting_started.py`程序
+- - '##'
+  - 故障排除
+- - '###'
+  - 从终端运行 Python 程序
+- - '####'
+  - 对于 Windows
+- - '####'
+  - 对于 Mac 和 Linux
+- - '#'
+  - 第 2 章
+- - '##'
+  - 数据类型与变量
+- - '###'
+  - 运行`getting_started.py`背后的原理
+- - '###'
+  - '`getting_started.py` `print(''Getting Python started!'')`'
+- - '###'
+  - Getting Python Started!
+- - '###'
+  - 简单变量
+- - '###'
+  - '`Getting_started.py` `message = "Getting Python started!"`'
+- - '###'
+  - Getting Python started!
+- - '###'
+  - Getting python started!
+- - '###'
+  - 使用命名和变量
+- - '###'
+  - Python 关键字
+- - '###'
+  - Python 内置函数
+- - '###'
+  - 使用变量时防止名称错误
+- - '###'
+  - '`message = "Getting Started with Python for Beginners!"`'
+- - '###'
+  - 'Traceback (most recent call last):'
+- - '###'
+  - mesage = "Getting Started with Python for Beginners!"
+- - '###'
+  - Getting Started with Python for Beginners!
+- - '####'
+  - 变量是标签
+- - '##'
+  - 字符串
+- - '###'
+  - '"This can be highlighted as a string"'
+- - '###'
+  - '''When I saw Sean, I said to him "the Python programming language is not as hard
+    as we thought!"'''
+- - '###'
+  - 通过使用方法更改字符串中的大小写
+- - '####'
+  - '**label.py** `label = "jackie chan"` `print(label.title())`'
+- - '###'
+  - Jackie Chan
+- - '###'
+  - JACKIE CHAN
+- - '###'
+  - 在字符串中使用变量
+- - '####'
+  - '**full_initials.py** `first_initial = "jackie"` `last_name = "chan"`'
+- - '####'
+  - jackie chan
+- - '####'
+  - first_initial = "jackie" last_name = "chan"
+- - '####'
+  - Hi, Jackie Chan!
+- - '####'
+  - first_initial = "jackie" last_name = "chan"
+- - '####'
+  - 使用换行符向字符串添加空白
+- - '####'
+  - '**>>>print**("Program") `Program`'
+- - '####'
+  - '`>>>print("Languages:\nProgram\D\nJavaScript")` 因此，这会带来：'
+- - '####'
+  - 消除空白错误
+- - '####'
+  - 使用字符串防止语法错误
+- - '##'
+  - syntax.py
+- - '###'
+  - 常量
+- - '###'
+  - 数字
+- - '####'
+  - 整数
+- - '####'
+  - 浮点数
+- - '####'
+  - 浮点数和整数
+- - '###'
+  - 多重赋值
+- - '###'
+  - 数字下划线
+- - '###'
+  - '`>>> my_salary = 35_000_000`'
+- - '###'
+  - '`>>> print(my_salary) 35000000`'
+- - '###'
+  - 注释
+- - '##'
+  - this is what I want.
+- - '###'
+  - '`I know this is it!`'
+- - '###'
+  - 保持简单
+- - '##'
+  - 总结
+- - '#'
+  - 第 3 章 列表初探
+- - '##'
+  - '`houses.py`'
+- - '##'
+  - '`[''bungalow'', ''sky scrapper'']`'
+- - '##'
+  - 获取列表中的每个元素
+- - '##'
+  - '`houses = [''bungalow'', ''sky scrapper'']`'
+- - '##'
+  - '`bungalow`'
+- - '##'
+  - '`houses = [''bungalow'', ''sky scrapper'']`'
+- - '##'
+  - 索引位置信息——从 0 开始，而不是 1
+- - '##'
+  - '`houses = [''bungalow'', ''sky scrapper''] print(houses[0])`'
+- - '##'
+  - 平房 摩天大楼
+- - '##'
+  - '`houses = [''bungalow'', ''sky scrapper''] print (houses[-1])`'
+- - '##'
+  - 使用列表中的单个值
+- - '##'
+  - '`houses = [''bungalow'', ''sky scrapper'']`'
+- - '##'
+  - 我最理想的房屋会是一座摩天大楼。
+- - '##'
+  - 调整列表中的元素
+- - '##'
+  - '`Nature.py`      A. `nature = [''diamond'', ''gold'', ''silver'', ''bronze'']
+    print(nature)`'
+- - '##'
+  - '`[''diamond'', ''gold'', ''silver'', ''bronze'']`'
+- - '##'
+  - '`nature = []` `nature.append(''diamond'') nature.append(''gold'') nature.append(''silver'')
+    nature.append(''bronze'') nature.append(''iron'') print(nature)`'
+- - '##'
+  - '`[''diamond'', ''gold'', ''silver'', ''bronze'', ''iron'']`'
+- - '##'
+  - 使用 insert 向列表添加元素
+- - '##'
+  - '`nature = [''diamond'', ''gold'', ''silver'', ''bronze'']`'
+- - '##'
+  - '`[''iron'', ''diamond'', ''gold'', ''silver'', ''bronze'']`'
+- - '##'
+  - '`nature = [''diamond'', ''gold'', ''silver'', ''bronze''] print(nature)`'
+- - '##'
+  - '`[''diamond'', ''gold'', ''silver'', ''bronze'']`'
+- - '##'
+  - '`[''diamond'', ''gold'', ''silver'', ''bronze'']`'
+- - '##'
+  - 从列表的任意位置弹出元素
+- - '##'
+  - A
+- - '##'
+  - B
+- - '##'
+  - 通过值移除元素
+- - '##'
+  - A
+- - '##'
+  - A
+- - '##'
+  - B
+- - '##'
+  - C
+- - '##'
+  - D
+- - '##'
+  - 整理你的列表
+- - '###'
+  - 通过`sort()`方法进行永久更改
+- - '##'
+  - fruits.py
+- - '##'
+  - A
+- - '###'
+  - 使用`sorted()`函数进行临时更改
+- - '##'
+  - A
+- - '##'
+  - B
+- - '##'
+  - C
+- - '##'
+  - D
+- - '###'
+  - 打印反向顺序的列表
+- - '###'
+  - 查找列表的长度
+- - '###'
+  - 索引错误和列表
+- - '##'
+  - fruits.py
+- - '###'
+  - 回溯（最近一次调用）：文件 "fruits.py"，第 2 行，在 <module> 中
+- - '###'
+  - fruits.py
+- - '###'
+  - '''banana'''
+- - '###'
+  - 回溯（最近一次调用）：文件 "fruits.py"，第 3 行，在 <module> 中
+- - '###'
+  - 本章结语
+- - '#'
+  - 第 4 章 深入使用列表
+- - '##'
+  - 遍历你的列表
+- - '###'
+  - friends.py
+- - '###'
+  - JohnKelvinMichaelDavid
+- - '###'
+  - 更多使用 `for` 循环
+- - '###'
+  - friends.py
+- - '###'
+  - John，我想念你们！Kelvin，我想念你们！Michael，我想念你们！David，我想念你们！
+- - '###'
+  - 在 for 循环之后执行操作
+- - '###'
+  - 处理和避免缩进错误
+- - '###'
+  - 未缩进
+- - '##'
+  - friends.py
+- - '###'
+  - 未缩进额外的行
+- - '###'
+  - 不必要的缩进
+- - '##'
+  - getting started.py
+- - '###'
+  - 在 for 循环后不必要地缩进
+- - '###'
+  - 忘记使用冒号
+- - '##'
+  - A. for friend in friends
+- - '###'
+  - 创建数字列表
+- - '###'
+  - 使用 range() 函数
+- - '###'
+  - 使用 range() 创建数字列表
+- - '##'
+  - A. exponents = []
+- - '##'
+  - 'B. for value in range(1, 11):'
+- - '##'
+  - C.     exponent = value ** 2
+- - '##'
+  - D.     exponents.append(exponent)
+- - '##'
+  - E. print(exponents)
+- - '###'
+  - 使用数字列表进行简单统计
+- - '##'
+  - 列表推导式
+- - '##'
+  - exponents.py
+- - '##'
+  - 使用列表的一部分进行编码
+- - '###'
+  - 切片列表
+- - '##'
+  - debate.py
+- - '##'
+  - debate.py
+- - '##'
+  - debate.py
+- - '##'
+  - debate.py
+- - '###'
+  - 循环切片
+- - '##'
+  - 复制列表
+- - '##'
+  - snacks.py
+- - '###'
+  - 我最喜欢的零食是：
+- - '###'
+  - '`my_snacks = [''doughnut'', ''sausage'', ''pb&j'', ''pie'']`'
+- - '##'
+  - 'This doesn’t work:'
+- - '###'
+  - 我最喜欢的零食是：`['doughnut', 'sausage', 'pb&j', 'pie', 'buns', 'biscuits']`
+- - '##'
+  - 元组
+- - '###'
+  - 理解元组
+- - '###'
+  - '`size.py`'
+- - '##'
+  - A. dimension = (100, 100)
+- - '###'
+  - 输出
+- - '##'
+  - A. dimensions[0] = 200
+- - '###'
+  - 追溯
+- - '###'
+  - 遍历元组值
+- - '##'
+  - A. dimension = (100, 100)
+- - '##'
+  - B. dimensions = (200, 200)
+- - '##'
+  - C. print("\nModified dimensions:")
+- - '###'
+  - 输出
+- - '##'
+  - 代码风格
+- - '###'
+  - 风格指南
+- - '###'
+  - 行长度
+- - '###'
+  - 缩进
+- - '##'
+  - 空行
+- - '###'
+  - 其他样式指南
+- - '#'
+  - 第 5 章
+- - '##'
+  - 总结
+- - '##'
+  - Python 常见问题
+- - '###'
+  - 什么是“脚本语言”？
+- - '###'
+  - 像 Python 这样的脚本语言适合编写完整应用吗？
+- - '###'
+  - 我应该学习 Python 吗？
