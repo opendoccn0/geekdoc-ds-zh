@@ -1,45 +1,7 @@
+# Power BI 与 Excel 高级分析：使用 Microsoft BI 工具及 Python 和 R 学习强大的可视化与数据分析技术
 
 ![](img/cover.jpg)
 
-![image](img/cover.jpg)
-
-# 使用 Power BI 和 Excel 进行高级分析
-
-![](img/line.jpg)
-
-## 学习使用 Microsoft BI 工具以及 Python 和 R 进行强大的可视化与数据分析技术
-
-![](img/line.jpg)
-
-# Dejan Sarka
-
-# Jernej Rihar
-
-# Klemen Vončina
-
-![](img/logo.jpg)
-
-[www.orangeava.com](http://www.orangeava.com)
-
-版权所有 © 2023 Orange Education Pvt Ltd, AVA™
-
-保留所有权利。未经出版商事先书面许可，不得以任何形式或任何方式复制、存储在检索系统中或传播本书的任何部分，除非在评论文章或评论中嵌入简短引用。
-
-在编写本书时，我们已尽一切努力确保所提供信息的准确性。然而，本书所含信息是按“原样”出售的，不附带任何明示或暗示的保证。作者、`Orange Education Pvt Ltd` 或其经销商和分销商均不对因本书直接或间接造成的任何损害或声称造成的损害负责。
-
-`Orange Education Pvt Ltd` 已尽力通过适当使用大写字母来提供本书中提及的所有公司和产品的商标信息。然而，`Orange Education Pvt Ltd` 无法保证此信息的准确性。在本出版物中使用通用描述性名称、注册名称、商标、服务标志等，即使没有具体声明，也并不意味着这些名称不受相关保护性法律法规的约束，因此可以自由使用。
-
-`Excel^®`、`Microsoft^®`、`Power BI^®` 以及其他此类产品/服务是 Microsoft 公司集团的商标。
-
-**首次出版：** 2023 年 10 月
-
-**出版方：** Orange Education Pvt Ltd, AVA™
-
-**地址：** 9, Daryaganj, Delhi, 110002
-
-**ISBN：** 978-93-91246-70-9
-
-[www.orangeava.com](http://www.orangeava.com)
 
 # 献词
 

@@ -1,61 +1,7 @@
+# Python 与 Hadoop 基础：初学者编程指南 - 二合一
 
 ![](img/Image00000.jpg)
 
-# 面向初学者的 PYTHON 与 HADOOP 基础编程
-
-J KING
-
-## PYTHON 简介
-
-Python 历史与版本
-第一个 Python 程序
-Python 变量
-Python 数据类型
-Python 关键字
-Python 字面量
-Python 运算符
-Python 注释
-Python If-else 语句
-Python 循环
-Python for 循环
-Python While 循环
-Python break 语句
-Python continue 语句
-Python 字符串
-Python 元组
-
-## HADOOP 简介
-
-大数据
-什么是 Hadoop
-
-## HADOOP 模块
-
-启动 HDFS
-HDFS 的特性与目标
-YARN
-HADOOP MapReduce
-MapReduce - 数据流
-MapReduce API
-MapReduce - 词频统计示例
-MapReduce 字符计数示例
-HBase
-HBase 简介
-HBase 读取
-HBase 写入
-RDBMS 与 HBase 对比
-HBase 示例
-Hive 简介
-Hive 架构
-HIVE 数据类型
-Hive - 创建数据库
-Hive - 删除数据库
-HiveQL - 运算符
-HiveQL - 函数
-
-# 面向初学者的 PYTHON 基础编程
-
-J KING
 
 ## PYTHON 简介
 

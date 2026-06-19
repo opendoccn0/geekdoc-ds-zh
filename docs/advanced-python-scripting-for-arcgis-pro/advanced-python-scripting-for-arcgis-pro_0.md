@@ -1,7 +1,7 @@
+# ArcGIS Pro 高级 Python 脚本指南
 
 ![](img/cover.jpg)
 
-![《ArcGIS Pro 高级 Python 脚本编程》第二版封面，作者：Paul A. Zandbergen。](img/cover.jpg)Esri Press，地址：380 New York Street, Redlands, California 92373-8100。版权所有 © 2024 Esri。第二版。保留所有权利。电子书 ISBN：9781589488045。美国国会图书馆已将印刷版编目如下：2020936496。本文档所含信息为 Esri 或其许可方的专有财产。本作品受美国版权法及其他国际版权条约和公约的保护。未经 Esri 书面明确许可，不得以任何形式或任何方式（电子或机械，包括影印和录制）或通过任何信息存储或检索系统复制或传播本作品的任何部分。所有请求应发送至：Attention: Director, Contracts and Legal Department, Esri, 380 New York Street, Redlands, California 92373-8100, USA。本文档所含信息如有更改，恕不另行通知。美国政府受限/有限权利：根据本协议交付的任何软件、文档和/或数据均受许可协议条款的约束。许可协议中的商业许可权利严格管理被许可方对软件、数据和文档的使用、复制或披露。在任何情况下，美国政府获得的权利不得大于受限/有限权利。至少，美国政府的使用、复制或披露须遵守 FAR >52.227-14 Alternates I, II, and III (DEC 2007)；FAR >52.227-19(b) (DEC 2007) 和/或 FAR >12.211/12.212（商业技术数据/计算机软件）；以及 DFARS >252.227-7015 (DEC 2011)（技术数据 – 商业项目）和/或 DFARS >227.7202（商业计算机软件和商业计算机软件文档）中规定的限制，如适用。承包商/制造商为 Esri，地址：380 New York Street, Redlands, California 92373-8100, USA。本出版物中提及的 Esri 产品或服务是 Esri 在美国、欧盟或某些其他司法管辖区的商标、服务标志或注册商标。要了解更多关于 Esri 标志的信息，请访问 links.esri.com/EsriProductNamingGuide。本文中提及的其他公司及其产品或服务可能是其各自所有者的商标、服务标志或注册商标。有关购买和分发选项（国内和国际），请访问 esripress.esri.com。188528
 
 # 前言
 

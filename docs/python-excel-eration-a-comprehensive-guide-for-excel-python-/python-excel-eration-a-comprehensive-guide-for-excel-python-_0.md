@@ -1,53 +1,6 @@
 
-# Python Excel-eration
+# Python Excel-eration：2024年 Excel Python 集成综合指南
 
-Hayden Van Der Post
-
-Johann Strauss
-
-Reactive Publishing
-
-![](img/image_rsrc38M.jpg)
-
-献给我的女儿，愿她知晓一切皆有可能。
-
-“Excel 就像上流社会的鸡尾酒会——每个人都衣着得体、井然有序。而 Python 则像一场地下狂欢派对——有点混乱，但真正的魔法就发生在那里！”
-
-Johann Strauss
-
-## 目录
-
-扉页
-
-献词
-
-题记
-
-第 1 章：面向 Excel 用户的 Python 入门
-
-第 2 章：电子表格爱好者的 Python 基础
-
-第 3 章：使用 Pandas 进行高级 Excel 操作
-
-第 4 章：数据分析与可视化
-
-第 5 章：Excel 与 Python 的集成开发环境 (IDE)
-
-第 6 章：使用 Python 自动化 Excel 任务
-
-第 7 章：Excel 与数据库和 Web API 的集成
-
-第 8 章：使用 Python 的 Excel 加载项
-
-第 9 章：直接集成：PY 函数
-
-第 10 章：PY 函数的复杂操作
-
-第 11 章：处理大型 Excel 数据集
-
-第 12 章：商业环境中的 Python 与 Excel
-
-持续学习与发展的资源
 
 ## 第 1 章：面向 Excel 用户的 Python 入门
 

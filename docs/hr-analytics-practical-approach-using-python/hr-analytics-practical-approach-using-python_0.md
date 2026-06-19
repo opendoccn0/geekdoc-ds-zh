@@ -1,51 +1,6 @@
+# Python 人力资源分析实践指南
 
-![](img/Cover.jpg)
 
-![图片](img/Cover.jpg)
-
-# 人力资源分析
-
-## 基于 Python 的实践方法
-
-作者：Bharti Motwani
-
-由 Wiley India Pvt. Ltd. 出版，
-
-地址：4436/7, Ansari Road, Daryaganj, New Delhi-110002.
-
-印刷：Yash Printographic
-
-第一版：2021
-
-ISBN: 978-93-5424-002-7
-
-ISBN: 978-93-5424-029-4 (电子书)
-
-版权所有 © 2021 Wiley India Pvt. Ltd.
-
-封面图片：© Shutterstock
-
-保留所有权利。未经出版商书面许可，不得以任何形式或任何方式（电子、机械、影印、录音或扫描）复制、存储于检索系统或传播本书的任何部分。
-
-**责任限制：** 虽然出版商和作者在编写本书时已尽最大努力，但 Wiley 和作者对本书内容的准确性或完整性不作任何陈述或保证，并特别否认任何关于适销性或特定用途适用性的默示保证。本段所述之外的任何保证均不成立。销售代表或书面销售材料不得创建或扩展任何保证。
-
-**免责声明：** 本书内容已进行准确性核查。由于无法完全排除偏差，Wiley 或其作者无法保证完全一致。鉴于本书旨在用于教育目的，Wiley 或其作者对因使用书中信息而产生的任何错误、遗漏或损害不承担责任。本出版物旨在提供有关所涵盖主题的准确和权威信息。其销售基于出版商未提供专业服务的理解。
-
-**商标：** 本书中使用的所有品牌名称和产品名称均为其各自持有者的商标、注册商标或商品名称。Wiley 与本书中提及的任何产品或供应商无关。
-
-**其他 Wiley 编辑办公室：**
-
-John Wiley & Sons, Inc. 111 River Street, Hoboken, NJ 07030, USA
-
-Wiley-VCH Verlag GmbH, Pappellaee 3, D-69469 Weinheim, Germany
-
-John Wiley & Sons Australia Ltd, 42 McDougall Street, Milton, Queensland 4064, Australia
-
-John Wiley & Sons (Asia) Pte Ltd, 1 Fusionpolis Walk #07-01 Solaris, South Tower Singapore 138628
-
-John Wiley & Sons Canada Ltd, 22 Worcester Road, Etobicoke, Ontario, Canada, M9W ILI
-
-[www.wileyindia.com](http://www.wileyindia.com)
 
 ## 前言
 

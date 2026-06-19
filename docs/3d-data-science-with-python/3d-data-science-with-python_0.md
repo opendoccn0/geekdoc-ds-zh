@@ -1,3 +1,4 @@
+# Python 3D 数据科学
 
 ![](img/cover.png)
 
@@ -23,42 +24,6 @@
 >
 > Tarun Narayanan Venkatachalam，Unstructured AI 工程师
 
-# Python 3D 数据科学
-
-作者：Florent Poux
-
-版权所有 © 2025 Florent Poux。保留所有权利。
-
-印刷于美国。
-
-由 O'Reilly Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O'Reilly 图书可购买用于教育、商业或销售推广用途。大多数图书也提供在线版本（[`oreilly.com`](http://oreilly.com)）。欲了解更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 corporate@oreilly.com。
-
-*   组稿编辑：Aaron Black
-*   开发编辑：Jill Leonard
-*   制作编辑：Elizabeth Faerm
-*   文字编辑：Charles Roumeliotis
-*   校对：Krsta Technology Solutions
-*   索引：BIM Creatives, LLC
-*   内页设计：David Futato
-*   封面设计：José Marzan Jr.
-*   插图：Kate Dullea
-*   2025 年 4 月：第一版
-
-# 第一版修订历史
-
-*   2025-04-09：首次发布
-
-有关发布详情，请参阅 [`oreilly.com/catalog/errata.csp?isbn=9781098161330`](http://oreilly.com/catalog/errata.csp?isbn=9781098161330)。
-
-O'Reilly 标志是 O'Reilly Media, Inc. 的注册商标。*《Python 3D 数据科学》*、封面图像及相关商业外观是 O'Reilly Media, Inc. 的商标。
-
-本书所表达的观点为作者个人观点，不代表出版商观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的损害责任。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-16133-0
-
-[LSI]
 
 # 前言
 
