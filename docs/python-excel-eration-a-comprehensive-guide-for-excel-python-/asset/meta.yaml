@@ -1,0 +1,1340 @@
+name: Python Excel-eration： A Comprehensive Guide For Excel Python Integration in
+  2024
+name_cn: Python Excel-eration：2024年 Excel Python 集成综合指南
+slug: python-excel-eration-a-comprehensive-guide-for-excel-python-
+toc:
+- - '#'
+  - Python Excel-eration
+- - '##'
+  - 目录
+- - '##'
+  - 第 1 章：面向 Excel 用户的 Python 入门
+- - '###'
+  - 理解 Python 的基础
+- - '###'
+  - 为什么 Python 对 2024 年的 Excel 用户至关重要
+- - '##'
+  - 设置您的环境：Python 与 Excel
+- - '##'
+  - Python 与 Excel 功能的关键差异
+- - '##'
+  - Python 用于 Excel 集成的库概览
+- - '###'
+  - Pandas：Python 与 Excel 集成的基石
+- - '###'
+  - OpenPyXL：通往 Excel 文件的门户
+- - '###'
+  - Xlrd 和 Xlwt：处理旧版 Excel 文件
+- - '###'
+  - XlsxWriter：富有艺术感的 Excel 文件创建
+- - '###'
+  - PyXLL：Python 与 Excel 用户界面之间的桥梁
+- - '###'
+  - XLWings：为 Python 和 Excel 插上翅膀
+- - '###'
+  - NumPy 和 SciPy：Excel 爱好者的科学计算
+- - '##'
+  - Excel 用户必备的 Python 概念
+- - '###'
+  - 变量和数据类型：Python 数据的 DNA
+- - '###'
+  - 列表和字典：组织你的数据
+- - '###'
+  - 控制结构：引导你的数据之旅
+- - '###'
+  - 函数和模块：可重用性的构建块
+- - '###'
+  - 异常处理：为意外情况做好准备
+- - '###'
+  - 文件操作：与 Excel 文件交互
+- - '###'
+  - 面向对象编程：复杂系统的蓝图
+- - '#'
+  - 面向对象编程（OOP）
+- - '#'
+  - Python 与 VBA：对比分析
+- - '##'
+  - 多功能性与性能：Python 的优势
+- - '##'
+  - 生态系统与社区：坚实的后盾
+- - '##'
+  - 易用性与兼容性：VBA 的熟悉感
+- - '##'
+  - 学习曲线与开发时间：平衡之道
+- - '##'
+  - 维护与可扩展性：为你的工作提供未来保障
+- - '##'
+  - 安全性与更新：紧跟现代标准
+- - '##'
+  - 集成能力：Python 的广泛触角
+- - '#'
+  - 介绍用于数据处理的 Pandas
+- - '##'
+  - Pandas 的精髓：数据处理者的梦想
+- - '##'
+  - DataFrame：核心特性
+- - '##'
+  - 使用 Pandas 精通数据处理
+- - '##'
+  - 代码示例
+- - '#'
+  - Read the Excel file
+- - '#'
+  - 'Filter data: selecting rows where ''Revenue'' is greater than 10000'
+- - '#'
+  - Write the filtered data to a new Excel file
+- - '##'
+  - 超越基础操作
+- - '##'
+  - 从 Excel 到 Pandas 的过渡
+- - '##'
+  - Pandas 在数据生态系统中的角色
+- - '##'
+  - 从 Excel 过渡到 Python：技巧与窍门
+- - '###'
+  - 拥抱 Python 思维方式
+- - '###'
+  - 弥合差距：Excel 作为垫脚石
+- - '###'
+  - 创建学习路线图
+- - '###'
+  - 在实践中学习
+- - '###'
+  - 示例脚本过渡
+- - '#'
+  - Define a list of prices
+- - '#'
+  - Define a discount factor
+- - '#'
+  - Apply the discount and calculate the total
+- - '###'
+  - 利用资源和社区
+- - '###'
+  - 集成工具和 IDE
+- - '###'
+  - 构建项目组合
+- - '###'
+  - 耐心和毅力
+- - '###'
+  - 保持与时俱进和适应性
+- - '##'
+  - 设定目标：用 Python 和 Excel 你能实现什么
+- - '##'
+  - 第 2 章：面向电子表格爱好者的 Python 基础
+- - '###'
+  - 与 Excel 用户相关的 Python 数据类型
+- - '###'
+  - 变量与操作：存储和操作数据
+- - '####'
+  - 持久变量：Python 脚本的核心
+- - '####'
+  - 动态类型：变量的灵活方法
+- - '####'
+  - 算术运算：数据操作的基础
+- - '####'
+  - 字符串操作：连接与格式化
+- - '####'
+  - 布尔运算：逻辑的实际应用
+- - '####'
+  - 列表和字典：数据存储的利器
+- - '###'
+  - Pandas 实现类 Excel 操作的强大功能
+- - '##'
+  - 融会贯通
+- - '##'
+  - 掌握 Python 条件语句以处理 Excel 任务
+- - '##'
+  - 利用 Python 循环增强 Excel 自动化
+- - '#'
+  - Assume 'sales_data.xlsx' contains monthly sales data
+- - '#'
+  - Convert the summary to a DataFrame and write back to Excel
+- - '#'
+  - Load the workbook and select the active sheet
+- - '#'
+  - Cell to check
+- - '#'
+  - Use a while loop to wait until the cell is non-empty
+- - '#'
+  - Perform some action once the cell contains data
+- - '#'
+  - For example, print the value
+- - '##'
+  - 掌握 Python 函数以简化 Excel 任务
+- - '#'
+  - Load the sales data
+- - '#'
+  - Aggregate sales by product
+- - '#'
+  - Sort the products by total sales in descending order
+- - '#'
+  - Return the top sellers
+- - '#'
+  - Call the function and save the report
+- - '#'
+  - Define a new column for discounted prices
+- - '#'
+  - Apply the discount to products over the threshold
+- - '##'
+  - 掌握 Python 中的错误与异常处理迷宫
+- - '#'
+  - 尝试加载 Excel 文件
+- - '#'
+  - 使用数据执行一些计算
+- - '#'
+  - 将处理后的数据保存到新的 Excel 文件
+- - '#'
+  - 可以在此处放置额外的验证规则
+- - '#'
+  - '...'
+- - '##'
+  - 掌握文件交互：Python 处理 Excel 文件的方式
+- - '#'
+  - 定义文件名列表
+- - '#'
+  - 创建一个空的 DataFrame 来保存所有数据
+- - '#'
+  - 循环遍历每个文件，读取数据，并将其追加到合并的 DataFrame 中
+- - '#'
+  - 将合并的数据写入新的 Excel 文件
+- - '##'
+  - 利用 Python 数据结构进行稳健的 Excel 数据分析
+- - '###'
+  - 列表：动态数组
+- - '#'
+  - 表示 Excel 列中销售数据的示例列表
+- - '#'
+  - 添加新月份的销售额
+- - '#'
+  - 计算平均月销售额
+- - '###'
+  - 字典：用于结构化数据的键值对
+- - '#'
+  - 用字典表示以月份为键的销售数据
+- - '#'
+  - 访问特定月份的销售额
+- - '##'
+  - 集合：用于唯一元素的无序集合
+- - '#'
+  - 表示唯一产品类别的集合
+- - '#'
+  - 添加一个新类别
+- - '#'
+  - 检查是否存在特定类别
+- - '##'
+  - 元组：用于固定数据的不可变序列
+- - '#'
+  - 表示单元格位置（行，列）的元组
+- - '#'
+  - 使用元组引用数据
+- - '##'
+  - 数据框：Excel-Python 交互的基石
+- - '#'
+  - 从字典创建数据框
+- - '#'
+  - 使用数据框方法计算总销售额
+- - '##'
+  - 探索 Python IDE 和文本编辑器以增强 Excel 工作流程
+- - '###'
+  - 选择合适的 IDE
+- - '#'
+  - PyCharm 与 Pandas 集成，用于快速检查数据框
+- - '#'
+  - 使用 VS Code 的 Git 集成提交更改
+- - '#'
+  - VS Code 中的终端命令
+- - '#'
+  - 来自 Jupyter Notebook 的代码片段，展示交互式开发
+- - '#'
+  - 直接在笔记本中绘制数据
+- - '###'
+  - 拥抱文本编辑器
+- - '##'
+  - 发挥 Python 的潜力：面向 Excel 用户的实用练习
+- - '###'
+  - 练习 1：从多个 Excel 文件自动导入数据
+- - '#'
+  - Excel 文件所在的目录
+- - '#'
+  - 遍历目录中的每个文件
+- - '#'
+  - 将每个文件读入 pandas 数据框并追加到 'all_data'
+- - '#'
+  - 将合并后的数据保存到新的 Excel 文件
+- - '###'
+  - 练习 2：清理和预处理 Excel 数据
+- - '#'
+  - 包含缺失值和不一致文本大小写的示例数据
+- - '#'
+  - 用列的平均值填充缺失的数值数据
+- - '#'
+  - 将文本条目标准化为标题大小写
+- - '###'
+  - 练习 3：数据分析 - 汇总销售数据
+- - '#'
+  - 假设 'all_data' 是一个包含 'Month' 和 'Sales' 列的销售数据数据框
+- - '#'
+  - 重命名列以使其更清晰
+- - '###'
+  - 练习 4：使用 Python 可视化数据
+- - '#'
+  - 绘制销售数据
+- - '##'
+  - 第三章：使用 Pandas 进行高级 Excel 操作
+- - '###'
+  - Pandas DataFrame：Excel 用户通往数据科学的门户
+- - '####'
+  - 理解 DataFrame 结构
+- - '#'
+  - Creating a simple DataFrame from a dictionary
+- - '####'
+  - 索引和选择数据
+- - '#'
+  - Accessing a column to view prices
+- - '#'
+  - Selecting rows using integer location (iloc)
+- - '####'
+  - 执行数据操作
+- - '#'
+  - Calculate total sales value for each product
+- - '####'
+  - 合并数据
+- - '#'
+  - Another DataFrame representing additional product data
+- - '#'
+  - Merging the two DataFrames on the 'Product' column
+- - '###'
+  - 利用 Pandas 实现 Excel 文件互操作性
+- - '####'
+  - 使用 Pandas 将 Excel 文件导入 Python
+- - '#'
+  - Importing an Excel file
+- - '#'
+  - Display the first few records
+- - '####'
+  - 将 DataFrame 导出到 Excel
+- - '#'
+  - Exporting a DataFrame to an Excel file
+- - '####'
+  - 高级 Excel 交互
+- - '#'
+  - Writing to multiple sheets in an Excel file using ExcelWriter
+- - '#'
+  - You can also add charts, conditional formatting, etc.
+- - '###'
+  - 精准数据雕刻：Pandas 中的过滤与选择技巧
+- - '####'
+  - 带条件的选择性数据提取
+- - '#'
+  - 筛选销售额大于 1000 的行
+- - '##'
+  - 组合多个条件
+- - '##'
+  - 利用`.query()`方法
+- - '##'
+  - 数据选择：切片与切块
+- - '##'
+  - 使用 Pandas 进行数据清洗技术
+- - '###'
+  - 识别和处理缺失值
+- - '###'
+  - 数据类型转换
+- - '###'
+  - 字符串操作
+- - '###'
+  - 删除重复项
+- - '###'
+  - 应用自定义函数
+- - '##'
+  - Pandas 中的高级数据操作
+- - '###'
+  - 数据透视表与聚合
+- - '###'
+  - 使用`groupby()`进行数据转换
+- - '###'
+  - 时间序列重采样
+- - '###'
+  - 窗口函数
+- - '###'
+  - 合并与连接 DataFrame
+- - '###'
+  - 数据透视与逆透视
+- - '##'
+  - 在 Pandas 中处理缺失数据
+- - '###'
+  - 识别缺失值
+- - '#'
+  - 检测缺失值
+- - '###'
+  - 移除缺失值
+- - '#'
+  - 删除包含任何缺失值的行
+- - '#'
+  - 删除包含任何缺失值的列
+- - '###'
+  - 填充缺失值
+- - '#'
+  - 用零填充缺失值
+- - '#'
+  - 用列的平均值填充缺失值
+- - '###'
+  - 插值
+- - '#'
+  - 使用线性方法插值缺失值
+- - '###'
+  - 前向填充与后向填充
+- - '#'
+  - 前向填充缺失值
+- - '#'
+  - 后向填充缺失值
+- - '###'
+  - 高级技巧：使用算法
+- - '#'
+  - 使用机器学习填充缺失值的伪代码
+- - '###'
+  - 评估影响
+- - '##'
+  - 在 Pandas 中合并、连接和拼接 Excel 数据
+- - '###'
+  - 合并：SQL 风格的连接
+- - '#'
+  - 基于键列合并 DataFrame
+- - '###'
+  - 连接：使用公共索引组合 DataFrame
+- - '#'
+  - 使用公共索引连接 DataFrame
+- - '###'
+  - 拼接：垂直或水平堆叠 DataFrame
+- - '#'
+  - 垂直拼接 DataFrame
+- - '#'
+  - 水平拼接 DataFrame
+- - '###'
+  - 组合策略
+- - '###'
+  - 示例：综合数据组装
+- - '#'
+  - 从 Excel 文件读取数据
+- - '#'
+  - 将销售数据与产品详情合并
+- - '#'
+  - 将合并后的数据与客户信息连接
+- - '###'
+  - 关键考虑因素
+- - '##'
+  - 在 Pandas 中分组和聚合数据
+- - '###'
+  - GroupBy：分割数据
+- - '#'
+  - 按地区分组销售数据
+- - '#'
+  - 计算各地区的总销售额
+- - '###'
+  - 聚合：应用函数
+- - '#'
+  - 对分组数据应用多个聚合函数
+- - '###'
+  - Transform：逐元素操作
+- - '#'
+  - 标准化每个组内的数据
+- - '###'
+  - 示例：销售业绩分析
+- - '#'
+  - 将 Excel 文件读入 DataFrame
+- - '#'
+  - 按“地区”和“销售代表”分组数据
+- - '#'
+  - 计算总销售额、平均交易规模和交易数量
+- - '###'
+  - 数据透视表：交叉制表
+- - '#'
+  - 创建数据透视表以按产品和地区汇总平均销售额
+- - '###'
+  - 关键考虑因素
+- - '##'
+  - 金融 Excel 数据的时间序列分析
+- - '###'
+  - 理解 Pandas 中的时间序列数据
+- - '#'
+  - Importing necessary libraries
+- - '#'
+  - Reading an Excel file into a DataFrame
+- - '###'
+  - 重采样和频率转换
+- - '#'
+  - Resampling to get annual averages
+- - '###'
+  - 滚动窗口计算
+- - '#'
+  - Calculating a 30-day moving average of stock prices
+- - '###'
+  - 时间序列分解
+- - '#'
+  - Decomposing the stock price time series
+- - '###'
+  - 使用 ARIMA 模型进行预测
+- - '#'
+  - Fitting an ARIMA model
+- - '###'
+  - 示例：分析季度收益报告
+- - '#'
+  - Loading the earnings data
+- - '#'
+  - Resampling to get quarterly averages
+- - '#'
+  - Forecasting next quarter's earnings
+- - '###'
+  - 可视化：让数据生动起来
+- - '#'
+  - Plotting the stock price data
+- - '##'
+  - 为 Excel 用户优化 Pandas 代码
+- - '###'
+  - 向量化优于迭代
+- - '#'
+  - Non-optimized iteration
+- - '#'
+  - Optimized vectorization
+- - '###'
+  - 高效的数据类型
+- - '#'
+  - Convert to smaller integer type
+- - '#'
+  - Convert repeated text to categorical
+- - '###'
+  - 选择性加载数据
+- - '#'
+  - Load only specific columns
+- - '###'
+  - 使用 Chunksize 处理大型数据集
+- - '###'
+  - 使用 apply()避免循环
+- - '#'
+  - Using apply() with a custom function
+- - '###'
+  - Pandas 函数：at(), iat(), loc(), iloc()
+- - '###'
+  - 示例：优化财务报告分析
+- - '#'
+  - Group by Date and sum the Revenues, then calculate Taxed Revenue
+- - '###'
+  - 分析和计时代码
+- - '##'
+  - 第 4 章：数据分析和可视化
+- - '###'
+  - NumPy 数组在数据分析中的强大功能
+- - '###'
+  - 创建 NumPy 数组
+- - '#'
+  - 从列表创建 NumPy 数组
+- - '#'
+  - 使用内置函数创建日期范围
+- - '###'
+  - 数组操作
+- - '#'
+  - 算术运算
+- - '#'
+  - 统计计算
+- - '#'
+  - 逻辑运算
+- - '###'
+  - 多维数组
+- - '#'
+  - 创建一个二维数组来表示金融时间序列
+- - '#'
+  - 访问特定元素（类似于 Excel 的单元格引用）
+- - '#'
+  - 访问第二行第三列的值
+- - '###'
+  - 用于数据分析的 NumPy
+- - '#'
+  - 使用 NumPy 模拟股票价格
+- - '#'
+  - 线性代数运算
+- - '#'
+  - 通过方差-协方差矩阵进行投资组合优化
+- - '###'
+  - 从 Excel 过渡到 NumPy
+- - '##'
+  - 面向 Excel 用户的 Python 基础统计分析
+- - '###'
+  - 使用 Pandas 进行描述性统计
+- - '#'
+  - 将数据读入 Pandas DataFrame
+- - '#'
+  - 计算均值、中位数和众数
+- - '#'
+  - 生成描述性统计摘要
+- - '###'
+  - 相关性与协方差
+- - '#'
+  - 计算两列之间的相关性
+- - '#'
+  - 计算两列之间的协方差
+- - '###'
+  - 概率分布
+- - '#'
+  - 计算正态分布的概率密度函数 (PDF)
+- - '#'
+  - 计算累积分布函数 (CDF) 值
+- - '###'
+  - 假设检验
+- - '#'
+  - 对两个独立样本进行 t 检验
+- - '###'
+  - 使用 Matplotlib 进行可视化
+- - '#'
+  - 创建 'Revenue' 列的直方图
+- - '##'
+  - 使用 Matplotlib 和 Seaborn 进行数据可视化
+- - '###'
+  - 深入了解 Matplotlib
+- - '#'
+  - 用于绘图的数据
+- - '#'
+  - 创建折线图
+- - '###'
+  - 探索 Seaborn 的增强功能
+- - '#'
+  - Python 数据可视化与高级分析
+- - '##'
+  - 使用 Seaborn 进行数据可视化
+- - '#'
+  - Setting the theme for Seaborn plots
+- - '#'
+  - Creating a boxplot to show distributions with respect to categories
+- - '###'
+  - 比较可视化
+- - '#'
+  - Creating a violin plot to compare sales distributions
+- - '###'
+  - 使用配对图进行多方面分析
+- - '#'
+  - Creating a pair plot to visualize relationships between multiple variables
+- - '###'
+  - 时间序列可视化
+- - '#'
+  - Plotting time series data with Matplotlib
+- - '###'
+  - 自定义与主题
+- - '#'
+  - Customizing plots with Seaborn's themes
+- - '##'
+  - 使用 Plotly 创建交互式仪表板
+- - '###'
+  - 使用 Plotly 实现交互性
+- - '#'
+  - Sample data
+- - '#'
+  - Creating an interactive scatter plot
+- - '###'
+  - 构建综合仪表板
+- - '#'
+  - Sample data
+- - '#'
+  - Creating a figure with secondary y-axis
+- - '#'
+  - Adding traces
+- - '#'
+  - Add figure title
+- - '#'
+  - Set x-axis title
+- - '#'
+  - Set y-axes titles
+- - '###'
+  - 仪表板自定义
+- - '#'
+  - Customizing the dashboard layout
+- - '###'
+  - 实时数据源
+- - '#'
+  - Example of real-time data feed (pseudo-code for illustration purposes)
+- - '#'
+  - This would be a part of a larger application where data is updated periodically
+- - '###'
+  - 共享与协作
+- - '##'
+  - 使用 SciPy 进行高级数据分析
+- - '##'
+  - 预测性 Excel 模型的机器学习基础
+- - '##'
+  - Excel 数据集的聚类与分类
+- - '##'
+  - 基于 Excel 数据的回归分析预测
+- - '##'
+  - 使用 Geopandas 对 Excel 数据进行地理可视化
+- - '##'
+  - 使用 Python 自定义和自动化 Excel 图表创建
+- - '##'
+  - 第 5 章：用于 Excel 和 Python 的集成开发环境 (IDE)
+- - '###'
+  - 流行 Python IDE 及其功能概述
+- - '##'
+  - 为 Python 和 Excel 集成设置 IDE
+- - '#'
+  - Create a DataFrame with test data
+- - '#'
+  - Write the DataFrame to an Excel file
+- - '#'
+  - Read the Excel file into a new DataFrame
+- - '#'
+  - Print the DataFrame to verify the contents
+- - '##'
+  - 调试用于 Excel 自动化的 Python 代码
+- - '#'
+  - Example log messages
+- - '##'
+  - Excel 和 Python 项目的版本控制
+- - '#'
+  - Initializing a Git repository
+- - '#'
+  - Adding files to the repository
+- - '#'
+  - Committing changes with a descriptive message
+- - '#'
+  - Pushing changes to a remote server for collaboration
+- - '##'
+  - 定制开发环境以提高生产力
+- - '#'
+  - A sample script to set up a new Python project with virtual environment
+- - '##'
+  - 通过 IDE 插件集成 Python 与 Excel
+- - '##'
+  - IDE 中高效编码实践的技巧
+- - '##'
+  - 使用 Jupyter Notebooks 进行交互式数据分析
+- - '##'
+  - 面向团队 Excel 项目的协作开发
+- - '##'
+  - 为 Excel 应用组织好您的 Python 代码
+- - '##'
+  - 第 6 章：使用 Python 自动化 Excel 任务
+- - '###'
+  - 自动化简介：概念与工具
+- - '##'
+  - 使用 `win32com` 访问 Excel 应用程序
+- - '##'
+  - 自动化数据录入和格式化任务
+- - '#'
+  - Writing data to a range of cells
+- - '#'
+  - Save and close the workbook
+- - '#'
+  - Format the header row
+- - '#'
+  - Apply conditional formatting for values greater than a threshold
+- - '##'
+  - 使用 Python 创建 Excel 函数和宏
+- - '##'
+  - 为周期性 Excel 任务调度 Python 脚本
+- - '#'
+  - Schedule the job every weekday at 8:00 am
+- - '##'
+  - 用于实时 Excel 更新的事件驱动自动化
+- - '##'
+  - Python 中的事件驱动自动化
+- - '##'
+  - 自动化任务的错误处理和日志记录
+- - '##'
+  - 自动化 Excel 时的安全考虑
+- - '##'
+  - Python Excel 自动化中的性能优化
+- - '##'
+  - 案例研究：真实世界的自动化示例
+- - '###'
+  - 案例研究 1：零售巨头的财务报告自动化
+- - '###'
+  - 案例研究 2：制造企业的供应链优化
+- - '###'
+  - 案例研究 3：电子商务平台的客户服务提升
+- - '##'
+  - 第 7 章：Excel 与数据库和 Web API 的集成
+- - '###'
+  - 面向 Excel 用户的数据库基础
+- - '###'
+  - 关系数据库与 SQL
+- - '#'
+  - Excel 用户与 SQL 查询的相似性
+- - '##'
+  - Python 在数据库管理中的作用
+- - '##'
+  - 案例研究：为 Excel 自动化数据库报告
+- - '##'
+  - 将 Excel 与数据库集成
+- - '##'
+  - 安全性和数据完整性
+- - '#'
+  - 使用 Python 将 Excel 连接到 SQL 数据库
+- - '##'
+  - 建立连接
+- - '#'
+  - Define the connection string.
+- - '#'
+  - Establish the connection to the database.
+- - '##'
+  - 从 Excel 执行查询
+- - '#'
+  - Create a cursor object using the connection.
+- - '#'
+  - Execute a query.
+- - '#'
+  - Fetch the results and print them.
+- - '##'
+  - 自动化数据传输
+- - '#'
+  - Execute the query and store the result in a DataFrame.
+- - '#'
+  - Load the DataFrame into an Excel workbook.
+- - '##'
+  - 参数化查询以提高效率
+- - '#'
+  - Parameterized query with placeholders.
+- - '##'
+  - 维护数据完整性
+- - '#'
+  - 从 RESTful API 提取数据到 Excel
+- - '##'
+  - 为 API 交互做准备
+- - '#'
+  - 提取与结构化 API 数据
+- - '#'
+  - Convert the JSON data into a pandas DataFrame.
+- - '#'
+  - Preview the first few rows of the DataFrame.
+- - '#'
+  - 自动化数据提取至 Excel
+- - '#'
+  - Save the DataFrame into an Excel workbook.
+- - '#'
+  - 参数化与分页
+- - '#'
+  - Handle pagination if necessary.
+- - '#'
+  - 安全与身份验证
+- - '#'
+  - 集成流程总结
+- - '#'
+  - 自动化 Excel 与外部源之间的数据同步
+- - '##'
+  - Python 在数据同步中的作用
+- - '##'
+  - 实现计划同步
+- - '##'
+  - 编写同步操作脚本
+- - '##'
+  - 示例 Python 脚本
+- - '#'
+  - Connect to the database.
+- - '#'
+  - Query data from the database.
+- - '#'
+  - Load the existing Excel file.
+- - '#'
+  - Write the new data to a specific sheet.
+- - '#'
+  - Save the updated Excel file.
+- - '#'
+  - API 请求的身份验证以实现安全数据传输
+- - '##'
+  - OAuth：API 身份验证的标准
+- - '##'
+  - 在 Python 中为 Excel 实现 OAuth
+- - '##'
+  - OAuth 示例 Python 脚本
+- - '#'
+  - Define client credentials from registered application.
+- - '#'
+  - Create a session.
+- - '#'
+  - Get token for the session.
+- - '#'
+  - Use the token to make authenticated requests.
+- - '#'
+  - Assuming response is in JSON format and has a key 'data' containing our desired
+    information.
+- - '#'
+  - Now you can use this data to update your Excel file as needed.
+- - '##'
+  - 安全传输的关键要点
+- - '##'
+  - 将 JSON 和 XML 数据解析为 Excel 格式
+- - '###'
+  - 深入数据格式
+- - '###'
+  - JSON 解析的艺术
+- - '#'
+  - Load JSON data into a Python dictionary.
+- - '#'
+  - Convert the dictionary to a pandas DataFrame.
+- - '#'
+  - Export the DataFrame to an Excel file.
+- - '###'
+  - XML：驾驭层次结构
+- - '#'
+  - Load XML data as an ElementTree object.
+- - '#'
+  - Parse the XML into a list of dictionaries.
+- - '#'
+  - Convert the list to a pandas DataFrame.
+- - '#'
+  - Export the DataFrame to an Excel file.
+- - '###'
+  - 解析时的关键考虑因素
+- - '##'
+  - 结论
+- - '##'
+  - 处理大数据：Excel 和 Python 最佳实践
+- - '###'
+  - 拥抱大数据挑战
+- - '###'
+  - Python 来救援
+- - '###'
+  - 大数据管理策略
+- - '###'
+  - 最佳实践示例
+- - '#'
+  - Read in large CSV file with Dask DataFrame
+- - '#'
+  - Perform operations similar to Pandas but on a larger scale
+- - '#'
+  - Convert result to Pandas DataFrame for further analysis or exporting to Excel
+- - '##'
+  - 结论
+- - '##'
+  - 利用云服务进行 Excel 数据分析
+- - '##'
+  - 面向高级 Excel 用户的 NoSQL 数据库简介
+- - '###'
+  - 将 Excel 与 NoSQL 连接
+- - '###'
+  - 真实案例：用于客户数据的文档存储
+- - '###'
+  - 查询 NoSQL 数据库
+- - '###'
+  - 可扩展性和性能
+- - '###'
+  - 集成挑战
+- - '###'
+  - 安全考虑
+- - '###'
+  - Excel 和 NoSQL 的未来
+- - '##'
+  - 为 Excel 报告构建迷你数据仓库
+- - '##'
+  - 第 8 章：使用 Python 的 Excel 加载项
+- - '###'
+  - 理解 Excel 加载项及其用途
+- - '###'
+  - 为加载项开发设置 Python 环境
+- - '#'
+  - Python 环境搭建与 Excel 插件开发
+- - '##'
+  - 使用 Python 插件创建自定义功能
+- - '###'
+  - 示例：线性回归插件
+- - '##'
+  - 插件打包与分发
+- - '##'
+  - 导航分发流程
+- - '##'
+  - 为最终用户提供安装指南
+- - '##'
+  - 维护和更新您的加载项
+- - '##'
+  - 确保安全和合规性
+- - '##'
+  - 促进反馈和支持
+- - '##'
+  - 结论：您的 Python Excel 加载项的最后润色
+- - '##'
+  - Excel 加载项的用户界面考虑因素
+- - '##'
+  - 确保加载项与不同 Excel 版本的兼容性
+- - '##'
+  - Python 加载项的安全影响
+- - '##'
+  - 测试和调试加载项的最佳实践
+- - '###'
+  - 设计测试用例：保证的蓝图
+- - '###'
+  - 自动化测试：代码质量的哨兵
+- - '##'
+  - 单元测试：剖析功能
+- - '##'
+  - 集成测试：组件的交响乐
+- - '##'
+  - 调试策略：问题解决的艺术
+- - '##'
+  - 日志记录：执行过程的编年史
+- - '##'
+  - 用户测试：用户体验的熔炉
+- - '##'
+  - 结语：可靠性的巅峰
+- - '##'
+  - 8.9 案例研究：成功的 Excel Python 加载项
+- - '##'
+  - 8.10 Excel 加载项开发的未来趋势
+- - '##'
+  - 第 9 章：直接集成：PY 函数
+- - '###'
+  - 加入 Microsoft 365 Insider 计划
+- - '####'
+  - 成为 Insider 的好处
+- - '####'
+  - 加入计划的步骤
+- - '###'
+  - 在 Excel for Windows 中启用 Beta Channel
+- - '####'
+  - 激活 Beta Channel
+- - '####'
+  - 拥抱高级功能
+- - '##'
+  - PY 函数的语法和参数
+- - '###'
+  - PY 函数的语法
+- - '####'
+  - 第一个参数：`python_code`
+- - '####'
+  - 第二个参数：`return_type`
+- - '###'
+  - 使用 `xl()` 函数进行引用
+- - '####'
+  - 示例：简单加法
+- - '####'
+  - 示例：将 DataFrame 作为 Python 对象返回
+- - '##'
+  - 在 Excel 中使用 Python 进行简单计算
+- - '###'
+  - 执行基本算术运算
+- - '###'
+  - 利用 Python 函数进行计算
+- - '###'
+  - 聚合数据
+- - '###'
+  - 条件逻辑和比较
+- - '###'
+  - 超越基础
+- - '##'
+  - 在 Python 中引用 Excel 区域
+- - '###'
+  - 理解 `xl()` 函数
+- - '###'
+  - 引用 Excel 区域
+- - '###'
+  - 区域中的标题
+- - '###'
+  - 动态区域引用
+- - '###'
+  - 利用 Excel 的命名区域
+- - '###'
+  - 将区域与 Python 操作集成
+- - '##'
+  - 处理 Python 和 Excel 数据类型
+- - '###'
+  - 从 Excel 到 Python
+- - '###'
+  - 数据类型转换
+- - '###'
+  - 处理列表和数组
+- - '###'
+  - 使用字典
+- - '###'
+  - 日期和时间
+- - '###'
+  - 布尔值
+- - '##'
+  - 理解 Python 单元格和编辑体验
+- - '###'
+  - Python 单元格：通往高级分析的门户
+- - '###'
+  - Python 单元格中的编辑体验
+- - '###'
+  - 与 Python 单元格交互
+- - '###'
+  - 导航 Python 和 Excel 的协同
+- - '###'
+  - Python 输出菜单
+- - '###'
+  - 错误处理和诊断
+- - '##'
+  - 在 Excel 中编写和组织 Python 代码的最佳实践
+- - '###'
+  - 构建清晰的 Python 代码
+- - '###'
+  - 添加注释以提供上下文
+- - '#'
+  - Python 在 Excel 中的最佳实践
+- - '##'
+  - 代码结构与注释
+- - '#'
+  - 计算第一列的平均值
+- - '##'
+  - 命名约定与一致性
+- - '##'
+  - 利用 Python 函数
+- - '##'
+  - 数据流与依赖管理
+- - '##'
+  - 错误检查与处理
+- - '#'
+  - 尝试将输入转换为 DataFrame
+- - '##'
+  - 版本控制与变更管理
+- - '##'
+  - 测试与验证
+- - '##'
+  - 文档与知识共享
+- - '##'
+  - 使用 Power Query 将数据导入 Python
+- - '#'
+  - 使用 xl() 函数从 Excel 导入数据
+- - '##'
+  - 使用 Python 函数进行数据清理
+- - '#'
+  - 假设 sales_data 是从 Excel 获取的 pandas DataFrame
+- - '#'
+  - 检测缺失值
+- - '#'
+  - 用占位符填充缺失值
+- - '#'
+  - 删除重复条目，保留第一次出现的记录
+- - '#'
+  - 标准化电话号码格式
+- - '##'
+  - 第 10 章：使用 PY 函数进行复杂操作
+- - '###'
+  - PyFun
+- - '###'
+  - 示例 1：分析和可视化销售数据
+- - '###'
+  - 示例 2：分析客户满意度调查数据
+- - '###'
+  - 8. 错误处理
+- - '###'
+  - 9. 共享与协作
+- - '###'
+  - 示例 3：分析股票市场表现
+- - '###'
+  - 示例 4：分析和可视化地理销售数据
+- - '###'
+  - 结论：充分利用 Python in Excel 的潜力
+- - '##'
+  - 第 11 章：处理大型 Excel 数据集
+- - '###'
+  - Excel 中大型数据集的挑战
+- - '###'
+  - 使用 Python 处理超出 Excel 行限制的数据
+- - '#'
+  - 在此处执行数据处理操作
+- - '#'
+  - 将块重新组合成单个 DataFrame
+- - '#'
+  - 假设 'large_df' 是包含大型数据集的 DataFrame
+- - '#'
+  - 按 'Region' 和 'Month' 对数据进行分组，然后计算 'Sales' 的总和
+- - '#'
+  - 将聚合后的数据写入新的 Excel 文件
+- - '##'
+  - 使用 HDF5 进行高效的数据存储与检索
+- - '#'
+  - Create a new HDF5 file
+- - '#'
+  - Assume 'df_large' is a large DataFrame containing the trade data
+- - '#'
+  - Convert the DataFrame to a HDF5 dataset within the file
+- - '#'
+  - Reading a specific portion of the data by date range
+- - '#'
+  - Access the 'trade_data' dataset
+- - '#'
+  - Assume we have functions to convert date ranges to dataset indices
+- - '#'
+  - Retrieve the specified range of data
+- - '#'
+  - Convert the subset back to a DataFrame for analysis
+- - '##'
+  - 使用 Dask 进行 Excel 数据的并行处理技术
+- - '#'
+  - Assume 'meteorological_large.csv' is a large CSV file with wind data
+- - '#'
+  - Load the CSV file as a Dask DataFrame
+- - '#'
+  - Perform a groupby operation to calculate average wind speed by year
+- - '#'
+  - Convert the Dask DataFrame back to a Pandas DataFrame for final operations
+- - '#'
+  - Export the result to an Excel file
+- - '##'
+  - 压缩与内存使用优化
+- - '#'
+  - Path to the original Excel file
+- - '#'
+  - Path to the compressed file
+- - '#'
+  - Compress the Excel file using gzip
+- - '#'
+  - Load a large dataset into a Pandas DataFrame
+- - '#'
+  - Optimize memory usage by converting object types to category types
+- - '#'
+  - and downcasting numerical columns
+- - '#'
+  - Compare memory usage before and after optimization
+- - '##'
+  - 大型 Excel 文件的增量处理
+- - '#'
+  - Define the chunk size
+- - '#'
+  - Create an empty DataFrame to store aggregated results
+- - '#'
+  - Process the Excel file incrementally
+- - '#'
+  - Perform data processing on the chunk
+- - '#'
+  - Combine the processed chunk with the aggregated results
+- - '#'
+  - After processing all chunks, aggregated_df contains the full processed dataset
+- - '#'
+  - Example of processing large Excel files line by line
+- - '#'
+  - Store or output the processed line as needed
+- - '##'
+  - 数据分区与分块策略
+- - '#'
+  - 构建可扩展的 Excel 数据处理流水线
+- - '##'
+  - 数据分区与分块
+- - '###'
+  - 使用 SQLite 进行数据分区
+- - '#'
+  - Connect to an SQLite database (or any other database of your choice)
+- - '#'
+  - Define the partitioning criteria - for instance, by year
+- - '#'
+  - Create an empty DataFrame to hold aggregated results
+- - '#'
+  - Loop through the defined years to partition the data
+- - '#'
+  - Close the database connection
+- - '#'
+  - aggregated_results now contains the combined processed data from all years
+- - '###'
+  - 使用 Dask 进行数据分块
+- - '#'
+  - Read a CSV file into a Dask DataFrame
+- - '#'
+  - Define a function to process each partition
+- - '#'
+  - Apply the function to each partition of the Dask DataFrame
+- - '#'
+  - Compute the result to get a final Pandas DataFrame
+- - '##'
+  - 构建可扩展的 Excel 数据处理流水线
+- - '###'
+  - 1. 数据摄入
+- - '###'
+  - 2. 数据处理与转换
+- - '###'
+  - 3. 数据存储
+- - '###'
+  - 4. 分析与计算
+- - '###'
+  - 5. 可视化与报告
+- - '###'
+  - 6. 自动化与编排
+- - '#'
+  - Establish a connection to a SQL database
+- - '#'
+  - Use Pandas to read data from SQL to a DataFrame
+- - '#'
+  - Perform some data transformations
+- - '#'
+  - Perform analysis, e.g., total sales by product category
+- - '#'
+  - Export the analysis result to an Excel file
+- - '#'
+  - 高效合并多个 Excel 工作簿
+- - '##'
+  - 1. 识别工作簿
+- - '##'
+  - 2. 读取数据
+- - '##'
+  - 3. 数据对齐
+- - '##'
+  - 4. 连接
+- - '##'
+  - 5. 数据完整性检查
+- - '##'
+  - 6. 输出到新工作簿
+- - '#'
+  - Define the directory where the workbooks are stored
+- - '#'
+  - List all Excel files in the directory
+- - '#'
+  - Initialize an empty list to store DataFrames
+- - '#'
+  - Read each workbook and append the DataFrame to the list
+- - '#'
+  - Concatenate all DataFrames into one
+- - '#'
+  - Perform any necessary data integrity checks
+- - '#'
+  - For example, check for duplicates
+- - '#'
+  - Write the combined DataFrame to a new Excel workbook
+- - '#'
+  - 案例研究：管理大规模 Excel 项目
+- - '#'
+  - 第 12 章：商业环境中的 Python 与 Excel
+- - '##'
+  - 利用 Python 和 Excel 增强商业智能
+- - '##'
+  - 使用 Python 进行风险评估和财务建模
+- - '##'
+  - 满足组织需求的定制报告解决方案
+- - '##'
+  - 构建 Python 驱动的 Excel KPI 仪表板
+- - '##'
+  - Excel 和 Python 在数据治理中的作用
+- - '##'
+  - 团队成员的培训和资源
+- - '##'
+  - 未来展望：企业环境中的 Excel 和 Python
+- - '##'
+  - 持续学习与发展的资源
+- - '###'
+  - 在线教程与课程
+- - '###'
+  - 书籍
+- - '###'
+  - 在线论坛与社区
+- - '###'
+  - 文档与官方指南
+- - '###'
+  - 交互式平台
+- - '###'
+  - YouTube 频道
+- - '##'
+  - 预期未来更新与社区参与
+- - '###'
+  - 了解更新信息
+- - '###'
+  - 参与 Beta 测试
+- - '###'
+  - 社区贡献
+- - '###'
+  - 社交网络与活动
+- - '###'
+  - 与 Python 社区的互动
+- - '##'
+  - Python 社区与协作
+- - '##'
+  - 反馈与支持渠道
+- - '##'
+  - 展望未来
+- - '##'
+  - Guido van Rossum 和 Python 社区领袖的寄语
+- - '###'
+  - Guido van Rossum 的思考
+- - '###'
+  - Python 社区的声音
