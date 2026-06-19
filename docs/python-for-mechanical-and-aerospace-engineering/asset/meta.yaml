@@ -1,0 +1,98 @@
+name: Python for Mechanical and Aerospace Engineering
+name_cn: 机械与航空航天工程的 Python
+slug: python-for-mechanical-and-aerospace-engineering
+toc:
+- - '#'
+  - 面向机械与航空航天工程的 Python
+- - '##'
+  - 目录
+- - '##'
+  - 第 1 章：Python 简介
+- - '###'
+  - 下载 Python
+- - '###'
+  - 下载 Python 包
+- - '###'
+  - Python 基础
+- - '##'
+  - 数据抓取与 Excel 处理
+- - '###'
+  - 表格数据解析
+- - '###'
+  - 完整函数实现
+- - '###'
+  - 使用 Openpyxl 与 Excel 交互
+- - '###'
+  - 数据类型转换与文件保存
+- - '###'
+  - Windows 用户注意事项
+- - '###'
+  - 主程序
+- - '###'
+  - 总结
+- - '###'
+  - 完整代码
+- - '###'
+  - 资源
+- - '##'
+  - 第八章：建模相机快门效应
+- - '###'
+  - 引言
+- - '###'
+  - 导入
+- - '###'
+  - 正文
+- - '###'
+  - 总结
+- - '###'
+  - 完整代码
+- - '###'
+  - 参考文献
+- - '##'
+  - 第 9 章：使用 Pweave 撰写报告
+- - '###'
+  - 引言
+- - '###'
+  - 导入
+- - '###'
+  - 正文
+- - '###'
+  - 总结
+- - '###'
+  - 完整代码
+- - '###'
+  - 参考文献
+- - '#'
+  - 结语
+- - '#'
+  - 关于作者
+- - '#'
+  - 法律声明
+- - '##'
+  - Python 框架
+- - '##'
+  - 封面
+- - '##'
+  - BeautifulSoup4
+- - '##'
+  - Matplotlib
+- - '##'
+  - MATLAB
+- - '##'
+  - Numpy
+- - '##'
+  - Openpyxl
+- - '##'
+  - Pillow
+- - '##'
+  - Pint
+- - '##'
+  - Pweave
+- - '##'
+  - PyAstronomy
+- - '##'
+  - Requests
+- - '##'
+  - Tkinter
+- - '##'
+  - Rolling-Shutter-Effect-Python
