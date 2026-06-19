@@ -1,0 +1,5069 @@
+- fmt: '![](image_rsrc29A.jpg)
+
+
+    # Python for Jurimetrics: Legal Analytics, AI, and Data Science for Lawyers
+
+
+    Author: Leandro Calado Ferreira
+
+
+    ![](image_rsrc29B.jpg)
+
+
+    ## [Python for Jurimetrics](#c0.xhtml)
+
+
+    ### [Chapter 1: Introduction](#c28Z.xhtml)
+
+
+    #### [What is Jurimetrics?](#c28Z.xhtml_a1BS)
+
+
+    #### [Influence of the Associação Brasileira de Jurimetria (ABJ) and "R para Jurimetria"](#c28Z.xhtml_a1BU)
+
+
+    #### [Why Python for Jurimetrics?](#c28V.xhtml)
+
+
+    #### [Who Is This Book For?](#c28R.xhtml)
+
+
+    #### [Structure of the Book](#c28K.xhtml)
+
+
+    #### [Next Step: Chapter 2 - Introduction to Jurimetrics](#c28F.xhtml)
+
+
+    ### [Chapter 2: Introduction to Jurimetrics](#c28B.xhtml)
+
+
+    #### [2.1 What is Jurimetrics?](#c28B.xhtml_a1FR)
+
+
+    #### [2.2 Types of Studies in Jurimetrics](#c287.xhtml)
+
+
+    #### [2.3 Study 1: Criminal Chambers Analysis](#c283.xhtml)
+
+
+    ##### [Context](#c27Z.xhtml)
+
+
+    ##### [Findings](#c27V.xhtml)
+
+
+    ##### [Data Visualization](#c27R.xhtml)
+
+
+    #### [2.4 Study 2: Specialization of Business Courts](#c27K.xhtml)
+
+
+    ##### [2.4.1 Contextualization](#c27F.xhtml)
+
+
+    ##### [2.4.2 Additional Challenge: Hidden Figures](#c27B.xhtml)
+
+
+    ##### [2.4.3 Revisiting Complexity](#c277.xhtml)
+
+
+    #### [2.5 Study 3: CAPTCHAs in Legal Data Access](#c273.xhtml)
+
+
+    ##### [Overview](#c26Z.xhtml)
+
+
+    ##### [Addressing CAPTCHAs in Legal Research](#c26V.xhtml)
+
+
+    ##### [Example: Using OCR to Solve Text-Based CAPTCHAs](#c26R.xhtml)
+
+
+    #### [2.6 Caution in Jurimetric Research](#c26K.xhtml)
+
+
+    #### [2.7 Course Organization](#c26F.xhtml)
+
+
+    #### [2.8 Necessary Setup for the Course](#c26B.xhtml)
+
+
+    ##### [2.8.1 Required Python Packages](#c267.xhtml)
+
+
+    ##### [2.8.2 Setting Up Selenium for Web Scraping](#c263.xhtml)
+
+
+    ##### [2.8.3 Configuring Tesseract for CAPTCHA Processing](#c25Z.xhtml)
+
+
+    #### [2.9 Assignments and Exercises (Estimated Time: 30 Minutes)](#c25V.xhtml)
+
+
+    ##### [2.9.1 Exercise 1: Analyzing Court Decisions](#c25R.xhtml)
+
+
+    ###### [Dataset Sample (CSV format)](#c25R.xhtml_a1CH)
+
+
+    ##### [2.9.2 Exercise 2: Scraping Court Data](#c25K.xhtml)
+
+
+    ##### [2.9.3 Exercise 3: CAPTCHA Text Extraction](#c25F.xhtml)
+
+
+    #### [Summary of Chapter 2](#c25B.xhtml)
+
+
+    #### [Next Steps: Chapter 3 - Importing Legal Data](#c257.xhtml)
+
+
+    ### [Chapter 3 - Importing Legal Data](#c253.xhtml)
+
+
+    #### [3.0.1 Setup](#c253.xhtml_a1BW)
+
+
+    ##### [Setting Up the Environment](#c24Z.xhtml)
+
+
+    #### [3.1 Pipe Operator in Data Processing](#c24V.xhtml)
+
+
+    ##### [3.1.1 Recipe-Style Data Processing](#c24R.xhtml)
+
+
+    #### [3.2 Using the inspect Module](#c24K.xhtml)
+
+
+    #### [3.3 Web Scraping with requests, xml2, and BeautifulSoup](#c24F.xhtml)
+
+
+    ##### [3.3.1 GET and POST Requests](#c24B.xhtml)
+
+
+    ##### [3.3.2 Exercises](#c247.xhtml)
+
+
+    ##### [3.3.3 Handling Sessions and Cookies](#c243.xhtml)
+
+
+    ##### [3.3.4 Additional Functions in requests](#c23Z.xhtml)
+
+
+    ##### [3.3.5 Key Functions in BeautifulSoup](#c23V.xhtml)
+
+
+    ##### [3.3.6 Using CSS Selectors and XPath](#c23R.xhtml)
+
+
+    #### [3.4 Best Practices for Web Scraping](#c23K.xhtml)
+
+
+    ##### [3.4.1 Initial Considerations](#c23F.xhtml)
+
+
+    #### [3.5 Listing Legal Cases](#c23B.xhtml)
+
+
+    #### [3.6 Using ESAJ to List Cases](#c237.xhtml)
+
+
+    ##### [3.6.1 Searching by Keywords](#c233.xhtml)
+
+
+    ##### [3.6.2 Searching by Dates](#c22Z.xhtml)
+
+
+    ##### [3.6.3 Case Classification Tables](#c22V.xhtml)
+
+
+    ##### [3.6.4 Automating Case Downloads](#c22R.xhtml)
+
+
+    ##### [3.6.5-3.6.7 Data Cleaning and Exercises](#c22K.xhtml)
+
+
+    #### [3.7 Extracting Data from DJE](#c22F.xhtml)
+
+
+    ##### [3.7.1 Exercise](#c22B.xhtml)
+
+
+    #### [3.8 Downloading Legal Documents](#c227.xhtml)
+
+
+    #### [3.9 Processing Legal Documents](#c223.xhtml)
+
+
+    ##### [3.9.1 Parsing CPOSG](#c21Z.xhtml)
+
+
+    #### [3.10 Using abjutils](#c21V.xhtml)
+
+
+    #### [3.11 Summary](#c21R.xhtml)
+
+
+    ### [Chapter 4 - Data Transformation 1](#c21K.xhtml)
+
+
+    #### [4.0.1 Setup](#c21K.xhtml_a1DX)
+
+
+    ##### [Installing Required Libraries](#c21F.xhtml)
+
+
+    ##### [Loading Libraries and Setting Up the Environment](#c21B.xhtml)
+
+
+    #### [4.1 Review of Data Transformation Concepts](#c217.xhtml)
+
+
+    #### [4.2 Handling Dates with Python''s datetime Library](#c213.xhtml)
+
+
+    ##### [Parsing and Formatting Dates](#c20Z.xhtml)
+
+
+    ##### [Calculating Time Differences](#c20V.xhtml)
+
+
+    ##### [4.2.1 Exercises](#c20R.xhtml)
+
+
+    #### [4.3 Text Processing with Regular Expressions and string Methods](#c20K.xhtml)
+
+
+    ##### [4.3.1 Basic Rules for Handling Legal Text Data](#c20F.xhtml)
+
+
+    ##### [4.3.2 Functions for Handling Text](#c20B.xhtml)
+
+
+    #### [4.4 Regular Expressions for Legal Data Extraction](#c207.xhtml)
+
+
+    ##### [4.4.1 Quantifiers](#c203.xhtml)
+
+
+    ##### [4.4.2 Character Sets](#c1ZZ.xhtml)
+
+
+    ##### [4.4.3 Miscellaneous Regex Functions](#c1ZV.xhtml)
+
+
+    #### [4.5 Example: Transforming Judicial Decisions from São Paulo’s Criminal Chambers](#c1ZR.xhtml)
+
+
+    #### [4.6 Data Transformation Using pandas (Alternative to dplyr and tidyr)](#c1ZK.xhtml)
+
+
+    ##### [4.6.1 Key Features of pandas for Data Transformation](#c1ZF.xhtml)
+
+
+    ##### [4.6.2 Five Essential Functions](#c1ZB.xhtml)
+
+
+    ##### [4.6.3 Selecting Columns (select)](#c1Z7.xhtml)
+
+
+    ##### [4.6.4 Filtering Data (filter)](#c1Z3.xhtml)
+
+
+    ##### [4.6.5 Creating New Variables (mutate)](#c1YZ.xhtml)
+
+
+    ##### [4.6.6 Sorting Data (arrange)](#c1YV.xhtml)
+
+
+    ##### [4.6.7 Summarizing Data (summarise)](#c1YR.xhtml)
+
+
+    ##### [4.6.8 Reshaping Data (gather and spread)](#c1YK.xhtml)
+
+
+    #### [4.7 Finalizing the Criminal Chambers Analysis](#c1YF.xhtml)
+
+
+    #### [Summary of Chapter 4](#c1YB.xhtml)
+
+
+    ### [Chapter 5 - Data Transformation 2](#c1Y7.xhtml)
+
+
+    #### [5.0.1 Last Time: Summary of Data Transformations](#c1Y7.xhtml_a1D6)
+
+
+    #### [5.0.2 Setup](#c1Y3.xhtml)
+
+
+    #### [5.1 Data Transformation Functions](#c1XZ.xhtml)
+
+
+    ##### [5.1.1 Reshaping Data with melt (Equivalent to gather in tidyr)](#c1XV.xhtml)
+
+
+    ##### [5.1.2 Pivoting Data with pivot_table (Equivalent to spread in tidyr)](#c1XR.xhtml)
+
+
+    ##### [5.1.3 Combining and Splitting Columns](#c1XK.xhtml)
+
+
+    ###### [Merging Two Text Columns](#c1XK.xhtml_a1CE)
+
+
+    ###### [Splitting a Column into Multiple Parts](#c1XK.xhtml_a1B2)
+
+
+    ##### [5.1.4 Nesting and Unnesting Lists](#c1XF.xhtml)
+
+
+    ##### [5.1.5 Merging Legal Datasets (Joins)](#c1XB.xhtml)
+
+
+    ###### [Merging Two Datasets on Case ID](#c1XB.xhtml_a1CC)
+
+
+    ##### [5.1.6 Handling Duplicate Legal Cases](#c1X7.xhtml)
+
+
+    #### [5.2 Finalizing the Analysis of Criminal Chambers](#c1X3.xhtml)
+
+
+    ##### [5.2.1 Distribution of Case Types per Chamber](#c1WZ.xhtml)
+
+
+    ##### [5.2.2 Number of Decisions Issued Per Week](#c1WV.xhtml)
+
+
+    ##### [5.2.3 Proportion of Decisions per Chamber](#c1WR.xhtml)
+
+
+    #### [5.3 Iteration and Functional Programming in Data Processing](#c1WK.xhtml)
+
+
+    ##### [5.3.1 Basic Iterations](#c1WF.xhtml)
+
+
+    ##### [5.3.2 Intermediate Iterations with apply](#c1WB.xhtml)
+
+
+    ##### [5.3.3 Advanced Iterations Using map](#c1W7.xhtml)
+
+
+    ##### [5.3.4 Data Reduction and Accumulation](#c1W3.xhtml)
+
+
+    #### [5.4 Example: Formatting Legal Documents](#c1VZ.xhtml)
+
+
+    #### [5.5 Calculating Time Intervals in Legal Cases](#c1VV.xhtml)
+
+
+    ##### [5.5.1 Movement Statistics](#c1VR.xhtml)
+
+
+    ##### [5.5.2 Calculating Legal Case Durations](#c1VK.xhtml)
+
+
+    ##### [5.5.3 Results](#c1VF.xhtml)
+
+
+    ##### [5.5.4 Wrap-Up of Data Transformation](#c1VB.xhtml)
+
+
+    ### [Chapter 6 - Predictive Models in Legal Analytics](#c1V7.xhtml)
+
+
+    #### [6.0.1 Setup](#c1V7.xhtml_a1DN)
+
+
+    ##### [Installing the Required Packages](#c1V3.xhtml)
+
+
+    ##### [Loading Libraries](#c1UZ.xhtml)
+
+
+    #### [6.1 Survival Analysis in Legal Cases](#c1UV.xhtml)
+
+
+    ##### [6.1.1 Dataset for Survival Analysis](#c1UR.xhtml)
+
+
+    ##### [6.1.2 Fitting a Survival Model](#c1UK.xhtml)
+
+
+    ##### [6.1.3 Survival Curves and Comparisons](#c1UF.xhtml)
+
+
+    #### [6.2 CAPTCHA Recognition and Breaking](#c1UB.xhtml)
+
+
+    #### [6.3 Using decryptr for CAPTCHA Solving](#c1U7.xhtml)
+
+
+    ##### [6.3.1 Assumptions](#c1U3.xhtml)
+
+
+    ##### [6.3.2 Installation](#c1TZ.xhtml)
+
+
+    ##### [6.3.3 CAPTCHA Processing Pipeline](#c1TV.xhtml)
+
+
+    ##### [6.3.8 Breaking a CAPTCHA](#c1TR.xhtml)
+
+
+    #### [6.4 Case Segmentation in Legal Analytics](#c1TK.xhtml)
+
+
+    #### [6.5 Structuring Data for Predictive Models](#c1TF.xhtml)
+
+
+    ##### [6.5.1 Response Variables](#c1TB.xhtml)
+
+
+    ##### [6.5.2 Explanatory Variables](#c1T7.xhtml)
+
+
+    #### [6.6 Neural Networks for Legal Case Predictions](#c1T3.xhtml)
+
+
+    #### [6.7 Logistic Regression for Case Predictions](#c1SZ.xhtml)
+
+
+    #### [6.8 Deviance Function for Model Evaluation](#c1SV.xhtml)
+
+
+    #### [6.9 Convolutional Neural Networks (CNNs) for CAPTCHA Recognition](#c1SR.xhtml)
+
+
+    #### [6.10 Course Wrap-Up](#c1SK.xhtml)
+
+
+    ### [References and Acknowledgments](#c1SF.xhtml)
+
+
+    #### [Influence of "R para Jurimetria"](#c1SF.xhtml_a1C3)
+
+
+    #### [References](#c1SB.xhtml)
+
+
+    ##### [Books and Papers on Jurimetrics](#c1S7.xhtml)
+
+
+    ##### [Machine Learning and NLP in Legal Data Science](#c1S3.xhtml)
+
+
+    ##### [Python Data Science for Legal Analytics](#c1RZ.xhtml)
+
+
+    ##### [Automated Data Collection and Web Scraping](#c1RV.xhtml)
+
+
+    ##### [Statistical and Computational Legal Research](#c1RR.xhtml)
+
+
+    #### [Final Notes](#c1RJ.xhtml)
+
+
+    * * *'
+  raw: '
+
+
+    ![](image_rsrc29A.jpg)
+
+
+    Python for Jurimetrics: Legal Analytics, AI, and Data Science for Lawyers
+
+
+    Author: Leandro Calado Ferreira
+
+
+    ![](image_rsrc29B.jpg)
+
+
+    [Python for Jurimetrics](#c0.xhtml)
+
+
+    [Chapter 1: Introduction](#c28Z.xhtml)
+
+
+    [What is Jurimetrics?](#c28Z.xhtml_a1BS)
+
+
+    [Influence of the Associação Brasileira de Jurimetria (ABJ) and "R para Jurimetria"](#c28Z.xhtml_a1BU)
+
+
+    [Why Python for Jurimetrics?](#c28V.xhtml)
+
+
+    [Who Is This Book For?](#c28R.xhtml)
+
+
+    [Structure of the Book](#c28K.xhtml)
+
+
+    [Next Step: Chapter 2 - Introduction to Jurimetrics](#c28F.xhtml)
+
+
+    [Chapter 2: Introduction to Jurimetrics](#c28B.xhtml)
+
+
+    [2.1 What is Jurimetrics?](#c28B.xhtml_a1FR)
+
+
+    [2.2 Types of Studies in Jurimetrics](#c287.xhtml)
+
+
+    [2.3 Study 1: Criminal Chambers Analysis](#c283.xhtml)
+
+
+    [Context](#c27Z.xhtml)
+
+
+    [Findings](#c27V.xhtml)
+
+
+    [Data Visualization](#c27R.xhtml)
+
+
+    [2.4 Study 2: Specialization of Business Courts](#c27K.xhtml)
+
+
+    [2.4.1 Contextualization](#c27F.xhtml)
+
+
+    [2.4.2 Additional Challenge: Hidden Figures](#c27B.xhtml)
+
+
+    [2.4.3 Revisiting Complexity](#c277.xhtml)
+
+
+    [2.5 Study 3: CAPTCHAs in Legal Data Access](#c273.xhtml)
+
+
+    [Overview](#c26Z.xhtml)
+
+
+    [Addressing CAPTCHAs in Legal Research](#c26V.xhtml)
+
+
+    [Example: Using OCR to Solve Text-Based CAPTCHAs](#c26R.xhtml)
+
+
+    [2.6 Caution in Jurimetric Research](#c26K.xhtml)
+
+
+    [2.7 Course Organization](#c26F.xhtml)
+
+
+    [2.8 Necessary Setup for the Course](#c26B.xhtml)
+
+
+    [2.8.1 Required Python Packages](#c267.xhtml)
+
+
+    [2.8.2 Setting Up Selenium for Web Scraping](#c263.xhtml)
+
+
+    [2.8.3 Configuring Tesseract for CAPTCHA Processing](#c25Z.xhtml)
+
+
+    [2.9 Assignments and Exercises (Estimated Time: 30 Minutes)](#c25V.xhtml)
+
+
+    [2.9.1 Exercise 1: Analyzing Court Decisions](#c25R.xhtml)
+
+
+    [Dataset Sample (CSV format)](#c25R.xhtml_a1CH)
+
+
+    [2.9.2 Exercise 2: Scraping Court Data](#c25K.xhtml)
+
+
+    [2.9.3 Exercise 3: CAPTCHA Text Extraction](#c25F.xhtml)
+
+
+    [Summary of Chapter 2](#c25B.xhtml)
+
+
+    [Next Steps: Chapter 3 - Importing Legal Data](#c257.xhtml)
+
+
+    [Chapter 3 - Importing Legal Data](#c253.xhtml)
+
+
+    [3.0.1 Setup](#c253.xhtml_a1BW)
+
+
+    [Setting Up the Environment](#c24Z.xhtml)
+
+
+    [3.1 Pipe Operator in Data Processing](#c24V.xhtml)
+
+
+    [3.1.1 Recipe-Style Data Processing](#c24R.xhtml)
+
+
+    [3.2 Using the inspect Module](#c24K.xhtml)
+
+
+    [3.3 Web Scraping with requests, xml2, and BeautifulSoup](#c24F.xhtml)
+
+
+    [3.3.1 GET and POST Requests](#c24B.xhtml)
+
+
+    [3.3.2 Exercises](#c247.xhtml)
+
+
+    [3.3.3 Handling Sessions and Cookies](#c243.xhtml)
+
+
+    [3.3.4 Additional Functions in requests](#c23Z.xhtml)
+
+
+    [3.3.5 Key Functions in BeautifulSoup](#c23V.xhtml)
+
+
+    [3.3.6 Using CSS Selectors and XPath](#c23R.xhtml)
+
+
+    [3.4 Best Practices for Web Scraping](#c23K.xhtml)
+
+
+    [3.4.1 Initial Considerations](#c23F.xhtml)
+
+
+    [3.5 Listing Legal Cases](#c23B.xhtml)
+
+
+    [3.6 Using ESAJ to List Cases](#c237.xhtml)
+
+
+    [3.6.1 Searching by Keywords](#c233.xhtml)
+
+
+    [3.6.2 Searching by Dates](#c22Z.xhtml)
+
+
+    [3.6.3 Case Classification Tables](#c22V.xhtml)
+
+
+    [3.6.4 Automating Case Downloads](#c22R.xhtml)
+
+
+    [3.6.5-3.6.7 Data Cleaning and Exercises](#c22K.xhtml)
+
+
+    [3.7 Extracting Data from DJE](#c22F.xhtml)
+
+
+    [3.7.1 Exercise](#c22B.xhtml)
+
+
+    [3.8 Downloading Legal Documents](#c227.xhtml)
+
+
+    [3.9 Processing Legal Documents](#c223.xhtml)
+
+
+    [3.9.1 Parsing CPOSG](#c21Z.xhtml)
+
+
+    [3.10 Using abjutils](#c21V.xhtml)
+
+
+    [3.11 Summary](#c21R.xhtml)
+
+
+    [Chapter 4 - Data Transformation 1](#c21K.xhtml)
+
+
+    [4.0.1 Setup](#c21K.xhtml_a1DX)
+
+
+    [Installing Required Libraries](#c21F.xhtml)
+
+
+    [Loading Libraries and Setting Up the Environment](#c21B.xhtml)
+
+
+    [4.1 Review of Data Transformation Concepts](#c217.xhtml)
+
+
+    [4.2 Handling Dates with Python''s datetime Library](#c213.xhtml)
+
+
+    [Parsing and Formatting Dates](#c20Z.xhtml)
+
+
+    [Calculating Time Differences](#c20V.xhtml)
+
+
+    [4.2.1 Exercises](#c20R.xhtml)
+
+
+    [4.3 Text Processing with Regular Expressions and string Methods](#c20K.xhtml)
+
+
+    [4.3.1 Basic Rules for Handling Legal Text Data](#c20F.xhtml)
+
+
+    [4.3.2 Functions for Handling Text](#c20B.xhtml)
+
+
+    [4.4 Regular Expressions for Legal Data Extraction](#c207.xhtml)
+
+
+    [4.4.1 Quantifiers](#c203.xhtml)
+
+
+    [4.4.2 Character Sets](#c1ZZ.xhtml)
+
+
+    [4.4.3 Miscellaneous Regex Functions](#c1ZV.xhtml)
+
+
+    [4.5 Example: Transforming Judicial Decisions from São Paulo’s Criminal Chambers](#c1ZR.xhtml)
+
+
+    [4.6 Data Transformation Using pandas (Alternative to dplyr and tidyr)](#c1ZK.xhtml)
+
+
+    [4.6.1 Key Features of pandas for Data Transformation](#c1ZF.xhtml)
+
+
+    [4.6.2 Five Essential Functions](#c1ZB.xhtml)
+
+
+    [4.6.3 Selecting Columns (select)](#c1Z7.xhtml)
+
+
+    [4.6.4 Filtering Data (filter)](#c1Z3.xhtml)
+
+
+    [4.6.5 Creating New Variables (mutate)](#c1YZ.xhtml)
+
+
+    [4.6.6 Sorting Data (arrange)](#c1YV.xhtml)
+
+
+    [4.6.7 Summarizing Data (summarise)](#c1YR.xhtml)
+
+
+    [4.6.8 Reshaping Data (gather and spread)](#c1YK.xhtml)
+
+
+    [4.7 Finalizing the Criminal Chambers Analysis](#c1YF.xhtml)
+
+
+    [Summary of Chapter 4](#c1YB.xhtml)
+
+
+    [Chapter 5 - Data Transformation 2](#c1Y7.xhtml)
+
+
+    [5.0.1 Last Time: Summary of Data Transformations](#c1Y7.xhtml_a1D6)
+
+
+    [5.0.2 Setup](#c1Y3.xhtml)
+
+
+    [5.1 Data Transformation Functions](#c1XZ.xhtml)
+
+
+    [5.1.1 Reshaping Data with melt (Equivalent to gather in tidyr)](#c1XV.xhtml)
+
+
+    [5.1.2 Pivoting Data with pivot_table (Equivalent to spread in tidyr)](#c1XR.xhtml)
+
+
+    [5.1.3 Combining and Splitting Columns](#c1XK.xhtml)
+
+
+    [Merging Two Text Columns](#c1XK.xhtml_a1CE)
+
+
+    [Splitting a Column into Multiple Parts](#c1XK.xhtml_a1B2)
+
+
+    [5.1.4 Nesting and Unnesting Lists](#c1XF.xhtml)
+
+
+    [5.1.5 Merging Legal Datasets (Joins)](#c1XB.xhtml)
+
+
+    [Merging Two Datasets on Case ID](#c1XB.xhtml_a1CC)
+
+
+    [5.1.6 Handling Duplicate Legal Cases](#c1X7.xhtml)
+
+
+    [5.2 Finalizing the Analysis of Criminal Chambers](#c1X3.xhtml)
+
+
+    [5.2.1 Distribution of Case Types per Chamber](#c1WZ.xhtml)
+
+
+    [5.2.2 Number of Decisions Issued Per Week](#c1WV.xhtml)
+
+
+    [5.2.3 Proportion of Decisions per Chamber](#c1WR.xhtml)
+
+
+    [5.3 Iteration and Functional Programming in Data Processing](#c1WK.xhtml)
+
+
+    [5.3.1 Basic Iterations](#c1WF.xhtml)
+
+
+    [5.3.2 Intermediate Iterations with apply](#c1WB.xhtml)
+
+
+    [5.3.3 Advanced Iterations Using map](#c1W7.xhtml)
+
+
+    [5.3.4 Data Reduction and Accumulation](#c1W3.xhtml)
+
+
+    [5.4 Example: Formatting Legal Documents](#c1VZ.xhtml)
+
+
+    [5.5 Calculating Time Intervals in Legal Cases](#c1VV.xhtml)
+
+
+    [5.5.1 Movement Statistics](#c1VR.xhtml)
+
+
+    [5.5.2 Calculating Legal Case Durations](#c1VK.xhtml)
+
+
+    [5.5.3 Results](#c1VF.xhtml)
+
+
+    [5.5.4 Wrap-Up of Data Transformation](#c1VB.xhtml)
+
+
+    [Chapter 6 - Predictive Models in Legal Analytics](#c1V7.xhtml)
+
+
+    [6.0.1 Setup](#c1V7.xhtml_a1DN)
+
+
+    [Installing the Required Packages](#c1V3.xhtml)
+
+
+    [Loading Libraries](#c1UZ.xhtml)
+
+
+    [6.1 Survival Analysis in Legal Cases](#c1UV.xhtml)
+
+
+    [6.1.1 Dataset for Survival Analysis](#c1UR.xhtml)
+
+
+    [6.1.2 Fitting a Survival Model](#c1UK.xhtml)
+
+
+    [6.1.3 Survival Curves and Comparisons](#c1UF.xhtml)
+
+
+    [6.2 CAPTCHA Recognition and Breaking](#c1UB.xhtml)
+
+
+    [6.3 Using decryptr for CAPTCHA Solving](#c1U7.xhtml)
+
+
+    [6.3.1 Assumptions](#c1U3.xhtml)
+
+
+    [6.3.2 Installation](#c1TZ.xhtml)
+
+
+    [6.3.3 CAPTCHA Processing Pipeline](#c1TV.xhtml)
+
+
+    [6.3.8 Breaking a CAPTCHA](#c1TR.xhtml)
+
+
+    [6.4 Case Segmentation in Legal Analytics](#c1TK.xhtml)
+
+
+    [6.5 Structuring Data for Predictive Models](#c1TF.xhtml)
+
+
+    [6.5.1 Response Variables](#c1TB.xhtml)
+
+
+    [6.5.2 Explanatory Variables](#c1T7.xhtml)
+
+
+    [6.6 Neural Networks for Legal Case Predictions](#c1T3.xhtml)
+
+
+    [6.7 Logistic Regression for Case Predictions](#c1SZ.xhtml)
+
+
+    [6.8 Deviance Function for Model Evaluation](#c1SV.xhtml)
+
+
+    [6.9 Convolutional Neural Networks (CNNs) for CAPTCHA Recognition](#c1SR.xhtml)
+
+
+    [6.10 Course Wrap-Up](#c1SK.xhtml)
+
+
+    [References and Acknowledgments](#c1SF.xhtml)
+
+
+    [Influence of "R para Jurimetria"](#c1SF.xhtml_a1C3)
+
+
+    [References](#c1SB.xhtml)
+
+
+    [Books and Papers on Jurimetrics](#c1S7.xhtml)
+
+
+    [Machine Learning and NLP in Legal Data Science](#c1S3.xhtml)
+
+
+    [Python Data Science for Legal Analytics](#c1RZ.xhtml)
+
+
+    [Automated Data Collection and Web Scraping](#c1RV.xhtml)
+
+
+    [Statistical and Computational Legal Research](#c1RR.xhtml)
+
+
+    [Final Notes](#c1RJ.xhtml)
+
+
+    * * *'
+  trans: '
+
+    ![](img/image_rsrc29A.jpg)
+
+
+    # 面向法律计量学的 Python：律师的法律分析、人工智能与数据科学
+
+
+    作者：Leandro Calado Ferreira
+
+
+    ![](img/image_rsrc29B.jpg)
+
+
+    ## 面向法律计量学的 Python
+
+
+    ### 第 1 章：引言
+
+
+    #### 什么是法律计量学？
+
+
+    #### 巴西法律计量学协会（ABJ）与“R 语言法律计量学”的影响
+
+
+    #### 为什么选择 Python 进行法律计量学研究？
+
+
+    #### 本书适合谁阅读？
+
+
+    #### 本书结构
+
+
+    #### 下一步：第 2 章 - 法律计量学导论
+
+
+    ### 第 2 章：法律计量学导论
+
+
+    #### 2.1 什么是法律计量学？
+
+
+    #### 2.2 法律计量学的研究类型
+
+
+    #### 2.3 研究 1：刑事法庭分析
+
+
+    ##### 背景
+
+
+    ##### 研究发现
+
+
+    ##### 数据可视化
+
+
+    #### 2.4 研究 2：商事法庭的专业化
+
+
+    ##### 2.4.1 背景介绍
+
+
+    ##### 2.4.2 额外挑战：隐藏数据
+
+
+    ##### 2.4.3 重新审视复杂性
+
+
+    #### 2.5 研究 3：法律数据访问中的验证码
+
+
+    ##### 概述
+
+
+    ##### 在法律研究中处理验证码
+
+
+    ##### 示例：使用 OCR 解决文本验证码
+
+
+    #### 2.6 法律计量学研究中的注意事项
+
+
+    #### 2.7 课程组织
+
+
+    #### 2.8 课程所需设置
+
+
+    ##### 2.8.1 必需的 Python 包
+
+
+    ##### 2.8.2 设置 Selenium 进行网络爬虫
+
+
+    ##### 2.8.3 配置 Tesseract 处理验证码
+
+
+    #### 2.9 作业与练习（预计时间：30 分钟）
+
+
+    ##### 2.9.1 练习 1：分析法院判决
+
+
+    ###### 数据集样本（CSV 格式）
+
+
+    ##### 2.9.2 练习 2：爬取法院数据
+
+
+    ##### 2.9.3 练习 3：验证码文本提取
+
+
+    #### 第 2 章总结
+
+
+    #### 下一步：第 3 章 - 导入法律数据
+
+
+    ### 第 3 章 - 导入法律数据
+
+
+    #### 3.0.1 设置
+
+
+    ##### 环境设置
+
+
+    #### 3.1 数据处理中的管道操作符
+
+
+    ##### 3.1.1 食谱式数据处理
+
+
+    #### 3.2 使用 inspect 模块
+
+
+    #### 3.3 使用 requests、xml2 和 BeautifulSoup 进行网络爬虫
+
+
+    ##### 3.3.1 GET 和 POST 请求
+
+
+    ##### 3.3.2 练习
+
+
+    ##### 3.3.3 处理会话和 Cookies
+
+
+    ##### 3.3.4 requests 中的附加函数
+
+
+    ##### 3.3.5 BeautifulSoup 中的关键函数
+
+
+    ##### 3.3.6 使用 CSS 选择器和 XPath
+
+
+    #### 3.4 网络爬虫最佳实践
+
+
+    ##### 3.4.1 初步考虑
+
+
+    #### 3.5 列出法律案件
+
+
+    #### 3.6 使用 ESAJ 列出案件
+
+
+    ##### 3.6.1 按关键词搜索
+
+
+    ##### 3.6.2 按日期搜索
+
+
+    ##### 3.6.3 案件分类表
+
+
+    ##### 3.6.4 自动化案件下载
+
+
+    ##### 3.6.5-3.6.7 数据清洗与练习
+
+
+    #### 3.7 从 DJE 提取数据
+
+
+    ##### 3.7.1 练习
+
+
+    #### 3.8 下载法律文件
+
+
+    #### 3.9 处理法律文件
+
+
+    ##### 3.9.1 解析 CPOSG
+
+
+    #### 3.10 使用 abjutils
+
+
+    #### 3.11 总结
+
+
+    ### 第 4 章 - 数据转换 1
+
+
+    #### 4.0.1 设置
+
+
+    ##### 安装所需库
+
+
+    ##### 加载库并设置环境
+
+
+    #### 4.1 数据转换概念回顾
+
+
+    #### 4.2 使用 Python 的 datetime 库处理日期
+
+
+    ##### 解析和格式化日期
+
+
+    ##### 计算时间差
+
+
+    ##### 4.2.1 练习
+
+
+    #### 4.3 使用正则表达式和 string 方法进行文本处理
+
+
+    ##### 4.3.1 处理法律文本数据的基本规则
+
+
+    ##### 4.3.2 文本处理函数
+
+
+    #### 4.4 用于法律数据提取的正则表达式
+
+
+    ##### 4.4.1 量词
+
+
+    ##### 4.4.2 字符集
+
+
+    ##### 4.4.3 杂项正则表达式函数
+
+
+    #### 4.5 示例：转换圣保罗刑事法庭的司法判决
+
+
+    #### 4.6 使用 pandas 进行数据转换（dplyr 和 tidyr 的替代方案）
+
+
+    ##### 4.6.1 pandas 用于数据转换的关键特性
+
+
+    ##### 4.6.2 五个基本函数
+
+
+    ##### 4.6.3 选择列（select）
+
+
+    ##### 4.6.4 过滤数据（filter）
+
+
+    ##### 4.6.5 创建新变量（mutate）
+
+
+    ##### 4.6.6 排序数据（arrange）
+
+
+    ##### 4.6.7 汇总数据（summarise）
+
+
+    ##### 4.6.8 重塑数据（gather 和 spread）
+
+
+    #### 4.7 完成刑事法庭分析
+
+
+    #### 第 4 章总结
+
+
+    ### 第 5 章 - 数据转换 2
+
+
+    #### 5.0.1 上次回顾：数据转换总结
+
+
+    #### 5.0.2 设置
+
+
+    #### 5.1 数据转换函数
+
+
+    ##### 5.1.1 使用 melt 重塑数据（等同于 tidyr 中的 gather）
+
+
+    ##### 5.1.2 使用 pivot_table 透视数据（等同于 tidyr 中的 spread）
+
+
+    ##### 5.1.3 合并和拆分列
+
+
+    ###### 合并两个文本列
+
+
+    ###### 将一列拆分为多个部分
+
+
+    ##### 5.1.4 列表的嵌套与解嵌套
+
+
+    ##### 5.1.5 合并法律数据集（连接）
+
+
+    ###### 按案件 ID 合并两个数据集
+
+
+    ##### 5.1.6 处理重复的法律案件
+
+
+    #### 5.2 完成刑事法庭分析
+
+
+    ##### 5.2.1 各法庭案件类型分布
+
+
+    ##### 5.2.2 每周发布的判决数量
+
+
+    ##### 5.2.3 各法庭判决比例
+
+
+    #### 5.3 数据处理中的迭代与函数式编程
+
+
+    ##### 5.3.1 基本迭代
+
+
+    ##### 5.3.2 使用 apply 进行中级迭代
+
+
+    ##### 5.3.3 使用 map 进行高级迭代
+
+
+    ##### 5.3.4 数据归约与累积
+
+
+    #### 5.4 示例：格式化法律文件
+
+
+    #### 5.5 计算法律案件中的时间间隔
+
+
+    ##### 5.5.1 动态统计
+
+
+    ##### 5.5.2 计算法律案件持续时间
+
+
+    ##### 5.5.3 结果
+
+
+    ##### 5.5.4 数据转换总结
+
+
+    ### 第 6 章 - 法律分析中的预测模型
+
+
+    #### 6.0.1 设置
+
+
+    ##### 安装所需包
+
+
+    ##### 加载库
+
+
+    #### 6.1 法律案件中的生存分析
+
+
+    ##### 6.1.1 生存分析数据集
+
+
+    ##### 6.1.2 拟合生存模型
+
+
+    ##### 6.1.3 生存曲线与比较
+
+
+    #### 6.2 验证码识别与破解
+
+
+    #### 6.3 使用 decryptr 解决验证码
+
+
+    ##### 6.3.1 假设
+
+
+    ##### 6.3.2 安装
+
+
+    ##### 6.3.3 验证码处理流程
+
+
+    ##### 6.3.8 破解验证码
+
+
+    #### 6.4 法律分析中的案件细分
+
+
+    #### 6.5 为预测模型构建数据结构
+
+
+    ##### 6.5.1 响应变量
+
+
+    ##### 6.5.2 解释变量
+
+
+    #### 6.6 用于法律案件预测的神经网络
+
+
+    #### 6.7 用于案件预测的逻辑回归
+
+
+    #### 6.8 用于模型评估的偏差函数
+
+
+    #### 6.9 用于验证码识别的卷积神经网络（CNN）
+
+
+    #### 6.10 课程总结
+
+
+    ### 参考文献与致谢
+
+
+    #### "R 语言法律计量学"的影响
+
+
+    #### 参考文献
+
+
+    ##### 法律计量学书籍与论文
+
+
+    ##### 法律数据科学中的机器学习与自然语言处理
+
+
+    ##### 用于法律分析的 Python 数据科学
+
+
+    ##### 自动化数据收集与网络爬虫
+
+
+    ##### 统计与计算法律研究
+
+
+    #### 最后说明
+
+
+    * * *
+
+    '
+- fmt: '
+
+    # Chapter 1: Introduction
+
+
+    ## What is Jurimetrics?
+
+
+    Jurimetrics is the application of quantitative, statistical, and computational
+    methods to the study of law. Unlike traditional legal research, which is often
+    qualitative and relies on doctrinal analysis, jurimetrics introduces data-driven
+    decision-making to analyze judicial systems, predict case outcomes, and assess
+    legal processes objectively.
+
+
+    The field has evolved significantly over the years, with big data, artificial
+    intelligence, and machine learning playing an increasingly central role in legal
+    analytics, automation, and policy evaluation. Courts, law firms, and policymakers
+    worldwide are now leveraging data science to enhance judicial efficiency, optimize
+    case strategy, and ensure fairer legal proceedings.
+
+
+    This book presents a Python-based approach to jurimetrics, allowing legal professionals
+    and researchers to:
+
+
+    - Extract and analyze court decisions.
+
+    - Use predictive modeling to estimate case durations and rulings.
+
+    - Automate legal data retrieval through web scraping.
+
+    - Apply natural language processing (NLP) to classify judicial texts.
+
+    - Build machine learning models for legal outcome prediction.
+
+
+    By providing hands-on examples and real-world case studies, this book enables
+    lawyers, data scientists, and legal researchers to explore empirical legal research
+    with Python.
+
+
+    ## Influence of the Associação Brasileira de Jurimetria (ABJ) and "R para Jurimetria"
+
+
+    This book was inspired by the pioneering work of the Associação Brasileira de
+    Jurimetria (ABJ), which has been at the forefront of empirical legal research
+    in Brazil. The ABJ developed the "R para Jurimetria" project, a comprehensive
+    framework that applied R programming to legal data analysis.
+
+
+    The original "R para Jurimetria" project, available at:
+
+
+    [GitHub Repository - R para Jurimetria](https://github.com/abjur/r4jurimetrics),
+
+
+    introduced structured methodologies for:
+
+
+    - Retrieving and structuring judicial data.
+
+    - Applying statistical analysis to case law.
+
+    - Conducting survival analysis on legal proceedings.
+
+    - Building predictive models to assess judicial efficiency.
+
+
+    The ABJ''s initiative demonstrated the power of computational techniques in legal
+    studies, setting a foundation for future research in the field.
+
+
+    This book extends those methodologies by translating the core principles into
+    Python, expanding access to a broader audience of legal data scientists, practitioners,
+    and policymakers. While R remains a powerful tool for jurimetrics, Python offers
+    additional flexibility with machine learning, deep learning, and automation capabilities,
+    making it a natural evolution in empirical legal research.
+
+
+    For more information about ABJ''s work in jurimetrics, visit:
+
+
+    - Website: [https://www.abj.org.br](https://www.abj.org.br/)
+
+    - GitHub Repository: [https://github.com/abjur/r4jurimetrics](https://github.com/abjur/r4jurimetrics)
+
+
+    This book aims to continue the mission of ABJ by providing practical applications
+    of data science to legal analytics, ensuring that jurimetrics remains an accessible
+    and evolving field.
+
+
+    ## Why Python for Jurimetrics?
+
+
+    Python has become the dominant programming language for data science due to its:
+
+
+    - Extensive libraries for data manipulation (`pandas`, `numpy`).
+
+    - Advanced machine learning frameworks (`scikit-learn`, `tensorflow`).
+
+    - Natural language processing capabilities (`nltk`, `spacy`).
+
+    - Robust web scraping tools (`beautifulsoup4`, `selenium`).
+
+
+    By leveraging Python’s vast ecosystem, this book enables legal professionals to
+    analyze, visualize, and predict legal trends with practical examples and real-world
+    datasets.
+
+
+    ## Who Is This Book For?
+
+
+    This book is designed for:
+
+
+    - Legal professionals who want to integrate data-driven methods into legal analysis.
+
+    - Law students and researchers interested in empirical legal studies.
+
+    - Data scientists looking to specialize in legal analytics.
+
+    - Public policymakers and judges aiming to assess judicial efficiency through
+    data.
+
+
+    While some programming experience is helpful, this book provides step-by-step
+    guidance, making it accessible for those new to Python.
+
+
+    ## Structure of the Book
+
+
+    This book is divided into six core sections, each addressing a crucial aspect
+    of jurimetrics with Python:
+
+
+    1.  Introduction to Jurimetrics – Definition, history, and applications.
+
+    2.  Data Collection – Extracting legal data from public sources.
+
+    3.  Data Transformation – Cleaning, structuring, and preparing legal datasets.
+
+    4.  Statistical Analysis – Applying quantitative methods to case law.
+
+    5.  Machine Learning for Legal Prediction – Training models to analyze legal trends.
+
+    6.  Deep Learning for Legal Data – Using neural networks to classify and analyze
+    judicial texts.
+
+
+    Each chapter includes practical examples, exercises, and case studies to reinforce
+    learning.
+
+
+    With the growing demand for data-driven legal insights, jurimetrics is no longer
+    an academic concept but a necessity for modern legal systems. By combining legal
+    expertise with Python’s analytical power, this book equips readers with the tools
+    to understand, predict, and improve judicial processes.
+
+
+    This book serves as a Python-based extension of the methodologies pioneered by
+    ABJ’s `R para Jurimetria` project, ensuring that empirical legal research remains
+    adaptable to modern computational techniques.
+
+
+    ## Next Step: Chapter 2 - Introduction to Jurimetrics
+
+
+    In the next chapter, we will explore what jurimetrics is, its historical background,
+    and how it is transforming the legal field. You will learn about different types
+    of jurimetric studies and how data-driven approaches are changing legal research.
+
+
+    # Chapter 2: Introduction to Jurimetrics
+
+
+    ## 2.1 What is Jurimetrics?
+
+
+    Jurimetrics refers to the application of quantitative methods, particularly statistics
+    and data analysis, to legal matters. This interdisciplinary field combines law
+    and empirical research to analyze legal systems, predict case outcomes, and identify
+    patterns within judicial decisions. By leveraging data-driven approaches, jurimetrics
+    enhances the understanding of legal processes and supports more informed decision-making.
+
+
+    ## 2.2 Types of Studies in Jurimetrics
+
+
+    Jurimetric studies can be categorized based on their focus and methodology. Common
+    types include:
+
+
+    - **Descriptive Studies**: These studies aim to summarize and describe characteristics
+    of legal phenomena, such as the frequency of certain types of cases or average
+    sentencing lengths.
+
+    - **Analytical Studies**: These involve examining relationships between variables,
+    such as the correlation between legal representation quality and case outcomes.
+
+    - **Predictive Studies**: Utilizing statistical models to forecast future legal
+    events, like predicting the likelihood of a case being overturned on appeal.
+
+    - **Comparative Studies**: Comparing legal systems or practices across different
+    jurisdictions to identify best practices or areas needing reform.
+
+    - **Experimental Studies**: Conducting controlled experiments to test hypotheses
+    about legal processes or behaviors.
+
+
+    ## 2.3 Study 1: Criminal Chambers Analysis
+
+
+    ### Context
+
+
+    In criminal law, a critical question arises: at what stage should a defendant
+    begin serving their sentence? Balancing the principle of ample defense with the
+    known sluggishness of courts presents a complex issue. To explore this, a study
+    analyzed 157,379 second-instance decisions from the São Paulo Court of Justice
+    (TJSP), focusing on 57,625 appeals against the Public Prosecutor''s Office, all
+    rendered between January 1, 2014, and December 31, 2014, across sixteen Criminal
+    Chambers and four Extraordinary Chambers.
+
+
+    ### Findings
+
+    '
+  raw: 'Chapter 1: Introduction
+
+
+    ## What is Jurimetrics?
+
+
+    Jurimetrics is the application of quantitative, statistical, and computational
+    methods to the study of law. Unlike traditional legal research, which is often
+    qualitative and relies on doctrinal analysis, jurimetrics introduces data-driven
+    decision-making to analyze judicial systems, predict case outcomes, and assess
+    legal processes objectively.
+
+
+    The field has evolved significantly over the years, with big data, artificial
+    intelligence, and machine learning playing an increasingly central role in legal
+    analytics, automation, and policy evaluation. Courts, law firms, and policymakers
+    worldwide are now leveraging data science to enhance judicial efficiency, optimize
+    case strategy, and ensure fairer legal proceedings.
+
+
+    This book presents a Python-based approach to jurimetrics, allowing legal professionals
+    and researchers to:
+
+
+    ●        Extract and analyze court decisions.
+
+
+    ●        Use predictive modeling to estimate case durations and rulings.
+
+
+    ●        Automate legal data retrieval through web scraping.
+
+
+    ●        Apply natural language processing (NLP) to classify judicial texts.
+
+
+    ●        Build machine learning models for legal outcome prediction.
+
+
+    By providing hands-on examples and real-world case studies, this book enables
+    lawyers, data scientists, and legal researchers to explore empirical legal research
+    with Python.
+
+
+    * * *
+
+
+    ## Influence of the Associação Brasileira de Jurimetria (ABJ) and "R para Jurimetria"
+
+
+    This book was inspired by the pioneering work of the Associação Brasileira de
+    Jurimetria (ABJ), which has been at the forefront of empirical legal research
+    in Brazil. The ABJ developed the "R para Jurimetria" project, a comprehensive
+    framework that applied R programming to legal data analysis.
+
+
+    The original "R para Jurimetria" project, available at:
+
+
+    [GitHub Repository - R para Jurimetria](https://github.com/abjur/r4jurimetrics),
+
+
+    introduced structured methodologies for:
+
+
+    ●        Retrieving and structuring judicial data.
+
+
+    ●        Applying statistical analysis to case law.
+
+
+    ●        Conducting survival analysis on legal proceedings.
+
+
+    ●        Building predictive models to assess judicial efficiency.
+
+
+    The ABJ''s initiative demonstrated the power of computational techniques in legal
+    studies, setting a foundation for future research in the field.
+
+
+    This book extends those methodologies by translating the core principles into
+    Python, expanding access to a broader audience of legal data scientists, practitioners,
+    and policymakers. While R remains a powerful tool for jurimetrics, Python offers
+    additional flexibility with machine learning, deep learning, and automation capabilities,
+    making it a natural evolution in empirical legal research.
+
+
+    For more information about ABJ''s work in jurimetrics, visit:
+
+
+    ●        Website: [](https://www.abj.org.br/)[https://www.abj.org.br](https://www.abj.org.br/)
+
+
+    ●        GitHub Repository: [](https://github.com/abjur/r4jurimetrics)[https://github.com/abjur/r4jurimetrics](https://github.com/abjur/r4jurimetrics)
+
+
+    This book aims to continue the mission of ABJ by providing practical applications
+    of data science to legal analytics, ensuring that jurimetrics remains an accessible
+    and evolving field.
+
+
+    * * *
+
+
+    Why Python for Jurimetrics?
+
+
+    Python has become the dominant programming language for data science due to its:
+
+
+    ●        Extensive libraries for data manipulation (pandas, numpy).
+
+
+    ●        Advanced machine learning frameworks (scikit-learn, tensorflow).
+
+
+    ●        Natural language processing capabilities (nltk, spacy).
+
+
+    ●        Robust web scraping tools (beautifulsoup4, selenium).
+
+
+    By leveraging Python’s vast ecosystem, this book enables legal professionals to
+    analyze, visualize, and predict legal trends with practical examples and real-world
+    datasets.
+
+
+    * * *
+
+
+    Who Is This Book For?
+
+
+    This book is designed for:
+
+
+    ●        Legal professionals who want to integrate data-driven methods into legal
+    analysis.
+
+
+    ●        Law students and researchers interested in empirical legal studies.
+
+
+    ●        Data scientists looking to specialize in legal analytics.
+
+
+    ●        Public policymakers and judges aiming to assess judicial efficiency through
+    data.
+
+
+    While some programming experience is helpful, this book provides step-by-step
+    guidance, making it accessible for those new to Python.
+
+
+    * * *
+
+
+    Structure of the Book
+
+
+    This book is divided into six core sections, each addressing a crucial aspect
+    of jurimetrics with Python:
+
+
+    1.  Introduction to Jurimetrics – Definition, history, and applications.
+
+
+    2.  Data Collection – Extracting legal data from public sources.
+
+
+    3.  Data Transformation – Cleaning, structuring, and preparing legal datasets.
+
+
+    4.  Statistical Analysis – Applying quantitative methods to case law.
+
+
+    5.  Machine Learning for Legal Prediction – Training models to analyze legal trends.
+
+
+    6.  Deep Learning for Legal Data – Using neural networks to classify and analyze
+    judicial texts.
+
+
+    Each chapter includes practical examples, exercises, and case studies to reinforce
+    learning.
+
+
+    With the growing demand for data-driven legal insights, jurimetrics is no longer
+    an academic concept but a necessity for modern legal systems. By combining legal
+    expertise with Python’s analytical power, this book equips readers with the tools
+    to understand, predict, and improve judicial processes.
+
+
+    This book serves as a Python-based extension of the methodologies pioneered by
+    ABJ’s R para Jurimetria project, ensuring that empirical legal research remains
+    adaptable to modern computational techniques.
+
+
+    * * *
+
+
+    Next Step: Chapter 2 - Introduction to Jurimetrics
+
+
+    In the next chapter, we will explore what jurimetrics is, its historical background,
+    and how it is transforming the legal field. You will learn about different types
+    of jurimetric studies and how data-driven approaches are changing legal research.
+
+
+    * * *
+
+
+    Chapter 2: Introduction to Jurimetrics
+
+
+    ## 2.1 What is Jurimetrics?
+
+
+    Jurimetrics refers to the application of quantitative methods, particularly statistics
+    and data analysis, to legal matters. This interdisciplinary field combines law
+    and empirical research to analyze legal systems, predict case outcomes, and identify
+    patterns within judicial decisions. By leveraging data-driven approaches, jurimetrics
+    enhances the understanding of legal processes and supports more informed decision-making.
+
+
+    2.2 Types of Studies in Jurimetrics
+
+
+    Jurimetric studies can be categorized based on their focus and methodology. Common
+    types include:
+
+
+    ● Descriptive Studies: These studies aim to summarize and describe characteristics
+    of legal phenomena, such as the frequency of certain types of cases or average
+    sentencing lengths.
+
+
+    ● Analytical Studies: These involve examining relationships between variables,
+    such as the correlation between legal representation quality and case outcomes.
+
+
+    ● Predictive Studies: Utilizing statistical models to forecast future legal events,
+    like predicting the likelihood of a case being overturned on appeal.
+
+
+    ●        Comparative Studies: Comparing legal systems or practices across different
+    jurisdictions to identify best practices or areas needing reform.
+
+
+    ●        Experimental Studies: Conducting controlled experiments to test hypotheses
+    about legal processes or behaviors.
+
+
+    2.3 Study 1: Criminal Chambers Analysis
+
+
+    Context
+
+
+    In criminal law, a critical question arises: at what stage should a defendant
+    begin serving their sentence? Balancing the principle of ample defense with the
+    known sluggishness of courts presents a complex issue. To explore this, a study
+    analyzed 157,379 second-instance decisions from the São Paulo Court of Justice
+    (TJSP), focusing on 57,625 appeals against the Public Prosecutor''s Office, all
+    rendered between January 1, 2014, and December 31, 2014, across sixteen Criminal
+    Chambers and four Extraordinary Chambers.
+
+
+    Findings'
+  trans: '
+
+
+    # 第一章：引言
+
+
+    ## 什么是法律计量学？
+
+
+    法律计量学是将定量、统计和计算方法应用于法律研究的学科。与传统法律研究通常依赖定性分析和教义学分析不同，法律计量学引入了数据驱动的决策方法，用于分析司法系统、预测案件结果并客观评估法律程序。
+
+
+    多年来，该领域取得了显著发展，大数据、人工智能和机器学习在法律分析、自动化和政策评估中扮演着日益核心的角色。全球各地的法院、律师事务所和政策制定者现在正利用数据科学来提升司法效率、优化案件策略并确保更公平的法律程序。
+
+
+    本书提供了一种基于 Python 的法律计量学方法，使法律专业人士和研究人员能够：
+
+
+    - 提取和分析法院判决。
+
+    - 使用预测建模来估算案件持续时间和裁决结果。
+
+    - 通过网络爬虫自动化获取法律数据。
+
+    - 应用自然语言处理（NLP）对司法文本进行分类。
+
+    - 构建用于法律结果预测的机器学习模型。
+
+
+    通过提供实践案例和真实世界案例研究，本书使律师、数据科学家和法律研究人员能够使用 Python 探索实证法律研究。
+
+
+    ## 巴西法律计量学协会（ABJ）与“R para Jurimetria”的影响
+
+
+    本书的灵感来源于巴西法律计量学协会（ABJ）的开创性工作，该协会一直处于巴西实证法律研究的前沿。ABJ 开发了“R para Jurimetria”项目，这是一个将
+    R 编程应用于法律数据分析的综合框架。
+
+
+    原始的“R para Jurimetria”项目可在以下地址获取：
+
+
+    [GitHub 仓库 - R para Jurimetria](https://github.com/abjur/r4jurimetrics)，
+
+
+    它引入了以下结构化方法：
+
+
+    - 检索和结构化司法数据。
+
+    - 将统计分析应用于判例法。
+
+    - 对法律程序进行生存分析。
+
+    - 构建预测模型以评估司法效率。
+
+
+    ABJ 的倡议展示了计算技术在法律研究中的力量，为该领域的未来研究奠定了基础。
+
+
+    本书通过将核心原理转化为 Python，扩展了这些方法，使更广泛的法律数据科学家、从业者和政策制定者能够使用。虽然 R 仍然是法律计量学的强大工具，但 Python
+    在机器学习、深度学习和自动化方面提供了额外的灵活性，使其成为实证法律研究的自然演进。
+
+
+    有关 ABJ 在法律计量学方面工作的更多信息，请访问：
+
+
+    - 网站：[`www.abj.org.br`](https://www.abj.org.br/)
+
+    - GitHub 仓库：[`github.com/abjur/r4jurimetrics`](https://github.com/abjur/r4jurimetrics)
+
+
+    本书旨在延续 ABJ 的使命，为法律分析提供数据科学的实际应用，确保法律计量学保持为一个易于理解且不断发展的领域。
+
+
+    ## 为什么选择 Python 进行法律计量学？
+
+
+    Python 已成为数据科学的主导编程语言，原因在于其：
+
+
+    - 用于数据操作的广泛库（`pandas`、`numpy`）。
+
+    - 先进的机器学习框架（`scikit-learn`、`tensorflow`）。
+
+    - 自然语言处理能力（`nltk`、`spacy`）。
+
+    - 强大的网络爬虫工具（`beautifulsoup4`、`selenium`）。
+
+
+    通过利用 Python 庞大的生态系统，本书使法律专业人士能够使用实际案例和真实数据集来分析、可视化和预测法律趋势。
+
+
+    ## 本书适合谁？
+
+
+    本书适用于：
+
+
+    - 希望将数据驱动方法整合到法律分析中的法律专业人士。
+
+    - 对实证法律研究感兴趣的法学学生和研究人员。
+
+    - 希望专注于法律分析的数据科学家。
+
+    - 旨在通过数据评估司法效率的公共政策制定者和法官。
+
+
+    虽然具备一些编程经验会有所帮助，但本书提供了分步指导，使 Python 新手也能轻松上手。
+
+
+    ## 本书结构
+
+
+    本书分为六个核心部分，每个部分都探讨了使用 Python 进行法律计量学的一个关键方面：
+
+
+    1.  法律计量学导论 – 定义、历史和应用。
+
+    2.  数据收集 – 从公共来源提取法律数据。
+
+    3.  数据转换 – 清理、结构化和准备法律数据集。
+
+    4.  统计分析 – 将定量方法应用于判例法。
+
+    5.  用于法律预测的机器学习 – 训练模型以分析法律趋势。
+
+    6.  用于法律数据的深度学习 – 使用神经网络对司法文本进行分类和分析。
+
+
+    每章都包含实践示例、练习和案例研究，以巩固学习成果。
+
+
+    随着对数据驱动法律洞察的需求不断增长，法律计量学不再是一个学术概念，而是现代法律体系的必需品。通过将法律专业知识与 Python 的分析能力相结合，本书为读者提供了理解、预测和改进司法流程的工具。
+
+
+    本书作为 ABJ 的`R para Jurimetria`项目所开创方法的 Python 扩展，确保实证法律研究能够适应现代计算技术。
+
+
+    ## 下一步：第二章 - 法律计量学导论
+
+
+    在下一章中，我们将探讨什么是法律计量学、其历史背景以及它如何改变法律领域。你将了解不同类型的法律计量学研究以及数据驱动方法如何改变法律研究。
+
+
+    # 第二章：法律计量学导论
+
+
+    ## 2.1 什么是法律计量学？
+
+
+    法律计量学指的是将定量方法，特别是统计学和数据分析，应用于法律事务。这个跨学科领域结合了法律和实证研究，以分析法律系统、预测案件结果并识别司法判决中的模式。通过利用数据驱动的方法，法律计量学增强了对法律程序的理解，并支持更明智的决策。
+
+
+    ## 2.2 法律计量学的研究类型
+
+
+    法律计量学研究可以根据其重点和方法进行分类。常见类型包括：
+
+
+    - **描述性研究**：这些研究旨在总结和描述法律现象的特征，例如某些类型案件的频率或平均判决长度。
+
+    - **分析性研究**：这涉及检查变量之间的关系，例如法律代理质量与案件结果之间的相关性。
+
+    - **预测性研究**：利用统计模型预测未来的法律事件，例如预测案件在上诉中被推翻的可能性。
+
+    - **比较性研究**：比较不同司法管辖区的法律体系或实践，以确定最佳实践或需要改革的领域。
+
+    - **实验性研究**：进行受控实验以检验关于法律程序或行为的假设。
+
+
+    ## 2.3 研究 1：刑事庭分析
+
+
+    ### 背景
+
+
+    在刑法中，一个关键问题是：被告应在哪个阶段开始服刑？平衡充分辩护的原则与法院已知的迟缓性是一个复杂的问题。为了探讨这一点，一项研究分析了圣保罗司法法院（TJSP）的
+    157,379 份二审判决，重点关注了 57,625 份针对公诉机关的上诉，所有判决均在 2014 年 1 月 1 日至 2014 年 12 月 31 日期间作出，涉及十六个刑事庭和四个特别庭。
+
+
+    ### 发现
+
+
+    '
+- fmt: "The analysis revealed significant discrepancies among the chambers. Some chambers\
+    \ had over 75% of appeals denied (e.g., the fourth and sixth chambers), while\
+    \ others had less than 30% denied (e.g., the first, second, and twelfth chambers).\
+    \ This variation could be attributed to:\n\n1.  Non-Random Case Distribution:\
+    \ Cases might not be randomly assigned to chambers, leading to a selection bias\
+    \ based on case type.\n2.  Divergent Judicial Behavior: Judges in different chambers\
+    \ may exhibit varying decision-making patterns, even for similar cases.\n\n##\
+    \ Data Visualization\n\nTo illustrate these findings, consider the following Python\
+    \ code that visualizes the distribution of appeal outcomes across different chambers:\n\
+    \n```python\nimport matplotlib.pyplot as plt\n\n# Sample data representing the\
+    \ percentage of appeals denied per chamber\nchambers = ['Chamber 1', 'Chamber\
+    \ 2', 'Chamber 4', 'Chamber 6', 'Chamber 12']\ndenied_appeals = [25, 28, 76, 80,\
+    \ 22]\n\nplt.bar(chambers, denied_appeals, color='skyblue')\nplt.xlabel('Chambers')\n\
+    plt.ylabel('Percentage of Appeals Denied')\nplt.title('Appeals Denied by Chamber')\n\
+    plt.show()\n```\n\nThis bar chart highlights the disparities in appeal denial\
+    \ rates among the chambers.\n\n## 2.4 Study 2: Specialization of Business Courts\n\
+    \n### 2.4.1 Contextualization\n\nDespite São Paulo being Brazil's largest business\
+    \ hub, its judicial district lacked specialized business courts. According to\
+    \ Provision No. 82/2011 of the TJSP, a court can only be established if the expected\
+    \ workload exceeds 1,800 cases per year, considering the complexity of the cases.\
+    \ Previous assessments indicated fewer than 1,800 business cases annually, making\
+    \ it challenging to justify the creation of specialized courts. However, business\
+    \ cases are generally more complex than civil cases, suggesting a need for specialized\
+    \ courts even if the quantitative threshold isn't met.\n\n### 2.4.2 Additional\
+    \ Challenge: Hidden Figures\n\nDetermining the exact number of business cases\
+    \ filed annually in São Paulo is challenging due to imprecise records and inconsistent\
+    \ use of classification systems. Cases are often broadly categorized, leading\
+    \ to potential underestimation of specific case types—a phenomenon known as the\
+    \ \"hidden figure.\" To estimate this, one approach is to calculate the proportion\
+    \ of specific cases within a broader category and apply this ratio to the total\
+    \ number of broadly classified cases.\n\nFor example, if 10% of cases in a sample\
+    \ are identified as business-related within a general \"Civil Law\" category,\
+    \ and there are 10,000 cases in that category, one might estimate around 1,000\
+    \ business cases, acknowledging potential inaccuracies due to misclassification.\n\
+    \n### 2.4.3 Revisiting Complexity\n\nComparing the complexity of business and\
+    \ civil cases involves metrics such as:\n\n- Total Processing Time: Duration from\
+    \ case filing to resolution.\n- Judicial Workload: Time judges spend on each case.\n\
+    \nStudies have shown that business cases often require more judicial resources\
+    \ and longer processing times, underscoring the need for specialized courts.\n\
+    \n## 2.5 Study 3: CAPTCHAs in Legal Data Access\n\n### Overview\n\nCAPTCHAs are\
+    \ security measures designed to differentiate between human users and automated\
+    \ systems (bots). While they protect websites from malicious activities, they\
+    \ pose challenges for researchers attempting to perform web scraping for data\
+    \ collection, particularly in the legal domain.\n\n### Addressing CAPTCHAs in\
+    \ Legal Research\n\nTo access legal data protected by CAPTCHAs, researchers can\
+    \ employ several strategies:\n\n1.  Manual Intervention: Pause automated scripts\
+    \ to allow manual CAPTCHA solving.\n2.  Optical Character Recognition (OCR): Use\
+    \ OCR technologies to interpret and solve text-based CAPTCHAs.\n3.  Machine Learning\
+    \ Models: Train models to recognize and solve specific CAPTCHA types, though this\
+    \ requires substantial data and computational resources.\n4.  Third-Party Services:\
+    \ Utilize services that offer CAPTCHA-solving capabilities, keeping in mind ethical\
+    \ considerations and compliance with terms of service.\n\n### Example: Using OCR\
+    \ to Solve Text-Based CAPTCHAs\n\nBelow is an example of using Python's `pytesseract`\
+    \ library to attempt solving a simple text-based CAPTCHA:\n\n```python\nfrom PIL\
+    \ import Image\nimport pytesseract\n\n# Load the CAPTCHA image\ncaptcha_image\
+    \ = Image.open('captcha_sample.png')\n\n# Use OCR to extract text\ncaptcha_text\
+    \ = pytesseract.image_to_string(captcha_image)\n\nprint(f'CAPTCHA Text: {captcha_text.strip()}')\n\
+    ```\n\nThis script opens a CAPTCHA image and applies OCR to extract the text.\
+    \ The effectiveness of this approach depends on the CAPTCHA's complexity and clarity.\n\
+    \n## 2.6 Caution in Jurimetric Research\n\nWhen conducting jurimetric studies,\
+    \ researchers must exercise caution in several areas:\n\n- Data Privacy: Ensure\
+    \ compliance with data protection laws and anonymize sensitive information.\n\
+    - Ethical Considerations: Avoid biases in data analysis and interpretation, and\
+    \ consider the potential impact of findings on individuals and communities.\n\
+    - Data Quality: Be vigilant about data accuracy, completeness, and reliability\
+    \ to ensure valid conclusions.\n- Legal Compliance: Adhere to relevant laws and\
+    \ regulations, especially when accessing and using judicial data.\n\n## 2.7 Course\
+    \ Organization\n\nThis course is structured to provide a comprehensive understanding\
+    \ of jurimetrics, combining theoretical foundations with practical applications.\
+    \ Each chapter builds upon the previous, integrating real-world examples and hands-on\
+    \ exercises to reinforce learning.\n\n## 2.8 Necessary Setup for the Course\n\n\
+    To work efficiently with jurimetrics using Python, we need to install the required\
+    \ packages. These libraries will help with data extraction, web scraping, data\
+    \ manipulation, and machine learning for legal analysis.\n\n### 2.8.1 Required\
+    \ Python Packages\n\nThe following packages will be essential for the course:\n\
+    \n- `requests` – For making HTTP requests to retrieve data.\n- `beautifulsoup4`\
+    \ – For web scraping and parsing HTML.\n- `pandas` – For data manipulation and\
+    \ analysis.\n- `numpy` – For numerical computations.\n- `scikit-learn` – For machine\
+    \ learning applications in jurimetrics.\n- `tensorflow` – For deep learning models\
+    \ in advanced legal analytics.\n- `matplotlib` – For data visualization.\n- `seaborn`\
+    \ – For statistical data visualization.\n- `selenium` – For automating web browsers\
+    \ to interact with court websites.\n- `pytesseract` – For OCR-based CAPTCHA solving.\n\
+    - `lxml` – For parsing XML and HTML data.\n- `spacy` – For natural language processing\
+    \ in legal text analysis.\n\nTo install all the required libraries at once, run:\n\
+    \n```bash\npip install requests beautifulsoup4 pandas numpy scikit-learn tensorflow\
+    \ matplotlib seaborn selenium pytesseract lxml spacy\n```\n\nIf you are using\
+    \ Jupyter Notebook, ensure that your Python environment is up-to-date with:\n\n\
+    ```bash\n!pip install --upgrade pip\n```\n\n---\n\n### 2.8.2 Setting Up Selenium\
+    \ for Web Scraping\n\nSince some legal data is protected by CAPTCHAs, we will\
+    \ use Selenium to automate browser interactions. To install the required drivers:\n\
+    \n1.  Download Google Chrome and install the corresponding ChromeDriver from:\n\
+    \    - [ChromeDriver Download](https://chromedriver.chromium.org/downloads)\n\
+    2.  Place the `chromedriver.exe` in a known directory.\n3.  Use the following\
+    \ Python script to check if Selenium is working:\n\n```python\nfrom selenium import\
+    \ webdriver\n\n# Set up Chrome WebDriver\ndriver = webdriver.Chrome(executable_path=\"\
+    path/to/chromedriver\")\n\n# Open a legal website\ndriver.get(\"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    )\n\nprint(\"Webdriver is working correctly!\")\ndriver.quit()\n```\n\nNote: Replace\
+    \ `\"path/to/chromedriver\"` with the actual path where you saved `chromedriver.exe`.\n\
+    \n---\n\n### 2.8.3 Configuring Tesseract for CAPTCHA Processing\n\nIf you plan\
+    \ to use OCR (Optical Character Recognition) to handle CAPTCHAs, install Tesseract-OCR:\n\
+    \nWindows:"
+  raw: 'The analysis revealed significant discrepancies among the chambers. Some chambers
+    had over 75% of appeals denied (e.g., the fourth and sixth chambers), while others
+    had less than 30% denied (e.g., the first, second, and twelfth chambers). This
+    variation could be attributed to:
+
+
+    1.  Non-Random Case Distribution: Cases might not be randomly assigned to chambers,
+    leading to a selection bias based on case type.
+
+
+    2.  Divergent Judicial Behavior: Judges in different chambers may exhibit varying
+    decision-making patterns, even for similar cases.
+
+
+    Data Visualization
+
+
+    To illustrate these findings, consider the following Python code that visualizes
+    the distribution of appeal outcomes across different chambers:
+
+
+    | import matplotlib.pyplot as plt # Sample data representing the percentage of
+    appeals denied per chamber
+
+
+    chambers = [''Chamber 1'', ''Chamber 2'', ''Chamber 4'', ''Chamber 6'', ''Chamber
+    12'']
+
+
+    denied_appeals = [25, 28, 76, 80, 22]
+
+
+    plt.bar(chambers, denied_appeals, color=''skyblue'')
+
+
+    plt.xlabel(''Chambers'')
+
+
+    plt.ylabel(''Percentage of Appeals Denied'')
+
+
+    plt.title(''Appeals Denied by Chamber'')
+
+
+    plt.show() |
+
+
+    This bar chart highlights the disparities in appeal denial rates among the chambers.
+
+
+    2.4 Study 2: Specialization of Business Courts
+
+
+    2.4.1 Contextualization
+
+
+    Despite São Paulo being Brazil''s largest business hub, its judicial district
+    lacked specialized business courts. According to Provision No. 82/2011 of the
+    TJSP, a court can only be established if the expected workload exceeds 1,800 cases
+    per year, considering the complexity of the cases. Previous assessments indicated
+    fewer than 1,800 business cases annually, making it challenging to justify the
+    creation of specialized courts. However, business cases are generally more complex
+    than civil cases, suggesting a need for specialized courts even if the quantitative
+    threshold isn''t met.
+
+
+    2.4.2 Additional Challenge: Hidden Figures
+
+
+    Determining the exact number of business cases filed annually in São Paulo is
+    challenging due to imprecise records and inconsistent use of classification systems.
+    Cases are often broadly categorized, leading to potential underestimation of specific
+    case types—a phenomenon known as the "hidden figure." To estimate this, one approach
+    is to calculate the proportion of specific cases within a broader category and
+    apply this ratio to the total number of broadly classified cases.
+
+
+    For example, if 10% of cases in a sample are identified as business-related within
+    a general "Civil Law" category, and there are 10,000 cases in that category, one
+    might estimate around 1,000 business cases, acknowledging potential inaccuracies
+    due to misclassification.
+
+
+    2.4.3 Revisiting Complexity
+
+
+    Comparing the complexity of business and civil cases involves metrics such as:
+
+
+    ●        Total Processing Time: Duration from case filing to resolution.
+
+
+    ●        Judicial Workload: Time judges spend on each case.
+
+
+    Studies have shown that business cases often require more judicial resources and
+    longer processing times, underscoring the need for specialized courts.
+
+
+    2.5 Study 3: CAPTCHAs in Legal Data Access
+
+
+    Overview
+
+
+    CAPTCHAs are security measures designed to differentiate between human users and
+    automated systems (bots). While they protect websites from malicious activities,
+    they pose challenges for researchers attempting to perform web scraping for data
+    collection, particularly in the legal domain.
+
+
+    Addressing CAPTCHAs in Legal Research
+
+
+    To access legal data protected by CAPTCHAs, researchers can employ several strategies:
+
+
+    1.  Manual Intervention: Pause automated scripts to allow manual CAPTCHA solving.
+
+
+    2.  Optical Character Recognition (OCR): Use OCR technologies to interpret and
+    solve text-based CAPTCHAs.
+
+
+    3.  Machine Learning Models: Train models to recognize and solve specific CAPTCHA
+    types, though this requires substantial data and computational resources.
+
+
+    4.  Third-Party Services: Utilize services that offer CAPTCHA-solving capabilities,
+    keeping in mind ethical considerations and compliance with terms of service.
+
+
+    Example: Using OCR to Solve Text-Based CAPTCHAs
+
+
+    Below is an example of using Python''s pytesseract library to attempt solving
+    a simple text-based CAPTCHA:
+
+
+    | from PIL import Image import pytesseract
+
+
+    # Load the CAPTCHA image
+
+
+    captcha_image = Image.open(''captcha_sample.png'')
+
+
+    # Use OCR to extract text
+
+
+    captcha_text = pytesseract.image_to_string(captcha_image)
+
+
+    print(f''CAPTCHA Text: {captcha_text.strip()}'') |
+
+
+    This script opens a CAPTCHA image and applies OCR to extract the text. The effectiveness
+    of this approach depends on the CAPTCHA''s complexity and clarity.
+
+
+    2.6 Caution in Jurimetric Research
+
+
+    When conducting jurimetric studies, researchers must exercise caution in several
+    areas:
+
+
+    ●        Data Privacy: Ensure compliance with data protection laws and anonymize
+    sensitive information.
+
+
+    ● Ethical Considerations: Avoid biases in data analysis and interpretation, and
+    consider the potential impact of findings on individuals and communities.
+
+
+    ●        Data Quality: Be vigilant about data accuracy, completeness, and reliability
+    to ensure valid conclusions.
+
+
+    ●        Legal Compliance: Adhere to relevant laws and regulations, especially
+    when accessing and using judicial data.
+
+
+    2.7 Course Organization
+
+
+    This course is structured to provide a comprehensive understanding of jurimetrics,
+    combining theoretical foundations with practical applications. Each chapter builds
+    upon the previous, integrating real-world examples and hands-on exercises to reinforce
+    learning.
+
+
+    2.8 Necessary Setup for the Course
+
+
+    To work efficiently with jurimetrics using Python, we need to install the required
+    packages. These libraries will help with data extraction, web scraping, data manipulation,
+    and machine learning for legal analysis.
+
+
+    2.8.1 Required Python Packages
+
+
+    The following packages will be essential for the course:
+
+
+    ●        requests – For making HTTP requests to retrieve data.
+
+
+    ●        beautifulsoup4 – For web scraping and parsing HTML.
+
+
+    ●        pandas – For data manipulation and analysis.
+
+
+    ●        numpy – For numerical computations.
+
+
+    ●        scikit-learn – For machine learning applications in jurimetrics.
+
+
+    ●        tensorflow – For deep learning models in advanced legal analytics.
+
+
+    ●        matplotlib – For data visualization.
+
+
+    ●        seaborn – For statistical data visualization.
+
+
+    ●        selenium – For automating web browsers to interact with court websites.
+
+
+    ●        pytesseract – For OCR-based CAPTCHA solving.
+
+
+    ●        lxml – For parsing XML and HTML data.
+
+
+    ●        spacy – For natural language processing in legal text analysis.
+
+
+    To install all the required libraries at once, run:
+
+
+    | pip install requests beautifulsoup4 pandas numpy scikit-learn tensorflow matplotlib
+    seaborn selenium pytesseract lxml spacy |
+
+
+    If you are using Jupyter Notebook, ensure that your Python environment is up-to-date
+    with:
+
+
+    | !pip install --upgrade pip |
+
+
+    * * *
+
+
+    2.8.2 Setting Up Selenium for Web Scraping
+
+
+    Since some legal data is protected by CAPTCHAs, we will use Selenium to automate
+    browser interactions. To install the required drivers:
+
+
+    1.  Download Google Chrome and install the corresponding ChromeDriver from:
+
+
+    ○        [ChromeDriver Download](https://chromedriver.chromium.org/downloads)
+
+
+    2.  Place the chromedriver.exe in a known directory.
+
+
+    3.  Use the following Python script to check if Selenium is working:
+
+
+    | from selenium import webdriver # Set up Chrome WebDriver
+
+
+    driver = webdriver.Chrome(executable_path="path/to/chromedriver")
+
+
+    # Open a legal website
+
+
+    driver.get("https://esaj.tjsp.jus.br/cpopg/open.do")
+
+
+    print("Webdriver is working correctly!")
+
+
+    driver.quit() |
+
+
+    Note: Replace "path/to/chromedriver" with the actual path where you saved chromedriver.exe.
+
+
+    * * *
+
+
+    2.8.3 Configuring Tesseract for CAPTCHA Processing
+
+
+    If you plan to use OCR (Optical Character Recognition) to handle CAPTCHAs, install
+    Tesseract-OCR:
+
+
+    Windows:'
+  trans: "\n分析揭示了各法庭之间存在显著差异。部分法庭的上诉驳回率超过 75%（例如第四和第六法庭），而另一些法庭的驳回率则低于 30%（例如第一、第二和第十二法庭）。这种差异可能归因于：\n\
+    \n1.  非随机案件分配：案件可能并非随机分配至各法庭，导致基于案件类型的选择性偏差。\n2.  司法行为差异：不同法庭的法官即使面对相似案件，也可能表现出不同的决策模式。\n\
+    \n## 数据可视化\n\n为说明这些发现，可参考以下 Python 代码，该代码可视化了不同法庭的上诉结果分布：\n\n```python\nimport\
+    \ matplotlib.pyplot as plt\n\n# Sample data representing the percentage of appeals\
+    \ denied per chamber\nchambers = ['Chamber 1', 'Chamber 2', 'Chamber 4', 'Chamber\
+    \ 6', 'Chamber 12']\ndenied_appeals = [25, 28, 76, 80, 22]\n\nplt.bar(chambers,\
+    \ denied_appeals, color='skyblue')\nplt.xlabel('Chambers')\nplt.ylabel('Percentage\
+    \ of Appeals Denied')\nplt.title('Appeals Denied by Chamber')\nplt.show()\n```\n\
+    \n此柱状图突显了各法庭在上诉驳回率方面的差异。\n\n## 2.4 研究二：商事法庭的专业化\n\n### 2.4.1 背景化\n\n尽管圣保罗是巴西最大的商业中心，但其司法区缺乏专业化的商事法庭。根据圣保罗州高等法院第\
+    \ 82/2011 号临时规定，只有在预期工作量（考虑案件复杂性）超过每年 1,800 件时，才能设立法庭。先前的评估显示，商事案件年均不足 1,800 件，这使得设立专业法庭的理由难以成立。然而，商事案件通常比民事案件更为复杂，这表明即使未达到数量门槛，也可能需要专业法庭。\n\
+    \n### 2.4.2 额外挑战：隐藏数字\n\n由于记录不精确和分类系统使用不一致，确定圣保罗每年提起的商事案件确切数量颇具挑战。案件通常被宽泛分类，导致特定案件类型可能被低估——这种现象被称为“隐藏数字”。为估算此数字，一种方法是计算特定案件在更广泛类别中的比例，并将此比例应用于宽泛分类案件的总数。\n\
+    \n例如，如果在一个“民法”大类的样本中，有 10%的案件被识别为商事相关，而该类别共有 10,000 件案件，则可估算约有 1,000 件商事案件，同时需承认因分类错误可能导致的不准确性。\n\
+    \n### 2.4.3 重新审视复杂性\n\n比较商事案件与民事案件的复杂性涉及以下指标：\n\n-   总处理时间：从案件立案到解决的时长。\n-   司法工作量：法官处理每个案件所花费的时间。\n\
+    \n研究表明，商事案件通常需要更多的司法资源和更长的处理时间，这凸显了设立专业法庭的必要性。\n\n## 2.5 研究三：法律数据访问中的验证码\n\n###\
+    \ 概述\n\n验证码是旨在区分人类用户和自动化系统（机器人）的安全措施。虽然它们保护网站免受恶意活动侵害，但也给试图通过网络抓取收集数据的研究人员带来挑战，尤其是在法律领域。\n\
+    \n### 法律研究中应对验证码的策略\n\n为访问受验证码保护的法律数据，研究人员可采用以下几种策略：\n\n1.  人工干预：暂停自动化脚本，允许手动解决验证码。\n\
+    2.  光学字符识别（OCR）：使用 OCR 技术来识别和解决基于文本的验证码。\n3.  机器学习模型：训练模型以识别和解决特定类型的验证码，但这需要大量的数据和计算资源。\n\
+    4.  第三方服务：利用提供验证码解决功能的服务，同时需考虑伦理因素并遵守服务条款。\n\n### 示例：使用 OCR 解决基于文本的验证码\n\n以下是使用\
+    \ Python 的`pytesseract`库尝试解决简单文本验证码的示例：\n\n```python\nfrom PIL import Image\n\
+    import pytesseract\n\n# Load the CAPTCHA image\ncaptcha_image = Image.open('captcha_sample.png')\n\
+    \n# Use OCR to extract text\ncaptcha_text = pytesseract.image_to_string(captcha_image)\n\
+    \nprint(f'CAPTCHA Text: {captcha_text.strip()}')\n```\n\n此脚本打开一个验证码图像并应用 OCR 来提取文本。此方法的有效性取决于验证码的复杂性和清晰度。\n\
+    \n## 2.6 法律计量研究中的注意事项\n\n进行法律计量研究时，研究人员必须在以下几个方面保持谨慎：\n\n-   数据隐私：确保遵守数据保护法律，并对敏感信息进行匿名化处理。\n\
+    -   伦理考量：避免数据分析和解释中的偏见，并考虑研究结果对个人和社区的潜在影响。\n-   数据质量：对数据的准确性、完整性和可靠性保持警惕，以确保结论的有效性。\n\
+    -   法律合规：遵守相关法律法规，尤其是在访问和使用司法数据时。\n\n## 2.7 课程组织\n\n本课程旨在提供对法律计量学的全面理解，将理论基础与实际应用相结合。每一章都建立在前一章的基础上，整合真实案例和实践练习以巩固学习。\n\
+    \n## 2.8 课程所需设置\n\n为高效使用 Python 进行法律计量学研究，我们需要安装所需的软件包。这些库将有助于数据提取、网络抓取、数据处理以及用于法律分析的机器学习。\n\
+    \n### 2.8.1 所需 Python 软件包\n\n以下软件包对本课程至关重要：\n\n-   `requests` – 用于发起 HTTP 请求以获取数据。\n\
+    -   `beautifulsoup4` – 用于网络抓取和解析 HTML。\n-   `pandas` – 用于数据处理和分析。\n-   `numpy`\
+    \ – 用于数值计算。\n-   `scikit-learn` – 用于法律计量学中的机器学习应用。\n-   `tensorflow` – 用于高级法律分析中的深度学习模型。\n\
+    -   `matplotlib` – 用于数据可视化。\n-   `seaborn` – 用于统计数据可视化。\n-   `selenium` – 用于自动化网络浏览器以与法院网站交互。\n\
+    -   `pytesseract` – 用于基于 OCR 的验证码解决。\n-   `lxml` – 用于解析 XML 和 HTML 数据。\n-   `spacy`\
+    \ – 用于法律文本分析中的自然语言处理。\n\n要一次性安装所有必需的库，请运行：\n\n```bash\npip install requests beautifulsoup4\
+    \ pandas numpy scikit-learn tensorflow matplotlib seaborn selenium pytesseract\
+    \ lxml spacy\n```\n\n如果您使用的是 Jupyter Notebook，请确保您的 Python 环境已通过以下命令更新：\n\n```bash\n\
+    !pip install --upgrade pip\n```\n\n---\n\n### 2.8.2 设置 Selenium 用于网络抓取\n\n由于部分法律数据受验证码保护，我们将使用\
+    \ Selenium 来自动化浏览器交互。要安装所需的驱动程序：\n\n1.  下载 Google Chrome 并安装相应的 ChromeDriver：\n\
+    \    -   [ChromeDriver 下载](https://chromedriver.chromium.org/downloads)\n2.  将`chromedriver.exe`放置在一个已知目录中。\n\
+    3.  使用以下 Python 脚本检查 Selenium 是否正常工作：\n\n```python\nfrom selenium import webdriver\n\
+    \n# Set up Chrome WebDriver\ndriver = webdriver.Chrome(executable_path=\"path/to/chromedriver\"\
+    )\n\n# Open a legal website\ndriver.get(\"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    )\n\nprint(\"Webdriver is working correctly!\")\ndriver.quit()\n```\n\n注意：请将`\"\
+    path/to/chromedriver\"`替换为您保存`chromedriver.exe`的实际路径。\n\n---\n\n### 2.8.3 配置 Tesseract\
+    \ 用于验证码处理\n\n如果您计划使用 OCR（光学字符识别）来处理验证码，请安装 Tesseract-OCR：\n\nWindows：\n"
+- fmt: "\n○        Download from: [Tesseract-OCR](https://github.com/UB-Mannheim/tesseract/wiki)\n\
+    \n○        Add the installation path to your system environment variables.\n\n\
+    Linux:\n\n```\nsudo apt install tesseract-ocr\n```\n\nMac (via Homebrew):\n\n\
+    ```\nbrew install tesseract\n```\n\nTo test if Tesseract is installed correctly:\n\
+    \n```python\nimport pytesseract\nfrom PIL import Image\n\n# Load an example CAPTCHA\
+    \ image\nimage = Image.open(\"captcha_sample.png\")\n\n# Extract text from the\
+    \ image\ncaptcha_text = pytesseract.image_to_string(image)\n\nprint(\"Extracted\
+    \ CAPTCHA text:\", captcha_text)\n```\n\n---\n\n## 2.9 Assignments and Exercises\
+    \ (Estimated Time: 30 Minutes)\n\nTo consolidate your learning, complete the following\
+    \ exercises:\n\n### 2.9.1 Exercise 1: Analyzing Court Decisions\n\nUsing the provided\
+    \ dataset of São Paulo Criminal Chambers' appeal decisions, answer the following\
+    \ questions:\n\n1.  What is the average appeal rejection rate across all chambers?\n\
+    2.  Which chamber rejects the most appeals?\n3.  Create a bar plot showing rejection\
+    \ rates per chamber.\n\n#### Dataset Sample (CSV format)\n\n| Chamber | Appeals\
+    \ Reviewed | Appeals Rejected | Rejection Rate (%) |\n| :--- | :--- | :--- | :---\
+    \ |\n| 1st | 12,000 | 3,000 | 25% |\n| 2nd | 14,500 | 4,500 | 31% |\n| 4th | 10,200\
+    \ | 7,500 | 73% |\n| 6th | 8,900 | 7,200 | 81% |\n\nUse the following starter\
+    \ code:\n\n```python\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n\
+    # Load dataset (replace with actual file path)\ndf = pd.read_csv(\"criminal_chambers.csv\"\
+    )\n\n# Calculate average rejection rate\navg_rejection_rate = df[\"Rejection Rate\
+    \ (%)\"].mean()\nprint(f\"Average Rejection Rate: {avg_rejection_rate:.2f}%\"\
+    )\n\n# Find chamber with the highest rejection rate\nhighest_rejection_chamber\
+    \ = df.loc[df[\"Rejection Rate (%)\"].idxmax()]\nprint(f\"Chamber with the highest\
+    \ rejection rate: {highest_rejection_chamber['Chamber']}\")\n\n# Create a bar\
+    \ plot\nplt.figure(figsize=(10, 5))\nplt.bar(df[\"Chamber\"], df[\"Rejection Rate\
+    \ (%)\"], color=\"gray\")\nplt.xlabel(\"Criminal Chamber\")\nplt.ylabel(\"Appeal\
+    \ Rejection Rate (%)\")\nplt.title(\"Appeal Rejection Rates by Criminal Chamber\"\
+    )\nplt.show()\n```\n\n---\n\n### 2.9.2 Exercise 2: Scraping Court Data\n\nUsing\
+    \ Selenium, write a script to:\n\n1.  Open the TJSP court case search page.\n\
+    2.  Enter a case number into the search field.\n3.  Pause execution to allow manual\
+    \ CAPTCHA solving.\n4.  Extract and print the case details.\n\nUse the following\
+    \ starter code:\n\n```python\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by\
+    \ import By\nimport time\n\n# Set up WebDriver\ndriver = webdriver.Chrome(executable_path=\"\
+    path/to/chromedriver\")\ndriver.get(\"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    )\n\n# Pause for manual CAPTCHA solving\ninput(\"Solve the CAPTCHA manually and\
+    \ press Enter to continue...\")\n\n# Extract case details\ncase_info = driver.find_element(By.CLASS_NAME,\
+    \ \"fundocinza1\").text\nprint(\"Case Details:\", case_info)\n\ndriver.quit()\n\
+    ```\n\n---\n\n### 2.9.3 Exercise 3: CAPTCHA Text Extraction\n\nIf you downloaded\
+    \ Tesseract-OCR, test your OCR pipeline by:\n\n1.  Downloading a CAPTCHA image.\n\
+    2.  Using `pytesseract` to extract text.\n3.  Printing the recognized text.\n\n\
+    ```python\nfrom PIL import Image\nimport pytesseract\n\n# Open CAPTCHA image\n\
+    image = Image.open(\"captcha_sample.png\")\n\n# Extract text\ncaptcha_text = pytesseract.image_to_string(image)\n\
+    print(\"Recognized CAPTCHA Text:\", captcha_text.strip())\n```\n\n---\n\n## Summary\
+    \ of Chapter 2\n\nIn this chapter, we explored:\n\n●        What jurimetrics is\
+    \ and its significance in legal research\n●        Types of jurimetric studies,\
+    \ including case law analysis and court efficiency\n●        How judicial decision\
+    \ patterns in São Paulo’s criminal chambers vary significantly\n●        The need\
+    \ for specialized business courts and how to estimate misclassified case volumes\n\
+    ●        CAPTCHAs as a barrier to legal data collection and possible solutions\
+    \ using Selenium and OCR\n●        Ethical and legal considerations when working\
+    \ with judicial data\n●        Essential Python packages and setup requirements\
+    \ for jurimetrics\n●        Hands-on exercises to reinforce key concepts\n\n---\n\
+    \n## Next Steps: Chapter 3 - Importing Legal Data\n\nNow that we have covered\
+    \ the fundamentals of jurimetrics, the next step is to import and clean legal\
+    \ data. In the next chapter, we will explore:\n\n●        Using APIs to access\
+    \ court decisions\n●        Web scraping legal websites responsibly\n●       \
+    \ Handling large datasets in Python\n●        Preprocessing legal text for analysis\n\
+    \nBy mastering data collection, we will lay the foundation for predictive modeling,\
+    \ trend analysis, and automated legal research.\n\n---\n\n# Chapter 3 - Importing\
+    \ Legal Data\n\n## 3.0.1 Setup\n\nBefore we begin working with legal data, it\
+    \ is essential to set up a proper environment. The datasets we will handle come\
+    \ from court rulings, legal decisions, and public judicial databases, primarily\
+    \ focusing on the Brazilian judiciary system (TJSP, STJ, CNJ, etc.).\n\n### Setting\
+    \ Up the Environment\n\nWe will use Python for data retrieval, processing, and\
+    \ analysis. Ensure the following packages are installed:\n\n```\npip install requests\
+    \ pandas numpy beautifulsoup4 lxml selenium pytesseract\n```\n\nFor data visualization\
+    \ and machine learning, install:\n\n```\npip install matplotlib seaborn scikit-learn\n\
+    ```\n\nIf working with natural language processing (NLP) for legal text analysis,\
+    \ install:\n\n```\npip install spacy nltk\n```\n\nVerify your setup by importing\
+    \ the packages:\n\n```python\nimport requests\nimport pandas as pd\nimport numpy\
+    \ as np\nfrom bs4 import BeautifulSoup\nimport matplotlib.pyplot as plt\nimport\
+    \ seaborn as sns\n```\n\n---\n\n## 3.1 Pipe Operator in Data Processing\n\nIn\
+    \ R, the tidyverse library provides the pipe operator (`%>%`) to create streamlined\
+    \ data transformation pipelines. Python offers chained method calls or the pipe\
+    \ library as alternatives.\n\n### 3.1.1 Recipe-Style Data Processing\n\nConsider\
+    \ a scenario where we need to filter, group, and summarize judicial decisions.\
+    \ In R, the `dplyr` package allows:\n\n```r\ndf %>% filter(tribunal == \"TJSP\"\
+    ) %>%\n  group_by(ano) %>%\n  summarize(total_casos = n())\n```\n\nThe Python\
+    \ equivalent using Pandas:\n\n```python\ndf = df[df[\"tribunal\"] == \"TJSP\"\
+    ].groupby(\"ano\")[\"id_processo\"].count().reset_index()\ndf.rename(columns={\"\
+    id_processo\": \"total_casos\"}, inplace=True)\n```\n\nAlternatively, using `df.pipe()`:\n\
+    \n```python\nimport pandas as pd\n\ndf = pd.DataFrame({\"tribunal\": [\"TJSP\"\
+    , \"STJ\", \"TJSP\"], \"ano\": [2020, 2020, 2021], \"id_processo\": [1, 2, 3]})\n\
+    \ndf = (\n    df.pipe(lambda d: d[d[\"tribunal\"] == \"TJSP\"])\n    .groupby(\"\
+    ano\")[\"id_processo\"]\n    .count()\n    .reset_index()\n    .rename(columns={\"\
+    id_processo\": \"total_casos\"})\n)\n\nprint(df)\n```\n\nThis technique ensures\
+    \ clean and readable code for complex data transformations.\n\n---\n\n## 3.2 Using\
+    \ the inspect Module\n\nThe `inspect` module in Python is useful for introspection,\
+    \ allowing us to examine functions, classes, and objects dynamically.\n\n### Example:\
+    \ Inspecting a Web Scraper Function\n\n```python\nimport inspect\n\ndef scrape_legal_data(url):\n\
+    \    response = requests.get(url)\n    return BeautifulSoup(response.text, \"\
+    html.parser\")\n\nprint(inspect.getsource(scrape_legal_data))\n```\n\nThis allows\
+    \ for better debugging and understanding of code structure.\n\n---\n\n## 3.3 Web\
+    \ Scraping with requests, xml2, and BeautifulSoup\n\n### 3.3.1 GET and POST Requests\n\
+    \nMany judicial sites provide case data through HTTP requests. The `requests`\
+    \ library allows us to fetch this data:\n\n```python\nurl = \"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    \nresponse = requests.get(url)\n\nif response.status_code == 200:\n    print(\"\
+    Successful request\")\nelse:\n    print(\"Failed request\")\n```\n\nFor authenticated\
+    \ POST requests (e.g., logging in to retrieve case details):\n\n```python\nsession\
+    \ = requests.Session()\npayload = {\"username\": \"user\", \"password\": \"pass\"\
+    }\nlogin_url = \"https://example.com/login\"\nresponse = session.post(login_url,\
+    \ data=payload)\nprint(response.status_code)\n```\n\n---\n\n### 3.3.2 Exercises\n\
+    \n1.  Extract the HTML content of a TJSP case search page.\n2.  Identify and extract\
+    \ case numbers from the HTML.\n3.  Parse case information using BeautifulSoup.\n\
+    \n---\n\n### 3.3.3 Handling Sessions and Cookies\n"
+  raw: '○        Download from: [](https://github.com/UB-Mannheim/tesseract/wiki)[Tesseract-OCR](https://github.com/UB-Mannheim/tesseract/wiki)
+
+
+    ○        Add the installation path to your system environment variables.
+
+
+    Linux:
+
+
+    | sudo apt install tesseract-ocr |
+
+
+    Mac (via Homebrew):
+
+
+    | brew install tesseract |
+
+
+    To test if Tesseract is installed correctly:
+
+
+    | import pytesseract from PIL import Image
+
+
+    # Load an example CAPTCHA image
+
+
+    image = Image.open("captcha_sample.png")
+
+
+    # Extract text from the image
+
+
+    captcha_text = pytesseract.image_to_string(image)
+
+
+    print("Extracted CAPTCHA text:", captcha_text) |
+
+
+    * * *
+
+
+    2.9 Assignments and Exercises (Estimated Time: 30 Minutes)
+
+
+    To consolidate your learning, complete the following exercises:
+
+
+    2.9.1 Exercise 1: Analyzing Court Decisions
+
+
+    Using the provided dataset of São Paulo Criminal Chambers'' appeal decisions,
+    answer the following questions:
+
+
+    1.  What is the average appeal rejection rate across all chambers?
+
+
+    2.  Which chamber rejects the most appeals?
+
+
+    3.  Create a bar plot showing rejection rates per chamber.
+
+
+    #### Dataset Sample (CSV format)
+
+
+    | Chamber | Appeals Reviewed | Appeals Rejected | Rejection Rate (%) |
+
+
+    | 1st | 12,000 | 3,000 | 25% |
+
+
+    | 2nd | 14,500 | 4,500 | 31% |
+
+
+    | 4th | 10,200 | 7,500 | 73% |
+
+
+    | 6th | 8,900 | 7,200 | 81% |
+
+
+    Use the following starter code:
+
+
+    | import pandas as pd import matplotlib.pyplot as plt
+
+
+    # Load dataset (replace with actual file path)
+
+
+    df = pd.read_csv("criminal_chambers.csv")
+
+
+    # Calculate average rejection rate
+
+
+    avg_rejection_rate = df["Rejection Rate (%)"].mean()
+
+
+    print(f"Average Rejection Rate: {avg_rejection_rate:.2f}%")
+
+
+    # Find chamber with the highest rejection rate
+
+
+    highest_rejection_chamber = df.loc[df["Rejection Rate (%)"].idxmax()]
+
+
+    print(f"Chamber with the highest rejection rate: {highest_rejection_chamber[''Chamber'']}")
+
+
+    # Create a bar plot
+
+
+    plt.figure(figsize=(10, 5))
+
+
+    plt.bar(df["Chamber"], df["Rejection Rate (%)"], color="gray")
+
+
+    plt.xlabel("Criminal Chamber")
+
+
+    plt.ylabel("Appeal Rejection Rate (%)")
+
+
+    plt.title("Appeal Rejection Rates by Criminal Chamber")
+
+
+    plt.show() |
+
+
+    * * *
+
+
+    2.9.2 Exercise 2: Scraping Court Data
+
+
+    Using Selenium, write a script to:
+
+
+    1.  Open the TJSP court case search page.
+
+
+    2.  Enter a case number into the search field.
+
+
+    3.  Pause execution to allow manual CAPTCHA solving.
+
+
+    4.  Extract and print the case details.
+
+
+    Use the following starter code:
+
+
+    | from selenium import webdriver from selenium.webdriver.common.by import By
+
+
+    import time
+
+
+    # Set up WebDriver
+
+
+    driver = webdriver.Chrome(executable_path="path/to/chromedriver")
+
+
+    driver.get("https://esaj.tjsp.jus.br/cpopg/open.do")
+
+
+    # Pause for manual CAPTCHA solving
+
+
+    input("Solve the CAPTCHA manually and press Enter to continue...")
+
+
+    # Extract case details
+
+
+    case_info = driver.find_element(By.CLASS_NAME, "fundocinza1").text
+
+
+    print("Case Details:", case_info)
+
+
+    driver.quit() |
+
+
+    * * *
+
+
+    2.9.3 Exercise 3: CAPTCHA Text Extraction
+
+
+    If you downloaded Tesseract-OCR, test your OCR pipeline by:
+
+
+    1.  Downloading a CAPTCHA image.
+
+
+    2.  Using pytesseract to extract text.
+
+
+    3.  Printing the recognized text.
+
+
+    | from PIL import Image import pytesseract
+
+
+    # Open CAPTCHA image
+
+
+    image = Image.open("captcha_sample.png")
+
+
+    # Extract text
+
+
+    captcha_text = pytesseract.image_to_string(image)
+
+
+    print("Recognized CAPTCHA Text:", captcha_text.strip()) |
+
+
+    * * *
+
+
+    Summary of Chapter 2
+
+
+    In this chapter, we explored:
+
+
+    ●        What jurimetrics is and its significance in legal research
+
+
+    ●        Types of jurimetric studies, including case law analysis and court efficiency
+
+
+    ●        How judicial decision patterns in São Paulo’s criminal chambers vary
+    significantly
+
+
+    ●        The need for specialized business courts and how to estimate misclassified
+    case volumes
+
+
+    ●        CAPTCHAs as a barrier to legal data collection and possible solutions
+    using Selenium and OCR
+
+
+    ●        Ethical and legal considerations when working with judicial data
+
+
+    ●        Essential Python packages and setup requirements for jurimetrics
+
+
+    ●        Hands-on exercises to reinforce key concepts
+
+
+    * * *
+
+
+    Next Steps: Chapter 3 - Importing Legal Data
+
+
+    Now that we have covered the fundamentals of jurimetrics, the next step is to
+    import and clean legal data. In the next chapter, we will explore:
+
+
+    ●        Using APIs to access court decisions
+
+
+    ●        Web scraping legal websites responsibly
+
+
+    ●        Handling large datasets in Python
+
+
+    ●        Preprocessing legal text for analysis
+
+
+    By mastering data collection, we will lay the foundation for predictive modeling,
+    trend analysis, and automated legal research.
+
+
+    Chapter 3 - Importing Legal Data
+
+
+    ## 3.0.1 Setup
+
+
+    Before we begin working with legal data, it is essential to set up a proper environment.
+    The datasets we will handle come from court rulings, legal decisions, and public
+    judicial databases, primarily focusing on the Brazilian judiciary system (TJSP,
+    STJ, CNJ, etc.).
+
+
+    Setting Up the Environment
+
+
+    We will use Python for data retrieval, processing, and analysis. Ensure the following
+    packages are installed:
+
+
+    | pip install requests pandas numpy beautifulsoup4 lxml selenium pytesseract |
+
+
+    For data visualization and machine learning, install:
+
+
+    | pip install matplotlib seaborn scikit-learn |
+
+
+    If working with natural language processing (NLP) for legal text analysis, install:
+
+
+    | pip install spacy nltk |
+
+
+    Verify your setup by importing the packages:
+
+
+    | import requests import pandas as pd
+
+
+    import numpy as np
+
+
+    from bs4 import BeautifulSoup
+
+
+    import matplotlib.pyplot as plt
+
+
+    import seaborn as sns |
+
+
+    * * *
+
+
+    3.1 Pipe Operator in Data Processing
+
+
+    In R, the tidyverse library provides the pipe operator (%>%) to create streamlined
+    data transformation pipelines. Python offers chained method calls or the pipe
+    library as alternatives.
+
+
+    3.1.1 Recipe-Style Data Processing
+
+
+    Consider a scenario where we need to filter, group, and summarize judicial decisions.
+    In R, the dplyr package allows:
+
+
+    | df %>% filter(tribunal == "TJSP") %>%
+
+
+      group_by(ano) %>%
+
+
+      summarize(total_casos = n())
+
+
+    The Python equivalent using Pandas:
+
+
+    df = df[df["tribunal"] == "TJSP"].groupby("ano")["id_processo"].count().reset_index()
+
+
+    df.rename(columns={"id_processo": "total_casos"}, inplace=True)
+
+
+    Alternatively, using df.pipe():
+
+
+    import pandas as pd
+
+
+    df = pd.DataFrame({"tribunal": ["TJSP", "STJ", "TJSP"], "ano": [2020, 2020, 2021],
+    "id_processo": [1, 2, 3]})
+
+
+    df = (
+
+
+        df.pipe(lambda d: d[d["tribunal"] == "TJSP"])
+
+
+        .groupby("ano")["id_processo"]
+
+
+        .count()
+
+
+        .reset_index()
+
+
+        .rename(columns={"id_processo": "total_casos"})
+
+
+    )
+
+
+    print(df) |
+
+
+    This technique ensures clean and readable code for complex data transformations.
+
+
+    * * *
+
+
+    3.2 Using the inspect Module
+
+
+    The inspect module in Python is useful for introspection, allowing us to examine
+    functions, classes, and objects dynamically.
+
+
+    Example: Inspecting a Web Scraper Function
+
+
+    | import inspect def  scrape_legal_data(url):
+
+
+        response = requests.get(url)
+
+
+        return BeautifulSoup(response.text, "html.parser")
+
+
+    print(inspect.getsource(scrape_legal_data)) |
+
+
+    This allows for better debugging and understanding of code structure.
+
+
+    * * *
+
+
+    3.3 Web Scraping with requests, xml2, and BeautifulSoup
+
+
+    3.3.1 GET and POST Requests
+
+
+    Many judicial sites provide case data through HTTP requests. The requests library
+    allows us to fetch this data:
+
+
+    | url = "https://esaj.tjsp.jus.br/cpopg/open.do" response = requests.get(url)
+
+
+    if response.status_code == 200:
+
+
+        print("Successful request")
+
+
+    else:
+
+
+        print("Failed request") |
+
+
+    For authenticated POST requests (e.g., logging in to retrieve case details):
+
+
+    | session = requests.Session() payload = {"username": "user", "password": "pass"}
+
+
+    login_url = "https://example.com/login"
+
+
+    response = session.post(login_url, data=payload)
+
+
+    print(response.status_code) |
+
+
+    * * *
+
+
+    3.3.2 Exercises
+
+
+    1.  Extract the HTML content of a TJSP case search page.
+
+
+    2.  Identify and extract case numbers from the HTML.
+
+
+    3.  Parse case information using BeautifulSoup.
+
+
+    * * *
+
+
+    3.3.3 Handling Sessions and Cookies'
+  trans: "\n\n○        下载地址：[Tesseract-OCR](https://github.com/UB-Mannheim/tesseract/wiki)\n\
+    \n○        将安装路径添加到系统环境变量中。\n\nLinux:\n\n```\nsudo apt install tesseract-ocr\n\
+    ```\n\nMac (通过 Homebrew):\n\n```\nbrew install tesseract\n```\n\n测试 Tesseract\
+    \ 是否正确安装：\n\n```python\nimport pytesseract\nfrom PIL import Image\n\n# 加载一个示例验证码图片\n\
+    image = Image.open(\"captcha_sample.png\")\n\n# 从图片中提取文本\ncaptcha_text = pytesseract.image_to_string(image)\n\
+    \nprint(\"提取的验证码文本:\", captcha_text)\n```\n\n---\n\n## 2.9 作业与练习（预计时间：30 分钟）\n\
+    \n为了巩固你的学习，请完成以下练习：\n\n### 2.9.1 练习 1：分析法院判决\n\n使用提供的圣保罗刑事法庭上诉判决数据集，回答以下问题：\n\n\
+    1.  所有法庭的平均上诉驳回率是多少？\n2.  哪个法庭驳回的上诉最多？\n3.  创建一个柱状图，显示每个法庭的驳回率。\n\n#### 数据集样本（CSV\
+    \ 格式）\n\n| 法庭 | 审查的上诉数 | 驳回的上诉数 | 驳回率 (%) |\n| :--- | :--- | :--- | :--- |\n|\
+    \ 第一法庭 | 12,000 | 3,000 | 25% |\n| 第二法庭 | 14,500 | 4,500 | 31% |\n| 第四法庭 | 10,200\
+    \ | 7,500 | 73% |\n| 第六法庭 | 8,900 | 7,200 | 81% |\n\n使用以下起始代码：\n\n```python\n\
+    import pandas as pd\nimport matplotlib.pyplot as plt\n\n# 加载数据集（替换为实际文件路径）\ndf\
+    \ = pd.read_csv(\"criminal_chambers.csv\")\n\n# 计算平均驳回率\navg_rejection_rate =\
+    \ df[\"Rejection Rate (%)\"].mean()\nprint(f\"平均驳回率: {avg_rejection_rate:.2f}%\"\
+    )\n\n# 找出驳回率最高的法庭\nhighest_rejection_chamber = df.loc[df[\"Rejection Rate (%)\"\
+    ].idxmax()]\nprint(f\"驳回率最高的法庭: {highest_rejection_chamber['Chamber']}\")\n\n\
+    # 创建柱状图\nplt.figure(figsize=(10, 5))\nplt.bar(df[\"Chamber\"], df[\"Rejection\
+    \ Rate (%)\"], color=\"gray\")\nplt.xlabel(\"刑事法庭\")\nplt.ylabel(\"上诉驳回率 (%)\"\
+    )\nplt.title(\"各刑事法庭的上诉驳回率\")\nplt.show()\n```\n\n---\n\n### 2.9.2 练习 2：抓取法院数据\n\
+    \n使用 Selenium，编写一个脚本来：\n\n1.  打开 TJSP 法院案件搜索页面。\n2.  在搜索框中输入案件编号。\n3.  暂停执行，以便手动解决验证码。\n\
+    4.  提取并打印案件详情。\n\n使用以下起始代码：\n\n```python\nfrom selenium import webdriver\nfrom\
+    \ selenium.webdriver.common.by import By\nimport time\n\n# 设置 WebDriver\ndriver\
+    \ = webdriver.Chrome(executable_path=\"path/to/chromedriver\")\ndriver.get(\"\
+    https://esaj.tjsp.jus.br/cpopg/open.do\")\n\n# 暂停以手动解决验证码\ninput(\"手动解决验证码后，按\
+    \ Enter 继续...\")\n\n# 提取案件详情\ncase_info = driver.find_element(By.CLASS_NAME, \"\
+    fundocinza1\").text\nprint(\"案件详情:\", case_info)\n\ndriver.quit()\n```\n\n---\n\
+    \n### 2.9.3 练习 3：验证码文本提取\n\n如果你下载了 Tesseract-OCR，可以通过以下步骤测试你的 OCR 流程：\n\n1.  下载一张验证码图片。\n\
+    2.  使用 `pytesseract` 提取文本。\n3.  打印识别出的文本。\n\n```python\nfrom PIL import Image\n\
+    import pytesseract\n\n# 打开验证码图片\nimage = Image.open(\"captcha_sample.png\")\n\n\
+    # 提取文本\ncaptcha_text = pytesseract.image_to_string(image)\nprint(\"识别的验证码文本:\"\
+    , captcha_text.strip())\n```\n\n---\n\n## 第 2 章总结\n\n在本章中，我们探讨了：\n\n●        法律计量学是什么及其在法律研究中的重要性\n\
+    ●        法律计量研究的类型，包括判例法分析和法院效率\n●        圣保罗刑事法庭的司法判决模式如何存在显著差异\n●        对专业商事法庭的需求以及如何估算被错误分类的案件数量\n\
+    ●        验证码作为法律数据收集的障碍，以及使用 Selenium 和 OCR 的可能解决方案\n●        处理司法数据时的伦理和法律考量\n\
+    ●        法律计量学所需的基本 Python 包和设置要求\n●        通过实践练习巩固关键概念\n\n---\n\n## 下一步：第 3\
+    \ 章 - 导入法律数据\n\n既然我们已经介绍了法律计量学的基础知识，下一步是导入和清理法律数据。在下一章中，我们将探讨：\n\n●        使用\
+    \ API 访问法院判决\n●        负责任地抓取法律网站\n●        在 Python 中处理大型数据集\n●        为分析预处理法律文本\n\
+    \n通过掌握数据收集，我们将为预测建模、趋势分析和自动化法律研究奠定基础。\n\n---\n\n# 第 3 章 - 导入法律数据\n\n## 3.0.1 设置\n\
+    \n在开始处理法律数据之前，建立一个合适的环境至关重要。我们将处理的数据集来自法院裁决、法律判决和公共司法数据库，主要关注巴西司法系统（TJSP、STJ、CNJ\
+    \ 等）。\n\n### 设置环境\n\n我们将使用 Python 进行数据检索、处理和分析。确保已安装以下包：\n\n```\npip install requests\
+    \ pandas numpy beautifulsoup4 lxml selenium pytesseract\n```\n\n对于数据可视化和机器学习，请安装：\n\
+    \n```\npip install matplotlib seaborn scikit-learn\n```\n\n如果要使用自然语言处理（NLP）进行法律文本分析，请安装：\n\
+    \n```\npip install spacy nltk\n```\n\n通过导入包来验证你的设置：\n\n```python\nimport requests\n\
+    import pandas as pd\nimport numpy as np\nfrom bs4 import BeautifulSoup\nimport\
+    \ matplotlib.pyplot as plt\nimport seaborn as sns\n```\n\n---\n\n## 3.1 数据处理中的管道操作符\n\
+    \n在 R 中，tidyverse 库提供了管道操作符（`%>%`）来创建简化的数据转换管道。Python 提供了链式方法调用或管道库作为替代方案。\n\n\
+    ### 3.1.1 食谱式数据处理\n\n考虑一个我们需要过滤、分组和汇总司法判决的场景。在 R 中，`dplyr` 包允许：\n\n```r\ndf %>%\
+    \ filter(tribunal == \"TJSP\") %>%\n  group_by(ano) %>%\n  summarize(total_casos\
+    \ = n())\n```\n\n使用 Pandas 的 Python 等效代码：\n\n```python\ndf = df[df[\"tribunal\"\
+    ] == \"TJSP\"].groupby(\"ano\")[\"id_processo\"].count().reset_index()\ndf.rename(columns={\"\
+    id_processo\": \"total_casos\"}, inplace=True)\n```\n\n或者，使用 `df.pipe()`：\n\n\
+    ```python\nimport pandas as pd\n\ndf = pd.DataFrame({\"tribunal\": [\"TJSP\",\
+    \ \"STJ\", \"TJSP\"], \"ano\": [2020, 2020, 2021], \"id_processo\": [1, 2, 3]})\n\
+    \ndf = (\n    df.pipe(lambda d: d[d[\"tribunal\"] == \"TJSP\"])\n    .groupby(\"\
+    ano\")[\"id_processo\"]\n    .count()\n    .reset_index()\n    .rename(columns={\"\
+    id_processo\": \"total_casos\"})\n)\n\nprint(df)\n```\n\n这种技术确保了复杂数据转换的代码清晰易读。\n\
+    \n---\n\n## 3.2 使用 inspect 模块\n\nPython 中的 `inspect` 模块对于内省非常有用，允许我们动态地检查函数、类和对象。\n\
+    \n### 示例：检查一个网页抓取函数\n\n```python\nimport inspect\n\ndef scrape_legal_data(url):\n\
+    \    response = requests.get(url)\n    return BeautifulSoup(response.text, \"\
+    html.parser\")\n\nprint(inspect.getsource(scrape_legal_data))\n```\n\n这有助于更好地调试和理解代码结构。\n\
+    \n---\n\n## 3.3 使用 requests、xml2 和 BeautifulSoup 进行网页抓取\n\n### 3.3.1 GET 和 POST\
+    \ 请求\n\n许多司法网站通过 HTTP 请求提供案件数据。`requests` 库允许我们获取这些数据：\n\n```python\nurl = \"\
+    https://esaj.tjsp.jus.br/cpopg/open.do\"\nresponse = requests.get(url)\n\nif response.status_code\
+    \ == 200:\n    print(\"请求成功\")\nelse:\n    print(\"请求失败\")\n```\n\n对于需要身份验证的 POST\
+    \ 请求（例如，登录以检索案件详情）：\n\n```python\nsession = requests.Session()\npayload = {\"\
+    username\": \"user\", \"password\": \"pass\"}\nlogin_url = \"https://example.com/login\"\
+    \nresponse = session.post(login_url, data=payload)\nprint(response.status_code)\n\
+    ```\n\n---\n\n### 3.3.2 练习\n\n1.  提取 TJSP 案件搜索页面的 HTML 内容。\n2.  从 HTML 中识别并提取案件编号。\n\
+    3.  使用 BeautifulSoup 解析案件信息。\n\n---\n\n### 3.3.3 处理会话和 Cookies\n\n"
+- fmt: "To maintain login sessions, use `requests.Session()`:\n\n```python\nsession\
+    \ = requests.Session()\nsession.get(\"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    )\n\ncookies = session.cookies.get_dict()\n\nprint(cookies)\n```\n\n## 3.3.4 Additional\
+    \ Functions in `requests`\n\n- `requests.head()` – Retrieve headers without downloading\
+    \ content.\n- `requests.put()` – Send data updates to a server.\n- `requests.delete()`\
+    \ – Remove data via API endpoints.\n\n## 3.3.5 Key Functions in `BeautifulSoup`\n\
+    \nExtracting case summaries from a legal website:\n\n```python\nfrom bs4 import\
+    \ BeautifulSoup\nsoup = BeautifulSoup(response.text, \"html.parser\")\n\ncases\
+    \ = soup.find_all(\"div\", class_=\"case-summary\")\n\nfor case in cases:\n  \
+    \  print(case.text.strip())\n```\n\n## 3.3.6 Using CSS Selectors and XPath\n\n\
+    Extracting case details using CSS and XPath:\n\n```python\ncases = soup.select(\"\
+    .case-summary\")\nfor case in cases:\n    print(case.text.strip())\n```\n\n##\
+    \ 3.4 Best Practices for Web Scraping\n\n### 3.4.1 Initial Considerations\n\n\
+    - Check the site's `robots.txt` to confirm scraping permissions.\n- Use headers\
+    \ and user-agents to mimic a real browser.\n- Respect rate limits to avoid being\
+    \ blocked.\n\n## 3.5 Listing Legal Cases\n\nExtracting a list of cases from TJSP:\n\
+    \n```python\nsoup = BeautifulSoup(response.text, \"html.parser\")\ncases = [case.text.strip()\
+    \ for case in soup.find_all(\"td\", class_=\"case-number\")]\n\ndf = pd.DataFrame({\"\
+    case_number\": cases})\n\nprint(df.head())\n```\n\n## 3.6 Using ESAJ to List Cases\n\
+    \n### 3.6.1 Searching by Keywords\n\nAutomating a case search:\n\n```python\n\
+    search_url = \"https://esaj.tjsp.jus.br/cpopg/open.do\"\nparams = {\"search\"\
+    : \"habeas corpus\"}\n\nresponse = requests.get(search_url, params=params)\n\n\
+    print(response.text)\n```\n\n### 3.6.2 Searching by Dates\n\nFiltering cases within\
+    \ a date range:\n\n```python\nparams = {\"start_date\": \"2022-01-01\", \"end_date\"\
+    : \"2022-12-31\"}\nresponse = requests.get(search_url, params=params)\n```\n\n\
+    ### 3.6.3 Case Classification Tables\n\nConverting case categories into structured\
+    \ data:\n\n```python\ndata = {\"class\": [\"Civil\", \"Criminal\", \"Business\"\
+    ], \"count\": [1200, 800, 450]}\ndf = pd.DataFrame(data)\n\nprint(df)\n```\n\n\
+    ### 3.6.4 Automating Case Downloads\n\nDownloading court rulings in bulk:\n\n\
+    ```python\nfiles = [\"https://example.com/case1.pdf\", \"https://example.com/case2.pdf\"\
+    ]\nfor file in files:\n    response = requests.get(file)\n    with open(file.split(\"\
+    /\")[-1], \"wb\") as f:\n        f.write(response.content)\n```\n\n### 3.6.5-3.6.7\
+    \ Data Cleaning and Exercises\n\n1.  Identify missing fields in case data.\n2.\
+    \  Standardize date formats.\n3.  Remove duplicate cases.\n\n## 3.7 Extracting\
+    \ Data from DJE\n\n### 3.7.1 Exercise\n\n1.  Retrieve DJE legal notices.\n2. \
+    \ Extract publication dates.\n\n## 3.8 Downloading Legal Documents\n\nExtracting\
+    \ PDFs from court archives:\n\n```python\npdf_url = \"https://example.com/document.pdf\"\
+    \nresponse = requests.get(pdf_url)\n\nwith open(\"document.pdf\", \"wb\") as file:\n\
+    \    file.write(response.content)\n```\n\n## 3.9 Processing Legal Documents\n\n\
+    ### 3.9.1 Parsing CPOSG\n\nUsing OCR to extract text from scanned court documents:\n\
+    \n```python\nimport pytesseract\nfrom PIL import Image\n\nimage = Image.open(\"\
+    document.png\")\n\ntext = pytesseract.image_to_string(image)\n\nprint(text)\n\
+    ```\n\n## 3.10 Using `abjutils`\n\nParsing legal process numbers:\n\n```python\n\
+    def format_case_number(case):\n    return f\"{case[:4]}-{case[4:]}\"\n\nprint(format_case_number(\"\
+    2023123456\"))\n```\n\n## 3.11 Summary\n\n- Imported and processed court case\
+    \ data\n- Used `requests`, `BeautifulSoup`, and `Selenium`\n- Extracted legal\
+    \ cases from TJSP and DJE\n- Cleaned and formatted judicial records\n- Downloaded\
+    \ and parsed legal documents\n\nNext, we will explore machine learning applications\
+    \ in legal analytics.\n\n# Chapter 4 - Data Transformation 1\n\n## 4.0.1 Setup\n\
+    \nBefore diving into data transformation, it is necessary to configure the working\
+    \ environment. The goal is to ensure that all essential libraries are installed\
+    \ and properly loaded.\n\n### Installing Required Libraries\n\nEnsure you have\
+    \ the following Python packages installed:\n\n```bash\npip install pandas numpy\
+    \ datetime regex\n```\n\n### Loading Libraries and Setting Up the Environment\n\
+    \n```python\nimport pandas as pd\nimport numpy as np\n\nimport datetime as dt\n\
+    \nimport re\n```\n\nWith the environment set, we can proceed to data transformation\
+    \ techniques, which are critical for handling legal datasets, case records, and\
+    \ judicial decisions.\n\n## 4.1 Review of Data Transformation Concepts\n\nData\
+    \ transformation involves cleaning, restructuring, and modifying datasets to make\
+    \ them suitable for analysis. Common transformations include:\n\n- Handling missing\
+    \ values\n- Reformatting dates and timestamps\n- Standardizing text fields\n-\
+    \ Applying regex for text extraction\n- Filtering and grouping data efficiently\n\
+    \nThroughout this chapter, we will explore these transformations in the context\
+    \ of legal datasets.\n\n## 4.2 Handling Dates with Python's `datetime` Library\n\
+    \nDates play a crucial role in legal analytics, such as tracking case durations,\
+    \ court filings, and decision times. The `lubridate` package in R is commonly\
+    \ used for date manipulations. In Python, we use the `datetime` and `pandas` libraries.\n\
+    \n### Parsing and Formatting Dates\n\n```python\ndf = pd.DataFrame({\"case_id\"\
+    : [1, 2, 3], \"date_filed\": [\"01/02/2020\", \"15/03/2021\", \"07/06/2019\"]})\n\
+    # Convert strings to datetime format\n\ndf[\"date_filed\"] = pd.to_datetime(df[\"\
+    date_filed\"], format=\"%d/%m/%Y\")\n\nprint(df)\n```\n\n### Calculating Time\
+    \ Differences\n\n```python\ndf[\"days_since_filing\"] = (pd.to_datetime(\"today\"\
+    ) - df[\"date_filed\"]).dt.days\nprint(df)\n```\n\n### 4.2.1 Exercises\n\n1. \
+    \ Convert the following dates into datetime objects: \"2023-04-15\", \"15/02/2022\"\
+    , \"March 10, 2021\".\n2.  Compute the average time between case filings and resolutions.\n\
+    \n## 4.3 Text Processing with Regular Expressions and `string` Methods\n\nLegal\
+    \ datasets often contain inconsistent text formatting, requiring string manipulation\
+    \ and regex processing.\n\n### 4.3.1 Basic Rules for Handling Legal Text Data\n\
+    \n- Remove extra spaces\n- Standardize capitalization\n- Extract numeric case\
+    \ identifiers\n- Remove special characters\n\nExample of text standardization:\n\
+    \n```python\ndf[\"case_text\"] = df[\"case_text\"].str.lower().str.strip()\n```\n\
+    \n### 4.3.2 Functions for Handling Text\n\nUsing regex to extract case numbers:\n\
+    \n```python\ndf[\"case_number\"] = df[\"case_text\"].str.extract(r\"(\\d{4}-\\\
+    d{2}\\.\\d{4}\\.\\d{1}\\.\\d{2}\\.\\d{4})\")\n```\n\n## 4.4 Regular Expressions\
+    \ for Legal Data Extraction\n\nRegular expressions (regex) allow pattern-based\
+    \ text extraction.\n\n### 4.4.1 Quantifiers\n\n- `\\d+` → Matches one or more\
+    \ digits\n- `\\w+` → Matches one or more word characters\n- `.*?` → Matches any\
+    \ character, lazily\n\n### 4.4.2 Character Sets\n\nExtracting CPF or CNPJ numbers:\n\
+    \n```python\ndf[\"cpf\"] = df[\"text\"].str.extract(r\"(\\d{3}\\.\\d{3}\\.\\d{3}-\\\
+    d{2})\")\n```\n\n### 4.4.3 Miscellaneous Regex Functions\n\nExtracting case types:\n\
+    \n```python\ndf[\"case_type\"] = df[\"text\"].str.extract(r\"(criminal&#124;civil&#124;business)\"\
+    )\n```\n\n## 4.5 Example: Transforming Judicial Decisions from São Paulo’s Criminal\
+    \ Chambers\n\nGiven a dataset of court decisions, we will:\n\n1.  Standardize\
+    \ date formats\n2.  Extract case numbers\n3.  Categorize decision types\n\n```python\n\
+    df[\"decision_date\"] = pd.to_datetime(df[\"decision_date\"], errors=\"coerce\"\
+    )\ndf[\"case_number\"] = df[\"case_text\"].str.extract(r\"(\\d{7}-\\d{2}\\.\\\
+    d{4}\\.\\d{1}\\.\\d{2}\\.\\d{4})\")\n\ndf[\"case_type\"] = df[\"case_text\"].str.extract(r\"\
+    (criminal&#124;civil&#124;business)\", flags=re.IGNORECASE)\n```\n\n## 4.6 Data\
+    \ Transformation Using `pandas` (Alternative to `dplyr` and `tidyr`)\n\n### 4.6.1\
+    \ Key Features of `pandas` for Data Transformation\n\n- Efficient filtering and\
+    \ selecting.\n- Grouping and summarizing large datasets.\n- Handling missing and\
+    \ duplicated values.\n\n### 4.6.2 Five Essential Functions\n\n| Function | Purpose\
+    \ |\n| :--- | :--- |\n| `select` | Select specific columns |\n| `filter` | Filter\
+    \ rows based on conditions |\n| `mutate` | Create new variables |\n| `arrange`\
+    \ | Sort values |\n| `summarise` | Aggregate data |\n\n### 4.6.3 Selecting Columns\
+    \ (`select`)"
+  raw: 'To maintain login sessions, use requests.Session():
+
+
+    | session = requests.Session() session.get("https://esaj.tjsp.jus.br/cpopg/open.do")
+
+
+    cookies = session.cookies.get_dict()
+
+
+    print(cookies) |
+
+
+    * * *
+
+
+    3.3.4 Additional Functions in requests
+
+
+    ●        requests.head() – Retrieve headers without downloading content.
+
+
+    ●        requests.put() – Send data updates to a server.
+
+
+    ●        requests.delete() – Remove data via API endpoints.
+
+
+    * * *
+
+
+    3.3.5 Key Functions in BeautifulSoup
+
+
+    Extracting case summaries from a legal website:
+
+
+    | from bs4 import BeautifulSoup soup = BeautifulSoup(response.text, "html.parser")
+
+
+    cases = soup.find_all("div", class_="case-summary")
+
+
+    for case in cases:
+
+
+        print(case.text.strip()) |
+
+
+    * * *
+
+
+    3.3.6 Using CSS Selectors and XPath
+
+
+    Extracting case details using CSS and XPath:
+
+
+    | cases = soup.select(".case-summary") for case in cases:
+
+
+        print(case.text.strip()) |
+
+
+    * * *
+
+
+    3.4 Best Practices for Web Scraping
+
+
+    3.4.1 Initial Considerations
+
+
+    ●        Check the site''s robots.txt to confirm scraping permissions.
+
+
+    ●        Use headers and user-agents to mimic a real browser.
+
+
+    ●        Respect rate limits to avoid being blocked.
+
+
+    * * *
+
+
+    3.5 Listing Legal Cases
+
+
+    Extracting a list of cases from TJSP:
+
+
+    | soup = BeautifulSoup(response.text, "html.parser") cases = [case.text.strip()
+    for case in soup.find_all("td", class_="case-number")]
+
+
+    df = pd.DataFrame({"case_number": cases})
+
+
+    print(df.head()) |
+
+
+    * * *
+
+
+    3.6 Using ESAJ to List Cases
+
+
+    3.6.1 Searching by Keywords
+
+
+    Automating a case search:
+
+
+    | search_url = "https://esaj.tjsp.jus.br/cpopg/open.do" params = {"search": "habeas
+    corpus"}
+
+
+    response = requests.get(search_url, params=params)
+
+
+    print(response.text) |
+
+
+    * * *
+
+
+    3.6.2 Searching by Dates
+
+
+    Filtering cases within a date range:
+
+
+    | params = {"start_date": "2022-01-01", "end_date": "2022-12-31"} response = requests.get(search_url,
+    params=params) |
+
+
+    * * *
+
+
+    3.6.3 Case Classification Tables
+
+
+    Converting case categories into structured data:
+
+
+    | data = {"class": ["Civil", "Criminal", "Business"], "count": [1200, 800, 450]}
+    df = pd.DataFrame(data)
+
+
+    print(df) |
+
+
+    * * *
+
+
+    3.6.4 Automating Case Downloads
+
+
+    Downloading court rulings in bulk:
+
+
+    | files = ["https://example.com/case1.pdf", "https://example.com/case2.pdf"] for
+    file in files:
+
+
+        response = requests.get(file)
+
+
+        with open(file.split("/")[-1], "wb") as f:
+
+
+            f.write(response.content) |
+
+
+    * * *
+
+
+    3.6.5-3.6.7 Data Cleaning and Exercises
+
+
+    1.  Identify missing fields in case data.
+
+
+    2.  Standardize date formats.
+
+
+    3.  Remove duplicate cases.
+
+
+    * * *
+
+
+    3.7 Extracting Data from DJE
+
+
+    3.7.1 Exercise
+
+
+    1.  Retrieve DJE legal notices.
+
+
+    2.  Extract publication dates.
+
+
+    * * *
+
+
+    3.8 Downloading Legal Documents
+
+
+    Extracting PDFs from court archives:
+
+
+    | pdf_url = "https://example.com/document.pdf" response = requests.get(pdf_url)
+
+
+    with open("document.pdf", "wb") as file:
+
+
+        file.write(response.content) |
+
+
+    * * *
+
+
+    3.9 Processing Legal Documents
+
+
+    3.9.1 Parsing CPOSG
+
+
+    Using OCR to extract text from scanned court documents:
+
+
+    | import pytesseract from PIL import Image
+
+
+    image = Image.open("document.png")
+
+
+    text = pytesseract.image_to_string(image)
+
+
+    print(text) |
+
+
+    * * *
+
+
+    3.10 Using abjutils
+
+
+    Parsing legal process numbers:
+
+
+    | def  format_case_number(case):     return  f"{case[:4]}-{case[4:]}"
+
+
+    print(format_case_number("2023123456")) |
+
+
+    * * *
+
+
+    3.11 Summary
+
+
+    ●        Imported and processed court case data
+
+
+    ●        Used requests, BeautifulSoup, and Selenium
+
+
+    ●        Extracted legal cases from TJSP and DJE
+
+
+    ●        Cleaned and formatted judicial records
+
+
+    ●        Downloaded and parsed legal documents
+
+
+    Next, we will explore machine learning applications in legal analytics.
+
+
+    * * *
+
+
+    Chapter 4 - Data Transformation 1
+
+
+    ## 4.0.1 Setup
+
+
+    Before diving into data transformation, it is necessary to configure the working
+    environment. The goal is to ensure that all essential libraries are installed
+    and properly loaded.
+
+
+    Installing Required Libraries
+
+
+    Ensure you have the following Python packages installed:
+
+
+    | pip install pandas numpy datetime regex |
+
+
+    Loading Libraries and Setting Up the Environment
+
+
+    | import pandas as pd import numpy as np
+
+
+    import datetime as dt
+
+
+    import re |
+
+
+    With the environment set, we can proceed to data transformation techniques, which
+    are critical for handling legal datasets, case records, and judicial decisions.
+
+
+    * * *
+
+
+    4.1 Review of Data Transformation Concepts
+
+
+    Data transformation involves cleaning, restructuring, and modifying datasets to
+    make them suitable for analysis. Common transformations include:
+
+
+    ●        Handling missing values
+
+
+    ●        Reformatting dates and timestamps
+
+
+    ●        Standardizing text fields
+
+
+    ●        Applying regex for text extraction
+
+
+    ●        Filtering and grouping data efficiently
+
+
+    Throughout this chapter, we will explore these transformations in the context
+    of legal datasets.
+
+
+    * * *
+
+
+    4.2 Handling Dates with Python''s datetime Library
+
+
+    Dates play a crucial role in legal analytics, such as tracking case durations,
+    court filings, and decision times. The lubridate package in R is commonly used
+    for date manipulations. In Python, we use the datetime and pandas libraries.
+
+
+    Parsing and Formatting Dates
+
+
+    | df = pd.DataFrame({"case_id": [1, 2, 3], "date_filed": ["01/02/2020", "15/03/2021",
+    "07/06/2019"]}) # Convert strings to datetime format
+
+
+    df["date_filed"] = pd.to_datetime(df["date_filed"], format="%d/%m/%Y")
+
+
+    print(df) |
+
+
+    Calculating Time Differences
+
+
+    | df["days_since_filing"] = (pd.to_datetime("today") - df["date_filed"]).dt.days
+    print(df) |
+
+
+    * * *
+
+
+    4.2.1 Exercises
+
+
+    1.  Convert the following dates into datetime objects: "2023-04-15", "15/02/2022",
+    "March 10, 2021".
+
+
+    2.  Compute the average time between case filings and resolutions.
+
+
+    * * *
+
+
+    4.3 Text Processing with Regular Expressions and string Methods
+
+
+    Legal datasets often contain inconsistent text formatting, requiring string manipulation
+    and regex processing.
+
+
+    4.3.1 Basic Rules for Handling Legal Text Data
+
+
+    ●        Remove extra spaces
+
+
+    ●        Standardize capitalization
+
+
+    ●        Extract numeric case identifiers
+
+
+    ●        Remove special characters
+
+
+    Example of text standardization:
+
+
+    | df["case_text"] = df["case_text"].str.lower().str.strip() |
+
+
+    4.3.2 Functions for Handling Text
+
+
+    Using regex to extract case numbers:
+
+
+    | df["case_number"] = df["case_text"].str.extract(r"(\d{4}-\d{2}\.\d{4}\.\d{1}\.\d{2}\.\d{4})")
+    |
+
+
+    * * *
+
+
+    4.4 Regular Expressions for Legal Data Extraction
+
+
+    Regular expressions (regex) allow pattern-based text extraction.
+
+
+    4.4.1 Quantifiers
+
+
+    ●        \d+ → Matches one or more digits
+
+
+    ●        \w+ → Matches one or more word characters
+
+
+    ●        .*? → Matches any character, lazily
+
+
+    4.4.2 Character Sets
+
+
+    Extracting CPF or CNPJ numbers:
+
+
+    | df["cpf"] = df["text"].str.extract(r"(\d{3}\.\d{3}\.\d{3}-\d{2})") |
+
+
+    4.4.3 Miscellaneous Regex Functions
+
+
+    Extracting case types:
+
+
+    | df["case_type"] = df["text"].str.extract(r"(criminal&#124;civil&#124;business)")
+    |
+
+
+    * * *
+
+
+    4.5 Example: Transforming Judicial Decisions from São Paulo’s Criminal Chambers
+
+
+    Given a dataset of court decisions, we will:
+
+
+    1.  Standardize date formats
+
+
+    2.  Extract case numbers
+
+
+    3.  Categorize decision types
+
+
+    | df["decision_date"] = pd.to_datetime(df["decision_date"], errors="coerce") df["case_number"]
+    = df["case_text"].str.extract(r"(\d{7}-\d{2}\.\d{4}\.\d{1}\.\d{2}\.\d{4})")
+
+
+    df["case_type"] = df["case_text"].str.extract(r"(criminal&#124;civil&#124;business)",
+    flags=re.IGNORECASE) |
+
+
+    * * *
+
+
+    4.6 Data Transformation Using pandas (Alternative to dplyr and tidyr)
+
+
+    4.6.1 Key Features of pandas for Data Transformation
+
+
+    ●        Efficient filtering and selecting.
+
+
+    ●        Grouping and summarizing large datasets.
+
+
+    ●        Handling missing and duplicated values.
+
+
+    4.6.2 Five Essential Functions
+
+
+    | Function | Purpose |
+
+
+    | select | Select specific columns |
+
+
+    | filter | Filter rows based on conditions |
+
+
+    | mutate | Create new variables |
+
+
+    | arrange | Sort values |
+
+
+    | summarise | Aggregate data |
+
+
+    * * *
+
+
+    4.6.3 Selecting Columns (select)'
+  trans: "\n要维持登录会话，请使用 `requests.Session()`：\n\n```python\nsession = requests.Session()\n\
+    session.get(\"https://esaj.tjsp.jus.br/cpopg/open.do\")\n\ncookies = session.cookies.get_dict()\n\
+    \nprint(cookies)\n```\n\n## 3.3.4 `requests` 的附加功能\n\n- `requests.head()` – 仅获取响应头，不下载内容。\n\
+    - `requests.put()` – 向服务器发送数据更新。\n- `requests.delete()` – 通过 API 端点删除数据。\n\n##\
+    \ 3.3.5 `BeautifulSoup` 的关键功能\n\n从法律网站提取案件摘要：\n\n```python\nfrom bs4 import BeautifulSoup\n\
+    soup = BeautifulSoup(response.text, \"html.parser\")\n\ncases = soup.find_all(\"\
+    div\", class_=\"case-summary\")\n\nfor case in cases:\n    print(case.text.strip())\n\
+    ```\n\n## 3.3.6 使用 CSS 选择器和 XPath\n\n使用 CSS 和 XPath 提取案件详情：\n\n```python\ncases\
+    \ = soup.select(\".case-summary\")\nfor case in cases:\n    print(case.text.strip())\n\
+    ```\n\n## 3.4 网页抓取的最佳实践\n\n### 3.4.1 初步考虑事项\n\n- 检查网站的 `robots.txt` 以确认抓取权限。\n\
+    - 使用请求头和用户代理模拟真实浏览器。\n- 遵守速率限制以避免被封禁。\n\n## 3.5 列出法律案件\n\n从圣保罗州法院（TJSP）提取案件列表：\n\
+    \n```python\nsoup = BeautifulSoup(response.text, \"html.parser\")\ncases = [case.text.strip()\
+    \ for case in soup.find_all(\"td\", class_=\"case-number\")]\n\ndf = pd.DataFrame({\"\
+    case_number\": cases})\n\nprint(df.head())\n```\n\n## 3.6 使用 ESAJ 列出案件\n\n###\
+    \ 3.6.1 按关键词搜索\n\n自动化案件搜索：\n\n```python\nsearch_url = \"https://esaj.tjsp.jus.br/cpopg/open.do\"\
+    \nparams = {\"search\": \"habeas corpus\"}\n\nresponse = requests.get(search_url,\
+    \ params=params)\n\nprint(response.text)\n```\n\n### 3.6.2 按日期搜索\n\n筛选特定日期范围内的案件：\n\
+    \n```python\nparams = {\"start_date\": \"2022-01-01\", \"end_date\": \"2022-12-31\"\
+    }\nresponse = requests.get(search_url, params=params)\n```\n\n### 3.6.3 案件分类表\n\
+    \n将案件类别转换为结构化数据：\n\n```python\ndata = {\"class\": [\"Civil\", \"Criminal\", \"\
+    Business\"], \"count\": [1200, 800, 450]}\ndf = pd.DataFrame(data)\n\nprint(df)\n\
+    ```\n\n### 3.6.4 自动化案件下载\n\n批量下载法院裁决：\n\n```python\nfiles = [\"https://example.com/case1.pdf\"\
+    , \"https://example.com/case2.pdf\"]\nfor file in files:\n    response = requests.get(file)\n\
+    \    with open(file.split(\"/\")[-1], \"wb\") as f:\n        f.write(response.content)\n\
+    ```\n\n### 3.6.5-3.6.7 数据清洗与练习\n\n1.  识别案件数据中的缺失字段。\n2.  标准化日期格式。\n3.  删除重复案件。\n\
+    \n## 3.7 从 DJE 提取数据\n\n### 3.7.1 练习\n\n1.  获取 DJE 法律公告。\n2.  提取发布日期。\n\n## 3.8\
+    \ 下载法律文件\n\n从法院档案中提取 PDF：\n\n```python\npdf_url = \"https://example.com/document.pdf\"\
+    \nresponse = requests.get(pdf_url)\n\nwith open(\"document.pdf\", \"wb\") as file:\n\
+    \    file.write(response.content)\n```\n\n## 3.9 处理法律文件\n\n### 3.9.1 解析 CPOSG\n\
+    \n使用 OCR 从扫描的法院文件中提取文本：\n\n```python\nimport pytesseract\nfrom PIL import Image\n\
+    \nimage = Image.open(\"document.png\")\n\ntext = pytesseract.image_to_string(image)\n\
+    \nprint(text)\n```\n\n## 3.10 使用 `abjutils`\n\n解析法律案件编号：\n\n```python\ndef format_case_number(case):\n\
+    \    return f\"{case[:4]}-{case[4:]}\"\n\nprint(format_case_number(\"2023123456\"\
+    ))\n```\n\n## 3.11 总结\n\n- 导入并处理了法院案件数据\n- 使用了 `requests`、`BeautifulSoup` 和 `Selenium`\n\
+    - 从 TJSP 和 DJE 提取了法律案件\n- 清洗并格式化了司法记录\n- 下载并解析了法律文件\n\n接下来，我们将探讨机器学习在法律分析中的应用。\n\
+    \n# 第四章 - 数据转换 1\n\n## 4.0.1 设置\n\n在深入数据转换之前，需要配置工作环境。目标是确保所有必要的库都已安装并正确加载。\n\n\
+    ### 安装所需库\n\n确保你已安装以下 Python 包：\n\n```bash\npip install pandas numpy datetime\
+    \ regex\n```\n\n### 加载库并设置环境\n\n```python\nimport pandas as pd\nimport numpy as\
+    \ np\n\nimport datetime as dt\n\nimport re\n```\n\n环境设置完成后，我们可以继续学习数据转换技术，这对于处理法律数据集、案件记录和司法判决至关重要。\n\
+    \n## 4.1 数据转换概念回顾\n\n数据转换涉及清理、重构和修改数据集，使其适合分析。常见的转换包括：\n\n- 处理缺失值\n- 重新格式化日期和时间戳\n\
+    - 标准化文本字段\n- 应用正则表达式进行文本提取\n- 高效地过滤和分组数据\n\n在本章中，我们将在法律数据集的背景下探讨这些转换。\n\n## 4.2\
+    \ 使用 Python 的 `datetime` 库处理日期\n\n日期在法律分析中起着至关重要的作用，例如跟踪案件持续时间、法院立案时间和判决时间。R 语言中的\
+    \ `lubridate` 包常用于日期操作。在 Python 中，我们使用 `datetime` 和 `pandas` 库。\n\n### 解析和格式化日期\n\
+    \n```python\ndf = pd.DataFrame({\"case_id\": [1, 2, 3], \"date_filed\": [\"01/02/2020\"\
+    , \"15/03/2021\", \"07/06/2019\"]})\n# 将字符串转换为日期时间格式\n\ndf[\"date_filed\"] = pd.to_datetime(df[\"\
+    date_filed\"], format=\"%d/%m/%Y\")\n\nprint(df)\n```\n\n### 计算时间差\n\n```python\n\
+    df[\"days_since_filing\"] = (pd.to_datetime(\"today\") - df[\"date_filed\"]).dt.days\n\
+    print(df)\n```\n\n### 4.2.1 练习\n\n1.  将以下日期转换为日期时间对象：\"2023-04-15\"、\"15/02/2022\"\
+    、\"March 10, 2021\"。\n2.  计算案件立案与解决之间的平均时间。\n\n## 4.3 使用正则表达式和 `string` 方法进行文本处理\n\
+    \n法律数据集通常包含不一致的文本格式，需要字符串操作和正则表达式处理。\n\n### 4.3.1 处理法律文本数据的基本规则\n\n- 删除多余空格\n\
+    - 标准化大小写\n- 提取数字案件标识符\n- 删除特殊字符\n\n文本标准化示例：\n\n```python\ndf[\"case_text\"] =\
+    \ df[\"case_text\"].str.lower().str.strip()\n```\n\n### 4.3.2 处理文本的函数\n\n使用正则表达式提取案件编号：\n\
+    \n```python\ndf[\"case_number\"] = df[\"case_text\"].str.extract(r\"(\\d{4}-\\\
+    d{2}\\.\\d{4}\\.\\d{1}\\.\\d{2}\\.\\d{4})\")\n```\n\n## 4.4 用于法律数据提取的正则表达式\n\n\
+    正则表达式（regex）允许基于模式的文本提取。\n\n### 4.4.1 量词\n\n- `\\d+` → 匹配一个或多个数字\n- `\\w+` → 匹配一个或多个单词字符\n\
+    - `.*?` → 懒惰匹配任意字符\n\n### 4.4.2 字符集\n\n提取 CPF 或 CNPJ 号码：\n\n```python\ndf[\"cpf\"\
+    ] = df[\"text\"].str.extract(r\"(\\d{3}\\.\\d{3}\\.\\d{3}-\\d{2})\")\n```\n\n\
+    ### 4.4.3 杂项正则表达式函数\n\n提取案件类型：\n\n```python\ndf[\"case_type\"] = df[\"text\"].str.extract(r\"\
+    (criminal&#124;civil&#124;business)\")\n```\n\n## 4.5 示例：转换圣保罗刑事法庭的司法判决\n\n给定一个法院判决数据集，我们将：\n\
+    \n1.  标准化日期格式\n2.  提取案件编号\n3.  对判决类型进行分类\n\n```python\ndf[\"decision_date\"] =\
+    \ pd.to_datetime(df[\"decision_date\"], errors=\"coerce\")\ndf[\"case_number\"\
+    ] = df[\"case_text\"].str.extract(r\"(\\d{7}-\\d{2}\\.\\d{4}\\.\\d{1}\\.\\d{2}\\\
+    .\\d{4})\")\n\ndf[\"case_type\"] = df[\"case_text\"].str.extract(r\"(criminal&#124;civil&#124;business)\"\
+    , flags=re.IGNORECASE)\n```\n\n## 4.6 使用 `pandas` 进行数据转换（`dplyr` 和 `tidyr` 的替代方案）\n\
+    \n### 4.6.1 `pandas` 用于数据转换的关键特性\n\n- 高效的过滤和选择。\n- 对大型数据集进行分组和汇总。\n- 处理缺失值和重复值。\n\
+    \n### 4.6.2 五个基本函数\n\n| 函数 | 用途 |\n| :--- | :--- |\n| `select` | 选择特定列 |\n| `filter`\
+    \ | 根据条件过滤行 |\n| `mutate` | 创建新变量 |\n| `arrange` | 对值进行排序 |\n| `summarise` | 聚合数据\
+    \ |\n\n### 4.6.3 选择列 (`select`)\n"
+- fmt: "\n## 4.6.4 Filtering Data (filter)\n\n`df_filtered = df[df[\"case_type\"]\
+    \ == \"criminal\"]`\n\n## 4.6.5 Creating New Variables (mutate)\n\n`df[\"days_to_decision\"\
+    ] = (df[\"decision_date\"] - df[\"date_filed\"]).dt.days`\n\n## 4.6.6 Sorting\
+    \ Data (arrange)\n\n`df_sorted = df.sort_values(by=\"decision_date\", ascending=False)`\n\
+    \n## 4.6.7 Summarizing Data (summarise)\n\n`df_summary = df.groupby(\"case_type\"\
+    )[\"days_to_decision\"].mean().reset_index()`\n\n## 4.6.8 Reshaping Data (gather\
+    \ and spread)\n\n`df_pivot = df.pivot(index=\"case_id\", columns=\"case_type\"\
+    , values=\"days_to_decision\")`\n\n## 4.7 Finalizing the Criminal Chambers Analysis\n\
+    \nThe final transformation step is to compile a structured summary:\n\n1.  Filter\
+    \ cases by chamber\n2.  Calculate decision times\n3.  Identify patterns in legal\
+    \ rulings\n\n`df_summary = df.groupby(\"chamber\")[\"days_to_decision\"].mean().reset_index()`\n\
+    \nUsing data transformation, we prepare legal datasets for statistical modeling\
+    \ and predictive analysis.\n\n## Summary of Chapter 4\n\n- Set up the Python environment\
+    \ for data transformation\n- Processed legal dates using datetime\n- Applied regex\
+    \ for extracting legal information\n- Used pandas for data cleaning and summarization\n\
+    - Finalized a structured dataset for legal case analysis\n\nThe next chapter will\
+    \ explore statistical modeling for legal analytics, including machine learning\
+    \ applications in law.\n\n# Chapter 5 - Data Transformation 2\n\n## 5.0.1 Last\
+    \ Time: Summary of Data Transformations\n\nIn the previous chapter, we focused\
+    \ on preprocessing and structuring legal data using Python. We covered:\n\n- Handling\
+    \ dates and timestamps in legal records.\n- Applying regular expressions to extract\
+    \ case numbers and text-based data.\n- Using pandas for data cleaning and summarization.\n\
+    \nNow, we will continue by exploring advanced data transformation techniques,\
+    \ including reshaping data, joining datasets, handling duplicates, iterative processing,\
+    \ and calculating time intervals.\n\n## 5.0.2 Setup\n\nEnsure you have the necessary\
+    \ packages installed before proceeding:\n\n```bash\npip install pandas numpy datetime\
+    \ regex\n```\n\nLoad the required libraries:\n\n```python\nimport pandas as pd\n\
+    import numpy as np\nimport datetime as dt\nimport re\n```\n\nThis setup allows\
+    \ us to work efficiently with judicial datasets, which often require complex transformations\
+    \ to be useful for analysis.\n\n## 5.1 Data Transformation Functions\n\n### 5.1.1\
+    \ Reshaping Data with melt (Equivalent to gather in tidyr)\n\nReshaping wide-format\
+    \ data into long-format.\n\n```python\ndf = pd.DataFrame({\n    \"case_id\": [1,\
+    \ 2, 3],\n    \"criminal_cases\": [5, 3, 8],\n    \"civil_cases\": [2, 4, 7]\n\
+    })\n\ndf_long = df.melt(id_vars=[\"case_id\"], var_name=\"case_type\", value_name=\"\
+    count\")\nprint(df_long)\n```\n\nThis transformation is useful when dealing with\
+    \ legal case distributions across different categories.\n\n### 5.1.2 Pivoting\
+    \ Data with pivot_table (Equivalent to spread in tidyr)\n\nConverting long-format\
+    \ data back into wide-format.\n\n```python\ndf_wide = df_long.pivot_table(index=\"\
+    case_id\", columns=\"case_type\", values=\"count\").reset_index()\nprint(df_wide)\n\
+    ```\n\nThis helps in restructuring datasets for comparative analysis.\n\n### 5.1.3\
+    \ Combining and Splitting Columns\n\n#### Merging Two Text Columns\n\n```python\n\
+    df[\"full_case_id\"] = df[\"case_id\"].astype(str) + \"-\" + df[\"criminal_cases\"\
+    ].astype(str)\nprint(df)\n```\n\n#### Splitting a Column into Multiple Parts\n\
+    \n```python\ndf[[\"prefix\", \"suffix\"]] = df[\"full_case_id\"].str.split(\"\
+    -\", expand=True)\nprint(df)\n```\n\nThese techniques are useful for standardizing\
+    \ case numbers.\n\n### 5.1.4 Nesting and Unnesting Lists\n\nCreating nested data\
+    \ structures.\n\n```python\ndf_nested = df.groupby(\"case_id\")[\"criminal_cases\"\
+    ].apply(list).reset_index()\nprint(df_nested)\n```\n\nUnnesting a column:\n\n\
+    ```python\ndf_exploded = df_nested.explode(\"criminal_cases\")\nprint(df_exploded)\n\
+    ```\n\nThis is beneficial for handling court case metadata.\n\n### 5.1.5 Merging\
+    \ Legal Datasets (Joins)\n\n#### Merging Two Datasets on Case ID\n\n```python\n\
+    df1 = pd.DataFrame({\"case_id\": [1, 2, 3], \"court\": [\"TJSP\", \"STJ\", \"\
+    TRF\"]})\ndf2 = pd.DataFrame({\"case_id\": [2, 3, 4], \"decision\": [\"Granted\"\
+    , \"Denied\", \"Pending\"]})\n\ndf_merged = pd.merge(df1, df2, on=\"case_id\"\
+    , how=\"inner\")\nprint(df_merged)\n```\n\nThis is useful when combining case\
+    \ metadata with decision outcomes.\n\n### 5.1.6 Handling Duplicate Legal Cases\n\
+    \nRemoving duplicates based on case ID.\n\n```python\ndf.drop_duplicates(subset=[\"\
+    case_id\"], keep=\"first\", inplace=True)\n```\n\nThis ensures data integrity\
+    \ in judicial databases.\n\n## 5.2 Finalizing the Analysis of Criminal Chambers\n\
+    \n### 5.2.1 Distribution of Case Types per Chamber\n\nAnalyzing how cases are\
+    \ distributed among chambers.\n\n```python\ndf_grouped = df.groupby(\"court\"\
+    )[\"criminal_cases\"].sum().reset_index()\nprint(df_grouped)\n```\n\n### 5.2.2\
+    \ Number of Decisions Issued Per Week\n\nCalculating weekly case volumes.\n\n\
+    ```python\ndf[\"decision_date\"] = pd.to_datetime(df[\"decision_date\"])\ndf[\"\
+    week\"] = df[\"decision_date\"].dt.isocalendar().week\n\ndf_weekly = df.groupby(\"\
+    week\")[\"case_id\"].count().reset_index()\nprint(df_weekly)\n```\n\n### 5.2.3\
+    \ Proportion of Decisions per Chamber\n\n```python\ndf[\"proportion\"] = df[\"\
+    criminal_cases\"] / df[\"criminal_cases\"].sum()\nprint(df)\n```\n\nThis allows\
+    \ quantitative evaluation of judicial workloads.\n\n## 5.3 Iteration and Functional\
+    \ Programming in Data Processing\n\n### 5.3.1 Basic Iterations\n\nLooping over\
+    \ a dataset.\n\n```python\nfor index, row in df.iterrows():\n    print(f\"Case\
+    \ ID: {row['case_id']}, Court: {row['court']}\")\n```\n\n### 5.3.2 Intermediate\
+    \ Iterations with apply\n\nApplying functions to an entire column.\n\n```python\n\
+    df[\"case_length\"] = df[\"decision_date\"].apply(lambda x: (dt.datetime.today()\
+    \ - x).days)\nprint(df)\n```\n\n### 5.3.3 Advanced Iterations Using map\n\nApplying\
+    \ transformations with map.\n\n```python\ndf[\"case_type\"] = df[\"case_id\"].map(lambda\
+    \ x: \"Criminal\" if x % 2 == 0 else \"Civil\")\nprint(df)\n```\n\n### 5.3.4 Data\
+    \ Reduction and Accumulation\n\nComputing cumulative sums.\n\n```python\ndf[\"\
+    cumulative_cases\"] = df[\"criminal_cases\"].cumsum()\nprint(df)\n```\n\n## 5.4\
+    \ Example: Formatting Legal Documents\n\nTransforming case text for structured\
+    \ storage.\n\n```python\ndf[\"formatted_text\"] = df[\"case_text\"].str.lower().str.replace(\"\
+    \\n\", \" \").str.strip()\nprint(df)\n```\n\n## 5.5 Calculating Time Intervals\
+    \ in Legal Cases\n\n### 5.5.1 Movement Statistics\n\nTracking case movements.\n\
+    \n```python\ndf[\"days_between_movements\"] = df[\"decision_date\"].diff().dt.days\n\
+    print(df)\n```\n\n### 5.5.2 Calculating Legal Case Durations\n\n```python\ndf[\"\
+    case_duration\"] = (df[\"decision_date\"] - df[\"date_filed\"]).dt.days\nprint(df)\n\
+    ```\n\n### 5.5.3 Results\n\nSummarizing case durations.\n\n```python\ndf_summary\
+    \ = df.groupby(\"court\")[\"case_duration\"].mean().reset_index()\nprint(df_summary)\n\
+    ```\n\n### 5.5.4 Wrap-Up of Data Transformation\n\nIn this chapter, we covered:\n\
+    \n- Reshaping datasets using melt and pivot\n- Merging legal case records\n- Handling\
+    \ missing data and duplicates\n- Applying functional programming to legal analytics\n\
+    - Computing case durations and movement statistics\n\nThe next chapter will focus\
+    \ on building predictive models for legal case outcomes.\n\n# Chapter 6 - Predictive\
+    \ Models in Legal Analytics\n\n## 6.0.1 Setup\n\nBefore implementing predictive\
+    \ models in legal analytics, it is necessary to ensure that the environment is\
+    \ configured with the required libraries. These will be used for data preprocessing,\
+    \ survival analysis, machine learning, and neural networks.\n\n### Installing\
+    \ the Required Packages\n\n```bash\npip install pandas numpy scikit-learn tensorflow\
+    \ keras lifelines matplotlib seaborn\n```\n\n### Loading Libraries\n\n```python\n\
+    import pandas as pd\nimport numpy as np\nimport matplotlib.pyplot as plt\nimport\
+    \ seaborn as sns\nfrom lifelines import KaplanMeierFitter\nfrom sklearn.model_selection\
+    \ import train_test_split\nfrom sklearn.linear_model import LogisticRegression\n\
+    from tensorflow import keras\nfrom tensorflow.keras.models import Sequential\n\
+    from tensorflow.keras.layers import Dense, Conv2D, Flatten, MaxPooling2D\n```\n"
+  raw: '| df_selected = df[["case_id", "decision_date"]] |
+
+
+    * * *
+
+
+    4.6.4 Filtering Data (filter)
+
+
+    | df_filtered = df[df["case_type"] == "criminal"] |
+
+
+    * * *
+
+
+    4.6.5 Creating New Variables (mutate)
+
+
+    | df["days_to_decision"] = (df["decision_date"] - df["date_filed"]).dt.days |
+
+
+    * * *
+
+
+    4.6.6 Sorting Data (arrange)
+
+
+    | df_sorted = df.sort_values(by="decision_date", ascending=False) |
+
+
+    * * *
+
+
+    4.6.7 Summarizing Data (summarise)
+
+
+    | df_summary = df.groupby("case_type")["days_to_decision"].mean().reset_index()
+    |
+
+
+    * * *
+
+
+    4.6.8 Reshaping Data (gather and spread)
+
+
+    | df_pivot = df.pivot(index="case_id", columns="case_type", values="days_to_decision")
+    |
+
+
+    * * *
+
+
+    4.7 Finalizing the Criminal Chambers Analysis
+
+
+    The final transformation step is to compile a structured summary:
+
+
+    1.  Filter cases by chamber
+
+
+    2.  Calculate decision times
+
+
+    3.  Identify patterns in legal rulings
+
+
+    | df_summary = df.groupby("chamber")["days_to_decision"].mean().reset_index()
+    |
+
+
+    Using data transformation, we prepare legal datasets for statistical modeling
+    and predictive analysis.
+
+
+    * * *
+
+
+    Summary of Chapter 4
+
+
+    ●        Set up the Python environment for data transformation
+
+
+    ●        Processed legal dates using datetime
+
+
+    ●        Applied regex for extracting legal information
+
+
+    ●        Used pandas for data cleaning and summarization
+
+
+    ●        Finalized a structured dataset for legal case analysis
+
+
+    The next chapter will explore statistical modeling for legal analytics, including
+    machine learning applications in law.
+
+
+    * * *
+
+
+    Chapter 5 - Data Transformation 2
+
+
+    ## 5.0.1 Last Time: Summary of Data Transformations
+
+
+    In the previous chapter, we focused on preprocessing and structuring legal data
+    using Python. We covered:
+
+
+    ●        Handling dates and timestamps in legal records.
+
+
+    ●        Applying regular expressions to extract case numbers and text-based data.
+
+
+    ●        Using pandas for data cleaning and summarization.
+
+
+    Now, we will continue by exploring advanced data transformation techniques, including
+    reshaping data, joining datasets, handling duplicates, iterative processing, and
+    calculating time intervals.
+
+
+    * * *
+
+
+    5.0.2 Setup
+
+
+    Ensure you have the necessary packages installed before proceeding:
+
+
+    | pip install pandas numpy datetime regex |
+
+
+    Load the required libraries:
+
+
+    | import pandas as pd import numpy as np
+
+
+    import datetime as dt
+
+
+    import re |
+
+
+    This setup allows us to work efficiently with judicial datasets, which often require
+    complex transformations to be useful for analysis.
+
+
+    * * *
+
+
+    5.1 Data Transformation Functions
+
+
+    5.1.1 Reshaping Data with melt (Equivalent to gather in tidyr)
+
+
+    Reshaping wide-format data into long-format.
+
+
+    | df = pd.DataFrame({     "case_id": [1, 2, 3],
+
+
+        "criminal_cases": [5, 3, 8],
+
+
+        "civil_cases": [2, 4, 7]
+
+
+    })
+
+
+    df_long = df.melt(id_vars=["case_id"], var_name="case_type", value_name="count")
+
+
+    print(df_long) |
+
+
+    This transformation is useful when dealing with legal case distributions across
+    different categories.
+
+
+    * * *
+
+
+    5.1.2 Pivoting Data with pivot_table (Equivalent to spread in tidyr)
+
+
+    Converting long-format data back into wide-format.
+
+
+    | df_wide = df_long.pivot_table(index="case_id", columns="case_type", values="count").reset_index()
+    print(df_wide) |
+
+
+    This helps in restructuring datasets for comparative analysis.
+
+
+    * * *
+
+
+    5.1.3 Combining and Splitting Columns
+
+
+    #### Merging Two Text Columns
+
+
+    | df["full_case_id"] = df["case_id"].astype(str) + "-" + df["criminal_cases"].astype(str)
+    print(df) |
+
+
+    #### Splitting a Column into Multiple Parts
+
+
+    | df[["prefix", "suffix"]] = df["full_case_id"].str.split("-", expand=True) print(df)
+    |
+
+
+    These techniques are useful for standardizing case numbers.
+
+
+    * * *
+
+
+    5.1.4 Nesting and Unnesting Lists
+
+
+    Creating nested data structures.
+
+
+    | df_nested = df.groupby("case_id")["criminal_cases"].apply(list).reset_index()
+    print(df_nested)
+
+
+    Unnesting a column:
+
+
+    df_exploded = df_nested.explode("criminal_cases")
+
+
+    print(df_exploded) |
+
+
+    This is beneficial for handling court case metadata.
+
+
+    * * *
+
+
+    5.1.5 Merging Legal Datasets (Joins)
+
+
+    #### Merging Two Datasets on Case ID
+
+
+    | df1 = pd.DataFrame({"case_id": [1, 2, 3], "court": ["TJSP", "STJ", "TRF"]})
+    df2 = pd.DataFrame({"case_id": [2, 3, 4], "decision": ["Granted", "Denied", "Pending"]})
+
+
+    df_merged = pd.merge(df1, df2, on="case_id", how="inner")
+
+
+    print(df_merged) |
+
+
+    This is useful when combining case metadata with decision outcomes.
+
+
+    * * *
+
+
+    5.1.6 Handling Duplicate Legal Cases
+
+
+    Removing duplicates based on case ID.
+
+
+    | df.drop_duplicates(subset=["case_id"], keep="first", inplace=True) |
+
+
+    This ensures data integrity in judicial databases.
+
+
+    * * *
+
+
+    5.2 Finalizing the Analysis of Criminal Chambers
+
+
+    5.2.1 Distribution of Case Types per Chamber
+
+
+    Analyzing how cases are distributed among chambers.
+
+
+    | df_grouped = df.groupby("court")["criminal_cases"].sum().reset_index() print(df_grouped)
+    |
+
+
+    * * *
+
+
+    5.2.2 Number of Decisions Issued Per Week
+
+
+    Calculating weekly case volumes.
+
+
+    | df["decision_date"] = pd.to_datetime(df["decision_date"]) df["week"] = df["decision_date"].dt.isocalendar().week
+
+
+    df_weekly = df.groupby("week")["case_id"].count().reset_index()
+
+
+    print(df_weekly) |
+
+
+    * * *
+
+
+    5.2.3 Proportion of Decisions per Chamber
+
+
+    | df["proportion"] = df["criminal_cases"] / df["criminal_cases"].sum() print(df)
+    |
+
+
+    This allows quantitative evaluation of judicial workloads.
+
+
+    * * *
+
+
+    5.3 Iteration and Functional Programming in Data Processing
+
+
+    5.3.1 Basic Iterations
+
+
+    Looping over a dataset.
+
+
+    | for index, row in df.iterrows():     print(f"Case ID: {row[''case_id'']}, Court:
+    {row[''court'']}") |
+
+
+    * * *
+
+
+    5.3.2 Intermediate Iterations with apply
+
+
+    Applying functions to an entire column.
+
+
+    | df["case_length"] = df["decision_date"].apply(lambda x: (dt.datetime.today()
+    - x).days) print(df) |
+
+
+    * * *
+
+
+    5.3.3 Advanced Iterations Using map
+
+
+    Applying transformations with map.
+
+
+    | df["case_type"] = df["case_id"].map(lambda x: "Criminal"  if x % 2 == 0 else  "Civil")
+    print(df) |
+
+
+    * * *
+
+
+    5.3.4 Data Reduction and Accumulation
+
+
+    Computing cumulative sums.
+
+
+    | df["cumulative_cases"] = df["criminal_cases"].cumsum() print(df) |
+
+
+    * * *
+
+
+    5.4 Example: Formatting Legal Documents
+
+
+    Transforming case text for structured storage.
+
+
+    | df["formatted_text"] = df["case_text"].str.lower().str.replace("\n", " ").str.strip()
+    print(df) |
+
+
+    * * *
+
+
+    5.5 Calculating Time Intervals in Legal Cases
+
+
+    5.5.1 Movement Statistics
+
+
+    Tracking case movements.
+
+
+    | df["days_between_movements"] = df["decision_date"].diff().dt.days print(df)
+    |
+
+
+    * * *
+
+
+    5.5.2 Calculating Legal Case Durations
+
+
+    | df["case_duration"] = (df["decision_date"] - df["date_filed"]).dt.days print(df)
+    |
+
+
+    * * *
+
+
+    5.5.3 Results
+
+
+    Summarizing case durations.
+
+
+    | df_summary = df.groupby("court")["case_duration"].mean().reset_index() print(df_summary)
+    |
+
+
+    * * *
+
+
+    5.5.4 Wrap-Up of Data Transformation
+
+
+    In this chapter, we covered:
+
+
+    ●        Reshaping datasets using melt and pivot
+
+
+    ●        Merging legal case records
+
+
+    ●        Handling missing data and duplicates
+
+
+    ●        Applying functional programming to legal analytics
+
+
+    ●        Computing case durations and movement statistics
+
+
+    The next chapter will focus on building predictive models for legal case outcomes.
+
+
+    * * *
+
+
+    Chapter 6 - Predictive Models in Legal Analytics
+
+
+    ## 6.0.1 Setup
+
+
+    Before implementing predictive models in legal analytics, it is necessary to ensure
+    that the environment is configured with the required libraries. These will be
+    used for data preprocessing, survival analysis, machine learning, and neural networks.
+
+
+    Installing the Required Packages
+
+
+    | pip install pandas numpy scikit-learn tensorflow keras lifelines matplotlib
+    seaborn |
+
+
+    Loading Libraries
+
+
+    | import pandas as pd import numpy as np
+
+
+    import matplotlib.pyplot as plt
+
+
+    import seaborn as sns
+
+
+    from lifelines import KaplanMeierFitter
+
+
+    from sklearn.model_selection import train_test_split
+
+
+    from sklearn.linear_model import LogisticRegression
+
+
+    from tensorflow import keras
+
+
+    from tensorflow.keras.models import Sequential
+
+
+    from tensorflow.keras.layers import Dense, Conv2D, Flatten, MaxPooling2D |'
+  trans: "\n\n## 4.6.4 数据筛选（filter）\n\n`df_filtered = df[df[\"case_type\"] == \"criminal\"\
+    ]`\n\n## 4.6.5 创建新变量（mutate）\n\n`df[\"days_to_decision\"] = (df[\"decision_date\"\
+    ] - df[\"date_filed\"]).dt.days`\n\n## 4.6.6 数据排序（arrange）\n\n`df_sorted = df.sort_values(by=\"\
+    decision_date\", ascending=False)`\n\n## 4.6.7 数据汇总（summarise）\n\n`df_summary\
+    \ = df.groupby(\"case_type\")[\"days_to_decision\"].mean().reset_index()`\n\n\
+    ## 4.6.8 数据重塑（gather 和 spread）\n\n`df_pivot = df.pivot(index=\"case_id\", columns=\"\
+    case_type\", values=\"days_to_decision\")`\n\n## 4.7 完成刑事法庭分析\n\n最终的转换步骤是编制一份结构化的摘要：\n\
+    \n1.  按法庭筛选案件\n2.  计算裁决时间\n3.  识别法律裁决中的模式\n\n`df_summary = df.groupby(\"chamber\"\
+    )[\"days_to_decision\"].mean().reset_index()`\n\n通过数据转换，我们为法律数据集进行统计建模和预测分析做好了准备。\n\
+    \n## 第 4 章总结\n\n-   为数据转换搭建了 Python 环境\n-   使用`datetime`处理了法律日期\n-   应用正则表达式提取法律信息\n\
+    -   使用`pandas`进行数据清洗和汇总\n-   完成了用于法律案件分析的结构化数据集\n\n下一章将探讨法律分析的统计建模，包括机器学习在法律领域的应用。\n\
+    \n# 第 5 章 - 数据转换 2\n\n## 5.0.1 上次回顾：数据转换总结\n\n在上一章中，我们专注于使用 Python 对法律数据进行预处理和结构化。我们涵盖了：\n\
+    \n-   处理法律记录中的日期和时间戳。\n-   应用正则表达式提取案件编号和基于文本的数据。\n-   使用`pandas`进行数据清洗和汇总。\n\n\
+    现在，我们将继续探索高级数据转换技术，包括数据重塑、数据集连接、处理重复项、迭代处理以及计算时间间隔。\n\n## 5.0.2 环境设置\n\n在继续之前，请确保已安装必要的包：\n\
+    \n```bash\npip install pandas numpy datetime regex\n```\n\n加载所需的库：\n\n```python\n\
+    import pandas as pd\nimport numpy as np\nimport datetime as dt\nimport re\n```\n\
+    \n此设置使我们能够高效地处理司法数据集，这些数据集通常需要复杂的转换才能用于分析。\n\n## 5.1 数据转换函数\n\n### 5.1.1 使用`melt`重塑数据（等同于`tidyr`中的`gather`）\n\
+    \n将宽格式数据转换为长格式。\n\n```python\ndf = pd.DataFrame({\n    \"case_id\": [1, 2, 3],\n\
+    \    \"criminal_cases\": [5, 3, 8],\n    \"civil_cases\": [2, 4, 7]\n})\n\ndf_long\
+    \ = df.melt(id_vars=[\"case_id\"], var_name=\"case_type\", value_name=\"count\"\
+    )\nprint(df_long)\n```\n\n当处理不同类别的法律案件分布时，此转换非常有用。\n\n### 5.1.2 使用`pivot_table`透视数据（等同于`tidyr`中的`spread`）\n\
+    \n将长格式数据转换回宽格式。\n\n```python\ndf_wide = df_long.pivot_table(index=\"case_id\"\
+    , columns=\"case_type\", values=\"count\").reset_index()\nprint(df_wide)\n```\n\
+    \n这有助于重构数据集以进行比较分析。\n\n### 5.1.3 合并与拆分列\n\n#### 合并两个文本列\n\n```python\ndf[\"full_case_id\"\
+    ] = df[\"case_id\"].astype(str) + \"-\" + df[\"criminal_cases\"].astype(str)\n\
+    print(df)\n```\n\n#### 将一列拆分为多个部分\n\n```python\ndf[[\"prefix\", \"suffix\"]] =\
+    \ df[\"full_case_id\"].str.split(\"-\", expand=True)\nprint(df)\n```\n\n这些技术对于标准化案件编号很有用。\n\
+    \n### 5.1.4 嵌套与解嵌套列表\n\n创建嵌套数据结构。\n\n```python\ndf_nested = df.groupby(\"case_id\"\
+    )[\"criminal_cases\"].apply(list).reset_index()\nprint(df_nested)\n```\n\n解嵌套一列：\n\
+    \n```python\ndf_exploded = df_nested.explode(\"criminal_cases\")\nprint(df_exploded)\n\
+    ```\n\n这对于处理法院案件元数据很有帮助。\n\n### 5.1.5 合并法律数据集（连接）\n\n#### 基于案件 ID 合并两个数据集\n\n\
+    ```python\ndf1 = pd.DataFrame({\"case_id\": [1, 2, 3], \"court\": [\"TJSP\", \"\
+    STJ\", \"TRF\"]})\ndf2 = pd.DataFrame({\"case_id\": [2, 3, 4], \"decision\": [\"\
+    Granted\", \"Denied\", \"Pending\"]})\n\ndf_merged = pd.merge(df1, df2, on=\"\
+    case_id\", how=\"inner\")\nprint(df_merged)\n```\n\n当需要将案件元数据与裁决结果结合时，这很有用。\n\n\
+    ### 5.1.6 处理重复的法律案件\n\n基于案件 ID 移除重复项。\n\n```python\ndf.drop_duplicates(subset=[\"\
+    case_id\"], keep=\"first\", inplace=True)\n```\n\n这确保了司法数据库中的数据完整性。\n\n## 5.2\
+    \ 完成刑事法庭分析\n\n### 5.2.1 各法庭的案件类型分布\n\n分析案件在各法庭间的分布情况。\n\n```python\ndf_grouped\
+    \ = df.groupby(\"court\")[\"criminal_cases\"].sum().reset_index()\nprint(df_grouped)\n\
+    ```\n\n### 5.2.2 每周发布的裁决数量\n\n计算每周的案件量。\n\n```python\ndf[\"decision_date\"] =\
+    \ pd.to_datetime(df[\"decision_date\"])\ndf[\"week\"] = df[\"decision_date\"].dt.isocalendar().week\n\
+    \ndf_weekly = df.groupby(\"week\")[\"case_id\"].count().reset_index()\nprint(df_weekly)\n\
+    ```\n\n### 5.2.3 各法庭的裁决比例\n\n```python\ndf[\"proportion\"] = df[\"criminal_cases\"\
+    ] / df[\"criminal_cases\"].sum()\nprint(df)\n```\n\n这可以对司法工作量进行量化评估。\n\n## 5.3\
+    \ 数据处理中的迭代与函数式编程\n\n### 5.3.1 基本迭代\n\n遍历数据集。\n\n```python\nfor index, row in df.iterrows():\n\
+    \    print(f\"Case ID: {row['case_id']}, Court: {row['court']}\")\n```\n\n###\
+    \ 5.3.2 使用`apply`进行中级迭代\n\n对整列应用函数。\n\n```python\ndf[\"case_length\"] = df[\"\
+    decision_date\"].apply(lambda x: (dt.datetime.today() - x).days)\nprint(df)\n\
+    ```\n\n### 5.3.3 使用`map`进行高级迭代\n\n使用`map`应用转换。\n\n```python\ndf[\"case_type\"\
+    ] = df[\"case_id\"].map(lambda x: \"Criminal\" if x % 2 == 0 else \"Civil\")\n\
+    print(df)\n```\n\n### 5.3.4 数据归约与累积\n\n计算累积和。\n\n```python\ndf[\"cumulative_cases\"\
+    ] = df[\"criminal_cases\"].cumsum()\nprint(df)\n```\n\n## 5.4 示例：格式化法律文档\n\n转换案件文本以进行结构化存储。\n\
+    \n```python\ndf[\"formatted_text\"] = df[\"case_text\"].str.lower().str.replace(\"\
+    \\n\", \" \").str.strip()\nprint(df)\n```\n\n## 5.5 计算法律案件中的时间间隔\n\n### 5.5.1\
+    \ 动态统计\n\n跟踪案件动态。\n\n```python\ndf[\"days_between_movements\"] = df[\"decision_date\"\
+    ].diff().dt.days\nprint(df)\n```\n\n### 5.5.2 计算法律案件持续时间\n\n```python\ndf[\"case_duration\"\
+    ] = (df[\"decision_date\"] - df[\"date_filed\"]).dt.days\nprint(df)\n```\n\n###\
+    \ 5.5.3 结果\n\n汇总案件持续时间。\n\n```python\ndf_summary = df.groupby(\"court\")[\"case_duration\"\
+    ].mean().reset_index()\nprint(df_summary)\n```\n\n### 5.5.4 数据转换小结\n\n在本章中，我们涵盖了：\n\
+    \n-   使用`melt`和`pivot`重塑数据集\n-   合并法律案件记录\n-   处理缺失数据和重复项\n-   将函数式编程应用于法律分析\n\
+    -   计算案件持续时间和动态统计\n\n下一章将重点介绍构建法律案件结果的预测模型。\n\n# 第 6 章 - 法律分析中的预测模型\n\n## 6.0.1\
+    \ 环境设置\n\n在实施法律分析中的预测模型之前，需要确保环境配置了所需的库。这些库将用于数据预处理、生存分析、机器学习和神经网络。\n\n### 安装所需包\n\
+    \n```bash\npip install pandas numpy scikit-learn tensorflow keras lifelines matplotlib\
+    \ seaborn\n```\n\n### 加载库\n\n```python\nimport pandas as pd\nimport numpy as np\n\
+    import matplotlib.pyplot as plt\nimport seaborn as sns\nfrom lifelines import\
+    \ KaplanMeierFitter\nfrom sklearn.model_selection import train_test_split\nfrom\
+    \ sklearn.linear_model import LogisticRegression\nfrom tensorflow import keras\n\
+    from tensorflow.keras.models import Sequential\nfrom tensorflow.keras.layers import\
+    \ Dense, Conv2D, Flatten, MaxPooling2D\n```\n\n"
+- fmt: "With this setup, we can now proceed to building models for case duration analysis,\
+    \ CAPTCHA solving, and legal case prediction.\n\n---\n\n## 6.1 Survival Analysis\
+    \ in Legal Cases\n\nSurvival analysis is useful in estimating the time it takes\
+    \ for an event to occur, such as the resolution of a lawsuit or the likelihood\
+    \ of a case being appealed.\n\n### 6.1.1 Dataset for Survival Analysis\n\nThe\
+    \ dataset should contain:\n\n- Case ID\n- Date of Filing\n- Date of Resolution\
+    \ (or censoring)\n- Case Type\n- Outcome Status (Closed, Pending, Appealed)\n\n\
+    Example dataset:\n\n```python\ndf = pd.DataFrame({\n    \"case_id\": [1, 2, 3,\
+    \ 4, 5],\n    \"date_filed\": pd.to_datetime([\"2020-01-01\", \"2021-06-15\",\
+    \ \"2019-07-22\", \"2020-05-10\", \"2022-03-03\"]),\n    \"date_resolved\": pd.to_datetime([\"\
+    2022-05-10\", \"2023-01-12\", None, \"2022-12-01\", None]),\n    \"case_type\"\
+    : [\"Criminal\", \"Civil\", \"Business\", \"Criminal\", \"Civil\"],\n    \"outcome\"\
+    : [1, 1, 0, 1, 0] # 1 = Resolved, 0 = Pending\n})\n\ndf[\"days_to_resolution\"\
+    ] = (df[\"date_resolved\"] - df[\"date_filed\"]).dt.days\n```\n\n---\n\n### 6.1.2\
+    \ Fitting a Survival Model\n\nWe apply the Kaplan-Meier estimator to analyze how\
+    \ long it takes for legal cases to be resolved.\n\n```python\nkmf = KaplanMeierFitter()\
+    \ # Fit only resolved cases\nresolved_cases = df.dropna(subset=[\"days_to_resolution\"\
+    ])\nkmf.fit(resolved_cases[\"days_to_resolution\"], event_observed=resolved_cases[\"\
+    outcome\"])\n\n# Plot survival curves\nkmf.plot_survival_function()\nplt.title(\"\
+    Survival Analysis of Legal Cases\")\nplt.xlabel(\"Days to Resolution\")\nplt.ylabel(\"\
+    Survival Probability\")\nplt.show()\n```\n\n---\n\n### 6.1.3 Survival Curves and\
+    \ Comparisons\n\nComparing survival curves between criminal and civil cases.\n\
+    \n```python\nfor case_type in df[\"case_type\"].unique():\n    subset = resolved_cases[resolved_cases[\"\
+    case_type\"] == case_type]\n    kmf.fit(subset[\"days_to_resolution\"], event_observed=subset[\"\
+    outcome\"], label=case_type)\n    kmf.plot_survival_function()\n\nplt.title(\"\
+    Survival Analysis by Case Type\")\nplt.xlabel(\"Days to Resolution\")\nplt.ylabel(\"\
+    Survival Probability\")\nplt.legend()\nplt.show()\n```\n\n---\n\n## 6.2 CAPTCHA\
+    \ Recognition and Breaking\n\nJudicial websites use CAPTCHAs to prevent automated\
+    \ data extraction. Here, we build an image classification model to recognize CAPTCHA\
+    \ characters.\n\n---\n\n## 6.3 Using `decryptr` for CAPTCHA Solving\n\nThe `decryptr`\
+    \ package (originally for R) can be implemented using OCR techniques and deep\
+    \ learning models.\n\n### 6.3.1 Assumptions\n\n- The CAPTCHA images follow a standardized\
+    \ format.\n- They contain single or multiple characters.\n- They use distorted\
+    \ text to prevent easy recognition.\n\n---\n\n### 6.3.2 Installation\n\nTo install\
+    \ an alternative Python-based CAPTCHA solver:\n\n```bash\npip install pytesseract\
+    \ opencv-python\n```\n\n---\n\n### 6.3.3 CAPTCHA Processing Pipeline\n\n1. Download\
+    \ CAPTCHA images\n2. Preprocess images for OCR\n3. Train a neural network to classify\
+    \ characters\n4. Evaluate accuracy\n\n```python\nimport cv2\nimport pytesseract\n\
+    \n# Load an example CAPTCHA image\nimage = cv2.imread(\"captcha_example.png\"\
+    , cv2.IMREAD_GRAYSCALE)\n\n# Preprocess the image\nthresh = cv2.threshold(image,\
+    \ 128, 255, cv2.THRESH_BINARY_INV)[1]\n\n# Extract text\ncaptcha_text = pytesseract.image_to_string(thresh)\n\
+    print(\"Extracted CAPTCHA Text:\", captcha_text)\n```\n\n---\n\n### 6.3.8 Breaking\
+    \ a CAPTCHA\n\nUsing deep learning:\n\n```python\nmodel = Sequential([\n    Conv2D(32,\
+    \ kernel_size=(3,3), activation='relu', input_shape=(50, 200, 1)),\n    MaxPooling2D(pool_size=(2,2)),\n\
+    \    Flatten(),\n    Dense(64, activation='relu'),\n    Dense(10, activation='softmax')\
+    \  # Assuming 10 character classes\n])\n\nmodel.compile(optimizer='adam', loss='categorical_crossentropy',\
+    \ metrics=['accuracy'])\n```\n\n---\n\n## 6.4 Case Segmentation in Legal Analytics\n\
+    \nSegmenting legal cases into categories.\n\n```python\ndf[\"case_category\"]\
+    \ = np.where(df[\"case_type\"] == \"Criminal\", \"High-Risk\", \"Low-Risk\")\n\
+    print(df)\n```\n\n---\n\n## 6.5 Structuring Data for Predictive Models\n\n###\
+    \ 6.5.1 Response Variables\n\nDefining the outcome variable:\n\n```python\ny =\
+    \ df[\"outcome\"]\n```\n\n### 6.5.2 Explanatory Variables\n\nFeature engineering:\n\
+    \n```python\nX = df[[\"days_to_resolution\", \"case_type\"]]\nX = pd.get_dummies(X,\
+    \ drop_first=True)\n```\n\n---\n\n## 6.6 Neural Networks for Legal Case Predictions\n\
+    \nUsing Keras for case outcome prediction.\n\n```python\nmodel = Sequential([\n\
+    \    Dense(64, activation=\"relu\", input_shape=(X.shape[1],)),\n    Dense(32,\
+    \ activation=\"relu\"),\n    Dense(1, activation=\"sigmoid\")\n])\n\nmodel.compile(optimizer=\"\
+    adam\", loss=\"binary_crossentropy\", metrics=[\"accuracy\"])\n```\n\n---\n\n\
+    ## 6.7 Logistic Regression for Case Predictions\n\nApplying logistic regression.\n\
+    \n```python\nclf = LogisticRegression()\nclf.fit(X, y)\nprint(\"Prediction Accuracy:\"\
+    , clf.score(X, y))\n```\n\n---\n\n## 6.8 Deviance Function for Model Evaluation\n\
+    \nUsing cross-entropy loss.\n\n```python\nfrom sklearn.metrics import log_loss\n\
+    \ny_pred_proba = clf.predict_proba(X)[:, 1]\nprint(\"Cross-Entropy Loss:\", log_loss(y,\
+    \ y_pred_proba))\n```\n\n---\n\n## 6.9 Convolutional Neural Networks (CNNs) for\
+    \ CAPTCHA Recognition\n\nUsing CNNs to classify CAPTCHA images.\n\n```python\n\
+    model = Sequential([\n    Conv2D(32, (3,3), activation=\"relu\", input_shape=(50,\
+    \ 200, 1)),\n    MaxPooling2D((2,2)),\n    Flatten(),\n    Dense(64, activation=\"\
+    relu\"),\n    Dense(10, activation=\"softmax\")\n])\n```\n\n---\n\n## 6.10 Course\
+    \ Wrap-Up\n\nThis course covered:\n\n- Survival analysis for case duration modeling\n\
+    - CAPTCHA processing and recognition\n- Predictive modeling using machine learning\n\
+    - Deep learning for legal case analytics\n- Logistic regression for outcome predictions\n\
+    \nThese techniques empower legal professionals to leverage data-driven decision-making\
+    \ in the judicial system.\n\n---\n\n## References and Acknowledgments\n\n### Influence\
+    \ of \"R para Jurimetria\"\n\nThis work was heavily inspired by the \"R para Jurimetria\"\
+    \ project developed by the Associação Brasileira de Jurimetria (ABJ). The original\
+    \ project, available at:\n\n[GitHub Repository - R para Jurimetria](https://github.com/abjur/r4jurimetrics)\n\
+    \nprovided a comprehensive foundation for quantitative legal analysis using R.\
+    \ Our work extends these methodologies by implementing Python-based jurimetric\
+    \ models, making them accessible to a broader range of practitioners and researchers\
+    \ in legal data science.\n\nThe R para Jurimetria project introduced structured\
+    \ methodologies for:\n\n- Data extraction from judicial systems.\n- Text processing\
+    \ and classification of legal documents.\n- Survival analysis and predictive modeling\
+    \ in legal analytics.\n- Web scraping and data acquisition for legal case studies.\n\
+    - Automation techniques for handling court data efficiently.\n\nThis book translates\
+    \ and expands these concepts into Python, integrating modern machine learning,\
+    \ deep learning, and automation tools to support empirical legal research.\n\n\
+    ---\n\n## References\n\n### Books and Papers on Jurimetrics\n\n1. Loevinger, L.\
+    \ (1949). Jurimetrics: The Next Step Forward. *American Bar Association Journal*,\
+    \ 35(7), 540–543.\n2. Epstein, L., & Martin, A. D. (2014). *An Introduction to\
+    \ Empirical Legal Research*. Oxford University Press.\n3. Franklin, D., & Kosaki,\
+    \ L. (1989). The Supreme Court and the Judicial Process: A Data-Driven Analysis.\
+    \ *The Journal of Politics*, 51(3), 698–713.\n\n### Machine Learning and NLP in\
+    \ Legal Data Science\n\n4. Bennett, C., & Jensen, D. (2017). Machine Learning\
+    \ Methods for Predicting Judicial Decisions. *Journal of Artificial Intelligence\
+    \ & Law*, 25(2), 159–182.\n5. Aletras, N., Tsarapatsanis, D., Preoţiuc-Pietro,\
+    \ D., & Lampos, V. (2016). Predicting Judicial Decisions of the European Court\
+    \ of Human Rights: A Natural Language Processing Perspective. *PeerJ Computer\
+    \ Science*, 2, e93.\n\n### Python Data Science for Legal Analytics\n\n6. McKinney,\
+    \ W. (2017). *Python for Data Analysis*. O'Reilly Media.\n7. Geron, A. (2019).\
+    \ *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*. O'Reilly\
+    \ Media.\n8. Jurafsky, D., & Martin, J. H. (2021). *Speech and Language Processing:\
+    \ An Introduction to Natural Language Processing, Computational Linguistics, and\
+    \ Speech Recognition*. Pearson."
+  raw: "With this setup, we can now proceed to building models for case duration analysis,\
+    \ CAPTCHA solving, and legal case prediction.\n\n* * *\n\n6.1 Survival Analysis\
+    \ in Legal Cases\n\nSurvival analysis is useful in estimating the time it takes\
+    \ for an event to occur, such as the resolution of a lawsuit or the likelihood\
+    \ of a case being appealed.\n\n6.1.1 Dataset for Survival Analysis\n\nThe dataset\
+    \ should contain:\n\n●        Case ID\n\n●        Date of Filing\n\n●        Date\
+    \ of Resolution (or censoring)\n\n●        Case Type\n\n●        Outcome Status\
+    \ (Closed, Pending, Appealed)\n\nExample dataset:\n\n| df = pd.DataFrame({  \"\
+    case_id\": [1, 2, 3, 4, 5],\n\n \"date_filed\": pd.to_datetime([\"2020-01-01\"\
+    , \"2021-06-15\", \"2019-07-22\", \"2020-05-10\", \"2022-03-03\"]),\n\n \"date_resolved\"\
+    : pd.to_datetime([\"2022-05-10\", \"2023-01-12\", None, \"2022-12-01\", None]),\n\
+    \n \"case_type\": [\"Criminal\", \"Civil\", \"Business\", \"Criminal\", \"Civil\"\
+    ],\n\n \"outcome\": [1, 1, 0, 1, 0] # 1 = Resolved, 0 = Pending\n\n})\n\ndf[\"\
+    days_to_resolution\"] = (df[\"date_resolved\"] - df[\"date_filed\"]).dt.days |\n\
+    \n* * *\n\n6.1.2 Fitting a Survival Model\n\nWe apply the Kaplan-Meier estimator\
+    \ to analyze how long it takes for legal cases to be resolved.\n\n| kmf = KaplanMeierFitter()\
+    \ # Fit only resolved cases\n\nresolved_cases = df.dropna(subset=[\"days_to_resolution\"\
+    ])\n\nkmf.fit(resolved_cases[\"days_to_resolution\"], event_observed=resolved_cases[\"\
+    outcome\"])\n\n# Plot survival curves\n\nkmf.plot_survival_function()\n\nplt.title(\"\
+    Survival Analysis of Legal Cases\")\n\nplt.xlabel(\"Days to Resolution\")\n\n\
+    plt.ylabel(\"Survival Probability\")\n\nplt.show() |\n\n* * *\n\n6.1.3 Survival\
+    \ Curves and Comparisons\n\nComparing survival curves between criminal and civil\
+    \ cases.\n\n| for case_type in df[\"case_type\"].unique():     subset = resolved_cases[resolved_cases[\"\
+    case_type\"] == case_type]\n\n    kmf.fit(subset[\"days_to_resolution\"], event_observed=subset[\"\
+    outcome\"], label=case_type)\n\n    kmf.plot_survival_function()\n\nplt.title(\"\
+    Survival Analysis by Case Type\")\n\nplt.xlabel(\"Days to Resolution\")\n\nplt.ylabel(\"\
+    Survival Probability\")\n\nplt.legend()\n\nplt.show() |\n\n* * *\n\n6.2 CAPTCHA\
+    \ Recognition and Breaking\n\nJudicial websites use CAPTCHAs to prevent automated\
+    \ data extraction. Here, we build an image classification model to recognize CAPTCHA\
+    \ characters.\n\n* * *\n\n6.3 Using decryptr for CAPTCHA Solving\n\nThe decryptr\
+    \ package (originally for R) can be implemented using OCR techniques and deep\
+    \ learning models.\n\n6.3.1 Assumptions\n\n●        The CAPTCHA images follow\
+    \ a standardized format.\n\n●        They contain single or multiple characters.\n\
+    \n●        They use distorted text to prevent easy recognition.\n\n* * *\n\n6.3.2\
+    \ Installation\n\nTo install an alternative Python-based CAPTCHA solver:\n\n|\
+    \ pip install pytesseract opencv-python |\n\n* * *\n\n6.3.3 CAPTCHA Processing\
+    \ Pipeline\n\n1.  Download CAPTCHA images\n\n2.  Preprocess images for OCR\n\n\
+    3.  Train a neural network to classify characters\n\n4.  Evaluate accuracy\n\n\
+    | import cv2 import pytesseract\n\n# Load an example CAPTCHA image\n\nimage =\
+    \ cv2.imread(\"captcha_example.png\", cv2.IMREAD_GRAYSCALE)\n\n# Preprocess the\
+    \ image\n\nthresh = cv2.threshold(image, 128, 255, cv2.THRESH_BINARY_INV)[1]\n\
+    \n# Extract text\n\ncaptcha_text = pytesseract.image_to_string(thresh)\n\nprint(\"\
+    Extracted CAPTCHA Text:\", captcha_text) |\n\n* * *\n\n6.3.8 Breaking a CAPTCHA\n\
+    \nUsing deep learning:\n\n| model = Sequential([     Conv2D(32, kernel_size=(3,3),\
+    \ activation='relu', input_shape=(50, 200, 1)),\n\n    MaxPooling2D(pool_size=(2,2)),\n\
+    \n    Flatten(),\n\n    Dense(64, activation='relu'),\n\n    Dense(10, activation='softmax')  #\
+    \ Assuming 10 character classes\n\n])\n\nmodel.compile(optimizer='adam', loss='categorical_crossentropy',\
+    \ metrics=['accuracy']) |\n\n* * *\n\n6.4 Case Segmentation in Legal Analytics\n\
+    \nSegmenting legal cases into categories.\n\n| df[\"case_category\"] = np.where(df[\"\
+    case_type\"] == \"Criminal\", \"High-Risk\", \"Low-Risk\") print(df) |\n\n* *\
+    \ *\n\n6.5 Structuring Data for Predictive Models\n\n6.5.1 Response Variables\n\
+    \nDefining the outcome variable:\n\n| y = df[\"outcome\"] |\n\n6.5.2 Explanatory\
+    \ Variables\n\nFeature engineering:\n\n| X = df[[\"days_to_resolution\", \"case_type\"\
+    ]] X = pd.get_dummies(X, drop_first=True) |\n\n* * *\n\n6.6 Neural Networks for\
+    \ Legal Case Predictions\n\nUsing Keras for case outcome prediction.\n\n| model\
+    \ = Sequential([     Dense(64, activation=\"relu\", input_shape=(X.shape[1],)),\n\
+    \n    Dense(32, activation=\"relu\"),\n\n    Dense(1, activation=\"sigmoid\")\n\
+    \n])\n\nmodel.compile(optimizer=\"adam\", loss=\"binary_crossentropy\", metrics=[\"\
+    accuracy\"]) |\n\n* * *\n\n6.7 Logistic Regression for Case Predictions\n\nApplying\
+    \ logistic regression.\n\n| clf = LogisticRegression() clf.fit(X, y)\n\nprint(\"\
+    Prediction Accuracy:\", clf.score(X, y)) |\n\n* * *\n\n6.8 Deviance Function for\
+    \ Model Evaluation\n\nUsing cross-entropy loss.\n\n| from sklearn.metrics import\
+    \ log_loss y_pred_proba = clf.predict_proba(X)[:, 1]\n\nprint(\"Cross-Entropy\
+    \ Loss:\", log_loss(y, y_pred_proba)) |\n\n* * *\n\n6.9 Convolutional Neural Networks\
+    \ (CNNs) for CAPTCHA Recognition\n\nUsing CNNs to classify CAPTCHA images.\n\n\
+    | model = Sequential([     Conv2D(32, (3,3), activation=\"relu\", input_shape=(50,\
+    \ 200, 1)),\n\n    MaxPooling2D((2,2)),\n\n    Flatten(),\n\n    Dense(64, activation=\"\
+    relu\"),\n\n    Dense(10, activation=\"softmax\")\n\n]) |\n\n* * *\n\n6.10 Course\
+    \ Wrap-Up\n\nThis course covered:\n\n●        Survival analysis for case duration\
+    \ modeling\n\n●        CAPTCHA processing and recognition\n\n●        Predictive\
+    \ modeling using machine learning\n\n●        Deep learning for legal case analytics\n\
+    \n●        Logistic regression for outcome predictions\n\nThese techniques empower\
+    \ legal professionals to leverage data-driven decision-making in the judicial\
+    \ system.\n\n* * *\n\nReferences and Acknowledgments\n\n## Influence of \"R para\
+    \ Jurimetria\"\n\nThis work was heavily inspired by the \"R para Jurimetria\"\
+    \ project developed by the Associação Brasileira de Jurimetria (ABJ). The original\
+    \ project, available at:\n\n[GitHub Repository - R para Jurimetria](https://github.com/abjur/r4jurimetrics)\n\
+    \nprovided a comprehensive foundation for quantitative legal analysis using R.\
+    \ Our work extends these methodologies by implementing Python-based jurimetric\
+    \ models, making them accessible to a broader range of practitioners and researchers\
+    \ in legal data science.\n\nThe R para Jurimetria project introduced structured\
+    \ methodologies for:\n\n●        Data extraction from judicial systems.\n\n●        Text\
+    \ processing and classification of legal documents.\n\n●        Survival analysis\
+    \ and predictive modeling in legal analytics.\n\n●        Web scraping and data\
+    \ acquisition for legal case studies.\n\n●        Automation techniques for handling\
+    \ court data efficiently.\n\nThis book translates and expands these concepts into\
+    \ Python, integrating modern machine learning, deep learning, and automation tools\
+    \ to support empirical legal research.\n\n* * *\n\nReferences\n\nBooks and Papers\
+    \ on Jurimetrics\n\n1.  Loevinger, L. (1949). Jurimetrics: The Next Step Forward.\
+    \ American Bar Association Journal, 35(7), 540–543.\n\n2.  Epstein, L., & Martin,\
+    \ A. D. (2014). An Introduction to Empirical Legal Research. Oxford University\
+    \ Press.\n\n3.  Franklin, D., & Kosaki, L. (1989). The Supreme Court and the Judicial\
+    \ Process: A Data-Driven Analysis. The Journal of Politics, 51(3), 698–713.\n\n\
+    Machine Learning and NLP in Legal Data Science\n\n4.  Bennett, C., & Jensen, D.\
+    \ (2017). Machine Learning Methods for Predicting Judicial Decisions. Journal\
+    \ of Artificial Intelligence & Law, 25(2), 159–182.\n\n5.  Aletras, N., Tsarapatsanis,\
+    \ D., Preoţiuc-Pietro, D., & Lampos, V. (2016). Predicting Judicial Decisions\
+    \ of the European Court of Human Rights: A Natural Language Processing Perspective.\
+    \ PeerJ Computer Science, 2, e93.\n\nPython Data Science for Legal Analytics\n\
+    \n6.  McKinney, W. (2017). Python for Data Analysis. O'Reilly Media.\n\n7.  Geron,\
+    \ A. (2019). Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow.\
+    \ O'Reilly Media.\n\n8.  Jurafsky, D., & Martin, J. H. (2021). Speech and Language\
+    \ Processing: An Introduction to Natural Language Processing, Computational Linguistics,\
+    \ and Speech Recognition. Pearson."
+  trans: "\n有了这个设置，我们现在可以着手构建用于案件时长分析、验证码破解和法律案件预测的模型。\n\n---\n\n## 6.1 法律案件中的生存分析\n\
+    \n生存分析可用于估算事件发生所需的时间，例如诉讼的解决或案件被上诉的可能性。\n\n### 6.1.1 生存分析数据集\n\n数据集应包含：\n\n- 案件\
+    \ ID\n- 立案日期\n- 结案日期（或删失日期）\n- 案件类型\n- 结果状态（已结案、待审、已上诉）\n\n示例数据集：\n\n```python\n\
+    df = pd.DataFrame({\n    \"case_id\": [1, 2, 3, 4, 5],\n    \"date_filed\": pd.to_datetime([\"\
+    2020-01-01\", \"2021-06-15\", \"2019-07-22\", \"2020-05-10\", \"2022-03-03\"]),\n\
+    \    \"date_resolved\": pd.to_datetime([\"2022-05-10\", \"2023-01-12\", None,\
+    \ \"2022-12-01\", None]),\n    \"case_type\": [\"Criminal\", \"Civil\", \"Business\"\
+    , \"Criminal\", \"Civil\"],\n    \"outcome\": [1, 1, 0, 1, 0] # 1 = Resolved,\
+    \ 0 = Pending\n})\n\ndf[\"days_to_resolution\"] = (df[\"date_resolved\"] - df[\"\
+    date_filed\"]).dt.days\n```\n\n---\n\n### 6.1.2 拟合生存模型\n\n我们应用 Kaplan-Meier 估计器来分析法律案件解决所需的时间。\n\
+    \n```python\nkmf = KaplanMeierFitter() # Fit only resolved cases\nresolved_cases\
+    \ = df.dropna(subset=[\"days_to_resolution\"])\nkmf.fit(resolved_cases[\"days_to_resolution\"\
+    ], event_observed=resolved_cases[\"outcome\"])\n\n# Plot survival curves\nkmf.plot_survival_function()\n\
+    plt.title(\"Survival Analysis of Legal Cases\")\nplt.xlabel(\"Days to Resolution\"\
+    )\nplt.ylabel(\"Survival Probability\")\nplt.show()\n```\n\n---\n\n### 6.1.3 生存曲线与比较\n\
+    \n比较刑事案件和民事案件之间的生存曲线。\n\n```python\nfor case_type in df[\"case_type\"].unique():\n\
+    \    subset = resolved_cases[resolved_cases[\"case_type\"] == case_type]\n   \
+    \ kmf.fit(subset[\"days_to_resolution\"], event_observed=subset[\"outcome\"],\
+    \ label=case_type)\n    kmf.plot_survival_function()\n\nplt.title(\"Survival Analysis\
+    \ by Case Type\")\nplt.xlabel(\"Days to Resolution\")\nplt.ylabel(\"Survival Probability\"\
+    )\nplt.legend()\nplt.show()\n```\n\n---\n\n## 6.2 验证码识别与破解\n\n司法网站使用验证码来防止自动数据提取。在这里，我们构建一个图像分类模型来识别验证码字符。\n\
+    \n---\n\n## 6.3 使用 `decryptr` 进行验证码破解\n\n`decryptr` 包（最初用于 R）可以通过 OCR 技术和深度学习模型来实现。\n\
+    \n### 6.3.1 假设\n\n- 验证码图像遵循标准化格式。\n- 它们包含单个或多个字符。\n- 它们使用扭曲的文本以防止轻易识别。\n\n---\n\
+    \n### 6.3.2 安装\n\n安装一个基于 Python 的替代验证码解决器：\n\n```bash\npip install pytesseract\
+    \ opencv-python\n```\n\n---\n\n### 6.3.3 验证码处理流程\n\n1. 下载验证码图像\n2. 为 OCR 预处理图像\n\
+    3. 训练神经网络以分类字符\n4. 评估准确性\n\n```python\nimport cv2\nimport pytesseract\n\n# Load\
+    \ an example CAPTCHA image\nimage = cv2.imread(\"captcha_example.png\", cv2.IMREAD_GRAYSCALE)\n\
+    \n# Preprocess the image\nthresh = cv2.threshold(image, 128, 255, cv2.THRESH_BINARY_INV)[1]\n\
+    \n# Extract text\ncaptcha_text = pytesseract.image_to_string(thresh)\nprint(\"\
+    Extracted CAPTCHA Text:\", captcha_text)\n```\n\n---\n\n### 6.3.8 破解验证码\n\n使用深度学习：\n\
+    \n```python\nmodel = Sequential([\n    Conv2D(32, kernel_size=(3,3), activation='relu',\
+    \ input_shape=(50, 200, 1)),\n    MaxPooling2D(pool_size=(2,2)),\n    Flatten(),\n\
+    \    Dense(64, activation='relu'),\n    Dense(10, activation='softmax')  # Assuming\
+    \ 10 character classes\n])\n\nmodel.compile(optimizer='adam', loss='categorical_crossentropy',\
+    \ metrics=['accuracy'])\n```\n\n---\n\n## 6.4 法律分析中的案件细分\n\n将法律案件细分为不同类别。\n\n\
+    ```python\ndf[\"case_category\"] = np.where(df[\"case_type\"] == \"Criminal\"\
+    , \"High-Risk\", \"Low-Risk\")\nprint(df)\n```\n\n---\n\n## 6.5 为预测模型构建数据结构\n\n\
+    ### 6.5.1 响应变量\n\n定义结果变量：\n\n```python\ny = df[\"outcome\"]\n```\n\n### 6.5.2\
+    \ 解释变量\n\n特征工程：\n\n```python\nX = df[[\"days_to_resolution\", \"case_type\"]]\n\
+    X = pd.get_dummies(X, drop_first=True)\n```\n\n---\n\n## 6.6 用于法律案件预测的神经网络\n\n\
+    使用 Keras 进行案件结果预测。\n\n```python\nmodel = Sequential([\n    Dense(64, activation=\"\
+    relu\", input_shape=(X.shape[1],)),\n    Dense(32, activation=\"relu\"),\n   \
+    \ Dense(1, activation=\"sigmoid\")\n])\n\nmodel.compile(optimizer=\"adam\", loss=\"\
+    binary_crossentropy\", metrics=[\"accuracy\"])\n```\n\n---\n\n## 6.7 用于案件预测的逻辑回归\n\
+    \n应用逻辑回归。\n\n```python\nclf = LogisticRegression()\nclf.fit(X, y)\nprint(\"Prediction\
+    \ Accuracy:\", clf.score(X, y))\n```\n\n---\n\n## 6.8 用于模型评估的偏差函数\n\n使用交叉熵损失。\n\
+    \n```python\nfrom sklearn.metrics import log_loss\n\ny_pred_proba = clf.predict_proba(X)[:,\
+    \ 1]\nprint(\"Cross-Entropy Loss:\", log_loss(y, y_pred_proba))\n```\n\n---\n\n\
+    ## 6.9 用于验证码识别的卷积神经网络（CNN）\n\n使用 CNN 对验证码图像进行分类。\n\n```python\nmodel = Sequential([\n\
+    \    Conv2D(32, (3,3), activation=\"relu\", input_shape=(50, 200, 1)),\n    MaxPooling2D((2,2)),\n\
+    \    Flatten(),\n    Dense(64, activation=\"relu\"),\n    Dense(10, activation=\"\
+    softmax\")\n])\n```\n\n---\n\n## 6.10 课程总结\n\n本课程涵盖了：\n\n- 用于案件时长建模的生存分析\n- 验证码处理与识别\n\
+    - 使用机器学习进行预测建模\n- 用于法律案件分析的深度学习\n- 用于结果预测的逻辑回归\n\n这些技术使法律专业人士能够在司法系统中利用数据驱动的决策。\n\
+    \n---\n\n## 参考文献与致谢\n\n### “R para Jurimetria”的影响\n\n本作品深受巴西法律计量学协会（ABJ）开发的“R\
+    \ para Jurimetria”项目的启发。原始项目可在以下地址获取：\n\n[GitHub 仓库 - R para Jurimetria](https://github.com/abjur/r4jurimetrics)\n\
+    \n为使用 R 进行定量法律分析提供了全面的基础。我们的工作通过实现基于 Python 的法律计量模型扩展了这些方法，使其更易于法律数据科学领域的广大从业者和研究人员使用。\n\
+    \nR para Jurimetria 项目为以下方面引入了结构化方法：\n\n- 从司法系统中提取数据。\n- 法律文件的文本处理与分类。\n- 法律分析中的生存分析和预测建模。\n\
+    - 用于法律案例研究的网页抓取和数据获取。\n- 高效处理法院数据的自动化技术。\n\n本书将这些概念翻译并扩展到 Python 中，整合了现代机器学习、深度学习和自动化工具，以支持实证法律研究。\n\
+    \n---\n\n## 参考文献\n\n### 法律计量学书籍与论文\n\n1. Loevinger, L. (1949). Jurimetrics: The\
+    \ Next Step Forward. *American Bar Association Journal*, 35(7), 540–543.\n2. Epstein,\
+    \ L., & Martin, A. D. (2014). *An Introduction to Empirical Legal Research*. Oxford\
+    \ University Press.\n3. Franklin, D., & Kosaki, L. (1989). The Supreme Court and\
+    \ the Judicial Process: A Data-Driven Analysis. *The Journal of Politics*, 51(3),\
+    \ 698–713.\n\n### 法律数据科学中的机器学习与自然语言处理\n\n4. Bennett, C., & Jensen, D. (2017).\
+    \ Machine Learning Methods for Predicting Judicial Decisions. *Journal of Artificial\
+    \ Intelligence & Law*, 25(2), 159–182.\n5. Aletras, N., Tsarapatsanis, D., Preoţiuc-Pietro,\
+    \ D., & Lampos, V. (2016). Predicting Judicial Decisions of the European Court\
+    \ of Human Rights: A Natural Language Processing Perspective. *PeerJ Computer\
+    \ Science*, 2, e93.\n\n### 用于法律分析的 Python 数据科学\n\n6. McKinney, W. (2017). *Python\
+    \ for Data Analysis*. O'Reilly Media.\n7. Geron, A. (2019). *Hands-On Machine\
+    \ Learning with Scikit-Learn, Keras, and TensorFlow*. O'Reilly Media.\n8. Jurafsky,\
+    \ D., & Martin, J. H. (2021). *Speech and Language Processing: An Introduction\
+    \ to Natural Language Processing, Computational Linguistics, and Speech Recognition*.\
+    \ Pearson.\n"
+- fmt: 'Automated Data Collection and Web Scraping
+
+
+    9.  Mitchell, R. (2018). Web Scraping with Python: Collecting Data from the Modern
+    Web. O''Reilly Media.
+
+
+    10.  Zeller, B. (2020). Legal Informatics: An Introduction to Data Science for
+    Lawyers. Cambridge University Press.
+
+
+    Statistical and Computational Legal Research
+
+
+    11.  Greene, W. H. (2018). Econometric Analysis. Pearson.
+
+
+    12.  Hastie, T., Tibshirani, R., & Friedman, J. (2017). The Elements of Statistical
+    Learning: Data Mining, Inference, and Prediction. Springer.
+
+
+    * * *
+
+
+    Final Notes
+
+
+    The field of jurimetrics is rapidly evolving, and the integration of Python and
+    machine learning into legal research is opening new possibilities. The inspiration
+    from ABJ’s R-based approach helped shape this book, demonstrating the potential
+    of computational law and empirical legal research.
+
+
+    For those interested in further expanding their knowledge in data-driven legal
+    studies, engaging with the Associação Brasileira de Jurimetria (ABJ) is highly
+    recommended:
+
+
+    Website: [https://www.abj.org.br](https://www.abj.org.br/)
+
+    GitHub Repository: [https://github.com/abjur/r4jurimetrics](https://github.com/abjur/r4jurimetrics)
+
+
+    This book serves as a Python-based extension of the methodologies pioneered by
+    ABJ, ensuring that jurimetrics remains accessible and adaptable to modern computational
+    techniques.'
+  raw: 'Automated Data Collection and Web Scraping
+
+
+    9.  Mitchell, R. (2018). Web Scraping with Python: Collecting Data from the Modern
+    Web. O''Reilly Media.
+
+
+    10.  Zeller, B. (2020). Legal Informatics: An Introduction to Data Science for
+    Lawyers. Cambridge University Press.
+
+
+    Statistical and Computational Legal Research
+
+
+    11.  Greene, W. H. (2018). Econometric Analysis. Pearson.
+
+
+    12.  Hastie, T., Tibshirani, R., & Friedman, J. (2017). The Elements of Statistical
+    Learning: Data Mining, Inference, and Prediction. Springer.
+
+
+    * * *
+
+
+    Final Notes
+
+
+    The field of jurimetrics is rapidly evolving, and the integration of Python and
+    machine learning into legal research is opening new possibilities. The inspiration
+    from ABJ’s R-based approach helped shape this book, demonstrating the potential
+    of computational law and empirical legal research.
+
+
+    For those interested in further expanding their knowledge in data-driven legal
+    studies, engaging with the Associação Brasileira de Jurimetria (ABJ) is highly
+    recommended:
+
+
+    Website: [](https://www.abj.org.br/)[https://www.abj.org.br](https://www.abj.org.br/)
+    [](https://www.abj.org.br/) GitHub Repository: [](https://github.com/abjur/r4jurimetrics)[https://github.com/abjur/r4jurimetrics](https://github.com/abjur/r4jurimetrics)
+
+
+    This book serves as a Python-based extension of the methodologies pioneered by
+    ABJ, ensuring that jurimetrics remains accessible and adaptable to modern computational
+    techniques.'
+  trans: '
+
+    **自动化数据采集与网络爬虫**
+
+
+    9.  Mitchell, R. (2018). *Web Scraping with Python: Collecting Data from the Modern
+    Web*. O''Reilly Media.
+
+
+    10.  Zeller, B. (2020). *Legal Informatics: An Introduction to Data Science for
+    Lawyers*. Cambridge University Press.
+
+
+    **统计与计算法律研究**
+
+
+    11.  Greene, W. H. (2018). *Econometric Analysis*. Pearson.
+
+
+    12.  Hastie, T., Tibshirani, R., & Friedman, J. (2017). *The Elements of Statistical
+    Learning: Data Mining, Inference, and Prediction*. Springer.
+
+
+    * * *
+
+
+    **结语**
+
+
+    法律计量学领域正在迅速发展，Python 和机器学习与法律研究的融合正在开辟新的可能性。ABJ 基于 R 语言的方法为本书提供了灵感，展示了计算法学和实证法律研究的潜力。
+
+
+    对于那些有兴趣进一步拓展数据驱动法律研究知识的人，强烈建议与巴西法律计量学协会（ABJ）建立联系：
+
+
+    网站：[`www.abj.org.br`](https://www.abj.org.br/)
+
+    GitHub 仓库：[`github.com/abjur/r4jurimetrics`](https://github.com/abjur/r4jurimetrics)
+
+
+    本书作为 ABJ 开创性方法的 Python 扩展，确保了法律计量学能够持续普及并适应现代计算技术。
+
+    '
