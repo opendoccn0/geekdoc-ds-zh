@@ -1,0 +1,498 @@
+- " \n ![](img/image_rsrc1YF.jpg)\n\n![](img/image_rsrc1YG.jpg)\n\n# Python SymPy\
+  \ 初学者教程：Python 高级数值计算入门之旅\n\n作者\n\nRavi Prasad\n\n版权所有 © 2024 kdp copyright 保留所有权利。\n\
+  \n未经出版者事先书面许可，不得以任何形式或任何方式复制、分发或传播本出版物的任何部分，包括影印、录音或其他电子或机械方法，但书评中引用的简短摘录以及版权法允许的某些其他非商业性用途除外。\n\
+  \n## 目录\n\n第 1 章：简介\n\n第 2 章：安装\n\n第 3 章：符号计算\n\n第 4 章：数字\n\n第 5 章：符号\n\n第 6 章：替换\n\
+  \n第 7 章：`sympify()` 函数\n\n第 8 章：`evalf()` 函数\n\n第 9 章：`Lambdify()` 函数\n\n第 10 章：逻辑表达式\n\
+  \nBooleanTrue 函数\n\n(True, True)\n\nBooleanFalse 函数\n\n(False, False)\n\nAnd 函数\n\
+  \n(True, True)\n\n(False, False)\n\nOr 函数\n\n(True, True)\n\n(False, False)\n\n\
+  Not 函数\n\n(False, True)\n\n(True, False)\n\nXor 函数\n\n(True, True)\n\nTrue\n\nFalse\n\
+  \nNand 函数\n\n(True, False)\n\nNor 函数\n\n(False, False)\n\nEquivalent 函数\n\n(False,\
+  \ True)\n\nITE 函数\n\n(False, True)\n\n第 11 章：查询\n\n第 12 章：简化\n\n`simplify`\n\n`expand`\n\
+  \n`factor`\n\n`collect`\n\n`cancel`\n\n`trigsimp`\n\n`powersimp`\n\n`combsimp`\n\
+  \n`logcombiner`\n\n第 13 章：导数\n\n第 14 章：积分\n\n积分变换\n\n第 15 章：矩阵\n\n基本操作\n\n算术运算\n\
+  \n矩阵构造器\n\n第 16 章：函数类\n\n复数函数\n\n三角函数\n\n整数函数\n\n组合函数\n\n`binomial`\n\n杂项函数\n\n\
+  第 17 章：四元数\n\n`add()`\n\n`mul()`\n\n`inverse()`\n\n`pow()`\n\n`exp()`\n\n第 18 章：求解器\n\
+  \n线性方程\n\n非线性方程\n\n微分方程\n\n第 19 章：绘图\n\n第 20 章：实体\n\n点\n\n线\n\n三角形\n\n椭圆\n\n第 21\
+  \ 章：集合\n\n第 22 章：打印\n\n## 第 1 章：简介\n\nSymPy 是一个用于执行符号计算的 Python 库。它是一个计算机代数系统（CAS），可以作为独立应用程序使用，也可以作为其他应用程序的库使用。其在线会话可在\
+  \ https://live.sympy.org/ 获取。由于它是一个纯 Python 库，因此可以作为交互式模式和编程应用程序使用。SymPy 现已成为科学\
+  \ Python 生态系统中流行的符号库。\n\nSymPy 具有广泛的功能，适用于基本符号算术、微积分、代数、离散数学、量子物理等领域。SymPy 能够以多种格式格式化结果，包括\
+  \ LaTeX、MathML 等。SymPy 根据 New BSD 许可证分发。由 Ondřej Čertík 和 Aaron Meurer 领导的开发团队于\
+  \ 2007 年发布了 SymPy 的第一个版本。其当前版本为 1.5.1。\n\nSymPy 的一些应用领域包括：\n\n1. 多项式\n2. 微积分\n3.\
+  \ 离散数学\n4. 矩阵\n5. 几何\n6. 绘图\n7. 物理\n8. 统计\n9. 组合数学\n\n## 第 2 章：安装\n\nSymPy 有一个重要的前置库，名为\
+  \ `mpmath`。它是一个用于任意精度实数和复数浮点运算的 Python 库。然而，Python 的包安装器 `PIP` 在安装 SymPy 时会自动安装它，如下所示：\n\
+  \n```\npip install sympy\n```\n\n其他 Python 发行版，如 Anaconda、Enthought Canopy 等，可能已经捆绑了\
+  \ SymPy。要验证，可以在 Python 提示符下输入以下内容：\n\n```\n>>> import sympy\n>>> sympy.__version__\n\
+  ```\n\n你会得到以下输出，显示当前 SymPy 版本：\n\n```\n'1.5.1'\n```\n\nSymPy 包的源代码可在 https://github.com/sympy/sympy\
+  \ 获取。\n\n## 第 3 章：符号计算\n\n符号计算是指开发用于操作数学表达式和其他数学对象的算法。符号计算将数学与计算机科学相结合，使用数学符号求解数学表达式。像\
+  \ SymPy 这样的计算机代数系统（CAS）使用与传统手工方法相同的符号精确地（而非近似地）评估代数表达式。例如，我们使用 Python 的 math 模块计算一个数的平方根，如下所示：\n\
+  \n```\n>>> import maths\n>>> print (math.sqrt(25), math.sqrt(7))\n```\n\n上述代码片段的输出如下：\n\
+  \n```\n5.0 2.6457513110645907\n```\n\n如你所见，7 的平方根是近似计算的。但在 SymPy 中，非完全平方数的平方根默认保持未计算状态，如下所示：\n\
+  \n```\n>>> import sympy\n>>> print (sympy.sqrt(7))\n```\n\n上述代码片段的输出如下：\n\n```\n\
+  sqrt(7)\n```\n\n可以使用以下代码片段以符号方式简化和显示表达式结果：\n\n```\n>>> import maths\n>>> print (math.sqrt(12))\n\
+  ```\n\n上述代码片段的输出如下：\n\n```\n3.4641016151377544\n```\n\n你需要使用以下代码片段来使用 sympy 执行相同的操作：\n\
+  \n```\n##sympy output\n>>> print (sympy.sqrt(12))\n```\n\n其输出如下：\n\n```\n2*sqrt(3)\n\
+  ```\n\n在 Jupyter notebook 中运行 SymPy 代码时，会使用 MathJax 库以 LaTeX 形式渲染数学符号。如下代码片段所示：\n\
+  \n```\n>>> from sympy import *\n>>> x=Symbol ('x')\n>>> expr = integrate(x**x, x)\n\
+  >>> expr\n```\n\n在 python shell 中执行上述命令后，将生成以下输出：\n\n```\nIntegral(x**x, x)\n```\n\
+  \n这等价于\n\n∫ x^x dx\n\n非完全平方的平方根可以使用传统符号通过 Latex 表示如下：\n\n```\n>>> from sympy import\
+  \ *\n>>> x=7\n>>> sqrt(x)\n```\n\n上述代码片段的输出如下：\n\n```\n7\n–\n√\n7\n```\n\n\n \n\
+  像 SymPy 这样的符号计算系统能够以符号方式执行各种计算（如导数、积分、极限、求解方程、矩阵运算等）。`SymPy` 包包含不同的模块，支持绘图、打印（如\
+  \ LATEX）、物理、统计、组合数学、数论、几何、逻辑等功能。\n\n## 第 4 章：数字\n\n`SymPy` 包中的核心模块包含 `Number` 类，它表示原子数字。该类有两个子类：`Float`\
+  \ 类和 `Rational` 类。`Rational` 类又由 `Integer` 类进一步扩展。\n\n`Float` 类表示任意精度的浮点数。\n\n```\n\
+  >>> from sympy import Float \n>>> Float(6.32)\n```\n\n上述代码片段的输出如下 −\n\n```\n6.32\n\
+  ```\n\nSymPy 可以将整数或字符串转换为浮点数。\n\n```\n>>> Float(10)\n```\n\n```\n10.0\n```\n\n```\n\
+  >>> Float('1.33E5')# scientific notation\n```\n\n```\n133000.0\n```\n\n转换为浮点数时，还可以指定精度位数，如下所示\
+  \ −\n\n```\n>>> Float(1.33333,2)\n```\n\n上述代码片段的输出如下 −\n\n```\n1.3\n```\n\n数字 (p/q)\
+  \ 的表示形式以 `Rational` 类的对象表示，其中 q 为非零数。\n\n```\n>>> Rational(3/4)\n```\n\n上述代码片段的输出如下\
+  \ −\n\n```\n3\n4\n34\n```\n\n如果将浮点数传递给 `Rational()` 构造函数，它会返回其二进制表示的底层值\n\n```\n\
+  >>> Rational(0.2)\n```\n\n上述代码片段的输出如下 −\n\n```\n3602879701896397\n18014398509481984\n\
+  360287970189639718014398509481984\n```\n\n为了更简单的表示，可以指定分母限制。\n\n```\n>>> Rational(0.2).limit_denominator(100)\n\
+  ```\n\n上述代码片段的输出如下 −\n\n```\n1\n5\n15\n```\n\n当将字符串传递给 `Rational()` 构造函数时，会返回任意精度的有理数。\n\
+  \n```\n>>> Rational(\"3.65\")\n```\n\n上述代码片段的输出如下 −\n\n```\n73\n20\n7320\n```\n\n\
+  如果传递两个数字参数，也可以获得 `Rational` 对象。分子和分母部分可作为属性使用。\n\n```\n>>> a=Rational(3,5)\n>>>\
+  \ print (a)\n>>> print (\"numerator:{}, denominator:{}\".format(a.p, a.q))\n```\n\
+  \n上述代码片段的输出如下 −\n\n```\n3/5\nnumerator:3, denominator:5\n```\n\n```\n>>> a\n```\n\
+  \n上述代码片段的输出如下 −\n\n```\n3\n5\n35\n```\n\nSymPy 中的 `Integer` 类表示任意大小的整数。构造函数可以接受\
+  \ `Float` 或 `Rational` 数，但会舍弃小数部分\n\n```\n>>> Integer(10)\n```\n\n上述代码片段的输出如下 −\n\
+  \n```\n10\n```\n\n```\n>>> Integer(3.4)\n```\n\n上述代码片段的输出如下 −\n\n```\n3\n```\n\n\
+  ```\n>>> Integer(2/7)\n```\n\n上述代码片段的输出如下 −\n\n```\n0\n```\n\nSymPy 有一个 `RealNumber`\
+  \ 类，作为 `Float` 的别名。SymPy 还将 `Zero` 和 `One` 定义为单例类，分别可以通过 `S.Zero` 和 `S.One` 访问，如下所示\
+  \ −\n\n```\n>>> S.Zero\n```\n\n输出如下 −\n\n```\n0\n```\n\n```\n>>> S.One\n```\n\n\
+  输出如下 −\n\n```\n1\n```\n\n其他预定义的单例数字对象有 `Half`、`NaN`、`Infinity` 和 `ImaginaryUnit`\n\
+  \n```\n>>> from sympy import S \n>>> print (S.Half)\n```\n\n输出如下 −\n\n```\n½\n```\n\
+  \n```\n>>> print (S.NaN)\n```\n\n输出如下 −\n\n```\nnan\n```\n\n无穷大可用 `oo` 符号对象或 `S.Infinity`\
+  \ 表示\n\n```\n>>> from sympy import oo \n>>> oo\n```\n\n上述代码片段的输出如下 −\n\n```\n∞\n\
+  ∞\n```\n\n```\n>>> S.Infinity\n```\n\n上述代码片段的输出如下 −\n\n```\n∞\n∞\n```\n\n`ImaginaryUnit`\
+  \ 数可以作为 `I` 符号导入，或通过 `S.ImaginaryUnit` 访问，表示 -1 的平方根\n\n```\n>>> from sympy import\
+  \ I \n>>> I\n```\n\n执行上述代码片段时，会得到以下输出 −\n\n```\ni\n```\n\n```\n>>> S.ImaginaryUnit\n\
+  ```\n\n上述代码片段的输出如下 −\n\n```\ni\n```\n\n```\n>>> from sympy import sqrt \n>>> i=sqrt(-1)\n\
+  >>> i*i\n```\n\n执行上述代码片段时，会得到以下输出 −\n\n```\n-1\n```\n\n## 第 5 章：符号\n\n`Symbol` 是\
+  \ `symPy` 库中最重要的类。如前所述，符号计算是通过符号完成的。SymPy 变量是 `Symbols` 类的对象。\n\n`Symbol()` 函数的参数是一个包含符号的字符串，该符号可以赋值给变量。\n\
+  \n```\n>>> from sympy import Symbol \n>>> x=Symbol('x')\n>>> y=Symbol('y')\n>>>\
+  \ expr=x**2+y**2\n>>> expr\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nx\n2\n+\ny\n2\n\
+  �2+�2\n```\n\n一个符号可以由多个字母组成。\n\n```\n>>> s=Symbol('side')\n>>> s**3\n```\n\n上述代码片段给出的输出等价于以下表达式\
+  \ −\n\n```\nsid\ne\n3\n����3\n```\n\nSymPy 还有一个 `Symbols()` 函数，可以一次定义多个符号。字符串包含由逗号或空格分隔的变量名。\n\
+  \n```\n>>> from sympy import symbols \n>>> x,y,z=symbols(\"x,y,z\")\n```\n\n在 SymPy\
+  \ 的 `abc` 模块中，所有拉丁字母和希腊字母都被定义为符号。因此，这种方法比实例化 `Symbol` 对象更方便。\n\n```\n>>> from sympy.abc\
+  \ import x,y,z\n```\n\n但是，名称 `C`、`O`、`S`、`I`、`N`、`E` 和 `Q` 是预定义的符号。此外，`abc` 模块中没有定义由多个字母组成的符号，对于这些情况，你应该像上面那样使用\
+  \ `Symbol` 对象。`abc` 模块定义了可以检测默认 SymPy 命名空间中定义的特殊名称。`_clash1` 包含单字母，`_clash2` 包含多字母冲突符号\n\
+  \n```\n>>> from sympy.abc import _clash1, _clash2 \n>>> _clash1\n```\n\n上述代码片段的输出如下\
+  \ −\n\n```\n{'C': C, 'O': O, 'Q': Q, 'N': N, 'I': I, 'E': E, 'S': S}\n```\n\n```\n\
+  >>> _clash2\n```\n\n上述代码片段的输出如下 −\n\n```\n{'beta': beta, 'zeta': zeta, 'gamma':\
+  \ gamma, 'pi': pi}\n```\n\n可以使用类似于 `range()` 函数的语法定义带索引的符号。范围由冒号指示。范围类型由冒号右侧的字符决定。如果\
+  \ itr 是数字，则左侧所有连续数字被视为非负起始值。右侧所有连续数字被视为比结束值大 1。\n\n```\n>>> from sympy import symbols\
+  \ \n>>> symbols('a:5')\n```\n\n上述代码片段的输出如下 −\n\n```\n(a0, a1, a triple, a3, a4)\n\
+  ```\n\n```\n>>> symbols('mark(1:4)')\n```\n\n上述代码片段的输出如下 −\n\n```\n(mark1, mark2,\
+  \ mark3)\n```\n\n## 第 6 章：替换\n\n对数学表达式执行的最基本操作之一是替换。SymPy 中的 `subs()` 函数将第一个参数的所有出现替换为第二个参数。\n\
+  \n```\n>>> from sympy.abc import x,a \n>>> expr=sin(x)*sin(x)+cos(x)*cos(x)\n>>>\
+  \ expr\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nsin\n2\n(x)+\ncos\n2\n(x)\nsin2⁡(�)+cos2⁡(�)\n\
+  ```\n\n```\n>>> expr.subs(x,a)\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nsin\n2\n(a)+\n\
+  cos\n2\n(a)\nsin2⁡(�)+cos2⁡(�)\n```\n\n如果我们想要计算某个表达式，这个函数很有用。例如，我们想通过将 a 替换为 5 来计算以下表达式的值。\n\
+  \n```\n>>> expr=a*a+2*a+5\n>>> expr\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\na\n2\n\
+  +2a+5\n�2+2�+5\n```\n\n```\nexpr.subs(a,5)\n```\n\n上述代码片段给出以下输出 −\n\n```\n40\n```\n\
+  \n```\n>>> from sympy.abc import x \n>>> from sympy import sin, pi \n>>> expr=sin(x)\n\
+  >>> expr1=expr.subs(x,pi)\n>>> expr1\n```\n\n上述代码片段给出以下输出 −\n\n```\n0\n```\n\n此函数还用于将一个子表达式替换为另一个子表达式。在以下示例中，b\
+  \ 被替换为 a+b。\n\n```\n>>> from sympy.abc import a,b \n>>> expr=(a+b)**2\n>>> expr1=expr.subs(b,a+b)\n\
+  >>> expr1\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\n(2a+b\n)\n2\n```\n\n## 第 7 章：sympify()\
+  \ 函数\n\n`sympify()` 函数用于将任意表达式转换为可用作 SymPy 表达式的形式。普通 Python 对象（如整数对象）被转换为 SymPy。`Integer`\
+  \ 等，字符串也被转换为 SymPy 表达式。\n\n```\n>>> expr=\"x**2+3*x+2\"\n>>> expr1=sympify(expr)\n\
+  >>> expr1\n>>> expr1.subs(x,2)\n```\n\n上述代码片段给出以下输出 −\n\n```\n12\n```\n\n\n \n任何\
+  \ Python 对象都可以转换为 SymPy 对象。但是，由于转换内部使用了 `eval()` 函数，因此不应使用未经净化的表达式，否则会引发 `SympifyError`。\n\
+  \n```\n>>> sympify(\"x***2\")\n---------------------------------------------------------------------------\n\
+  SympifyError: Sympify of expression 'could not parse 'x***2'' failed, because of\
+  \ an exception being raised.\n```\n\n`sympify()` 函数接受以下参数：\n* `strict`：默认为 `False`。如果设置为\
+  \ `True`，则只转换已定义显式转换的类型。否则，将引发 `SympifyError`。\n* `evaluate`：如果设置为 `False`，算术运算和运算符将被转换为其\
+  \ SymPy 等价形式，而不会计算表达式。\n\n```\n>>> sympify(\"10/5+4/2\")\n```\n\n上述代码片段给出以下输出 −\n\
+  \n```\n4\n```\n\n```\n>>> sympify(\"10/5+4/2\", evaluate=False)\n```\n\n上述代码片段给出以下输出\
+  \ −\n\n```\n10\n5\n+\n4\n2\n```\n\n## 第 8 章：`evalf()` 函数\n\n此函数将给定的数值表达式计算到指定的浮点精度，最高可达\
+  \ 100 位。该函数还接受一个 `subs` 参数，即符号的数值字典对象。考虑以下表达式\n\n```\n>>> from sympy.abc import\
+  \ r\n>>> expr=pi*r**2\n>>> expr\n```\n\n上述代码片段给出与以下表达式等价的输出 −\n\n```\nΠ\nr\n2\n\
+  Π�2\n```\n\n要使用 `evalf()` 函数计算上述表达式，将 `r` 替换为 5\n\n```\n>>> expr.evalf(subs={r:5})\n\
+  ```\n\n上述代码片段给出以下输出 −\n\n```\n78.5398163397448\n```\n\n默认情况下，浮点精度为 15 位，可以覆盖为最高\
+  \ 100 位的任何数字。以下表达式计算到 20 位精度。\n\n```\n>>> expr=a/b\n>>> expr.evalf(20, subs={a:100,\
+  \ b:3})\n```\n\n上述代码片段给出以下输出 −\n\n```\n33.333333333333333333\n```\n\n## 第 9 章：`Lambdify()`\
+  \ 函数\n\n`lambdify` 函数将 SymPy 表达式转换为 Python 函数。如果要在大量数值范围内计算表达式，`evalf()` 函数效率不高。`lambdify`\
+  \ 的作用类似于 lambda 函数，但它将 SymPy 名称转换为给定数值库的名称，通常是 NumPy。默认情况下，`lambdify` 使用数学标准库中的实现。\n\
+  \n```\n>>> expr=1/sin(x)\n>>> f=lambdify(x, expr)\n>>> f(3.14)\n```\n\n上述代码片段给出以下输出\
+  \ −\n\n```\n627.8831939138764\n```\n\n表达式可能包含多个变量。在这种情况下，`lambdify()` 函数的第一个参数是变量列表，后跟要计算的表达式。\n\
+  \n```\n>>> expr=a**2+b**2\n>>> f=lambdify([a,b],expr)\n>>> f(2,3)\n```\n\n上述代码片段给出以下输出\
+  \ −\n\n```\n13\n```\n\n但是，要利用 numpy 库作为数值后端，我们需要将其定义为 `lambdify()` 函数的参数。\n\n```\n\
+  >>> f=lambdify([a,b],expr, \"numpy\")\n```\n\n我们在上述函数中使用两个 numpy 数组作为参数 `a` 和 `b`。使用\
+  \ numpy 数组时，执行速度明显更快。\n\n```\n>>> import numpy\n>>> l1=numpy.arange(1,6)\n>>> l2=numpy.arange(6,11)\n\
+  >>> f(l1,l2)\n```\n\n上述代码片段给出以下输出 −\n\n```\narray([ 37, 53, 73, 97, 125], dtype=int32)\n\
+  ```\n\n## 第 10 章：逻辑表达式\n\n布尔函数定义在 `sympy.basic.boolean arg` 模块中。可以使用标准 Python 运算符\
+  \ `&`（`And`）、`|`（`Or`）、`~`（`Not`）以及 `>>` 和 `<<` 构建布尔表达式。布尔表达式继承自 SymPy 核心模块中定义的\
+  \ `Basic` 类。\n\n### `BooleanTrue` 函数\n\n此函数等价于核心 Python 中的 `True`。它返回一个单例，可以通过 `S.true`\
+  \ 获取。\n\n```\n>>> from sympy import *\n>>> x=sympify(true)\n>>> x, S.true\n```\n\
+  \n上述代码片段给出以下输出 −\n\n```\n(True, True)\n```\n\n### `BooleanFalse` 函数\n\n类似地，此函数等价于\
+  \ Python 中的布尔 `False`，可以通过 `S.false` 访问\n\n```\n>>> from sympy import *\n>>> x=sympify(false)\n\
+  >>> x, S.false\n```\n\n上述代码片段给出以下输出 −\n\n```\n(False, False)\n```\n\n### `And` 函数\n\
+  \n逻辑 AND 函数计算其两个参数，如果其中任何一个为 `False`，则返回 `False`。该函数模拟 `&` 运算符。\n\n```\n>>> from\
+  \ sympy import *\n>>> from sympy.logic.boolalg import And\n>>> x,y=symbols('x y')\n\
+  >>> x=True\n>>> y=True\n>>> And(x,y), x\"&\"y\n```\n\n上述代码片段给出以下输出 −\n\n```\n(True,\
+  \ True)\n```\n\n```\n>>> y=False\n>>> And(x,y), x\"&\"y\n```\n\n上述代码片段给出以下输出 −\n\
+  \n```\n(False, False)\n```\n\n### `Or` 函数\n\n此函数计算两个布尔参数，如果其中任何一个为 `True`，则返回 `True`。`|`\
+  \ 运算符方便地模拟了其行为。\n\n```\n>>> from sympy import *\n>>> from sympy.logic.boolalg import\
+  \ Or\n>>> x,y=symbols('x y')\n>>> x=True\n>>> y=False\n>>> Or(x,y), x|y\n```\n\n\
+  上述代码片段给出以下输出 −\n\n```\n(True, True)\n```\n\n```\n>>> x=False\n>>> y=False\n>>> Or(x,y),\
+  \ x|y\n```\n\n上述代码片段给出以下输出 −\n\n```\n(False, False)\n```\n\n### `Not` 函数\n\n逻辑 Not\
+  \ 函数对布尔参数进行取反。如果参数为 `False`，则返回 `True`；如果为 `True`，则返回 `False`。`~` 运算符执行与 `Not` 函数类似的操作。示例如下\
+  \ −\n\n```\n>>> from sympy import *\n>>> from sympy.logic.boolalg import Or, And,\
+  \ Not\n>>> x,y=symbols('x y')\n>>> x=True\n>>> y=False\n>>> Not(x), Not(y)\n```\n\
+  \n上述代码片段给出以下输出 −\n\n```\n(False, True)\n```\n\n```\n>>> Not(And(x,y)), Not(Or(x,y))\n\
+  ```\n\n上述代码片段给出以下输出 −\n\n```\n(True, False)\n```\n\n### `Xor` 函数\n\n逻辑 XOR（异或）函数如果奇数个参数为\
+  \ `True` 且其余为 `False`，则返回 `True`；如果偶数个参数为 `True` 且其余为 `False`，则返回 `False`。`^` 运算符执行类似的操作。\n\
+  \n```\n>>> from sympy import *\n>>> from sympy.logic.boolalg import Xor\n>>> x,y=symbols('x\
+  \ y')\n>>> x=True\n>>> y=False\n>>> Xor(x,y), x^y\n```\n\n上述代码片段给出以下输出 −\n\n```\n\
+  (True, True)\n```\n\n```\n>>> a,b,c,d,e=symbols('a b c d e')\n>>> a,b,c,d,e=(True,\
+  \ False, True, True, False)\n>>> Xor(a,b,c,d,e)\n```\n\n上述代码片段给出以下输出 −\n\n```\n\
+  True\n```\n\n在上述情况下，三个（奇数）参数为 `True`，因此 `Xor` 返回 true。但是，如果 `True` 参数的数量为偶数，则结果为\
+  \ `False`，如下所示 −\n\n```\n>>> a,b,c,d,e=(True, False, False, True, False)\n>>> Xor(a,b,c,d,e)\n\
+  ```\n\n上述代码片段给出以下输出 −\n\n```\nFalse\n```\n\n### `Nand` 函数\n\n此函数执行逻辑 NAND 运算。它计算其参数，如果其中任何一个为\
+  \ `False`，则返回 `True`；如果全部为 `True`，则返回 `False`。\n\n```\n>>> from sympy import *\n\
+  >>> from sympy.logic.boolalg import Nand\n>>> a,b,c=symbols('a b c')\n>>> a,b,c=(True,\
+  \ False, True)\n>>> Nand(a,b,c), Nand(a,c)\n```\n\n上述代码片段给出以下输出 −\n\n```\n(True,\
+  \ False)\n```\n\n### `Nor` 函数\n\n此函数执行逻辑 NOR 运算。它计算其参数，如果其中任何一个为 `True`，则返回 `False`；如果全部为\
+  \ `False，则返回 `True`。\n\n```\n>>> from sympy import *\n>>> from sympy.logic.boolalg\
+  \ import Nor\n>>> a,b,c=symbols('a b c')\n>>> a,b,c=(True, False, True)\n>>> Nor(a,b,c),\
+  \ Nor(a,c)\n```\n\n上述代码片段给出以下输出 −\n\n```\n(False, False)\n```\n\n请注意，尽管 SymPy 为方便起见提供了\
+  \ `^` 运算符用于 `Xor`、`~` 用于 `Not`、`|` 用于 `Or` 和 `&` 用于 `And` 函数，但它们在 Python 中的正常用途是位运算符。因此，如果操作数是整数，结果会有所不同。\n\
+  \n### `Equivalent` 函数\n\n此函数返回等价关系。`Equivalent(A, B)` 为 `True` 当且仅当 `A` 和 `B` 同时为\
+  \ `True` 或同时为 `False`。如果所有参数在逻辑上等价，则函数返回 `True`。否则返回 `False`。\n\n```\n>>> from sympy\
+  \ import *\n>>> from sympy.logic.boolalg import Equivalent\n>>> a,b,c=symbols('a\
+  \ b c')\n>>> a,b,c=(True, False, True)\n>>> Equivalent(a,b), Equivalent(a,c)\n```\n\
+  \n上述代码片段给出以下输出 −\n\n```\n(False, True)\n```\n\n### `ITE` 函数\n\n\n \n此函数的作用类似于编程语言中的\
+  \ If then else 子句。`ITE(A, B, C)`会对参数进行求值，如果`A`为真，则返回`B`的结果，否则返回`C`的结果。所有参数都必须是布尔值。\n\
+  \n```\n>>> from sympy import *\n>>> from sympy.logic.boolalg import ITE\n>>> a,b,c=symbols('a\
+  \ b c')\n>>> a,b,c=(True, False, True)\n>>> ITE(a,b,c), ITE(a,c,b)\n```\n\n上述代码片段给出以下输出\
+  \ −\n\n```\n(False, True)\n```\n\n## 第 11 章：查询\n\nSymPy 包中的 assumptions 模块包含用于提取表达式信息的工具。该模块为此定义了`ask()`函数。\n\
+  \n`sympy.assumptions.ask(property)`\n\n以下属性提供有关表达式的有用信息 −\n\n`algebraic(x)`\n\n\
+  要成为代数数，一个数必须是有理系数非零多项式方程的根。√2 是代数数，因为 √2 是 x² − 2 = 0 的解。\n\n`complex(x)`\n\n复数谓词。当且仅当\
+  \ x 属于复数集时为真。\n\n`composite(x)`\n\n由`ask(Q.composite(x))`返回的合数谓词，当且仅当 x 是正整数且至少有一个除\
+  \ 1 和自身以外的正约数时为真。\n\n`even`, `odd`\n\n如果 x 属于偶数集和奇数集，`ask()`分别返回真。\n\n`imaginary`\n\
+  \n此属性表示虚数谓词。如果 x 可以写成实数乘以虚数单位 I 的形式，则为真。\n\n`integer`\n\n由`Q.integer(x)`返回的此属性，如果\
+  \ x 属于整数集则返回真。\n\n`rational`, `irrational`\n\n`Q.irrational(x)`为真当且仅当 x 是不能表示为整数比的任何实数。例如，pi\
+  \ 是无理数。\n\n`positive`, `negative`\n\n用于检查数字是正数还是负数的谓词\n\n`zero`, `nonzero`\n\n用于检查数字是否为零的谓词\n\
+  \n```\n>>> from sympy import *\n>>> x=Symbol('x')\n>>> x=10\n>>> ask(Q.algebraic(pi))\n\
+  False\n>>> ask(Q.complex(5-4*I)), ask( Q.complex(100))\n(True, True)\n>>> x,y=symbols(\"\
+  x y\")\n>>> x,y=5,10\n>>> ask(Q.composite(x)), ask(Q.composite(y))\n(False, True)\n\
+  >>> ask(Q.even(x)), ask(Q.even(y))\n(False, True)\n>>> x,y= 2*I, 4+5*I\n>>> ask(Q.imaginary(x)),\
+  \ ask(Q.imaginary(y))\n(True, False)\n>>> x,y=5,10\n>>> ask(Q.even(x)), ask(Q.even(y)),\
+  \ ask(Q.odd(x)), ask(Q.odd(y))\n(False, True, True, False)\n>>> x,y=5,-5\n>>> ask(Q.positive(x)),\
+  \ ask(Q.negative(y)), ask(Q.positive(x)), ask(Q.negative(y))\n(True, True, True,\
+  \ True)\n>>> ask(Q.rational(pi)), ask(Q.irrational(S(2)/3))\n(False, False)\n>>>\
+  \ ask(Q.zero(oo)), ask(Q.nonzero(I))\n(False, False)\n```\n\n## 第 12 章：简化\n\nSymPy\
+  \ 具有强大的数学表达式简化能力。SymPy 中有许多函数可执行各种简化。有一个通用函数`simplify()`，它试图得到表达式的最简形式。\n\n### `simplify`\n\
+  \n此函数定义在`sympy.simplify`模块中。`simplify()`尝试应用智能启发式方法使输入表达式\"更简单\"。以下代码展示了表达式 sin²(x)+cos²(x)\
+  \ 的简化。\n\n```\n>>> from sympy import *\n>>> x=Symbol('x')\n>>> expr=sin(x)**2 +\
+  \ cos(x)**2\n>>> simplify(expr)\n```\n\n上述代码片段给出以下输出 −\n\n```\n1\n```\n\n### `expand`\n\
+  \n`expand()`是 SymPy 中最常见的简化函数之一，用于展开多项式表达式。例如 −\n\n```\n>>> a,b=symbols('a b')\n\
+  >>> expand((a+b)**2)\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\na²+2ab+b²\n\n```\n>>> expand((a+b)*(a-b))\n\
+  ```\n\n上述代码片段给出等同于以下表达式的输出 −\n\na²−b²\n\n`expand()`函数使表达式变大，而不是变小。通常是这样，但调用`expand()`后表达式往往会变小。\n\
+  \n```\n>>> expand((x + 1)*(x - 2) - (x - 1)*x)\n```\n\n上述代码片段给出以下输出 −\n\n```\n-2\n\
+  ```\n\n### `factor`\n\n此函数接受一个多项式，并将其在有理数范围内分解为不可约因式。\n\n```\n>>> x,y,z=symbols('x\
+  \ y z')\n>>> expr=(x**2*z + 4*x*y*z + 4*y**2*z)\n>>> factor(expr)\n```\n\n上述代码片段给出等同于以下表达式的输出\
+  \ −\n\nz(x+2y)²\n\n```\n>>> factor(x**2+2*x+1)\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\n\
+  (x+1)²\n\n`factor()`函数与`expand()`相反。`factor()`返回的每个因式都保证是不可约的。`factor_list()`函数返回更具结构性的输出。\n\
+  \n```\n>>> expr=(x**2*z + 4*x*y*z + 4*y**2*z)\n>>> factor_list(expr)\n```\n\n上述代码片段给出等同于以下表达式的输出\
+  \ −\n\n```\n(1, [(z, 1), (x + 2*y, 2)])\n```\n\n### `collect`\n\n此函数收集表达式中关于表达式列表的加法项，直到有理指数的幂次。\n\
+  \n```\n>>> expr=x*y + x - 3 + 2*x**2 - z*x**2 + x**3\n>>> expr\n```\n\n上述代码片段给出等同于以下表达式的输出\
+  \ −\n\nx³+x²z+2x²+xy+x−3\n\n对此表达式使用`collect()`函数的结果如下 −\n\n```\n>>> collect(expr,x)\n\
+  ```\n\n上述代码片段给出等同于以下表达式的输出 −\n\nx³+x²(2−z)+x(y+1)−3\n\n```\n>>> expr=y**2*x + 4*x*y*z\
+  \ + 4*y**2*z+y**3+2*x*y\n>>> collect(expr,y)\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\ny³+y²(x+4z)+y(4xz+2x)\n\
+  \n### `cancel`\n\n`cancel()`函数将接受任何有理函数，并将其化为标准规范形式 p/q，其中 p 和 q 是展开的多项式，没有公因式。p\
+  \ 和 q 的首项系数没有分母，即它们是整数。\n\n```\n>>> expr1=x**2+2*x+1\n>>> expr2=x+1\n>>> cancel(expr1/expr2)\n\
+  ```\n\n上述代码片段给出等同于以下表达式的输出 −\n\nx+1\n\n```\n>>> expr = 1/x + (3*x/2 - 2)/(x - 4)\n\
+  >>> expr\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\n3x²−2/x−4+1/x\n\n```\n>>> cancel(expr)\n\
+  ```\n\n上述代码片段给出等同于以下表达式的输出 −\n\n3x²−2x−8/2x²−8\n\n```\n>>> expr=1/sin(x)**2\n>>>\
+  \ expr1=sin(x)\n>>> cancel(expr1*expr)\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\n1/sin(x)\n\
+  \n### `trigsimp`\n\n此函数用于简化三角恒等式。需要注意的是，反三角函数的命名约定是在函数名前加 a。例如，反余弦或弧余弦称为`acos()`。\n\
+  \n```\n>>> from sympy import trigsimp, sin, cos\n>>> from sympy.abc import x, y\n\
+  >>> expr = 2*sin(x)**2 + 2*cos(x)**2\n>>> trigsimp(expr)\n```\n\n```\n2\n```\n\n\
+  `trigsimp`函数使用启发式方法应用最合适的三角恒等式。\n\n### `powersimp`\n\n此函数通过合并具有相似底数和指数的幂来简化给定表达式。\n\
+  \n```\n>>> expr=x**y*x**z*y**z\n>>> expr\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\nx^y x^z\
+  \ y^z\n\n```\n>>> powsimp(expr)\n```\n\n上述代码片段给出等同于以下表达式的输出 −\n\nx^(y+z) y^z\n\n\
+  你可以通过设置`combine='base'`或`combine='exp'`使`powsimp()`只合并底数或只合并指数。默认情况下，`combine='all'`，即两者都进行。如果`force`为`True`，则底数将在不检查假设的情况下合并。\n\
+  \n```\n>>> powsimp(expr, combine='base', force=True)\n```\n\n上述代码片段给出等同于以下表达式的输出\
+  \ −\n\nx^y (xy)^z\n\n### `combsimp`\n\n涉及阶乘和二项式的组合表达式可以使用`combsimp()`函数进行简化。SymPy\
+  \ 提供了一个...\n\n```\n>>> expr=factorial(x)/factorial(x - 3)\n>>> expr\n```\n\n上述代码片段给出等同于以下表达式的输出\
+  \ −\n\nx!/(x−3)!\n\n要简化上述组合表达式，我们使用`combsimp()`函数，如下所示 −\n\n\n \n ```\n>>> combsimp(expr)\n\
+  ```\n\n上述代码片段的输出等价于以下表达式 −\n\n`x(x−2)(x−1)`\n\n`binomial(x, y)` 表示从 `x` 个不同元素中选取\
+  \ `y` 个元素的方案数。它也常写作 `xCy`。\n\n```\n>>> binomial(x,y)\n```\n\n上述代码片段的输出等价于以下表达式 −\n\
+  \n`(x y)`\n\n```\n>>> combsimp(binomial(x+1, y+1)/binomial(x, y))\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n`x+1 / y+1`\n\n### logcombiner\n\n该函数接收对数，并按照以下规则进行合并 −\n\n* `log(x) + log(y)\
+  \ == log(x*y)` 如果两者均为正数\n* `a*log(x) == log(x**a)` 如果 `x` 为正数且 `a` 为实数\n\n```\n\
+  >>> logcombiner(a*log(x) + log(y) - log(z))\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`alog(x)+log(y)−log(z)`\n\
+  \n如果该函数的 `force` 参数设置为 `True`，则当某个量没有预设假设时，将默认上述假设成立。\n\n```\n>>> logcombiner(a*log(x)\
+  \ + log(y) - log(z), force=True)\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`log(x^a * y / z)`\n\
+  \n## 第 13 章：导数\n\n函数的导数是其相对于某一变量的瞬时变化率。这等价于求函数在某点处切线的斜率。我们可以使用 SymPy 包中的 `diff()`\
+  \ 函数对变量形式的数学表达式进行求导。\n\n`diff(expr, variable)`\n\n```\n>>> from sympy import diff,\
+  \ sin, exp\n>>> from sympy.abc import x,y\n>>> expr=x*sin(x*x)+1\n>>> expr\n```\n\
+  \n上述代码片段的输出等价于以下表达式 −\n\n`xsin(x²)+1`\n\n```\n>>> diff(expr,x)\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n`2x²cos(x²)+sin(x²)`\n\n```\n>>> diff(exp(x**2),x)\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n`2xex²`\n\n要进行多次求导，可以多次传入变量，或在变量后传入一个数字。\n\n```\n>>> diff(x**4,x,3)\n```\n\
+  \n上述代码片段的输出等价于以下表达式 −\n\n`24x`\n\n```\n>>> for i in range(1,4): print (diff(x**4,x,i))\n\
+  ```\n\n上述代码片段的输出如下 −\n\n```\n4*x**3\n12*x**2\n24*x\n```\n\n也可以调用表达式的 `diff()` 方法。其工作方式与\
+  \ `diff()` 函数类似。\n\n```\n>>> expr=x*sin(x*x)+1\n>>> expr.diff(x)\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n`2x²cos(x²)+sin(x²)`\n\n使用 `Derivative` 类可以创建一个未求值的导数。其语法与 `diff()` 函数相同。要对未求值的导数进行求值，请使用\
+  \ `doit` 方法。\n\n```\n>>> from sympy import Derivative\n>>> d=Derivative(expr)\n\
+  >>> d\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`d/dx (xsin(x²)+1)`\n\n```\n>>> d.doit()\n\
+  ```\n\n上述代码片段的输出等价于以下表达式 −\n\n`2x²cos(x²)+sin(x²)`\n\n## 第 14 章：积分\n\nSymPy 包包含积分模块。它实现了计算表达式定积分和不定积分的方法。`integrate()`\
+  \ 方法用于计算定积分和不定积分。要计算不定积分或原函数，只需在表达式后传入变量。\n\n例如 −\n\n`integrate(f, x)`\n\n要计算定积分，请按如下方式传入参数\
+  \ −\n\n`(integration_variable, lower_limit, upper_limit)`\n\n```\n>>> from sympy\
+  \ import *\n>>> x,y = symbols('x y')\n>>> expr=x**2 + x + 1\n>>> integrate(expr,\
+  \ x)\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`x³/3 + x²/2 + x`\n\n```\n>>> expr=sin(x)*tan(x)\n\
+  >>> expr\n>>> integrate(expr,x)\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`-log(sin(x)−1)/2\
+  \ + log(sin(x)+1)/2 − sin(x)`\n\n定积分的示例如下 −\n\n```\n>>> expr=exp(-x**2)\n>>> integrate(expr,(x,0,oo)\
+  \ )\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`√π / 2`\n\n可以传入多个限制元组来进行多重积分。示例如下 −\n\n```\n\
+  >>> expr=exp(-x**2 - y**2)\n>>> integrate(expr,(x,0,oo),(y,0,oo))\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n`π / 4`\n\n可以使用 `Integral` 对象创建未求值的积分，通过调用 `doit()` 方法对其进行求值。\n\n```\n>>>\
+  \ expr = Integral(log(x)**2, x)\n>>> expr\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`∫log(x)²\
+  \ dx`\n\n```\n>>> expr.doit()\n```\n\n上述代码片段的输出等价于以下表达式 −\n\n`xlog(x)² − 2x log(x)\
+  \ + 2x`\n\n### 积分变换\n\nSymPy 支持以下各种类型的积分变换 −\n\n1. `laplace_transform`\n2. `fourier_transform`\n\
+  3. `sine_transform`\n4. `cosine_transform`\n5. `hankel_transform`\n\n这些函数定义在 `sympy.integrals.transforms`\
+  \ 模块中。以下示例分别计算傅里叶变换和拉普拉斯变换。\n\n**示例 1**\n\n```\n>>> from sympy import fourier_transform,\
+  \ exp\n>>> from sympy.abc import x, k\n>>> expr=exp(-x**2)\n>>> fourier_transform(expr,\
+  \ x, k)\n```\n\n在 Python 解释器中执行上述命令后，将生成以下输出 −\n\n`sqrt(pi)*exp(-pi**2*k**2)`\n\n\
+  其等价于 −\n\n`√π * e^(-π²*k²)`\n\n**示例 2**\n\n```\n>>> from sympy.integrals import\
+  \ laplace_transform\n>>> from sympy.abc import t, s, a\n>>> laplace_transform(t**a,\
+  \ t, s)\n```\n\n在 Python 解释器中执行上述命令后，将生成以下输出 −\n\n`(s**(-a)*gamma(a + 1)/s, 0, re(a)\
+  \ > -1)`\n\n## 第 15 章：矩阵\n\n在数学中，矩阵是由数字、符号或表达式组成的二维数组。矩阵操作理论研究对矩阵对象执行算术运算，并遵循特定规则。\n\
+  \n线性变换是矩阵的重要应用之一。许多科学领域，尤其是与物理学相关的领域，都使用矩阵相关的应用。\n\nSymPy 包有一个矩阵模块，用于处理矩阵操作。它包含一个\
+  \ `Matrix` 类，其对象表示一个矩阵。\n\n**注意：** 如果你想单独执行本章中的所有代码片段，需要按如下方式导入矩阵模块 −\n\n```\n>>>\
+  \ from sympy.matrices import Matrix\n```\n\n**示例**\n\n```\n>>> from sympy.matrices\
+  \ import Matrix\n>>> m=Matrix([[1,2,3],[2,3,1]])\n>>> m\n```\n\n`$\\displaystyle\
+  \ \\left[\\begin{matrix}1 & 2 & 3\\\\2 & 3 & 1\\end{matrix}\\right]$`\n\n在 Python\
+  \ 解释器中执行上述命令后，将生成以下输出 −\n\n`[1 2 3 2 3 1]`\n\n矩阵由大小合适的列表对象创建。也可以通过将列表元素分配到指定行数和列数来获得矩阵。\n\
+  \n```\n>>> M=Matrix(2,3,[10,40,30,2,6,9])\n>>> M\n```\n\n`$\\displaystyle \\left[\\\
+  begin{matrix}10 & 40 & 30\\\\2 & 6 & 9\\end{matrix}\\right]$`\n\n在 Python 解释器中执行上述命令后，将生成以下输出\
+  \ −\n\n`[10 40 30 2 6 9]`\n\n矩阵是可变对象。矩阵模块还提供了 `ImmutableMatrix` 类，用于获取不可变矩阵。\n\n\
+  ### 基本操作\n\n`Matrix` 对象的 `shape` 属性返回其大小。\n\n```\n>>> M.shape\n```\n\n上述代码的输出如下\
+  \ −\n\n`(2,3)`\n\n`row()` 和 `col()` 方法分别返回指定编号的行或列。\n\n```\n>>> M.row(0)\n```\n\n\
+  `$\\displaystyle \\left[\\begin{matrix}10 & 40 & 30\\end{matrix}\\right]$`\n\n上述代码的输出如下\
+  \ −\n\n`[10 40 30]`\n\n```\n>>> M.col(1)\n```\n\n`$\\displaystyle \\left[\\begin{matrix}40\\\
+  \\6\\end{matrix}\\right]$`\n\n上述代码的输出如下 −\n\n`[40 6]`\n\n使用 Python 的切片运算符来获取某一行或列中的一个或多个元素。\n\
+  \n```\n>>> M.row(1)[1:3]\n```\n\n`[6, 9]`\n\n\n \n `Matrix` 类具有 `row_del()` 和 `col_del()`\
+  \ 方法，用于从给定矩阵中删除特定的行/列：\n\n```\n>>> M=Matrix(2,3,[10,40,30,2,6,9])\n>>> M.col_del(1)\n\
+  >>> M\n```\n\n在 Python  shell 中执行上述命令后，将生成以下输出：\n\n```\nMatrix([[10, 30],[ 2, 9]])\n\
+  ```\n\n你可以使用以下命令为输出应用样式：\n\n$$\\displaystyle \\left[\\begin{matrix}10 & 30\\\\2\
+  \ & 9\\end{matrix}\\right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n[10 30 2 9]\n```\n\n\
+  ```\n>>> M.row_del(0)\n>>> M\n```\n\n$$\\displaystyle \\left[\\begin{matrix}2 &\
+  \ 9\\end{matrix}\\right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n[2 9]\n```\n\n类似地，`row_insert()`\
+  \ 和 `col_insert()` 方法在指定的行或列索引处添加行或列：\n\n```\n>>> M1=Matrix([[10,30]])\n>>> M=M.row_insert(0,M1)\n\
+  >>> M\n```\n\n$$\\displaystyle \\left[\\begin{matrix}10 & 30\\\\2 & 9\\end{matrix}\\\
+  right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n[10 40 30 2 9]\n```\n\n```\n>>> M2=Matrix([40,6])\n\
+  >>> M=M.col_insert(1,M2)\n>>> M\n```\n\n$$\\displaystyle \\left[\\begin{matrix}10\
+  \ & 40 & 30\\\\2 & 6 & 9\\end{matrix}\\right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n\
+  [10 40 30 6 9]\n```\n\n### 算术运算\n\n定义了常规运算符 `+`、`-` 和 `*`，用于执行加法、减法和乘法。\n\n```\n\
+  >>> M1=Matrix([[1,2,3],[3,2,1]])\n>>> M2=Matrix([[4,5,6],[6,5,4]])\n>>> M1+M2\n\
+  ```\n\n$$\\displaystyle \\left[\\begin{matrix}5 & 7 & 9\\\\9 & 7 & 5\\end{matrix}\\\
+  right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n[5 7 9 9 7 5]\n```\n\n```\n>>> M1-M2\n```\n\
+  \n$$\\displaystyle \\left[\\begin{matrix}-3 & -3 & -3\\\\-3 & -3 & -3\\end{matrix}\\\
+  right]$$\n\n执行上述代码片段后，你将获得以下输出：\n\n```\n[- 3 -3 -3 -3 -3 -3]\n```\n\n矩阵乘法仅在以下情况下可行：\n\
+  - 第一个矩阵的列数必须等于第二个矩阵的行数。\n- 并且结果将具有与第一个矩阵相同的行数，以及与第二个矩阵相同的列数。\n\n```\n>>> M1=Matrix([[1,2,3],[3,2,1]])\n\
+  >>> M2=Matrix([[4,5],[6,6],[5,4]])\n>>> M1*M2\n```\n\n$$\\displaystyle \\left[\\\
+  begin{matrix}31 & 29\\\\29 & 31\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\n```\n[31\
+  \ 29 29 31]\n```\n\n```\n>>> M1.T\n```\n\n$$\\displaystyle \\left[\\begin{matrix}1\
+  \ & 3\\\\2 & 2\\\\3 & 1\\end{matrix}\\right]$$\n\n执行代码后获得以下输出：\n\n```\n[1 3 2 2\
+  \ 3 1]\n```\n\n要计算矩阵的行列式，请使用 `det()` 方法。行列式是一个标量值，可以从方阵的元素中计算得出。\n\n```\n>>> M=Matrix(3,3,[10,20,30,5,8,12,9,6,15])\n\
+  >>> M\n```\n\n$$\\displaystyle \\left[\\rac{matrix}10 & 20 & 30\\\\5 & 8 & 12\\\\\
+  9 & 6 & 15\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\n```\n[10 20 30 5 8 12 9 6 15]\n\
+  ```\n\n```\n>>> M.det()\n```\n\n上述代码的输出如下：\n\n```\n-120\n```\n\n### 矩阵构造器\n\nSymPy\
+  \ 提供了许多特殊类型的矩阵类。例如，单位矩阵、全零矩阵和全一矩阵等。这些类分别命名为 `eye`、`zeros` 和 `ones`。单位矩阵是一个方阵，其对角线上的元素设置为\
+  \ 1，其余元素为 0。\n\n示例\n\n```\nfrom sympy.matrices import eye\neye(3)\n```\n\n输出\n\n\
+  ```\nMatrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])\n```\n\n$$\\displaystyle \\left[\\\
+  begin{matrix}1 & 0 & 0\\\\0 & 1 & 0\\\\0 & 0 & 1\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\
+  \n```\n[1 0 0 0 1 0 0 0 1]\n```\n\n在 `diag` 矩阵中，对角线上的元素根据提供的参数进行初始化。\n\n```\n>>>\
+  \ from sympy.matrices import diag\n>>> diag(1,2,3)\n```\n\n$$\\displaystyle \\left[\\\
+  begin{matrix}1 & 0 & 0\\\\0 & 2 & 0\\\\0 & 0 & 3\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\
+  \n```\n[1 0 0 0 2 0 0 0 3]\n```\n\n`zeros` 矩阵中的所有元素都初始化为 0。\n\n```\n>>> from sympy.matrices\
+  \ import zeros\n>>> zeros(2,3)\n```\n\n$$\\displaystyle \\left[\\begin{matrix}0\
+  \ & 0 & 0\\\\0 & 0 & 0\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\n```\n[0 0 0 0 0 0]\n\
+  ```\n\n类似地，`one` 是一个所有元素都设置为 1 的矩阵。\n\n```\n>>> from sympy.matrices import ones\n\
+  >>> ones(2,3)\n```\n\n$$\\displaystyle \\left[\\begin{matrix}1 & 1 & 1\\\\1 & 1\
+  \ & 1\\end{matrix}\\right]$$\n\n上述代码的输出如下：\n\n```\n[1 1 1 1 1 1]\n```\n\n## 第 16\
+  \ 章：Function 类\n\nSymPy 包有一个 `Function` 类，定义在 `sympy.core.function` 模块中。它是所有应用数学函数的基类，也是未定义函数类的构造器。\n\
+  \n以下类别的函数继承自 `Function` 类：\n\n1. 复数函数\n2. 三角函数\n3. 整数函数\n4. 组合函数\n5. 其他杂项函数\n\n\
+  ### 复数函数\n\n这组函数定义在 `sympy.functions.elementary.complexes` 模块中。\n\n#### `re`\n\n\
+  此函数返回表达式的实部：\n\n```\n>>> from sympy import *\n>>> re(5+3*I)\n```\n\n上述代码片段的输出如下：\n\
+  \n```\n5\n```\n\n```\n>>> re(I)\n```\n\n上述代码片段的输出如下：\n\n```\n0\n```\n\n#### `Im`\n\
+  \n此函数返回表达式的虚部：\n\n```\n>>> im(5+3*I)\n```\n\n上述代码片段的输出如下：\n\n```\n3\n```\n\n```\n\
+  >>> im(I)\n```\n\n上述代码片段的输出如下：\n\n```\n1\n```\n\n#### `sign`\n\n此函数返回表达式的复数符号。\n\
+  \n对于实数表达式，符号将为：\n- 如果表达式为正，则为 1\n- 如果表达式等于零，则为 0\n- 如果表达式为负，则为 -1\n\n如果表达式为虚数，则返回的符号为：\n\
+  - 如果 `im(expression)` 为正，则为 `I`\n- 如果 `im(expression)` 为负，则为 `-I`\n\n```\n>>> sign(1.55),\
+  \ sign(-1), sign(S.Zero)\n```\n\n上述代码片段的输出如下：\n\n```\n(1, -1, 0)\n```\n\n```\n>>>\
+  \ sign (-3*I), sign(I*2)\n```\n\n上述代码片段的输出如下：\n\n```\n(-I, I)\n```\n\n#### `Abs`\n\
+  \n此函数返回复数的绝对值。它定义为复平面上原点 (0,0) 与点 (a,b) 之间的距离。此函数是内置函数 `abs()` 的扩展，以接受符号值。\n\n```\n\
+  >>> Abs(2+3*I)\n```\n\n上述代码片段的输出如下：\n\n```\nsqrt(13)\n```\n\n#### `conjugate`\n\n\
+  此函数返回复数的共轭。要找到复共轭，我们改变虚部的符号。\n\n```\n>>> conjugate(4+7*I)\n```\n\n执行上述代码片段后，你将获得以下输出：\n\
+  \n```\n4 - 7*I\n```\n\n### 三角函数\n\nSymPy 定义了所有三角比——`sin`、`cos`、`tan` 等，以及其反函数，如\
+  \ `asin`、`acos`、`atan` 等。这些函数计算以弧度表示的给定角度的相应值。\n\n```\n>>> sin(pi/2), cos(pi/4),\
+  \ tan(pi/6)\n```\n\n上述代码片段的输出如下：\n\n```\n(1, sqrt(2)/2, sqrt(3)/3)\n```\n\n```\n\
+  >>> asin(1), acos(sqrt(2)/2), atan(sqrt(3)/3)\n```\n\n上述代码片段的输出如下：\n\n```\n(pi/2,\
+  \ pi/4, pi/6)\n```\n\n### 整数函数\n\n这是一组用于对整数执行各种操作的函数。\n\n#### `ceiling`\n\n这是一个单变量函数，返回不小于其参数的最小整数值。对于复数，分别对实部和虚部取上取整。\n\
+  \n```\n>>> ceiling(pi), ceiling(Rational(20,3)), ceiling(2.6+3.3*I)\n```\n\n上述代码片段的输出如下：\n\
+  \n```\n(4, 7, 3 + 4*I)\n```\n\n#### `floor`\n\n此函数返回不大于其参数的最大整数值。对于复数，此函数也分别对实部和虚部取下取整。\n\
+  \n```\n>>> floor(pi), floor(Rational(100,6)), floor(6.3-5.9*I)\n```\n\n上述代码片段的输出如下：\n\
+  \n```\n(3, 16, 6 - 6*I)\n```\n\n#### `frac`\n\n此函数表示 x 的小数部分。\n\n```\n>>> frac(3.99),\
+  \ frac(Rational(10,3)), frac(10)\n```\n\n上述代码片段的输出如下：\n\n```\n(0.990000000000000,\
+  \ 1/3, 0)\n```\n\n### 组合函数\n\n组合数学是数学的一个领域，涉及有限或离散系统中的选择、排列和操作问题。\n\n#### `factorial`\n\
+  \n\n \n阶乘在组合数学中非常重要，它给出了 n 个对象进行排列的方式数量。其符号表示为 `n!`。该函数是非负整数上阶乘函数的实现；负整数的阶乘为复无穷大。\n\
+  \n```\n>>> x=Symbol('x')\n>>> factorial(x)\n```\n\n上述代码片段的输出如下 −\n\n```\nx!\n```\n\
+  \n```\n>>> factorial(5)\n```\n\n上述代码片段的输出如下 −\n\n```\n120\n```\n\n```\n>>> factorial(-1)\n\
+  ```\n\n上述代码片段的输出如下 −\n\n```\n∞∽\n```\n\n#### `binomial`\n\n该函数计算从包含 `n` 个元素的集合中选择\
+  \ `k` 个元素的方式数量。\n\n```\n>>> x,y=symbols('x y')\n>>> binomial(x,y)\n```\n\n上述代码片段的输出如下\
+  \ −\n\n```\n(x y)\n```\n\n```\n>>> binomial(4,2)\n```\n\n上述代码片段的输出如下 −\n\n```\n\
+  6\n```\n\n帕斯卡三角形的行可以使用 `binomial` 函数生成。\n\n```\n>>> for i in range(5): print ([binomial(i,j)\
+  \ for j in range(i+1)])\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n[1]\n[1, 1]\n[1, 2, 1]\n\
+  [1, 3, 3, 1]\n[1, 4, 6, 4, 1]\n```\n\n#### `fibonacci`\n\n斐波那契数是由初始项 `F0=0`、`F1=1`\
+  \ 和二阶递推关系 `Fn=Fn−1+Fn−2` 定义的整数序列。\n\n```\n>>> [fibonacci(x) for x in range(10)]\n\
+  ```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]\n```\n\n####\
+  \ `tribonacci`\n\n特里波那契数是由初始项 `F0=0`、`F1=1`、`F2=1` 和三阶递推关系 `Fn=Fn-1+Fn-2+Fn-3` 定义的整数序列。\n\
+  \n```\n>>> tribonacci(5, Symbol('x'))\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nx⁸ +\
+  \ 3*x⁵ + 3*x²\n```\n\n```\n>>> [tribonacci(x) for x in range(10)]\n```\n\n执行上述代码片段后，得到以下输出\
+  \ −\n\n```\n[0, 1, 1, 2, 4, 7, 13, 24, 44, 81]\n```\n\n### 杂项函数\n\n以下是一些常用函数的列表\
+  \ −\n\n- `Min` − 返回列表中的最小值。命名为 `Min` 是为了避免与内置函数 `min` 冲突。\n- `Max` − 返回列表中的最大值。命名为\
+  \ `Max` 是为了避免与内置函数 `max` 冲突。\n- `root` − 返回 `x` 的 `n` 次方根。\n- `sqrt` − 返回 `x` 的主平方根。\n\
+  - `cbrt` − 该函数计算 `x` 的主立方根（`x**Rational(1,3)` 的快捷方式）。\n\n以下是上述杂项函数的示例及其相应输出 −\n\n\
+  ```\n>>> Min(pi,E)\n```\n\n```\ne\n```\n\n```\n>>> Max(5, Rational(11,2))\n```\n\
+  \n```\n11/2\n```\n\n```\n>>> root(7,Rational(1,2))\n```\n\n```\n49\n```\n\n```\n\
+  >>> sqrt(2)\n```\n\n```\n√2\n```\n\n```\n>>> cbrt(1000)\n```\n\n```\n10\n```\n\n\
+  ## 第 17 章：四元数\n\n在数学中，四元数系统是复数的扩展。每个四元数对象包含四个标量变量和四个维度，一个实数维度和三个虚数维度。\n\n四元数由以下表达式表示\
+  \ −\n\n`q=a+bi+cj+dk`\n\n其中 `a`、`b`、`c` 和 `d` 是实数，`i`、`j`、`k` 是四元数单位，满足 `i²==j²==k²==ijk`\n\
+  \n`sympy.algebras.quaternion` 模块包含一个 `Quaternion` 类。\n\n```\n>>> from sympy.algebras.quaternion\
+  \ import Quaternion\n>>> q=Quaternion(2,3,1,4)\n>>> q\n```\n\n上述代码片段给出的输出等价于以下表达式\
+  \ −\n\n```\n2+3i+1j+4k\n```\n\n四元数用于纯数学以及应用数学、计算机图形学、计算机视觉等领域。\n\n```\n>>> from\
+  \ sympy import *\n>>> x=Symbol('x')\n>>> q1=Quaternion(x**2, x**3, x)\n>>> q1\n\
+  ```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nx² + x³*i+x*j+0*k\n```\n\n四元数对象也可以具有虚数系数\n\n\
+  ```\n>>> q2=Quaternion(2,(3+2*I), x**2, 3.5*I)\n>>> q2\n```\n\n上述代码片段给出的输出等价于以下表达式\
+  \ −\n\n```\n2+(3+2i)i+x²j+3.5ik\n```\n\n### `add()`\n\n`Quaternion` 类中提供的此方法执行两个\
+  \ `Quaternion` 对象的加法。\n\n```\n>>> q1=Quaternion(1,2,3,4)\n>>> q2=Quaternion(4,3,2,1)\n\
+  >>> q1.add(q2)\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\n5+5i+5j+5k\n```\n\n可以向 `Quaternion`\
+  \ 对象中添加数字或符号。\n\n```\n>>> q1+2\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n3+2i+3j+4k\n```\n\
+  \n```\n>>> q1+x\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n(x+1)+2i+3j+4k\n```\n\n### `mul()`\n\
+  \n此方法执行两个四元数对象的乘法。\n\n```\n>>> q1=Quaternion(1,2,1,2)\n>>> q2=Quaternion(2,4,3,1)\n\
+  >>> q1.mul(q2)\n```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\n(−11)+3i+11j+7k\n```\n\n###\
+  \ `inverse()`\n\n此方法返回四元数对象的逆。\n\n```\n>>> q1.inverse()\n```\n\n上述代码片段给出的输出等价于以下表达式\
+  \ −\n\n```\n1/10 + (−1/5)i + (−1/10)j + (−1/5)k\n```\n\n### `pow()`\n\n此方法返回四元数对象的幂。\n\
+  \n```\n>>> q1.pow(2)\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n(−8)+4i+2j+4k\n```\n\n###\
+  \ `exp()`\n\n此方法计算 `Quaternion` 对象的指数，即 `e^q`\n\n```\n>>> q=Quaternion(1,2,4,3)\n\
+  >>> q.exp()\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\ne*cos(√29) + (2/√29)*e*sin(√29)i\
+  \ + (4/√29)*e*sin(√29)j + (3/√29)*e*sin(√29)k\n```\n\n## 第 18 章：求解器\n\n由于符号 `=`\
+  \ 和 `==` 在 Python 中被定义为赋值和相等运算符，因此不能用于构建符号方程。SymPy 提供了 `Eq()` 函数来建立方程。\n\n```\n\
+  >>> from sympy import *\n>>> x,y=symbols('x y')\n>>> Eq(x,y)\n```\n\n上述代码片段给出的输出等价于以下表达式\
+  \ −\n\n```\nx = y\n```\n\n由于 `x=y` 当且仅当 `x-y=0` 时成立，因此上述方程可以写成 −\n\n```\n>>> Eq(x-y,0)\n\
+  ```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nx − y = 0\n```\n\nSymPy 中的求解器模块提供了 `solveset()`\
+  \ 函数，其原型如下 −\n\n`solveset(equation, variable, domain)`\n\ndomain 默认为 `S.Complexes`。使用\
+  \ `solveset()` 函数，我们可以如下求解代数方程 −\n\n```\n>>> solveset(Eq(x**2-9,0), x)\n```\n\n\
+  得到以下输出 −\n\n```\n{−3, 3}\n```\n\n```\n>>> solveset(Eq(x**2-3*x, -2),x)\n```\n\n\
+  执行上述代码片段后，得到以下输出 −\n\n```\n{1,2}\n```\n\n`solveset` 的输出是一个解的 `FiniteSet`。如果没有解，则返回\
+  \ `EmptySet`\n\n```\n>>> solveset(exp(x),x)\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n\
+  ∅\n```\n\n### 线性方程\n\n我们需要使用 `linsolve()` 函数来求解线性方程。\n\n例如，方程如下 −\n\n```\nx-y=4\n\
+  x+y=1\n```\n\n```\n>>> from sympy import *\n>>> x,y=symbols('x y')\n>>> linsolve([Eq(x-y,4),Eq(\
+  \ x + y ,1) ], (x, y))\n```\n\n执行上述代码片段后，得到以下输出 −\n\n```\n{(5/2, −3/2)}\n```\n\n\
+  `linsolve()` 函数还可以求解以矩阵形式表示的线性方程。\n\n```\n>>> a,b=symbols('a b')\n>>> a=Matrix([[1,-1],[1,1]])\n\
+  >>> b=Matrix([4,1])\n>>> linsolve([a,b], (x,y))\n```\n\n如果执行上述代码片段，我们得到以下输出 −\n\n\
+  ```\n{(5/2, −3/2)}\n```\n\n### 非线性方程\n\n为此，我们使用 `nonlinsolve()` 函数。本示例的方程 −\n\n\
+  ```\na²+a=0\n\na-b=0\n```\n\n```\n>>> a,b=symbols('a b')\n>>> nonlinsolve([a**2\
+  \ + a, a - b], [a, b])\n```\n\n如果执行上述代码片段，我们得到以下输出 −\n\n```\n{(−1,−1),(0,0)}\n```\n\
+  \n### 微分方程\n\n首先，通过向 `symbols` 函数传递 `cls=Function` 来创建一个未定义的函数。要解微分方程，请使用 `dsolve`。\n\
+  \n```\n>>> x=Symbol('x')\n>>> f=symbols('f', cls=Function)\n>>> f(x)\n```\n\n执行上述代码片段后，得到以下输出\
+  \ −\n\n```\nf(x)\n```\n\n这里 `f(x)` 是一个未求值的函数。其导数如下 −\n\n```\n>>> f(x).diff(x)\n\
+  ```\n\n上述代码片段给出的输出等价于以下表达式 −\n\n```\nd/dx f(x)\n```\n\n\n \n我们首先创建与以下微分方程对应的 `Eq`\
+  \ 对象\n\n```\n>>> eqn=Eq(f(x).diff(x)-f(x), sin(x))\n>>> eqn\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n```\n−f(x)+d/dx f(x)=sin(x)\n```\n\n```\n>>> dsolve(eqn, f(x))\n```\n\n上述代码片段的输出等价于以下表达式\
+  \ −\n\n```\nf(x)=(c₁−e⁻ˣsin(x)/2−e⁻ˣcos(x)/2)eˣ\n```\n\n## 第 19 章：绘图\n\nSymPy 使用\
+  \ Matplotlib 库作为后端来渲染数学函数的二维和三维图形。确保 Matplotlib 在当前 Python 安装中可用。如果没有，请使用以下命令安装\
+  \ −\n\n```\npip install matplotlib\n```\n\n绘图功能定义在 `sympy.plotting` 模块中。绘图模块中包含以下函数\
+  \ −\n\n1. `plot` − 二维线图\n2. `plot3d` − 三维线图\n3. `plot_parametric` − 二维参数图\n4. `plot3d_parametric`\
+  \ − 三维参数图\n\n`plot()` 函数返回一个 `Plot` 类的实例。一个图形可以包含一个或多个 SymPy 表达式。虽然它能够使用 Matplotlib\
+  \ 作为后端，但也可以使用其他后端，如 texplot、pyglet 或 Google charts API。\n\n```\nplot(expr, range,\
+  \ kwargs)\n```\n\n其中 `expr` 是任何有效的 SymPy 表达式。如果未指定，range 默认使用 `(-10, 10)`。\n\n以下示例绘制\
+  \ `x**2` 在 `range(-10,10)` 中每个值的图像 −\n\n```\n>>> from sympy.plotting import plot\n\
+  >>> from sympy import *\n>>> x=Symbol('x')\n>>> plot(x**2, line_color='red')\n```\n\
+  \n![Range Tuple](img/image_rsrc1YH.jpg)\n\n要在相同范围内绘制多个图形，在范围元组之前给出多个表达式。\n\n```\n\
+  >>> plot( sin(x),cos(x), (x, -pi, pi))\n```\n\n![Separate Range](img/image_rsrc1YJ.jpg)\n\
+  \n您还可以为每个表达式指定不同的范围。\n\n```\nplot((expr1, range1), (expr2, range2))\n```\n\n下图绘制了不同范围内的\
+  \ `sin(x)` 和 `cos(x)`。\n\n```\n>>> plot( (sin(x),(x, -2*pi, 2*pi)),(cos(x), (x,\
+  \ -pi, pi)))\n```\n\n![Plot Function](img/image_rsrc1YK.jpg)\n\n以下可选关键字参数可以在 `plot()`\
+  \ 函数中指定。\n\n1. `line_color` − 指定图线的颜色。\n2. `title` − 要显示为标题的字符串\n3. `xlabel` − 要显示为\
+  \ X 轴标签的字符串\n4. `ylabel` − 要显示为 y 轴标签的字符串\n\n```\n>>> plot( (sin(x),(x, -2*pi, 2*pi)),(cos(x),\
+  \ (x, -pi, pi)), line_color='red', title='SymPy plot example')\n```\n\n![Three Dimensional\
+  \ Plot](img/image_rsrc1YM.jpg)\n\n`plot3d()` 函数渲染三维图形。\n\n```\nplot3d(expr, xrange,\
+  \ yrange, kwargs)\n```\n\n以下示例绘制三维曲面图 −\n\n```\n>>> from sympy.plotting import plot3d\n\
+  >>> x,y=symbols('x y')\n>>> plot3d(x*y, (x, -10,10), (y, -10,10))\n```\n\n![2D Plot](img/image_rsrc1YN.jpg)\n\
+  \n与二维图形一样，三维图形也可以有多个具有不同范围的图形。\n\n```\n>>> plot3d(x*y, x/y, (x, -5, 5), (y, -5,\
+  \ 5))\n```\n\n![3 Dimensional Parametric Line Plot](img/image_rsrc1YP.jpg)\n\n`plot3d_parametric_line()`\
+  \ 函数渲染三维参数线图。\n\n```\n>>> from sympy.plotting import plot3d_parametric_line\n>>>\
+  \ plot3d_parametric_line(cos(x), sin(x), x, (x, -5, 5))\n```\n\n![Parametric Surface\
+  \ Plot](img/image_rsrc1YR.jpg)\n\n要绘制参数曲面图，请使用 `plot3d_parametric_surface()` 函数。\n\
+  \n```\nplot3d_parametric_surface(xexpr, yexpr, zexpr, rangex, rangey, kwargs)\n\
+  ```\n\n```\n>>> from sympy.plotting import plot3d_parametric_surface\n>>> plot3d_parametric_surface(cos(x+y),\
+  \ sin(x-y), x-y, (x, -5, 5), (y, -5, 5))\n```\n\n![Plot 3D Parametric Surface Function](img/image_rsrc1YS.jpg)\n\
+  \n## 第 20 章：实体\n\nSymPy 中的几何模块允许创建二维实体，如直线、圆等。然后我们可以获取关于它们的信息，如检查共线性或查找交点。\n\n###\
+  \ 点\n\n`Point` 类表示欧几里得空间中的一个点。以下示例检查点的共线性 −\n\n```\n>>> from sympy.geometry import\
+  \ Point\n>>> from sympy import *\n>>> x=Point(0,0)\n>>> y=Point(2,2)\n>>> z=Point(4,4)\n\
+  >>> Point.is_collinear(x,y,z)\n```\n\n输出\n\n```\nTrue\n```\n\n```\n>>> a=Point(2,3)\n\
+  >>> Point.is_collinear(x,y,a)\n```\n\n输出\n\n```\nFalse\n```\n\n`Point` 类的 `distance()`\
+  \ 方法计算两点之间的距离\n\n```\n>>> x.distance(y)\n```\n\n输出\n\n```\n2√2\n```\n\n距离也可以用符号表示。\n\
+  \n### 直线\n\n`Line` 实体由两个 `Point` 对象获得。如果两条直线相交，`intersection()` 方法返回交点。\n\n```\n\
+  >>> from sympy.geometry import Point, Line\n>>> p1, p2=Point(0,5), Point(5,0)\n\
+  >>> l1=Line(p1,p2)\n>>> l2=Line(Point(0,0), Point(5,5))\n>>> l1.intersection(l2)\n\
+  ```\n\n输出\n\n```\n[Point2D(5/2, 5/2)]\n```\n\n```\n>>> l1.intersection(Line(Point(0,0),\
+  \ Point(2,2)))\n```\n\n输出\n\n```\n[Point2D(5/2, 5/2)]\n```\n\n```\n>>> x,y=symbols('x\
+  \ y')\n>>> p=Point(x,y)\n>>> p.distance(Point(0,0))\n```\n\n输出\n\n```\n√(x²+y²)\n\
+  ```\n\n### 三角形\n\n此函数从三个点对象构建三角形实体。\n\n```\nTriangle(a,b,c)\n```\n\n```\n>>> t=Triangle(Point(0,0),Point(0,5),\
+  \ Point(5,0))\n>>> t.area\n```\n\n输出\n\n```\n-25/2\n```\n\n### 椭圆\n\n椭圆几何实体通过传递对应于中心的\
+  \ `Point` 对象以及水平半径和垂直半径的两个数字来构造。\n\n```\nellipse(centre, hradius, vradius)\n```\n\
+  \n```\n>>> from sympy.geometry import Ellipse, Line\n>>> e=Ellipse(Point(0,0),8,3)\n\
+  >>> e.area\n```\n\n输出\n\n```\n24π\n```\n\n`vradius` 可以通过使用偏心率参数间接提供。\n\n```\n>>>\
+  \ e1=Ellipse(Point(2,2), hradius=5, eccentricity=Rational(3,4))\n>>> e1.vradius\n\
+  ```\n\n输出\n\n```\n5√7/4\n```\n\n椭圆的远拱点是焦点与轮廓之间的最大距离。\n\n```\n>>> e1.apoapsis\n```\n\
+  \n输出\n\n```\n35/4\n```\n\n以下语句计算椭圆的周长 −\n\n```\n>>> e1.circumference\n```\n\n输出\n\
+  \n```\n20E(9/16)\n```\n\n椭圆的 `equation` 方法返回椭圆的方程。\n\n```\n>>> e1.equation(x,y)\n\
+  ```\n\n输出\n\n```\n(x/5−2/5)²+16(y−2)²/175−1\n```\n\n## 第 21 章：集合\n\n在数学中，集合是一个定义明确的、由不同对象组成的集合，这些对象可以是数字、人、字母表中的字母，甚至其他集合。集合也是\
+  \ Python 中的内置类型之一。SymPy 提供了一个集合模块。它包含不同类型集合的定义，并具有执行集合操作（如交集、并集等）的功能。\n\n`Set` 是\
+  \ SymPy 中任何其他类型集合的基类。请注意，它与 Python 的内置 `set` 数据类型不同。`Interval` 类表示实数区间，其 `boundary`\
+  \ 属性返回一个 `FiniteSet` 对象。\n\n```\n>>> from sympy import Interval\n>>> s=Interval(1,10).boundary\n\
+  >>> type(s)\n```\n\n`sympy.sets.sets.FiniteSet`\n\n`FiniteSet` 是离散数字的集合。它可以从任何序列对象（如列表或字符串）获得。\n\
+  \n```\n>>> from sympy import FiniteSet\n>>> FiniteSet(range(5))\n```\n\n输出\n\n```\n\
+  {{0,1,...,4}}\n```\n\n```\n>>> numbers=[1,3,5,2,8]\n>>> FiniteSet(*numbers)\n```\n\
+  \n输出\n\n```\n{1,2,3,5,8}\n```\n\n```\n>>> s=\"HelloWorld\"\n>>> FiniteSet(*s)\n\
+  ```\n\n输出\n\n```\n{H,W,d,e,l,o,r}\n```\n\n请注意，与内置集合一样，SymPy 的 `Set` 也是不同对象的集合。\n\
+  \n`ConditionSet` 是满足给定条件的元素集合\n\n```\n>>> from sympy import ConditionSet, Eq, Symbol\n\
+  >>> x=Symbol('x')\n>>> s=ConditionSet(x, Eq(x**2-2*x,0), Interval(1,10))\n>>> s\n\
+  ```\n\n输出\n\n```\n{x∣x∈[1,10]∧x²−2x=0}\n```\n\n`Union` 是一个复合集合。它包含两个集合中的所有元素。请注意，在两个集合中都存在的元素在并集中只会出现一次。\n\
+  \n```\n>>> from sympy import Union\n>>> l1=[3,1,5,7]\n>>> l2=[9,7,2,1]\n>>> a=FiniteSet(*l1)\n\
+  >>> b=FiniteSet(*l2)\n>>> Union(a,b)\n```\n\n另一方面，`Intersection` 只包含在两个集合中都存在的元素。\n\
+  \n```\n>>> from sympy import Intersection\n>>> Intersection(a,b)\n```\n\n`ProductSet`\
+  \ 对象表示两个集合中元素的笛卡尔积。\n\n```\n>>> from sympy import ProductSet\n>>> l1=[1,2]\n>>>\
+  \ l2=[2,3]\n>>> a=FiniteSet(*l1)\n>>> b=FiniteSet(*l2)\n>>> set(ProductSet(a,b))\n\
+  ```\n\n`Complement(a,b)` 保留 a 中的元素，排除与 b 集合共有的元素。\n\n```\n>>> from sympy import\
+  \ Complement\n>>> l1=[3,1,5,7]\n```\n\n\n \n ```\n>>> l2=[9,7,2,1]\n\n>>> a=FiniteSet(*l1)\n\
+  \n>>> b=FiniteSet(*l2)\n\n>>> Complement(a,b), Complement(b,a)\n```\n\n`SymmetricDifference`\
+  \ 集合只包含两个集合中不共有的元素。\n\n```\n>>> from sympy import SymmetricDifference\n\n>>> l1=[3,1,5,7]\n\
+  \n>>> l2=[9,7,2,1]\n\n>>> a=FiniteSet(*l1)\n\n>>> b=FiniteSet(*l2)\n\n>>> SymmetricDifference(a,b)\n\
+  ```\n\n输出\n\n```\n{2,3,5,9}\n```\n\n## 第 22 章：打印输出\n\nSymPy 中有多种打印输出器可用。以下是部分列表：\n\
+  \n1. `str`\n2. `srepr`\n3. ASCII 美化打印器\n4. Unicode 美化打印器\n5. LaTeX\n6. MathML\n\
+  7. Dot\n\nSymPy 对象也可以作为输出发送到各种语言的代码中，例如 C、Fortran、Javascript、Theano 和 Python。\n\n\
+  SymPy 使用 Unicode 字符来渲染美化打印输出。如果你使用 Python 控制台执行 SymPy 会话，调用 `init_session()` 函数可以激活最佳的美化打印环境。\n\
+  \n```\n>>> from sympy import init_session\n\n>>> init_session()\n```\n\nIPython\
+  \ console for SymPy 1.5.1 (Python 3.7.4-64-bit) (ground types: python).\n\n执行了以下命令：\n\
+  \n```\n>>> from __future__ import division\n\n>>> from sympy import *\n\n>>> x,\
+  \ y, z, t = symbols('x y z t')\n\n>>> k, m, n = symbols('k m n', integer=True)\n\
+  \n>>> f, g, h = symbols('f g h', cls=Function)\n\n>>> init_printing()\n```\n\n文档可在\
+  \ https://docs.sympy.org/1.5.1/ 找到。\n\n```\n>>> Integral(sqrt(1/x),x)\n```\n\n∫\n\
+  \n1\n\nx\n\n−\n\n−\n\n√\n\ndx\n\n∫1���\n\n如果未安装 LATEX，但安装了 Matplotlib，则将使用 Matplotlib\
+  \ 渲染引擎。如果未安装 Matplotlib，则使用 Unicode 美化打印器。不过，Jupyter notebook 使用 MathJax 来渲染 LATEX。\n\
+  \n在不支持 Unicode 的终端中，将使用 ASCII 美化打印器。\n\n![ASCII 美化打印器](img/image_rsrc1YT.jpg)\n\n\
+  要使用 ASCII 打印器，请使用 `pprint()` 函数，并将 `use_unicode` 属性设置为 `False`\n\n```\n>>> pprint(Integral(sqrt(1/x),x),use_unicode=False)\n\
+  ```\n\n![Unicode 美化打印器](img/image_rsrc1YU.jpg)\n\nUnicode 美化打印器也可以通过 `pprint()`\
+  \ 和 `pretty()` 访问。如果终端支持 Unicode，则会自动使用。如果 `pprint()` 无法检测到终端支持 Unicode，你可以传递 `use_unicode=True`\
+  \ 来强制使用 Unicode。\n\n要获取表达式的 LATEX 形式，请使用 `latex()` 函数。\n\n```\n>>> print(latex(Integral(sqrt(1/x),x)))\n\
+  ```\n\n\\int \\sqrt{\\frac{1}{x}}\\, dx\n\n你也可以使用 mathml 打印器。为此，导入 `print_mathml`\
+  \ 函数。字符串版本由 `mathml()` 函数获取。\n\n```\n>>> from sympy.printing.mathml import print_mathml\n\
+  \n>>> print_mathml(Integral(sqrt(1/x),x))\n```\n\n<apply>\n\n<int/>\n\n<bvar>\n\n\
+  <ci>x</ci>\n\n</bvar>\n\n<apply>\n\n<root/>\n\n<apply>\n\n<power/>\n\n<ci>x</ci>\n\
+  \n<cn>-1</cn>\n\n</apply>\n\n</apply>\n\n</apply>\n\n```\n>>> mathml(Integral(sqrt(1/x),x))\n\
+  ```\n\n'<apply><int/><bvar><ci>x</ci></bvar><apply><root/><apply><power/><ci>x</ci><cn>-1</cn></apply></apply></apply>'\n"

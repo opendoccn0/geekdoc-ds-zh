@@ -1,0 +1,2431 @@
+<p><img src="image_rsrc1YF.jpg" /></p>
+<p><span id="part0000.xhtml"></span></p>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" preserveaspectratio="xMidYMid meet" viewbox="0 0 1207 1920" height="100%" width="100%">
+<image xlink:href="image_rsrc1YF.jpg" height="1920" width="1207"></image>
+</svg>
+<p><span id="part0001.xhtml"></span></p>
+<div class="class_sH-0">
+<img src="image_rsrc1YG.jpg" class="class_sH-1" />
+</div>
+<div class="class_sN">
+<p><span class="class_s1Y9">Python SymPy Tutorial for Beginners : A
+Beginner's Journey into Advanced Numerical Computation with
+Python</span></p>
+</div>
+<p>Author</p>
+<p>Ravi Prasad</p>
+<p>Copyright © 2024 kdp copyright All rights reserved.</p>
+<p>No part of this publication may be reproduced, distributed, or
+transmitted in any form or by any means, including photocopying,
+recording, or other electronic or mechanical methods, without the prior
+written permission of the publisher, except in the case of brief
+quotations embodied in reviews and certain other non-commercial uses
+permitted by copyright law.</p>
+<p>Table Of Contents</p>
+<p><a href="#part0001.xhtml_a1VG"><span class="class_s1Y5">Chapter - 1
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Introduction</span></a></p>
+<p><a href="#part0001.xhtml_a1VH"><span class="class_s1Y5">Chapter - 2
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Installation</span></a></p>
+<p><a href="#part0001.xhtml_a1VJ"><span class="class_s1Y5">Chapter - 3
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Symbolic Computation</span></a></p>
+<p><a href="#part0001.xhtml_a1VK"><span class="class_s1Y5">Chapter - 4
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Numbers</span></a></p>
+<p><a href="#part0001.xhtml_a1VM"><span class="class_s1Y5">Chapter - 5
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Symbols</span></a></p>
+<p><a href="#part0001.xhtml_a1VN"><span class="class_s1Y5">Chapter - 6
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Substitution</span></a></p>
+<p><a href="#part0001.xhtml_a1VP"><span class="class_s1Y5">Chapter - 7
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">sympify() function</span></a></p>
+<p><a href="#part0001.xhtml_a1VR"><span class="class_s1Y5">Chapter - 8
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">evalf() function</span></a></p>
+<p><a href="#part0001.xhtml_a1VS"><span class="class_s1Y5">Chapter - 9
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Lambdify() function</span></a></p>
+<p><a href="#part0001.xhtml_a1VT"><span class="class_s1Y5">Chapter - 10
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Logical Expressions</span></a></p>
+<p><a href="#part0001.xhtml_a1VU" class="class_s1Y1">BooleanTrue
+function</a></p>
+<p><a href="#part0001.xhtml_a1VV" class="class_s1Y1">(True,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1VW" class="class_s1Y1">BooleanFalse
+function</a></p>
+<p><a href="#part0001.xhtml_a1VX" class="class_s1Y1">(False,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1VY" class="class_s1Y1">And
+function</a></p>
+<p><a href="#part0001.xhtml_a1VZ" class="class_s1Y1">(True,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1W0" class="class_s1Y1">(False,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1W1" class="class_s1Y1">Or function</a></p>
+<p><a href="#part0001.xhtml_a1W2" class="class_s1Y1">(True,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1W3" class="class_s1Y1">(False,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1W4" class="class_s1Y1">Not
+Function</a></p>
+<p><a href="#part0001.xhtml_a1W5" class="class_s1Y1">(False,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1W6" class="class_s1Y1">(True,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1W7" class="class_s1Y1">Xor
+Function</a></p>
+<p><a href="#part0001.xhtml_a1W8" class="class_s1Y1">(True,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1W9" class="class_s1Y1">True</a></p>
+<p><a href="#part0001.xhtml_a1WA" class="class_s1Y1">False</a></p>
+<p><a href="#part0001.xhtml_a1WB" class="class_s1Y1">Nand
+Function</a></p>
+<p><a href="#part0001.xhtml_a1WC" class="class_s1Y1">(True,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1WD" class="class_s1Y1">Nor
+Function</a></p>
+<p><a href="#part0001.xhtml_a1WE" class="class_s1Y1">(False,
+False)</a></p>
+<p><a href="#part0001.xhtml_a1WF" class="class_s1Y1">Equivalent
+function</a></p>
+<p><a href="#part0001.xhtml_a1WG" class="class_s1Y1">(False,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1WH" class="class_s1Y1">ITE
+function</a></p>
+<p><a href="#part0001.xhtml_a1WJ" class="class_s1Y1">(False,
+True)</a></p>
+<p><a href="#part0001.xhtml_a1WK"><span class="class_s1Y5">Chapter - 11
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Querying</span></a></p>
+<p><a href="#part0001.xhtml_a1WM"><span class="class_s1Y5">Chapter - 12
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Simplification</span></a></p>
+<p><a href="#part0001.xhtml_a1WN" class="class_s1Y1">simplify</a></p>
+<p><a href="#part0001.xhtml_a1WP" class="class_s1Y1">expand</a></p>
+<p><a href="#part0001.xhtml_a1WR" class="class_s1Y1">factor</a></p>
+<p><a href="#part0001.xhtml_a1WS" class="class_s1Y1">collect</a></p>
+<p><a href="#part0001.xhtml_a1WT" class="class_s1Y1">cancel</a></p>
+<p><a href="#part0001.xhtml_a1WU" class="class_s1Y1">trigsimp</a></p>
+<p><a href="#part0001.xhtml_a1WV" class="class_s1Y1">powersimp</a></p>
+<p><a href="#part0001.xhtml_a1WW" class="class_s1Y1">combsimp</a></p>
+<p><a href="#part0001.xhtml_a1WX" class="class_s1Y1">logcombiner</a></p>
+<p><a href="#part0001.xhtml_a1WY"><span class="class_s1Y5">Chapter - 13
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Derivative</span></a></p>
+<p><a href="#part0001.xhtml_a1WZ"><span class="class_s1Y5">Chapter - 14
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Integration</span></a></p>
+<p><a href="#part0001.xhtml_a1X0" class="class_s1Y1">Integral
+Transforms</a></p>
+<p><a href="#part0001.xhtml_a1X1"><span class="class_s1Y5">Chapter - 15
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Matrices</span></a></p>
+<p><a href="#part0001.xhtml_a1X2" class="class_s1Y1">Basic
+manipulation</a></p>
+<p><a href="#part0001.xhtml_a1X3" class="class_s1Y1">Arithmetic
+Operations</a></p>
+<p><a href="#part0001.xhtml_a1X4" class="class_s1Y1">Matrix
+Constructors</a></p>
+<p><a href="#part0001.xhtml_a1X5"><span class="class_s1Y5">Chapter - 16
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Function class</span></a></p>
+<p><a href="#part0001.xhtml_a1X6" class="class_s1Y1">Functions for
+complex number</a></p>
+<p><a href="#part0001.xhtml_a1X7" class="class_s1Y1">Trigonometric
+functions</a></p>
+<p><a href="#part0001.xhtml_a1X8" class="class_s1Y1">Functions on
+Integer Number</a></p>
+<p><a href="#part0001.xhtml_a1X9" class="class_s1Y1">Combinatorial
+functions</a></p>
+<p><a href="#part0001.xhtml_a1XA" class="class_s1Y1">binomial</a></p>
+<p><a href="#part0001.xhtml_a1XB" class="class_s1Y1">Miscellaneous
+Functions</a></p>
+<p><a href="#part0001.xhtml_a1XC"><span class="class_s1Y5">Chapter - 17
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Quaternion</span></a></p>
+<p><a href="#part0001.xhtml_a1XD" class="class_s1Y1">add()</a></p>
+<p><a href="#part0001.xhtml_a1XE" class="class_s1Y1">mul()</a></p>
+<p><a href="#part0001.xhtml_a1XF" class="class_s1Y1">inverse()</a></p>
+<p><a href="#part0001.xhtml_a1XG" class="class_s1Y1">pow()</a></p>
+<p><a href="#part0001.xhtml_a1XH" class="class_s1Y1">exp()</a></p>
+<p><a href="#part0001.xhtml_a1XJ"><span class="class_s1Y5">Chapter - 18
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Solvers</span></a></p>
+<p><a href="#part0001.xhtml_a1XK" class="class_s1Y1">Linear
+equation</a></p>
+<p><a href="#part0001.xhtml_a1XM" class="class_s1Y1">Non-linear
+equation</a></p>
+<p><a href="#part0001.xhtml_a1XN" class="class_s1Y1">differential
+equation</a></p>
+<p><a href="#part0001.xhtml_a1XP"><span class="class_s1Y5">Chapter - 19
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Plotting</span></a></p>
+<p><a href="#part0001.xhtml_a1XR"><span class="class_s1Y5">Chapter - 20
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Entities</span></a></p>
+<p><a href="#part0001.xhtml_a1XS" class="class_s1Y1">Point</a></p>
+<p><a href="#part0001.xhtml_a1XT" class="class_s1Y1">Line</a></p>
+<p><a href="#part0001.xhtml_a1XU" class="class_s1Y1">Triangle</a></p>
+<p><a href="#part0001.xhtml_a1XV" class="class_s1Y1">Ellipse</a></p>
+<p><a href="#part0001.xhtml_a1XW"><span class="class_s1Y5">Chapter - 21
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Sets</span></a></p>
+<p><a href="#part0001.xhtml_a1XX"><span class="class_s1Y5">Chapter - 22
+:</span><span class="class_s1Y6"> </span><span
+class="class_s1Y5">Printing</span></a></p>
+<p><span class="class_s1Y2">Chapter - 1 : </span><span
+class="class_s1Y3">Introduction</span></p>
+<p>SymPy is a Python library for performing symbolic computation. It is
+a <span class="class_s1Y0">computer algebra system</span> (CAS) that can
+be used either as a standalone application, as a library to other
+applications. Its live session is also available at
+https://live.sympy.org/. Since it is a pure Python library, it can be
+used as interactive mode and as a programmatic application. SymPy <span
+id="part0001.xhtml_page_6"></span>has now become a popular symbolic
+library for the scientific Python ecosystem.</p>
+<p>SymPy has a wide range of features applicable in the field of basic
+symbolic arithmetic, calculus, algebra, discrete mathematics, quantum
+physics, etc. SymPy is capable of formatting the results in a variety of
+formats including LaTeX, MathML, etc. SymPy is distributed under New BSD
+License. A team of developers led by <span class="class_s1Y0">Ondřej
+Čertík</span> and <span class="class_s1Y0">Aaron Meurer</span> published
+the first version of SymPy in 2007. Its current version is 1.5.1.</p>
+<p>Some of the areas of applications of SymPy are −</p>
+<ol>
+<li><p>Polynomials</p></li>
+<li><p>Calculus</p></li>
+<li><p>Discrete maths</p></li>
+<li><p>Matrices</p></li>
+<li><p>Geometry</p></li>
+<li><p>Plotting</p></li>
+<li><p>Physics</p></li>
+<li><p>Statistics</p></li>
+<li><p>Combinatorics</p></li>
+</ol>
+<p><span class="class_s1Y2">Chapter - 2 : </span><span
+class="class_s1Y3">Installation</span></p>
+<p>SymPy has one important prerequisite library named <span
+class="class_s1Y0">mpmath</span>. It is a Python library for real and
+complex floating-point arithmetic with arbitrary precision. However,
+Python's package installer PIP install it automatically when SymPy is
+installed as follows −</p>
+<p>pip install sympy</p>
+<p>Other Python distributions such as Anaconda, Enthought Canopy, etc.,
+may have SymPy already bundled in it. To verify, you can type the
+following in the Python prompt −</p>
+<p>&gt;&gt;&gt; import sympy</p>
+<p>&gt;&gt;&gt; sympy.__version__</p>
+<p>And you get the below output as the current version of sympy −</p>
+<p>'1.5.1'</p>
+<p>Source code of the SymPy package is available at
+https://github.com/sympy/sympy.</p>
+<p><span class="class_s1Y2">Chapter - 3 : </span><span
+class="class_s1Y3">Symbolic Computation</span></p>
+<p>Symbolic computation refers to development of algorithms for
+manipulating mathematical expressions and other mathematical objects.
+Symbolic computation integrates mathematics with computer science to
+solve mathematical expressions using mathematical symbols. A Computer
+Algebra System (CAS) such as SymPy evaluates algebraic expressions
+exactly (not approximately) using the same symbols that are used in
+traditional manual methods. For example, we calculate square root of a
+number using Python's maths module as given below −</p>
+<p>&gt;&gt;&gt; import maths</p>
+<p>&gt;&gt;&gt; print (math.sqrt(25), math.sqrt(7))</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>5.0 2.6457513110645907</p>
+<p>As you can see, the square root of 7 is calculated approximately. But
+in SymPy square roots of numbers that are not perfect squares are left
+unevaluated by default as given below −</p>
+<p>&gt;&gt;&gt; import sympy</p>
+<p>&gt;&gt;&gt; print (sympy.sqrt(7))</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>sqrt(7)</p>
+<p>It is possible to simplify and show result of expression symbolically
+with the code snippet below −</p>
+<p>&gt;&gt;&gt; import maths</p>
+<p>&gt;&gt;&gt; print (math.sqrt(12))</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3.4641016151377544</p>
+<p>You need to use the below code snippet to execute the same using
+sympy −</p>
+<p>##sympy output</p>
+<p>&gt;&gt;&gt; print (sympy.sqrt(12))</p>
+<p>And the output for that is as follows −</p>
+<p>2*sqrt(3)</p>
+<p>SymPy code, when run in Jupyter notebook, makes use of MathJax
+library to render mathematical symbols in LatEx form. It is shown in the
+below code snippet −</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Symbol ('x')</p>
+<p>&gt;&gt;&gt; expr = integrate(x**x, x) </p>
+<p>&gt;&gt;&gt; expr</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>Integral(x**x, x)</p>
+<p>Which is equivalent to</p>
+<p>∫</p>
+<p>x</p>
+<p>x</p>
+<p>dx</p>
+<p>∫<span class="class_s1XZ">x�d</span>�</p>
+<p>The square root of a non-perfect square can be represented by Latex
+as follows using traditional symbol −</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=7</p>
+<p>&gt;&gt;&gt; sqrt(x)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>7</p>
+<p>–</p>
+<p>√</p>
+<p>7</p>
+<p>A symbolic computation system such as SymPy does all sorts of
+computations (such as derivatives, integrals, and limits, solve
+equations, work with matrices) symbolically. SymPy package has different
+modules that support plotting, printing (like LATEX), physics,
+statistics, combinatorics, number theory, geometry, logic, etc.</p>
+<p><span class="class_s1Y2">Chapter - 4 : </span><span
+class="class_s1Y3">Numbers</span></p>
+<p>The core module in the SymPy package contains the Number class which
+represents atomic numbers. This class has two subclasses: Float and
+Rational class. Rational class is further extended by Integer class.</p>
+<p>Float class represents a floating point number of arbitrary
+precision.</p>
+<p>&gt;&gt;&gt; from sympy import Float </p>
+<p>&gt;&gt;&gt; Float(6.32)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>6.32</p>
+<p>SymPy can convert an integer or a string to float.</p>
+<p>&gt;&gt;&gt; Float(10)</p>
+<p>10.0</p>
+<p>Float('1.33E5')# scientific notation</p>
+<p>133000.0</p>
+<p>While converting to float, it is also possible to specify number of
+digits for precision as given below −</p>
+<p>&gt;&gt;&gt; Float(1.33333,2)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>1.3</p>
+<p>A representation of a number (p/q) is represented as an object of the
+Rational class with q being a non-zero number.</p>
+<p>&gt;&gt;&gt; Rational(3/4)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3</p>
+<p>4</p>
+<p>34</p>
+<p>If a floating point number is passed to Rational() constructor, it
+returns underlying value of its binary representation</p>
+<p>&gt;&gt;&gt; Rational(0.2)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3602879701896397</p>
+<p>18014398509481984</p>
+<p>360287970189639718014398509481984</p>
+<p>For simpler representation, specify denominator limitation.</p>
+<p>&gt;&gt;&gt; Rational(0.2).limit_denominator(100)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>1</p>
+<p>5</p>
+<p>15</p>
+<p>When a string is passed to the Rational() constructor, a rational
+number of arbitrary precision is returned.</p>
+<p>&gt;&gt;&gt; Rational("3.65")</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>73</p>
+<p>20</p>
+<p>7320</p>
+<p>Rational object can also be obtained if two number arguments are
+passed. Numerator and denominator parts are available as properties.</p>
+<p>&gt;&gt;&gt; a=Rational(3,5)</p>
+<p>&gt;&gt;&gt; print (a)</p>
+<p>&gt;&gt;&gt; print ("numerator:{}, denominator:{}".format(a.p,
+a.q))</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3/5</p>
+<p>numerator:3, denominator:5</p>
+<p>&gt;&gt;&gt; a</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3</p>
+<p>5</p>
+<p>35</p>
+<p>Integer class in SymPy represents an integer number of any size. The
+constructor can accept a Float or Rational number, but the fractional
+part is discarded</p>
+<p>&gt;&gt;&gt; Integer(10)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>10</p>
+<p>&gt;&gt;&gt; Integer(3.4)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>3</p>
+<p>&gt;&gt;&gt; Integer(2/7)</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>0</p>
+<p>SymPy has a <span class="class_s1Y0">RealNumber</span> class that
+acts as an alias for Float. SymPy also defines Zero and One as singleton
+classes accessible with S.Zero and S.One respectively as shown below
+−</p>
+<p>&gt;&gt;&gt; S.Zero</p>
+<p>The output is as follows −</p>
+<p>0</p>
+<p>&gt;&gt;&gt; S.One</p>
+<p>The output is as follows −</p>
+<p>1</p>
+<p>Other predefined Singleton number objects are Half, NaN, Infinity and
+ImaginaryUnit</p>
+<p>&gt;&gt;&gt; from sympy import S </p>
+<p>&gt;&gt;&gt; print (S.Half)</p>
+<p>The output is as follows −</p>
+<p>½</p>
+<p>&gt;&gt;&gt; print (S.NaN)</p>
+<p>The output is as follows −</p>
+<p>nan</p>
+<p>Infinity is available as oo symbol object or S.Infinity</p>
+<p>&gt;&gt;&gt; from sympy import oo </p>
+<p>&gt;&gt;&gt; oo</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>∞</p>
+<p>∞</p>
+<p>&gt;&gt;&gt; S.Infinity</p>
+<p>The output for the above code snippet is as follows −</p>
+<p>∞</p>
+<p>∞</p>
+<p>ImaginaryUnit number can be imported as I symbol or accessed as
+S.ImaginaryUnit and represents square root of -1</p>
+<p>&gt;&gt;&gt; from sympy import I </p>
+<p>&gt;&gt;&gt; I</p>
+<p>When you execute the above code snippet, you get the following output
+−</p>
+<p>i</p>
+<p>&gt;&gt;&gt; S.ImaginaryUnit</p>
+<p>The output of the above snippet is as follows −</p>
+<p>i</p>
+<p>&gt;&gt;&gt; from sympy import sqrt </p>
+<p>&gt;&gt;&gt; i=sqrt(-1)</p>
+<p>&gt;&gt;&gt; i*i</p>
+<p>When you execute the above code snippet, you get the following output
+−</p>
+<p>-1</p>
+<p><span class="class_s1Y2">Chapter - 5 : </span><span
+class="class_s1Y3">Symbols</span></p>
+<p><span class="class_s1Y0">Symbol</span> is the most important class in
+symPy library. As mentioned earlier, symbolic computations are done with
+symbols. SymPy variables are objects of the Symbols class.</p>
+<p>Symbol() function's argument is a string containing symbol which can
+be assigned to a variable.</p>
+<p>&gt;&gt;&gt; from sympy import Symbol </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; y=Symbol('y')</p>
+<p>&gt;&gt;&gt; expr=x**2+y**2</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>2</p>
+<p>+</p>
+<p>y</p>
+<p>2</p>
+<p><span class="class_s1XZ">�</span>2<span
+class="class_s1XZ">+�</span>2</p>
+<p>A symbol may be of more than one alphabets.</p>
+<p>&gt;&gt;&gt; s=Symbol('side')</p>
+<p>&gt;&gt;&gt; s**3</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>sid</p>
+<p>e</p>
+<p>3</p>
+<p>���<span class="class_s1XZ">�</span>3</p>
+<p>SymPy also has a <span class="class_s1Y0">Symbols()</span> function
+that can define multiple symbols at once. String contains names of
+variables separated by comma or space.</p>
+<p>&gt;&gt;&gt; from sympy import symbols </p>
+<p>&gt;&gt;&gt; x,y,z=symbols("x,y,z")</p>
+<p>In SymPy's abc module, all Latin and Greek alphabets are defined as
+symbols. Hence, instead of instantiating a Symbol object, this method is
+convenient.</p>
+<p>&gt;&gt;&gt; from sympy.abc import x,y,z</p>
+<p>However, the names <span class="class_s1Y0">C, O, S, I, N, E</span>
+and <span class="class_s1Y0">Q</span> are predefined symbols. Also,
+symbols with more than one alphabets are not defined in the abc module,
+for which you should use the Symbol object as above. The abc module
+defines special names that can detect definitions in the default SymPy
+namespace. clash1 contains single letters and clash2 has multi letter
+clashing symbols</p>
+<p>&gt;&gt;&gt; from sympy.abc import _clash1, _clash2 </p>
+<p>&gt;&gt;&gt; _clash1</p>
+<p>The output of the above snippet is as follows −</p>
+<p>{'C': C, 'O': O, 'Q': Q, 'N': N, 'I': I, 'E': E, 'S': S}</p>
+<p>&gt;&gt;&gt; _clash2</p>
+<p>The output of the above snippet is as follows −</p>
+<p>{'beta': beta, 'zeta': zeta, 'gamma': gamma, 'pi': pi}</p>
+<p>Indexed symbols can be defined using syntax similar to range()
+function. Ranges are indicated by a colon. Type of range is <span
+id="part0001.xhtml_page_18"></span>determined by the character to the
+right of the colon. If itr is a digit, all contiguous digits to the left
+are taken as the nonnegative starting value. All contiguous digits to
+the right are taken as 1 greater than the ending value.</p>
+<p>&gt;&gt;&gt; from sympy import symbols </p>
+<p>&gt;&gt;&gt; symbols('a:5')</p>
+<p>The output of the above snippet is as follows −</p>
+<p>(a0, a1, a2, a3, a4)</p>
+<p>&gt;&gt;&gt; symbols('mark(1:4)')</p>
+<p>The output of the above snippet is as follows −</p>
+<p>(mark1, mark2, mark3)</p>
+<p><span class="class_s1Y2">Chapter - 6 : </span><span
+class="class_s1Y3">Substitution</span></p>
+<p>One of the most basic operations to be performed on a mathematical
+expression is substitution. The subs() function in SymPy replaces all
+occurrences of the first parameter with the second.</p>
+<p>&gt;&gt;&gt; from sympy.abc import x,a </p>
+<p>&gt;&gt;&gt; expr=sin(x)*sin(x)+cos(x)*cos(x)</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>sin</p>
+<p>2</p>
+<p>(x)+</p>
+<p>cos</p>
+<p>2</p>
+<p>(x)</p>
+<p>sin<span class="class_s1XZ">2⁡(�</span>)+cos<span
+class="class_s1XZ">2⁡(�</span>)</p>
+<p>&gt;&gt;&gt; expr.subs(x,a)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>sin</p>
+<p>2</p>
+<p>(a)+</p>
+<p>cos</p>
+<p>2</p>
+<p>(a)</p>
+<p>sin<span class="class_s1XZ">2⁡(�</span>)+cos<span
+class="class_s1XZ">2⁡(�</span>)</p>
+<p>This function is useful if we want to evaluate a certain expression.
+For example, we want to calculate values of the following expression by
+substituting a with 5.</p>
+<p>&gt;&gt;&gt; expr=a*a+2*a+5</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>a</p>
+<p>2</p>
+<p>+2a+5</p>
+<p><span class="class_s1XZ">�</span>2+<span
+class="class_s1XZ">2�</span>+5</p>
+<p>expr.subs(a,5)</p>
+<p>The above code snippet gives the following output −</p>
+<p>40</p>
+<p>&gt;&gt;&gt; from sympy.abc import x </p>
+<p>&gt;&gt;&gt; from sympy import sin, pi </p>
+<p>&gt;&gt;&gt; expr=sin(x)</p>
+<p>&gt;&gt;&gt; expr1=expr.subs(x,pi)</p>
+<p>&gt;&gt;&gt; expr1</p>
+<p>The above code snippet gives the following output −</p>
+<p>0</p>
+<p>This function is also used to replace a subexpression with another
+subexpression. In the following example, b is replaced by a+b.</p>
+<p>&gt;&gt;&gt; from sympy.abc import a,b </p>
+<p>&gt;&gt;&gt; expr=(a+b)**2</p>
+<p>&gt;&gt;&gt; expr1=expr.subs(b,a+b)</p>
+<p>&gt;&gt;&gt; expr1</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>(2a+b</p>
+<p>)</p>
+<p>2</p>
+<p><span class="class_s1Y2">Chapter - 7 : </span><span
+class="class_s1Y3">sympify() function</span></p>
+<p>The sympify() function is used to convert any arbitrary expression
+such that it can be used as a SymPy expression. Normal Python objects
+such as integer objects are converted to SymPy. Integer, etc.., strings
+are also converted to SymPy expressions.</p>
+<p>&gt;&gt;&gt; expr="x**2+3*x+2"</p>
+<p>&gt;&gt;&gt; expr1=sympify(expr)</p>
+<p>&gt;&gt;&gt; expr1</p>
+<p>&gt;&gt;&gt; expr1.subs(x,2)</p>
+<p>The above code snippet gives the following output −</p>
+<p>12</p>
+<p>Any Python object can be converted into a SymPy object. However,
+since the conversion internally uses eval() function, unsanitized
+expression should not be used, else SympifyError is raised.</p>
+<p>&gt;&gt;&gt; sympify("x***2")</p>
+<p>---------------------------------------------------------------------------</p>
+<p>SympifyError: Sympify of expression 'could not parse 'x***2'' failed,
+because of an exception being raised.</p>
+<p>The sympify() function takes following arguments: * strict: default
+is False. If set to True, only the types for which an explicit
+conversion has been defined are converted. Otherwise, a SympifyError is
+raised. * evaluate: If set to False, arithmetic and operators will be
+converted into their SymPy equivalents without evaluating
+expression.</p>
+<p>&gt;&gt;&gt; sympify("10/5+4/2")</p>
+<p>The above code snippet gives the following output −</p>
+<p>4</p>
+<p>&gt;&gt;&gt; sympify("10/5+4/2", evaluate=False)</p>
+<p>The above code snippet gives the following output −</p>
+<p>10</p>
+<p>5</p>
+<p>+</p>
+<p>4</p>
+<p>2</p>
+<p><span class="class_s1Y2">Chapter - 8 : </span><span
+class="class_s1Y3">evalf() function</span></p>
+<p>This function evaluates a given numerical expression upto a given
+floating point precision upto 100 digits. The function also takes a subs
+parameter, a dictionary object of numerical values for symbols. Consider
+following expression</p>
+<p>&gt;&gt;&gt; from sympy.abc import r </p>
+<p>&gt;&gt;&gt; expr=pi*r**2</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>Π</p>
+<p>r</p>
+<p>2</p>
+<p><span class="class_s1XZ">Π�</span>2</p>
+<p>To evaluate above expression using evalf() function by substituting r
+with 5</p>
+<p>&gt;&gt;&gt; expr.evalf(subs={r:5})</p>
+<p>The above code snippet gives the following output −</p>
+<p>78.5398163397448</p>
+<p>By default, floating point precision is upto 15 digits which can be
+overridden by any number upto 100. Following expression is evaluated
+upto 20 digits of precision.</p>
+<p>&gt;&gt;&gt; expr=a/b</p>
+<p>&gt;&gt;&gt; expr.evalf(20, subs={a:100, b:3})</p>
+<p>The above code snippet gives the following output −</p>
+<p>33.333333333333333333</p>
+<p><span class="class_s1Y2">Chapter - 9 : </span><span
+class="class_s1Y3">Lambdify() function</span></p>
+<p>The lambdify function translates SymPy expressions into Python
+functions. If an expression is to be evaluated over a large range of
+values, the evalf() function is not efficient. lambdify acts like a
+lambda function, except it converts the SymPy names to the names of the
+given numerical library, usually NumPy. By default, lambdify on
+implementations in the maths standard library.</p>
+<p>&gt;&gt;&gt; expr=1/sin(x)</p>
+<p>&gt;&gt;&gt; f=lambdify(x, expr)</p>
+<p>&gt;&gt;&gt; f(3.14)</p>
+<p>The above code snippet gives the following output −</p>
+<p>627.8831939138764</p>
+<p>The expression might have more than one variable. In that case, the
+first argument to the lambdify() function is a list of variables,
+followed by the expression to be evaluated.</p>
+<p>&gt;&gt;&gt; expr=a**2+b**2</p>
+<p>&gt;&gt;&gt; f=lambdify([a,b],expr)</p>
+<p>&gt;&gt;&gt; f(2,3)</p>
+<p>The above code snippet gives the following output −</p>
+<p>13</p>
+<p>However, to leverage the numpy library as a numerical backend, we
+have to define the same as an argument for lambdify() function.</p>
+<p>&gt;&gt;&gt; f=lambdify([a,b],expr, "numpy")</p>
+<p>We use two numpy arrays for two arguments a and b in the above
+function. The execution time is considerably fast in case of numpy
+arrays.</p>
+<p>&gt;&gt;&gt; import numpy</p>
+<p>&gt;&gt;&gt; l1=numpy.arange(1,6)</p>
+<p>&gt;&gt;&gt; l2=numpy.arange(6,11)</p>
+<p>&gt;&gt;&gt; f(l1,l2)</p>
+<p>The above code snippet gives the following output −</p>
+<p>array([ 37, 53, 73, 97, 125], dtype=int32)</p>
+<p><span class="class_s1Y2">Chapter - 10 : </span><span
+class="class_s1Y3">Logical Expressions</span></p>
+<p>Boolean functions are defined in <span
+class="class_s1Y0">sympy.basic.boolean arg module</span>. It is possible
+to build Boolean expressions with the standard python operators &amp;
+(And), | (Or), ~ (Not) as well as with &gt;&gt; and &lt;&lt;. Boolean
+expressions inherit from the Basic class defined in SymPy's core
+module.</p>
+<p>BooleanTrue function</p>
+<p>This function is equivalent to True as in core Python. It returns a
+singleton that can be retrieved by S.true.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=sympify(true)</p>
+<p>&gt;&gt;&gt; x, S.true</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, True)</p>
+<p>BooleanFalse function</p>
+<p>Similarly, this function is equivalent to Boolean False in Python and
+can be accessed by S.false</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=sympify(false)</p>
+<p>&gt;&gt;&gt; x, S.false</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, False)</p>
+<p>And function</p>
+<p>A logical AND function evaluates its two arguments and returns False
+if either of them is False. The function emulates &amp; operator.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import And </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; x=True</p>
+<p>&gt;&gt;&gt; y=True</p>
+<p>&gt;&gt;&gt; And(x,y), x"&amp;"y</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, True)</p>
+<p>&gt;&gt;&gt; y=False</p>
+<p>&gt;&gt;&gt; And(x,y), x"&amp;"y</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, False)</p>
+<p>Or function</p>
+<p>This function evaluates two Boolean arguments and returns True if
+either of them is True. The | operator conveniently emulates its
+behaviour.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Or </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; x=True</p>
+<p>&gt;&gt;&gt; y=False</p>
+<p>&gt;&gt;&gt; Or(x,y), x|y</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, True)</p>
+<p>&gt;&gt;&gt; x=False</p>
+<p>&gt;&gt;&gt; y=False</p>
+<p>&gt;&gt;&gt; Or(x,y), x|y</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, False)</p>
+<p>Not Function</p>
+<p>A Logical Not function results in negation of the Boolean argument.
+It returns True if its argument is False and returns False if True. The
+~ operator performs the operation similar to the Not function. It is
+shown in the example below −</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Or, And, Not </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; x=True</p>
+<p>&gt;&gt;&gt; y=False</p>
+<p>&gt;&gt;&gt; Not(x), Not(y)</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, True)</p>
+<p>&gt;&gt;&gt; Not(And(x,y)), Not(Or(x,y))</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, False)</p>
+<p>Xor Function</p>
+<p>The Logical XOR (exclusive OR) function returns True if an odd number
+of the arguments are True and the rest are False and <span
+id="part0001.xhtml_page_29"></span>returns False if an even number of
+the arguments are True and the rest are False. Similar operation is
+performed by ^ operator.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Xor </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; x=True</p>
+<p>&gt;&gt;&gt; y=False</p>
+<p>&gt;&gt;&gt; Xor(x,y), x^y</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, True)</p>
+<p>&gt;&gt;&gt; a,b,c,d,e=symbols('a b c d e') </p>
+<p>&gt;&gt;&gt; a,b,c,d,e=(True, False, True, True, False) </p>
+<p>&gt;&gt;&gt; Xor(a,b,c,d,e)</p>
+<p>The above code snippet gives the following output −</p>
+<p>True</p>
+<p>In the above case, three (odd number) arguments are True, hence Xor
+returns true. However, if number of True arguments is even, it results
+in False, as shown below −</p>
+<p>&gt;&gt;&gt; a,b,c,d,e=(True, False, False, True, False) </p>
+<p>&gt;&gt;&gt; Xor(a,b,c,d,e)</p>
+<p>The above code snippet gives the following output −</p>
+<p>False</p>
+<p>Nand Function</p>
+<p>This function performs Logical NAND operation. It evaluates its
+arguments and returns True if any of them are False, and False if they
+are all True.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Nand </p>
+<p>&gt;&gt;&gt; a,b,c=symbols('a b c') </p>
+<p>&gt;&gt;&gt; a,b,c=(True, False, True) </p>
+<p>&gt;&gt;&gt; Nand(a,b,c), Nand(a,c)</p>
+<p>The above code snippet gives the following output −</p>
+<p>(True, False)</p>
+<p>Nor Function</p>
+<p>This function performs Logical NOR operation. It evaluates its
+arguments and returns False if any of them are True, and True if they
+are all False.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Nor </p>
+<p>&gt;&gt;&gt; a,b,c=symbols('a b c') </p>
+<p>&gt;&gt;&gt; a,b,c=(True, False, True) </p>
+<p>&gt;&gt;&gt; Nor(a,b,c), Nor(a,c)</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, False)</p>
+<p>Note that even though SymPy provides ^ operator for Xor, ~ for Not, |
+for Or and &amp; for And functions as convenience, their <span
+id="part0001.xhtml_page_31"></span>normal use in Python is as bitwise
+operators. Hence, if operands are integers, results would be
+different.</p>
+<p>Equivalent function</p>
+<p>This function returns equivalence relation. Equivalent(A, B) is True
+if and only if A and B are both True or both False. The function returns
+True if all of the arguments are logically equivalent. Returns False
+otherwise.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; from sympy.logic.boolalg import Equivalent </p>
+<p>&gt;&gt;&gt; a,b,c=symbols('a b c') </p>
+<p>&gt;&gt;&gt; a,b,c=(True, False, True) </p>
+<p>&gt;&gt;&gt; Equivalent(a,b), Equivalent(a,c)</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, True)</p>
+<p>ITE function</p>
+<p>This function acts as If then else clause in a programming
+language.ITE(A, B, C) evaluates and returns the result of B if A is true
+else it returns the result of C. All args must be Booleans.</p>
+<p>&gt;&gt;&gt; from sympy import * &gt;&gt;&gt; from
+sympy.logic.boolalg import ITE &gt;&gt;&gt; a,b,c=symbols('a b c')
+&gt;&gt;&gt; a,b,c=(True, False, True) </p>
+<p>&gt;&gt;&gt; ITE(a,b,c), ITE(a,c,b)</p>
+<p>The above code snippet gives the following output −</p>
+<p>(False, True)</p>
+<p><span class="class_s1Y2">Chapter - 11 : </span><span
+class="class_s1Y3">Querying</span></p>
+<p>The assumptions module in the SymPy package contains tools for
+extracting information about expressions. The module defines ask()
+function for this purpose.</p>
+<p>sympy.assumptions.ask(property)</p>
+<p>Following properties provide useful information about an expression
+−</p>
+<p>algebraic(x)</p>
+<p>To be algebraic, a number must be a root of a non-zero polynomial
+equation with rational coefficients. √2 because √2 is a solution to x2 −
+2 = 0, so it is algebraic.</p>
+<p>complex(x)</p>
+<p>Complex number predicate. It is true if and only if x belongs to the
+set of complex numbers.</p>
+<p>composite(x)</p>
+<p>Composite number predicate returned by ask(Q.composite(x)) is true if
+and only if x is a positive integer and has at least one positive
+divisor other than 1 and the number itself.</p>
+<p>even, odd</p>
+<p>The ask() returns true if x is in the set of even numbers and set of
+odd numbers respectively.</p>
+<p>imaginary</p>
+<p>This property represents the Imaginary number predicate. It is true
+if x can be written as a real number multiplied by the imaginary unit
+I.</p>
+<p>integer</p>
+<p>This property returned by Q.integer(x) returns true if x belongs to a
+set of even numbers.</p>
+<p>rational, irrational</p>
+<p>Q.irrational(x) is true if and only if x is any real number that
+cannot be expressed as a ratio of integers. For example, pi is an
+irrational number.</p>
+<p>positive, negative</p>
+<p>Predicates to check if number is positive or negative</p>
+<p>zero, nonzero</p>
+<p>Predicates to check if a number is zero or not</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; x=10</p>
+<p>&gt;&gt;&gt; ask(Q.algebraic(pi))</p>
+<p>False</p>
+<p>&gt;&gt;&gt; ask(Q.complex(5-4*I)), ask( Q.complex(100))</p>
+<p>(True, True)</p>
+<p>&gt;&gt;&gt; x,y=symbols("x y")</p>
+<p>&gt;&gt;&gt; x,y=5,10</p>
+<p>&gt;&gt;&gt; ask(Q.composite(x)), ask(Q.composite(y))</p>
+<p>(False, True)</p>
+<p>&gt;&gt;&gt; ask(Q.even(x)), ask(Q.even(y))</p>
+<p>(False, True)</p>
+<p>&gt;&gt;&gt; x,y= 2*I, 4+5*I </p>
+<p>&gt;&gt;&gt; ask(Q.imaginary(x)), ask(Q.imaginary(y))</p>
+<p>(True, False)</p>
+<p>&gt;&gt;&gt; x,y=5,10</p>
+<p>&gt;&gt;&gt; ask(Q.even(x)), ask(Q.even(y)), ask(Q.odd(x)),
+ask(Q.odd(y))</p>
+<p>(False, True, True, False)</p>
+<p>&gt;&gt;&gt; x,y=5,-5</p>
+<p>&gt;&gt;&gt; ask(Q.positive(x)), ask(Q.negative(y)),
+ask(Q.positive(x)), ask(Q.negative(y))</p>
+<p>(True, True, True, True)</p>
+<p>&gt;&gt;&gt; ask(Q.rational(pi)), ask(Q.irrational(S(2)/3))</p>
+<p>(False, False)</p>
+<p>&gt;&gt;&gt; ask(Q.zero(oo)), ask(Q.nonzero(I))</p>
+<p>(False, False)</p>
+<p><span class="class_s1Y2">Chapter - 12 : </span><span
+class="class_s1Y3">Simplification</span></p>
+<p>Sympy has the powerful ability to simplify mathematical expressions.
+There are many functions in SymPy to perform various kinds of
+simplification. A general function called simplify() is there that
+attempts to arrive at the simplest form of an expression.</p>
+<p>simplify</p>
+<p>This function is defined in the sympy.simplify module. simplify()
+tries to apply intelligent heuristics to make the input expression
+“simpler”. Following code shows simplifies expression </p>
+<p>si</p>
+<p>n</p>
+<p>2</p>
+<p>(x)+co</p>
+<p>s</p>
+<p>2</p>
+<p>(x)</p>
+<p>��<span class="class_s1XZ">�</span>2<span
+class="class_s1XZ">(�</span>)<span class="class_s1XZ">+</span>��<span
+class="class_s1XZ">�</span>2<span class="class_s1XZ">(�</span>).</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; expr=sin(x)**2 + cos(x)**2 </p>
+<p>&gt;&gt;&gt; simplify(expr)</p>
+<p>The above code snippet gives the following output −</p>
+<p>1</p>
+<p>expand</p>
+<p>The expand() is one of the most common simplification functions in
+SymPy, used in expanding polynomial expressions. For example −</p>
+<p>&gt;&gt;&gt; a,b=symbols('a b')</p>
+<p>&gt;&gt;&gt; expand((a+b)**2)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>a</p>
+<p>2</p>
+<p>+2ab+</p>
+<p>b</p>
+<p>2</p>
+<p><span class="class_s1XZ">�</span>2+<span
+class="class_s1XZ">2</span>�<span class="class_s1XZ">�+�</span>2</p>
+<p>&gt;&gt;&gt; expand((a+b)*(a-b))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>a</p>
+<p>2</p>
+<p>−</p>
+<p>b</p>
+<p>2</p>
+<p><span class="class_s1XZ">�</span>2<span
+class="class_s1XZ">−�</span>2</p>
+<p>The expand() function makes expressions bigger, not smaller. Usually
+this is the case, but often an expression will become smaller upon
+calling expand() on it.</p>
+<p>&gt;&gt;&gt; expand((x + 1)*(x - 2) - (x - 1)*x)</p>
+<p>The above code snippet gives the following output −</p>
+<p>-2</p>
+<p>factor</p>
+<p>This function takes a polynomial and factors it into irreducible
+<span id="part0001.xhtml_page_37"></span>factors over the rational
+numbers.</p>
+<p>&gt;&gt;&gt; x,y,z=symbols('x y z') </p>
+<p>&gt;&gt;&gt; expr=(x**2*z + 4*x*y*z + 4*y**2*z) </p>
+<p>&gt;&gt;&gt; factor(expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>z(x+2y</p>
+<p>)</p>
+<p>2</p>
+<p><span class="class_s1XZ">�(�</span>+<span
+class="class_s1XZ">2�</span>)2</p>
+<p>&gt;&gt;&gt; factor(x**2+2*x+1)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>(x+1</p>
+<p>)</p>
+<p>2</p>
+<p><span class="class_s1XZ">(�</span>+1)2</p>
+<p>The factor() function is the opposite of expand(). Each of the
+factors returned by factor() is guaranteed to be irreducible. The
+factor_list() function returns a more structured output.</p>
+<p>&gt;&gt;&gt; expr=(x**2*z + 4*x*y*z + 4*y**2*z) </p>
+<p>&gt;&gt;&gt; factor_list(expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>(1, [(z, 1), (x + 2*y, 2)])</p>
+<p>collect</p>
+<p>This function collects additive terms of an expression with respect
+to a list of expressions up to powers with rational exponents.</p>
+<p>&gt;&gt;&gt; expr=x*y + x - 3 + 2*x**2 - z*x**2 + x**3 </p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>3</p>
+<p>+</p>
+<p>x</p>
+<p>2</p>
+<p>z+2</p>
+<p>x</p>
+<p>2</p>
+<p>+xy+x−3</p>
+<p><span class="class_s1XZ">�</span>3<span
+class="class_s1XZ">+�2�</span>+<span class="class_s1XZ">2�</span>2<span
+class="class_s1XZ">+</span>�<span class="class_s1XZ">�+�</span>−3</p>
+<p>The collect() function on this expression results as follows −</p>
+<p>&gt;&gt;&gt; collect(expr,x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>3</p>
+<p>+</p>
+<p>x</p>
+<p>2</p>
+<p>(2−z)+x(y+1)−3</p>
+<p><span class="class_s1XZ">�</span>3<span
+class="class_s1XZ">+�</span>2(2<span class="class_s1XZ">−�</span>)<span
+class="class_s1XZ">+�(�</span>+1)−3</p>
+<p>&gt;&gt;&gt; expr=y**2*x + 4*x*y*z + 4*y**2*z+y**3+2*x*y </p>
+<p>&gt;&gt;&gt; collect(expr,y)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>Y</p>
+<p>3</p>
+<p>+</p>
+<p>Y</p>
+<p>2</p>
+<p>(x+4z)+y(4xz+2x)</p>
+<p><span class="class_s1XZ">�</span>3<span
+class="class_s1XZ">+�</span>2<span class="class_s1XZ">(�</span>+<span
+class="class_s1XZ">4�</span>)<span class="class_s1XZ">+�</span>(<span
+class="class_s1XZ">4</span>�<span class="class_s1XZ">�</span>+<span
+class="class_s1XZ">2�</span>)</p>
+<p>cancel</p>
+<p>The cancel() function will take any rational function and put it into
+the standard canonical form, p/q, where p and q are expanded polynomials
+with no common factors. The leading coefficients of p and q do not have
+denominators i.e., they are integers.</p>
+<p>&gt;&gt;&gt; expr1=x**2+2*x+1</p>
+<p>&gt;&gt;&gt; expr2=x+1</p>
+<p>&gt;&gt;&gt; cancel(expr1/expr2)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x+1</p>
+<p><span class="class_s1XZ">�</span>+1</p>
+<p>&gt;&gt;&gt; expr = 1/x + (3*x/2 - 2)/(x - 4) </p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>3x</p>
+<p>2</p>
+<p>−2</p>
+<p>x−4</p>
+<p>+</p>
+<p>1</p>
+<p>x</p>
+<p><span class="class_s1XZ">3�</span>2−<span
+class="class_s1XZ">2�</span>−4+<span class="class_s1XZ">1</span>�</p>
+<p>&gt;&gt;&gt; cancel(expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>3</p>
+<p>x</p>
+<p>2</p>
+<p>−2x−8</p>
+<p>2</p>
+<p>x</p>
+<p>2</p>
+<p>−8</p>
+<p><span class="class_s1XZ">3�</span>2−<span
+class="class_s1XZ">2�</span>−8<span class="class_s1XZ">2�</span>2−8</p>
+<p>&gt;&gt;&gt; expr=1/sin(x)**2</p>
+<p>&gt;&gt;&gt; expr1=sin(x)</p>
+<p>&gt;&gt;&gt; cancel(expr1*expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>1</p>
+<p>sin(x)</p>
+<p>1 si<span class="class_s1XZ">n⁡(�</span>)</p>
+<p>trigsimp</p>
+<p>This function is used to simplify trigonometric identities. It may
+<span id="part0001.xhtml_page_42"></span>be noted that naming
+conventions for inverse trigonometric functions is to append an a to the
+front of the function’s name. For example, the inverse cosine, or arc
+cosine, is called acos().</p>
+<p>&gt;&gt;&gt; from sympy import trigsimp, sin, cos </p>
+<p>&gt;&gt;&gt; from sympy.abc import x, y</p>
+<p>&gt;&gt;&gt; expr = 2*sin(x)**2 + 2*cos(x)**2 </p>
+<p>&gt;&gt;&gt; trigsimp(expr)</p>
+<p>2</p>
+<p>The trigsimp function uses heuristics to apply the best suitable
+trigonometric identity.</p>
+<p>powersimp</p>
+<p>This function reduces given expression by combining powers with
+similar bases and exponents.</p>
+<p>&gt;&gt;&gt; expr=x**y*x**z*y**z</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>y</p>
+<p>x</p>
+<p>z</p>
+<p>y</p>
+<p>z</p>
+<p>������</p>
+<p>&gt;&gt;&gt; powsimp(expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>y+z</p>
+<p>y</p>
+<p>z</p>
+<p>�<span class="class_s1XZ">�+</span>���</p>
+<p>You can make powsimp() only combine bases or only combine exponents
+by changing combine=’base’ or combine=’exp’. By default, combine=’all’,
+which does both.If force is True then bases will be combined without
+checking for assumptions.</p>
+<p>&gt;&gt;&gt; powsimp(expr, combine='base', force=True)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>y</p>
+<p>(xy</p>
+<p>)</p>
+<p>z</p>
+<p>�<span class="class_s1XZ">�(</span>�<span
+class="class_s1XZ">�)</span>�</p>
+<p>combsimp</p>
+<p>Combinatorial expressions involving factorial and binomials can be
+simplified by using the combsimp() function. SymPy provides a
+factorial() function</p>
+<p>&gt;&gt;&gt; expr=factorial(x)/factorial(x - 3) </p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x!</p>
+<p>(x−3)!</p>
+<p><span class="class_s1XZ">�</span>!<span
+class="class_s1XZ">(�</span>−3)!</p>
+<p>To simplify above combinatorial expression we use combsimp() function
+as follows −</p>
+<p>&gt;&gt;&gt; combsimp(expr)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x(x−2)(x−1)</p>
+<p><span class="class_s1XZ">�(�</span>−2)<span
+class="class_s1XZ">(�</span>−1)</p>
+<p>The binomial(x, y) is the number of ways to choose y items from a set
+of x distinct items. It is also often written as xCy.</p>
+<p>&gt;&gt;&gt; binomial(x,y)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>(</p>
+<p>x</p>
+<p>y</p>
+<p>)</p>
+<p><span class="class_s1XZ">(</span>�<span
+class="class_s1XZ">�</span>)</p>
+<p>&gt;&gt;&gt; combsimp(binomial(x+1, y+1)/binomial(x, y))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x+1</p>
+<p>y+1</p>
+<p><span class="class_s1XZ">�</span>+<span
+class="class_s1XZ">1�</span>+1</p>
+<p>logcombiner</p>
+<p>This function takes logarithms and combines them using the following
+rules −</p>
+<ul>
+<li><p><span class="class_s1Y4">log(x) + log(y) == log(x*y) if both are
+positive</span></p></li>
+<li><p><span class="class_s1Y4">a*log(x) == log(x**a) if x is positive
+and a is real</span></p></li>
+</ul>
+<p>&gt;&gt;&gt; logcombiner(a*log(x) + log(y) - log(z))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>alog(x)+log(y)−log(z)</p>
+<p><span class="class_s1XZ">�</span>lo<span
+class="class_s1XZ">g⁡(�</span>)+lo<span
+class="class_s1XZ">g⁡(�</span>)−lo<span
+class="class_s1XZ">g⁡(�</span>)</p>
+<p>If the force parameter of this function is set to True then the
+assumptions above will be assumed to hold if there is no assumption
+already in place on a quantity.</p>
+<p>&gt;&gt;&gt; logcombiner(a*log(x) + log(y) - log(z), force=True)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>log</p>
+<p>x</p>
+<p>a</p>
+<p>y</p>
+<p>z</p>
+<p><span class="class_s1Y2">Chapter - 13 : </span><span
+class="class_s1Y3">Derivative</span></p>
+<p>The derivative of a function is its instantaneous rate of change with
+respect to one of its variables. This is equivalent to finding the slope
+of the tangent line to the function at a point.we can find the
+differentiation of mathematical expressions in the form of variables by
+using diff() function in the SymPy package.</p>
+<p>diff(expr, variable)</p>
+<p>&gt;&gt;&gt; from sympy import diff, sin, exp </p>
+<p>&gt;&gt;&gt; from sympy.abc import x,y </p>
+<p>&gt;&gt;&gt; expr=x*sin(x*x)+1 &gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>xsin(</p>
+<p>x</p>
+<p>2</p>
+<p>)+1</p>
+<p><span class="class_s1XZ">�</span>si<span
+class="class_s1XZ">n⁡(�</span>2)+1</p>
+<p>&gt;&gt;&gt; diff(expr,x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2</p>
+<p>x</p>
+<p>2</p>
+<p>cos(</p>
+<p>x</p>
+<p>2</p>
+<p>)+sin(</p>
+<p>x</p>
+<p>2</p>
+<p>)</p>
+<p><span class="class_s1XZ">2�</span>2co<span
+class="class_s1XZ">s⁡(�</span>2)+si<span
+class="class_s1XZ">n⁡(�</span>2)</p>
+<p>&gt;&gt;&gt; diff(exp(x**2),x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2xe<span class="class_s1YA">x2</span></p>
+<p>To take multiple derivatives, pass the variable as many times as you
+wish to differentiate, or pass a number after the variable.</p>
+<p>&gt;&gt;&gt; diff(x**4,x,3)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>24x</p>
+<p>2<span class="class_s1XZ">4</span>�</p>
+<p>&gt;&gt;&gt; for i in range(1,4): print (diff(x**4,x,i))</p>
+<p>The above code snippet gives the below expression −</p>
+<p>4*x**3</p>
+<p>12*x**2</p>
+<p>24*x</p>
+<p>It is also possible to call the diff() method of an expression. It
+works similarly as a diff() function.</p>
+<p>&gt;&gt;&gt; expr=x*sin(x*x)+1</p>
+<p>&gt;&gt;&gt; expr.diff(x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2</p>
+<p>x</p>
+<p>2</p>
+<p>cos(</p>
+<p>x</p>
+<p>2</p>
+<p>)+sin(</p>
+<p>x</p>
+<p>2</p>
+<p>)</p>
+<p><span class="class_s1XZ">2�</span>2co<span
+class="class_s1XZ">s⁡(�</span>2)+si<span
+class="class_s1XZ">n⁡(�</span>2)</p>
+<p>An unevaluated derivative is created by using the Derivative class.
+It has the same syntax as diff() function. To evaluate an unevaluated
+derivative, use the doit method.</p>
+<p>&gt;&gt;&gt; from sympy import Derivative </p>
+<p>&gt;&gt;&gt; d=Derivative(expr)</p>
+<p>&gt;&gt;&gt; d</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>d</p>
+<p>dx</p>
+<p>(xsin(</p>
+<p>x</p>
+<p>2</p>
+<p>)+1)</p>
+<p>��<span class="class_s1XZ">�(�</span>si<span
+class="class_s1XZ">n⁡(�</span>2)+1)</p>
+<p>&gt;&gt;&gt; d.doit()</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2</p>
+<p>x</p>
+<p>2</p>
+<p>cos(</p>
+<p>x</p>
+<p>2</p>
+<p>)+sin(</p>
+<p>x</p>
+<p>2</p>
+<p>)</p>
+<p><span class="class_s1Y2">Chapter - 14 : </span><span
+class="class_s1Y3">Integration</span></p>
+<p>The SymPy package contains integrals module. It implements methods to
+calculate definite and indefinite integrals of <span
+id="part0001.xhtml_page_51"></span>expressions. The integrate() method
+is used to compute both definite and indefinite integrals. To compute an
+indefinite or primitive integral, just pass the variable after the
+expression.</p>
+<p>For example −</p>
+<p>integrate(f, x)</p>
+<p>To compute a definite integral, pass the argument as follows −</p>
+<p>(integration_variable, lower_limit, upper_limit)</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x,y = symbols('x y') </p>
+<p>&gt;&gt;&gt; expr=x**2 + x + 1 </p>
+<p>&gt;&gt;&gt; integrate(expr, x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>3</p>
+<p>3</p>
+<p>+</p>
+<p>x</p>
+<p>2</p>
+<p>2</p>
+<p>+x</p>
+<p><span class="class_s1XZ">�</span>33<span
+class="class_s1XZ">+�</span>22<span class="class_s1XZ">+</span>�</p>
+<p>&gt;&gt;&gt; expr=sin(x)*tan(x)</p>
+<p>&gt;&gt;&gt; expr</p>
+<p>&gt;&gt;&gt; integrate(expr,x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>−</p>
+<p>log(sin(x)−1)</p>
+<p>2</p>
+<p>+</p>
+<p>log(sin(x)+1)</p>
+<p>2</p>
+<p>−sin(x)</p>
+<p>−lo<span class="class_s1XZ">g⁡</span>(si<span
+class="class_s1XZ">n⁡(�</span>)−1)2+lo<span
+class="class_s1XZ">g⁡</span>(si<span
+class="class_s1XZ">n⁡(�</span>)+1)2−si<span
+class="class_s1XZ">n⁡(�</span>)</p>
+<p>The example of definite integral is given below −</p>
+<p>&gt;&gt;&gt; expr=exp(-x**2)</p>
+<p>&gt;&gt;&gt; integrate(expr,(x,0,oo) )</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>π</p>
+<p>√</p>
+<p>2</p>
+<p><span class="class_s1XZ">�</span>2</p>
+<p>You can pass multiple limit tuples to perform a multiple integral. An
+example is given below −</p>
+<p>&gt;&gt;&gt; expr=exp(-x**2 - y**2)</p>
+<p>&gt;&gt;&gt; integrate(expr,(x,0,oo),(y,0,oo))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>π</p>
+<p>4</p>
+<p><span class="class_s1XZ">�</span>4</p>
+<p>You can create an unevaluated integral using an Integral object,
+which can be evaluated by calling doit() method.</p>
+<p>&gt;&gt;&gt; expr = Integral(log(x)**2, x) </p>
+<p>&gt;&gt;&gt; expr</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>∫log(x</p>
+<p>)</p>
+<p>2</p>
+<p>dx</p>
+<p>∫log<span class="class_s1XZ">(�</span>)2<span
+class="class_s1XZ">d</span>�</p>
+<p>&gt;&gt;&gt; expr.doit()</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>xlog(x</p>
+<p>)</p>
+<p>2</p>
+<p>−2x log(x)+2x</p>
+<p><span class="class_s1XZ">�</span>lo<span
+class="class_s1XZ">g⁡(�</span>)2−<span
+class="class_s1XZ">2</span>���<span class="class_s1XZ">�(�</span>)+<span
+class="class_s1XZ">2</span>�</p>
+<p>Integral Transforms</p>
+<p>SymPy supports various types of integral transforms as follows −</p>
+<ol>
+<li><p>laplace_transform</p></li>
+<li><p>fourier_transform</p></li>
+<li><p>sine_transform</p></li>
+<li><p>cosine_transform</p></li>
+<li><p>hankel_transform</p></li>
+</ol>
+<p>These functions are defined in the sympy.integrals.transforms module.
+Following examples compute Fourier transform and Laplace transform
+respectively.</p>
+<p>Example 1</p>
+<p>&gt;&gt;&gt; from sympy import fourier_transform, exp </p>
+<p>&gt;&gt;&gt; from sympy.abc import x, k </p>
+<p>&gt;&gt;&gt; expr=exp(-x**2)</p>
+<p>&gt;&gt;&gt; fourier_transform(expr, x, k)</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>sqrt(pi)*exp(-pi**2*k**2)</p>
+<p>Which is equivalent to −</p>
+<p>π</p>
+<p>−</p>
+<p>−</p>
+<p>√</p>
+<p>∗</p>
+<p>e</p>
+<p>π</p>
+<p>2</p>
+<p>k</p>
+<p>2</p>
+<p>�∗�<span class="class_s1XZ">�2�</span>2</p>
+<p>Example 2</p>
+<p>&gt;&gt;&gt; from sympy.integrals import laplace_transform </p>
+<p>&gt;&gt;&gt; from sympy.abc import t, s, a </p>
+<p>&gt;&gt;&gt; laplace_transform(t**a, t, s)</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>(s**(-a)*gamma(a + 1)/s, 0, re(a) &gt; -1)</p>
+<p><span class="class_s1Y2">Chapter - 15 : </span><span
+class="class_s1Y3">Matrices</span></p>
+<p>In Mathematics, a matrix is a two dimensional array of numbers,
+symbols or expressions. Theory of matrix manipulation deals with
+performing arithmetic operations on matrix objects, subject to certain
+rules.</p>
+<p>Linear transformation is one of the important applications of
+matrices. Many scientific fields, especially related to Physics, use
+matrix related applications.</p>
+<p>SymPy package has a matrix module that deals with matrix handling. It
+includes a Matrix class whose object represents a matrix.</p>
+<p>Note: If you want to execute all the snippets in this chapter
+individually, you need to import the matrix module as shown below −</p>
+<p>&gt;&gt;&gt; from sympy.matrices import Matrix</p>
+<p>Example</p>
+<p>&gt;&gt;&gt; from sympy.matrices import Matrix </p>
+<p>&gt;&gt;&gt; m=Matrix([[1,2,3],[2,3,1]])</p>
+<p>&gt;&gt;&gt; m</p>
+<p>$\displaystyle \left[\begin{matrix}1 &amp; 2 &amp; 3\\2 &amp; 3 &amp;
+1\end{matrix}\right]$</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>[1 2 3 2 3 1]</p>
+<p>Matrix is created from appropriately sized List objects. You can also
+obtain a matrix by distributing list items in a specified number of rows
+and columns.</p>
+<p>&gt;&gt;&gt; M=Matrix(2,3,[10,40,30,2,6,9])</p>
+<p>&gt;&gt;&gt; M</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 40 &amp; 30\\2 &amp; 6
+&amp; 9\end{matrix}\right]$</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>[10 40 30 2 6 9]</p>
+<p>Matrix is a mutable object. The matrix module also provides the
+ImmutableMatrix class for obtaining immutable matrices.</p>
+<p>Basic manipulation</p>
+<p>The <span class="class_s1Y0">shape</span> property of the Matrix
+object returns its size.</p>
+<p>&gt;&gt;&gt; M.shape</p>
+<p>The output for the above code is as follows −</p>
+<p>(2,3)</p>
+<p>The row() and col() method respectively return a row or column of
+specified number.</p>
+<p>&gt;&gt;&gt; M.row(0)</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 40 &amp;
+30\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[10 40 30]</p>
+<p>&gt;&gt;&gt; M.col(1)</p>
+<p>$\displaystyle \left[\begin{matrix}40\\6\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[40 6]</p>
+<p>Use Python's slice operator to fetch one or more items belonging to a
+row or column.</p>
+<p>&gt;&gt;&gt; M.row(1)[1:3]</p>
+<p>[6, 9]</p>
+<p>Matrix class has row_del() and col_del() methods that deletes
+specific row/column from given matrix −</p>
+<p>&gt;&gt;&gt; M=Matrix(2,3,[10,40,30,2,6,9])</p>
+<p>&gt;&gt;&gt; M.col_del(1)</p>
+<p>&gt;&gt;&gt; M</p>
+<p>On executing the above command in python shell, following output will
+be generated −</p>
+<p>Matrix([[10, 30],[ 2, 9]])</p>
+<p>You can apply style to the output using the following command −</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 30\\2 &amp;
+9\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[10 30 2 9]</p>
+<p>&gt;&gt;&gt; M.row_del(0)</p>
+<p>&gt;&gt;&gt; M</p>
+<p>$\displaystyle \left[\begin{matrix}2 &amp; 9\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[2 9]</p>
+<p>Similarly, row_insert() and col_insert() methods add rows or columns
+at specified row or column index</p>
+<p>&gt;&gt;&gt; M1=Matrix([[10,30]])</p>
+<p>&gt;&gt;&gt; M=M.row_insert(0,M1)</p>
+<p>&gt;&gt;&gt; M</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 30\\2 &amp;
+9\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[10 40 30 2 9]</p>
+<p>&gt;&gt;&gt; M2=Matrix([40,6])</p>
+<p>&gt;&gt;&gt; M=M.col_insert(1,M2)</p>
+<p>&gt;&gt;&gt; M</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 40 &amp; 30\\2 &amp; 6
+&amp; 9\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[10 40 30 6 9]</p>
+<p>Arithmetic Operations</p>
+<p>Usual operators +, - and * are defined for performing addition,
+subtraction and multiplication.</p>
+<p>&gt;&gt;&gt; M1=Matrix([[1,2,3],[3,2,1]])</p>
+<p>&gt;&gt;&gt; M2=Matrix([[4,5,6],[6,5,4]])</p>
+<p>&gt;&gt;&gt; M1+M2</p>
+<p>$\displaystyle \left[\begin{matrix}5 &amp; 7 &amp; 9\\9 &amp; 7 &amp;
+5\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[5 7 9 9 7 5]</p>
+<p>&gt;&gt;&gt; M1-M2</p>
+<p>$\displaystyle \left[\begin{matrix}-3 &amp; -3 &amp; -3\\-3 &amp; -3
+&amp; -3\end{matrix}\right]$</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[- 3 -3 -3 -3 -3 -3]</p>
+<p>Matrix multiplication is possible only if - The number of columns of
+the 1st matrix must equal the number of rows of the 2nd matrix. - And
+the result will have the same number of rows as the 1st matrix, and the
+same number of columns as the 2nd matrix.</p>
+<p>&gt;&gt;&gt; M1=Matrix([[1,2,3],[3,2,1]])</p>
+<p>&gt;&gt;&gt; M2=Matrix([[4,5],[6,6],[5,4]])</p>
+<p>&gt;&gt;&gt; M1*M2</p>
+<p>$\displaystyle \left[\begin{matrix}31 &amp; 29\\29 &amp;
+31\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[31 29 29 31]</p>
+<p>&gt;&gt;&gt; M1.T</p>
+<p>$\displaystyle \left[\begin{matrix}1 &amp; 3\\2 &amp; 2\\3 &amp;
+1\end{matrix}\right]$</p>
+<p>The following output is obtained after executing the code −</p>
+<p>[1 3 2 2 3 1]</p>
+<p>To calculate a determinant of a matrix, use the det() method. A
+determinant is a scalar value that can be computed from the elements of
+a square matrix.0</p>
+<p>&gt;&gt;&gt; M=Matrix(3,3,[10,20,30,5,8,12,9,6,15])</p>
+<p>&gt;&gt;&gt; M</p>
+<p>$\displaystyle \left[\begin{matrix}10 &amp; 20 &amp; 30\\5 &amp; 8
+&amp; 12\\9 &amp; 6 &amp; 15\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[10 20 30 5 8 12 9 6 15]</p>
+<p>&gt;&gt;&gt; M.det()</p>
+<p>The output for the above code is as follows −</p>
+<p>-120</p>
+<p>Matrix Constructors</p>
+<p>SymPy provides many special types of matrix classes. For example,
+Identity matrix, matrix of all zeroes and ones, etc. These classes are
+named as eye, zeros and ones respectively. Identity matrix is a square
+matrix with elements falling on diagonal are set to 1, rest of the
+elements are 0.</p>
+<p>Example</p>
+<p>from sympy.matrices import eye eye(3)</p>
+<p>Output</p>
+<p>Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])</p>
+<p>$\displaystyle \left[\begin{matrix}1 &amp; 0 &amp; 0\\0 &amp; 1 &amp;
+0\\0 &amp; 0 &amp; 1\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[1 0 0 0 1 0 0 0 1]</p>
+<p>In the diag matrix, elements on the diagonal are initialised as per
+arguments provided.</p>
+<p>&gt;&gt;&gt; from sympy.matrices import diag </p>
+<p>&gt;&gt;&gt; diag(1,2,3)</p>
+<p>$\displaystyle \left[\begin{matrix}1 &amp; 0 &amp; 0\\0 &amp; 2 &amp;
+0\\0 &amp; 0 &amp; 3\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[1 0 0 0 2 0 0 0 3]</p>
+<p>All elements in the zeros matrix are initialised to 0.</p>
+<p>&gt;&gt;&gt; from sympy.matrices import zeros </p>
+<p>&gt;&gt;&gt; zeros(2,3)</p>
+<p>$\displaystyle \left[\begin{matrix}0 &amp; 0 &amp; 0\\0 &amp; 0 &amp;
+0\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[0 0 0 0 0 0]</p>
+<p>Similarly, one is a matrix with all elements set to 1.</p>
+<p>&gt;&gt;&gt; from sympy.matrices import ones</p>
+<p>&gt;&gt;&gt; ones(2,3)</p>
+<p>$\displaystyle \left[\begin{matrix}1 &amp; 1 &amp; 1\\1 &amp; 1 &amp;
+1\end{matrix}\right]$</p>
+<p>The output for the above code is as follows −</p>
+<p>[1 1 1 1 1 1]</p>
+<p><span class="class_s1Y2">Chapter - 16 : </span><span
+class="class_s1Y3">Function class</span></p>
+<p>Sympy package has a Function class, which is defined in the
+sympy.core.function module. It is a base class for all applied
+mathematical functions, as also a constructor for undefined function
+classes.</p>
+<p>Following categories of functions are inherited from Function class
+−</p>
+<ol>
+<li><p>Functions for complex number</p></li>
+<li><p>Trigonometric functions</p></li>
+<li><p>Functions for integer number</p></li>
+<li><p>Combinatorial functions</p></li>
+<li><p>Other miscellaneous functions</p></li>
+</ol>
+<p>Functions for complex number</p>
+<p>This set of functions is defined in the
+sympy.functions.elementary.complexes module.</p>
+<p>re</p>
+<p>This function returns real part of an expression −</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; re(5+3*I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>5</p>
+<p>&gt;&gt;&gt; re(I)</p>
+<p>The output for the above code snippet is −</p>
+<p>0</p>
+<p>Im</p>
+<p>This function returns imaginary part of an expression −</p>
+<p>&gt;&gt;&gt; im(5+3*I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>3</p>
+<p>&gt;&gt;&gt; im(I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>1</p>
+<p>sign</p>
+<p>This function returns the complex sign of an expression.</p>
+<p>For real expression, the sign will be −</p>
+<ul>
+<li><p><span class="class_s1Y4">1 if expression is
+positive</span></p></li>
+<li><p><span class="class_s1Y4">0 if expression is equal to
+zero</span></p></li>
+<li><p><span class="class_s1Y4">-1 if expression is
+negative</span></p></li>
+</ul>
+<p>If expression is imaginary the sign returned is −</p>
+<ul>
+<li><p><span class="class_s1Y4">I if im(expression) is
+positive</span></p></li>
+<li><p><span class="class_s1Y4">-I if im(expression) is
+negative</span></p></li>
+</ul>
+<p>&gt;&gt;&gt; sign(1.55), sign(-1), sign(S.Zero)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(1, -1, 0)</p>
+<p>&gt;&gt;&gt; sign (-3*I), sign(I*2)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(-I, I)</p>
+<p>Abs</p>
+<p>This function returns the absolute value of a complex number. It is
+defined as the distance between the origin (0,0) and the point (a,b) in
+the complex plane. This function is an extension of the built-in
+function abs() to accept symbolic values.</p>
+<p>&gt;&gt;&gt; Abs(2+3*I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>1</p>
+<p>–</p>
+<p>√</p>
+<p>3</p>
+<p>13</p>
+<p>conjugate</p>
+<p>This function returns the conjugate of a complex number. To find the
+complex conjugate we change the sign of the imaginary part.</p>
+<p>&gt;&gt;&gt; conjugate(4+7*I)</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>4 - 7i</p>
+<p>Trigonometric functions</p>
+<p>SymPy has definitions for all trigonometric ratios - sin, cos, tan
+etc as well as its inverse counterparts such as asin, acos, atan etc.
+These functions compute respective values for given angles expressed in
+radians.</p>
+<p>&gt;&gt;&gt; sin(pi/2), cos(pi/4), tan(pi/6)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(1, sqrt(2)/2, sqrt(3)/3)</p>
+<p>&gt;&gt;&gt; asin(1), acos(sqrt(2)/2), atan(sqrt(3)/3)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(pi/2, pi/4, pi/6)</p>
+<p>Functions on Integer Number</p>
+<p>This is a set of functions to perform various operations on integer
+numbers.</p>
+<p>ceiling</p>
+<p>This is a univariate function which returns the smallest integer
+value not less than its argument. In the case of complex numbers,
+ceiling the real and imaginary parts separately.</p>
+<p>&gt;&gt;&gt; ceiling(pi), ceiling(Rational(20,3)),
+ceiling(2.6+3.3*I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(4, 7, 3 + 4*I)</p>
+<p>floor</p>
+<p>This function returns the largest integer value not greater than its
+argument. In case of complex numbers, this function too takes the floor
+of the real and imaginary parts separately.</p>
+<p>&gt;&gt;&gt; floor(pi), floor(Rational(100,6)), floor(6.3-5.9*I)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(3, 16, 6 - 6*I)</p>
+<p>frac</p>
+<p>This function represents the fractional part of x.</p>
+<p>&gt;&gt;&gt; frac(3.99), frac(Rational(10,3)), frac(10)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(0.990000000000000, 1/3, 0)</p>
+<p>Combinatorial functions</p>
+<p>Combinatorics is a field of mathematics concerned with problems of
+selection, arrangement, and operation within a finite or discrete
+system.</p>
+<p>factorial</p>
+<p>The factorial is very important in combinatorics where it gives the
+number of ways in which n objects can be permuted. It is symbolically
+represented as<span class="class_s1XZ"> </span>�<span
+class="class_s1XZ">�</span>! This function is an implementation of the
+factorial function over nonnegative integers; the factorial of a
+negative integer is complex infinity.</p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; factorial(x)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>x!</p>
+<p>&gt;&gt;&gt; factorial(5)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>120</p>
+<p>&gt;&gt;&gt; factorial(-1)</p>
+<p>The output for the above code snippet is given below −</p>
+<p><span class="class_s1Y8">∞</span><span
+class="class_s1Y7">∽</span></p>
+<p><span class="class_s1XZ">∞</span>∽</p>
+<p>binomial</p>
+<p>This functions the number of ways we can choose k elements from a set
+of n elements.</p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; binomial(x,y)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>(</p>
+<p>x</p>
+<p>y</p>
+<p>)</p>
+<p><span class="class_s1XZ">(</span>�<span
+class="class_s1XZ">�</span>)</p>
+<p>&gt;&gt;&gt; binomial(4,2)</p>
+<p>The output for the above code snippet is given below −</p>
+<p>6</p>
+<p>Rows of Pascal's triangle can be generated with the binomial
+function.</p>
+<p>&gt;&gt;&gt; for i in range(5): print ([binomial(i,j) for j in
+range(i+1)])</p>
+<p>You get the following output after executing the above code snippet
+−</p>
+<p>[1]</p>
+<p>[1, 1]</p>
+<p>[1, 2, 1]</p>
+<p>[1, 3, 3, 1]</p>
+<p>[1, 4, 6, 4, 1]</p>
+<p>fibonacci</p>
+<p>The Fibonacci numbers are the integer sequence defined by the initial
+terms F0=0, F1=1 and the two-term recurrence relation Fn=Fn−1+Fn−2.</p>
+<p>&gt;&gt;&gt; [fibonacci(x) for x in range(10)]</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]</p>
+<p>tribonacci</p>
+<p>The Tribonacci numbers are the integer sequence defined by the
+initial terms F0=0, F1=1, F2=1 and the three-term recurrence relation
+Fn=Fn-1+Fn-2+Fn-3.</p>
+<p>&gt;&gt;&gt; tribonacci(5, Symbol('x'))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>8</p>
+<p>+3</p>
+<p>x</p>
+<p>5</p>
+<p>+3</p>
+<p>x</p>
+<p>2</p>
+<p><span class="class_s1XZ">�</span>8+<span
+class="class_s1XZ">3�</span>5+<span class="class_s1XZ">3�</span>2</p>
+<p>&gt;&gt;&gt; [tribonacci(x) for x in range(10)]</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>[0, 1, 1, 2, 4, 7, 13, 24, 44, 81]</p>
+<p>Miscellaneous Functions</p>
+<p>Following is a list of some frequently used functions −</p>
+<p><span class="class_s1Y0">Min</span> − Returns minimum value of the
+list. It is named Min to avoid conflicts with the built-in function
+min.</p>
+<p><span class="class_s1Y0">Max</span> − Returns maximum value of the
+list. It is named Max to avoid conflicts with the built-in function
+max.</p>
+<p><span class="class_s1Y0">root</span> − Returns nth root of x.</p>
+<p><span class="class_s1Y0">sqrt</span> − Returns the principal square
+root of x.</p>
+<p><span class="class_s1Y0">cbrt</span> − This function computes the
+principal cube root of x, (shortcut for x++Rational(1,3)).</p>
+<p>The following are the examples of the above miscellaneous functions
+and their respective outputs −</p>
+<p>&gt;&gt;&gt; Min(pi,E)</p>
+<p>e</p>
+<p>&gt;&gt;&gt; Max(5, Rational(11,2))</p>
+<p>11</p>
+<p>2</p>
+<p>112</p>
+<p>&gt;&gt;&gt; root(7,Rational(1,2))</p>
+<p>49</p>
+<p>&gt;&gt;&gt; sqrt(2)</p>
+<p>2</p>
+<p>–</p>
+<p>√</p>
+<p>2</p>
+<p>&gt;&gt;&gt; cbrt(1000)</p>
+<p>10</p>
+<p><span class="class_s1Y2">Chapter - 17 : </span><span
+class="class_s1Y3">Quaternion</span></p>
+<p>In mathematics, the Quaternion number system is an extension of
+complex numbers. Each Quaternion object contains four scalar variables
+and four dimensions, one real dimension and three imaginary
+dimensions.</p>
+<p>Quaternion is represented by following expression −</p>
+<p>q=a+bi+cj+dk</p>
+<p>where <span class="class_s1Y0">a, b, c</span> and d are real numbers
+and <span class="class_s1Y0">i, j, k</span> are quaternion units such
+that,i2==j2==k2==ijk</p>
+<p>The <span class="class_s1Y0">sympy.algebras.quaternion</span> module
+has a Quaternion class.</p>
+<p>&gt;&gt;&gt; from sympy.algebras.quaternion import Quaternion </p>
+<p>&gt;&gt;&gt; q=Quaternion(2,3,1,4)</p>
+<p>&gt;&gt;&gt; q</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2+3i+1j+4k</p>
+<p>2+<span class="class_s1XZ">3�</span>+<span
+class="class_s1XZ">1�</span>+<span class="class_s1XZ">4</span>�</p>
+<p>Quaternions are used in pure mathematics, as well as in applied
+mathematics, computer graphics, computer vision, etc.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; q1=Quaternion(x**2, x**3, x) &gt;&gt;&gt; q1</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x</p>
+<p>2</p>
+<p>+</p>
+<p>x</p>
+<p>3</p>
+<p>i+xj+0k</p>
+<p><span class="class_s1XZ">�</span>2<span
+class="class_s1XZ">+�3�+</span>�<span class="class_s1XZ">�</span>+<span
+class="class_s1XZ">0</span>�</p>
+<p>Quaternion object can also have imaginary coefficients</p>
+<p>&gt;&gt;&gt; q2=Quaternion(2,(3+2*I), x**2, 3.5*I) </p>
+<p>&gt;&gt;&gt; q2</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>2+(3+2i)i+x2j+3.5ik</p>
+<p>2+(3+<span class="class_s1XZ">2�)�+�2�</span>+3.<span
+class="class_s1XZ">5</span>��</p>
+<p>add()</p>
+<p>This method available in the Quaternion class performs addition of
+two Quaternion objects.</p>
+<p>&gt;&gt;&gt; q1=Quaternion(1,2,3,4)</p>
+<p>&gt;&gt;&gt; q2=Quaternion(4,3,2,1)</p>
+<p>&gt;&gt;&gt; q1.add(q2)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>5+5i+5j+5k</p>
+<p>5+<span class="class_s1XZ">5�</span>+<span
+class="class_s1XZ">5�</span>+<span class="class_s1XZ">5</span>�</p>
+<p>It is possible to add a number or symbol in a Quaternion object.</p>
+<p>&gt;&gt;&gt; q1+2</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>3+2i+3j+4k</p>
+<p>3+<span class="class_s1XZ">2�</span>+<span
+class="class_s1XZ">3�</span>+<span class="class_s1XZ">4</span>�</p>
+<p>&gt;&gt;&gt; q1+x</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>(x+1)+2i+3j+4k</p>
+<p><span class="class_s1XZ">(�</span>+1)+<span
+class="class_s1XZ">2�</span>+<span class="class_s1XZ">3�</span>+<span
+class="class_s1XZ">4</span>�</p>
+<p>mul()</p>
+<p>This method performs multiplication of two quaternion objects.</p>
+<p>&gt;&gt;&gt; q1=Quaternion(1,2,1,2)</p>
+<p>&gt;&gt;&gt; q2=Quaternion(2,4,3,1)</p>
+<p>&gt;&gt;&gt; q1.mul(q2)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>(−11)+3i+11j+7k</p>
+<p>(−11)+<span class="class_s1XZ">3�</span>+1<span
+class="class_s1XZ">1�</span>+<span class="class_s1XZ">7</span>�</p>
+<p>inverse()</p>
+<p>This method returns the inverse of a quaternion object.</p>
+<p>&gt;&gt;&gt; q1.inverse()</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>1</p>
+<p>10</p>
+<p>+(−</p>
+<p>1</p>
+<p>5</p>
+<p>)i+(−</p>
+<p>1</p>
+<p>10</p>
+<p>)j+(−</p>
+<p>1</p>
+<p>5</p>
+<p>)k</p>
+<p>110+(−15<span class="class_s1XZ">)�</span>+(−110<span
+class="class_s1XZ">)�</span>+(−15<span class="class_s1XZ">)</span>�</p>
+<p>pow()</p>
+<p>This method returns the power of a quaternion object.</p>
+<p>&gt;&gt;&gt; q1.pow(2)</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>(−8)+4i+2j+4k</p>
+<p>(−8)+<span class="class_s1XZ">4�</span>+<span
+class="class_s1XZ">2�</span>+<span class="class_s1XZ">4</span>�</p>
+<p>exp()</p>
+<p>This method computes exponential of a Quaternion object i.e. eq</p>
+<p>&gt;&gt;&gt; q=Quaternion(1,2,4,3)</p>
+<p>&gt;&gt;&gt; q.exp()</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>ecos(</p>
+<p>2</p>
+<p>–</p>
+<p>√</p>
+<p>9)+</p>
+<p>2</p>
+<p>2</p>
+<p>√</p>
+<p>9esin(</p>
+<p>2</p>
+<p>√</p>
+<p>9)</p>
+<p>29</p>
+<p>i+</p>
+<p>4</p>
+<p>2</p>
+<p>√</p>
+<p>9esin(</p>
+<p>2</p>
+<p>√</p>
+<p>9)</p>
+<p>29</p>
+<p>j+</p>
+<p>3</p>
+<p>2</p>
+<p>√</p>
+<p>9esin</p>
+<p>29</p>
+<p>k</p>
+<p><span class="class_s1Y2">Chapter - 18 : </span><span
+class="class_s1Y3">Solvers</span></p>
+<p>Since the symbols = and == are defined as assignment and equality
+operators in Python, they cannot be used to formulate symbolic
+equations. SymPy provides an Eq() function to set up an equation.</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; Eq(x,y)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x = y</p>
+<p>Since x=y is possible if and only if x-y=0, above equation can be
+written as −</p>
+<p>&gt;&gt;&gt; Eq(x-y,0)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>x − y = 0</p>
+<p>The solver module in SymPy provides soveset() function whose
+prototype is as follows −</p>
+<p>solveset(equation, variable, domain)</p>
+<p>The domain is by default S.Complexes. Using solveset() function, we
+can solve an algebraic equation as follows −</p>
+<p>&gt;&gt;&gt; solveset(Eq(x**2-9,0), x)</p>
+<p>The following output is obtained −</p>
+<p>{−3, 3}</p>
+<p>&gt;&gt;&gt; solveset(Eq(x**2-3*x, -2),x)</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>{1,2}</p>
+<p>The output of solveset is a FiniteSet of the solutions. If there are
+no solutions, an EmptySet is returned</p>
+<p>&gt;&gt;&gt; solveset(exp(x),x)</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>∅</p>
+<p>∅</p>
+<p>Linear equation</p>
+<p>We have to use the linsolve() function to solve linear equations.</p>
+<p>For example, the equations are as follows −</p>
+<p>x-y=4</p>
+<p>x+y=1</p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; linsolve([Eq(x-y,4),Eq( x + y ,1) ], (x, y))</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>{(</p>
+<p>5</p>
+<p>2</p>
+<p>,−</p>
+<p>3</p>
+<p>2</p>
+<p>)}</p>
+<p>{(52,−32)}</p>
+<p>The linsolve() function can also solve linear equations expressed in
+matrix form.</p>
+<p>&gt;&gt;&gt; a,b=symbols('a b')</p>
+<p>&gt;&gt;&gt; a=Matrix([[1,-1],[1,1]])</p>
+<p>&gt;&gt;&gt; b=Matrix([4,1])</p>
+<p>&gt;&gt;&gt; linsolve([a,b], (x,y))</p>
+<p>We get the following output if we execute the above code snippet
+−</p>
+<p>{(</p>
+<p>5</p>
+<p>2</p>
+<p>,−</p>
+<p>3</p>
+<p>2</p>
+<p>)}</p>
+<p>{(52,−32)}</p>
+<p>Non-linear equation</p>
+<p>For this purpose, we use the nonlinsolve() function. Equations for
+this example −</p>
+<p>a<span class="class_s1YB">2</span>+a=0 a-b=0</p>
+<p>&gt;&gt;&gt; a,b=symbols('a b')</p>
+<p>&gt;&gt;&gt; nonlinsolve([a**2 + a, a - b], [a, b])</p>
+<p>We get the following output if we execute the above code snippet
+−</p>
+<p>{(−1,−1),(0,0)}</p>
+<p>{(−1,−1),(0,0)}</p>
+<p>differential equation</p>
+<p>First, create an undefined function by passing cls=Function to the
+symbols function. To solve differential equations, use dsolve.</p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; f=symbols('f', cls=Function)</p>
+<p>&gt;&gt;&gt; f(x)</p>
+<p>The following output is obtained after executing the above code
+snippet −</p>
+<p>f(x)</p>
+<p>Here f(x) is an unevaluated function. Its derivative is as follows
+−</p>
+<p>&gt;&gt;&gt; f(x).diff(x)</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>d</p>
+<p>dx</p>
+<p>f(x)</p>
+<p>���<span class="class_s1XZ">�(�</span>)</p>
+<p>We first create Eq object corresponding to following differential
+equation</p>
+<p>&gt;&gt;&gt; eqn=Eq(f(x).diff(x)-f(x), sin(x))</p>
+<p>&gt;&gt;&gt; eqn</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>−f(x)+</p>
+<p>d</p>
+<p>dx</p>
+<p>f(x)=sin(x)</p>
+<p><span class="class_s1XZ">−�(�</span>)<span
+class="class_s1XZ">+</span>���<span
+class="class_s1XZ">�(�</span>)=si<span
+class="class_s1XZ">n⁡(�</span>)</p>
+<p>&gt;&gt;&gt; dsolve(eqn, f(x))</p>
+<p>The above code snippet gives an output equivalent to the below
+expression −</p>
+<p>f(x)=(</p>
+<p>c</p>
+<p>1</p>
+<p>−</p>
+<p>e</p>
+<p>−</p>
+<p>xsin(x)</p>
+<p>2</p>
+<p>−</p>
+<p>e</p>
+<p>−</p>
+<p>xcos(x)</p>
+<p>2</p>
+<p>)</p>
+<p>e</p>
+<p>x</p>
+<p><span class="class_s1Y2">Chapter - 19 : </span><span
+class="class_s1Y3">Plotting</span></p>
+<p>SymPy uses Matplotlib library as a backend to render 2-D and 3-D
+plots of mathematical functions. Ensure that Matplotlib is available in
+the current Python installation. If not, install the same using
+following command −</p>
+<p>pip install matplotlib</p>
+<p>Plotting support is defined in the sympy.plotting module. Following
+functions are present in plotting module −</p>
+<ol>
+<li><p><span class="class_s1Y0">plot</span> − 2D line plots</p></li>
+<li><p><span class="class_s1Y0">plot3d</span> − 3D line plots</p></li>
+<li><p><span class="class_s1Y0">plot_parametric</span> − 2D parametric
+plots</p></li>
+<li><p><span class="class_s1Y0">plot3d_parametric</span> − 3D parametric
+plots</p></li>
+</ol>
+<p>The plot() function returns an instance of Plot class. A plot figure
+may have one or more SymPy expressions. Although it is capable of using
+Matplotlib as backend, other backends such as texplot, pyglet or Google
+charts API may also be used.</p>
+<p>plot(expr, range, kwargs)</p>
+<p>where expr is any valid symPy expression. If not mentioned, range
+uses default as (-10, 10).</p>
+<p>Following example plots values of x2 for each value in range(-10,10)
+−</p>
+<p>&gt;&gt;&gt; from sympy.plotting import plot </p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; plot(x**2, line_color='red')</p>
+<div class="class_s1HM-0">
+<img src="image_rsrc1YH.jpg" class="class_s1HM-1" alt="Range Tuple" />
+</div>
+<p>To draw multiple plots for the same range, give multiple expressions
+prior to the range tuple.</p>
+<p>&gt;&gt;&gt; plot( sin(x),cos(x), (x, -pi, pi))</p>
+<div id="part0001.xhtml_page_86" class="class_s1HU-0">
+<img src="image_rsrc1YJ.jpg" class="class_s1HU-1"
+alt="Separate Range" />
+</div>
+<p>You can also specify a separate range for each expression.</p>
+<p>plot((expr1, range1), (expr2, range2))</p>
+<p>Following figure plots sin(x) and cos(x) over different ranges.</p>
+<p>&gt;&gt;&gt; plot( (sin(x),(x, -2*pi, 2*pi)),(cos(x), (x, -pi,
+pi)))</p>
+<div id="part0001.xhtml_page_87" class="class_s1J2-0">
+<img src="image_rsrc1YK.jpg" class="class_s1J2-1" alt="Plot Function" />
+</div>
+<p>Following optional keyword arguments may be specified in plot()
+function.</p>
+<ol>
+<li><p><span class="class_s1Y0">line_color</span> − specifies colour of
+the plot line.</p></li>
+<li><p><span class="class_s1Y0">title</span> − a string to be displayed
+as title</p></li>
+<li><p><span class="class_s1Y0">xlabel</span> − a string to be displayed
+as label for X axis</p></li>
+<li><p><span class="class_s1Y0">ylabel</span> − a string to be displayed
+as label for y axis</p></li>
+</ol>
+<p>&gt;&gt;&gt; plot( (sin(x),(x, -2*pi, 2*pi)),(cos(x), (x, -pi, pi)),
+line_color='red', title='SymPy plot example')</p>
+<div id="part0001.xhtml_page_88" class="class_s1HU-0">
+<img src="image_rsrc1YM.jpg" class="class_s1HU-1"
+alt="Three Dimensional Plot" />
+</div>
+<p>The plot3d() function renders a three dimensional plot.</p>
+<p>plot3d(expr, xrange, yrange, kwargs)</p>
+<p>Following example draws a 3D surface plot −</p>
+<p>&gt;&gt;&gt; from sympy.plotting import plot3d </p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; plot3d(x*y, (x, -10,10), (y, -10,10))</p>
+<div id="part0001.xhtml_page_89" class="class_s1JU-0">
+<img src="image_rsrc1YN.jpg" class="class_s1JU-1" alt="2D Plot" />
+</div>
+<p>As in 2D plot, a three dimensional plot can also have multiple plots
+each with different ranges.</p>
+<p>&gt;&gt;&gt; plot3d(x*y, x/y, (x, -5, 5), (y, -5, 5))</p>
+<div id="part0001.xhtml_page_90" class="class_s1K0-0">
+<img src="image_rsrc1YP.jpg" class="class_s1K0-1"
+alt="3 Dimensional Parametric Line Plot" />
+</div>
+<p>The plot3d_parametric_line() function renders a 3 dimensional
+parametric line plot.</p>
+<p>&gt;&gt;&gt; from sympy.plotting import plot3d_parametric_line </p>
+<p>&gt;&gt;&gt; plot3d_parametric_line(cos(x), sin(x), x, (x, -5,
+5))</p>
+<div id="part0001.xhtml_page_91" class="class_s1HU-0">
+<img src="image_rsrc1YR.jpg" class="class_s1HU-1"
+alt="Parametric Surface Plot" />
+</div>
+<p>To draw a parametric surface plot, use plot3d_parametric_surface()
+function.</p>
+<p>plot3d_parametric_surface(xexpr, yexpr, zexpr, rangex, rangey,
+kwargs)</p>
+<p>&gt;&gt;&gt; from sympy.plotting import
+plot3d_parametric_surface </p>
+<p>&gt;&gt;&gt; plot3d_parametric_surface(cos(x+y), sin(x-y), x-y, (x,
+-5, 5), (y, -5, 5))</p>
+<div id="part0001.xhtml_page_92" class="class_s1K0-0">
+<img src="image_rsrc1YS.jpg" class="class_s1K0-1"
+alt="Plot 3D Parametric Surface Function" />
+</div>
+<p><span class="class_s1Y2">Chapter - 20 : </span><span
+class="class_s1Y3">Entities</span></p>
+<p>The geometry module in SymPy allows creation of two dimensional
+entities such as line, circle, etc. We can then obtain information about
+them such as checking collinearity or finding intersections.</p>
+<p>Point</p>
+<p>Point class represents a point in Euclidean space. Following example
+checks for collinearity of points −</p>
+<p>&gt;&gt;&gt; from sympy.geometry import Point </p>
+<p>&gt;&gt;&gt; from sympy import * </p>
+<p>&gt;&gt;&gt; x=Point(0,0)</p>
+<p>&gt;&gt;&gt; y=Point(2,2)</p>
+<p>&gt;&gt;&gt; z=Point(4,4)</p>
+<p>&gt;&gt;&gt; Point.is_collinear(x,y,z)</p>
+<p>Output</p>
+<p>True</p>
+<p>&gt;&gt;&gt; a=Point(2,3)</p>
+<p>&gt;&gt;&gt; Point.is_collinear(x,y,a)</p>
+<p>Output</p>
+<p>False</p>
+<p>The distance() method of Point class calculates distance between two
+points</p>
+<p>&gt;&gt;&gt; x.distance(y)</p>
+<p>Output</p>
+<p>2</p>
+<p>2</p>
+<p>–</p>
+<p>√</p>
+<p>22</p>
+<p>The distance may also be represented in terms of symbols.</p>
+<p>Line</p>
+<p>Line entity is obtained from two Point objects. The intersection()
+method returns a point of intersection if two lines intersect each
+other.</p>
+<p>&gt;&gt;&gt; from sympy.geometry import Point, Line </p>
+<p>&gt;&gt;&gt; p1, p2=Point(0,5), Point(5,0) </p>
+<p>&gt;&gt;&gt; l1=Line(p1,p2)</p>
+<p>&gt;&gt;&gt; l2=Line(Point(0,0), Point(5,5))</p>
+<p>&gt;&gt;&gt; l1.intersection(l2)</p>
+<p>Output</p>
+<p>[Point2D(5/2, 5/2)]</p>
+<p>&gt;&gt;&gt; l1.intersection(Line(Point(0,0), Point(2,2)))</p>
+<p>Output</p>
+<p>[Point2D(5/2, 5/2)]</p>
+<p>&gt;&gt;&gt; x,y=symbols('x y')</p>
+<p>&gt;&gt;&gt; p=Point(x,y)</p>
+<p>&gt;&gt;&gt; p.distance(Point(0,0))</p>
+<p>Output</p>
+<p>x</p>
+<p>2</p>
+<p>+</p>
+<p>y</p>
+<p>2</p>
+<p>−</p>
+<p>−</p>
+<p>−</p>
+<p>−</p>
+<p>−</p>
+<p>−</p>
+<p>√</p>
+<p><span class="class_s1XZ">�</span>2<span
+class="class_s1XZ">+�</span>2</p>
+<p>Triangle</p>
+<p>This function builds a triangle entity from three point objects.</p>
+<p>Triangle(a,b,c)</p>
+<p>&gt;&gt;&gt; t=Triangle(Point(0,0),Point(0,5), Point(5,0))</p>
+<p>&gt;&gt;&gt; t.area</p>
+<p>Output</p>
+<p>−</p>
+<p>25</p>
+<p>2</p>
+<p>−252</p>
+<p>Ellipse</p>
+<p>An elliptical geometry entity is constructed by passing a Point
+object corresponding to the centre and two numbers each for horizontal
+and vertical radius.</p>
+<p>ellipse(centre, hradius, vradius)</p>
+<p>&gt;&gt;&gt; from sympy.geometry import Ellipse, Line </p>
+<p>&gt;&gt;&gt; e=Ellipse(Point(0,0),8,3)</p>
+<p>&gt;&gt;&gt; e.area</p>
+<p>Output</p>
+<p>24π</p>
+<p>2<span class="class_s1XZ">4</span>�</p>
+<p>The vradius can be indirectly provided by using eccentricity
+parameters.</p>
+<p>&gt;&gt;&gt; e1=Ellipse(Point(2,2), hradius=5,
+eccentricity=Rational(3,4)) </p>
+<p>&gt;&gt;&gt; e1.vradius</p>
+<p>Output</p>
+<p>5</p>
+<p>7</p>
+<p>√</p>
+<p>4</p>
+<p>574</p>
+<p>The <span class="class_s1Y0">apoapsis</span> of the ellipse is the
+greatest distance between the focus and the contour.</p>
+<p>&gt;&gt;&gt; e1.apoapsis</p>
+<p>Output</p>
+<p>35</p>
+<p>4</p>
+<p>354</p>
+<p>Following statement calculates circumference of ellipse −</p>
+<p>&gt;&gt;&gt; e1.circumference</p>
+<p>Output</p>
+<p>20E(</p>
+<p>9</p>
+<p>16</p>
+<p>)</p>
+<p>2<span class="class_s1XZ">0�</span>(916)</p>
+<p>The <span class="class_s1Y0">equation</span> method of ellipse
+returns an equation of ellipse.</p>
+<p>&gt;&gt;&gt; e1.equation(x,y)</p>
+<p>Output</p>
+<p>(</p>
+<p>x</p>
+<p>5</p>
+<p>−</p>
+<p>2</p>
+<p>5</p>
+<p>)</p>
+<p>2</p>
+<p>+</p>
+<p>16(y−2)2</p>
+<p>175</p>
+<p>−1</p>
+<p><span class="class_s1Y2">Chapter - 21 : </span><span
+class="class_s1Y3">Sets</span></p>
+<p>In mathematics, a set is a well-defined collection of distinct
+objects which may be numbers, people, letters of the alphabet, or even
+other sets. Set is also one of the built-in types in Python. SymPy
+provides a modules module. It contains definitions of different types of
+set and has functionality to perform set operations such as
+intersection, union, etc.</p>
+<p>Set is a base class for any other type of set in SymPy. Note that it
+is different from the built-in set data type of Python. Interval class
+represents real intervals and its boundary property returns a <span
+class="class_s1Y0">FiniteSet</span> object.</p>
+<p>&gt;&gt;&gt; from sympy import Interval </p>
+<p>&gt;&gt;&gt; s=Interval(1,10).boundary</p>
+<p>&gt;&gt;&gt; type(s)</p>
+<p>sympy.sets.sets.FiniteSet</p>
+<p>FiniteSet is a collection of discrete numbers. It can be obtained
+from any sequence object such as list or string.</p>
+<p>&gt;&gt;&gt; from sympy import FiniteSet </p>
+<p>&gt;&gt;&gt; FiniteSet(range(5))</p>
+<p>Output</p>
+<p>{{0,1,...,4}}</p>
+<p>{{0,1,...,4}}</p>
+<p>&gt;&gt;&gt; numbers=[1,3,5,2,8]</p>
+<p>&gt;&gt;&gt; FiniteSet(*numbers)</p>
+<p>Output</p>
+<p>{1,2,3,5,8}</p>
+<p>{1,2,3,5,8}</p>
+<p>&gt;&gt;&gt; s="HelloWorld"</p>
+<p>&gt;&gt;&gt; FiniteSet(*s)</p>
+<p>Output</p>
+<p>{H,W,d,e,l,o,r}</p>
+<p>Note that, as in the built-in set, SymPy's Set is also a collection
+of distinct objects.</p>
+<p><span class="class_s1Y0">ConditionSet</span> is a set of elements
+that satisfy a given condition</p>
+<p>&gt;&gt;&gt; from sympy import ConditionSet, Eq, Symbol </p>
+<p>&gt;&gt;&gt; x=Symbol('x')</p>
+<p>&gt;&gt;&gt; s=ConditionSet(x, Eq(x**2-2*x,0), Interval(1,10))
+&gt;&gt;&gt; s</p>
+<p>Output</p>
+<p><span class="class_s1Y7">{</span><span
+class="class_s1Y8">x∣x∈</span><span class="class_s1Y7">[1,10</span><span
+class="class_s1Y8">]</span><span class="class_s1Y7">∧</span></p>
+<p>x</p>
+<p>2</p>
+<p>−2x=0}</p>
+<p><span class="class_s1XZ">{</span>�∣�<span
+class="class_s1XZ">∈</span>[1,10<span
+class="class_s1XZ">]∧�</span>2−<span class="class_s1XZ">2�</span>=0}</p>
+<p><span class="class_s1Y0">Union</span> is a compound set. It includes
+all elements in two sets. Note that elements that are found in both,
+will appear only once in the Union.</p>
+<p>&gt;&gt;&gt; from sympy import Union </p>
+<p>&gt;&gt;&gt; l1=[3,1,5,7]</p>
+<p>&gt;&gt;&gt; l2=[9,7,2,1]</p>
+<p>&gt;&gt;&gt; a=FiniteSet(*l1)</p>
+<p>&gt;&gt;&gt; b=FiniteSet(*l2)</p>
+<p>&gt;&gt;&gt; Union(a,b)</p>
+<p><span class="class_s1Y0">Intersection</span> on the other hand
+contains only those elements that are present in both.</p>
+<p>&gt;&gt;&gt; from sympy import Intersection </p>
+<p>&gt;&gt;&gt; Intersection(a,b)</p>
+<p><span class="class_s1Y0">ProductSet</span> object represents
+Cartesian product of elements in both sets.</p>
+<p>&gt;&gt;&gt; from sympy import ProductSet </p>
+<p>&gt;&gt;&gt; l1=[1,2]</p>
+<p>&gt;&gt;&gt; l2=[2,3]</p>
+<p>&gt;&gt;&gt; a=FiniteSet(*l1)</p>
+<p>&gt;&gt;&gt; b=FiniteSet(*l2)</p>
+<p>&gt;&gt;&gt; set(ProductSet(a,b))</p>
+<p><span class="class_s1Y0">Complement(a,b)</span> retains elements in a
+excluding elements that are common with b set.</p>
+<p>&gt;&gt;&gt; from sympy import Complement </p>
+<p>&gt;&gt;&gt; l1=[3,1,5,7]</p>
+<p>&gt;&gt;&gt; l2=[9,7,2,1]</p>
+<p>&gt;&gt;&gt; a=FiniteSet(*l1)</p>
+<p>&gt;&gt;&gt; b=FiniteSet(*l2)</p>
+<p>&gt;&gt;&gt; Complement(a,b), Complement(b,a)</p>
+<p><span class="class_s1Y0">The SymmetricDifference</span> set contains
+only uncommon elements in both sets.</p>
+<p>&gt;&gt;&gt; from sympy import SymmetricDifference </p>
+<p>&gt;&gt;&gt; l1=[3,1,5,7]</p>
+<p>&gt;&gt;&gt; l2=[9,7,2,1]</p>
+<p>&gt;&gt;&gt; a=FiniteSet(*l1)</p>
+<p>&gt;&gt;&gt; b=FiniteSet(*l2)</p>
+<p>&gt;&gt;&gt; SymmetricDifference(a,b)</p>
+<p>Output</p>
+<p>{2,3,5,9}</p>
+<p><span class="class_s1Y2">Chapter - 22 : </span><span
+class="class_s1Y3">Printing</span></p>
+<p>There are several printers available in SymPy. Following is a partial
+list −</p>
+<ol>
+<li><p>str</p></li>
+<li><p>srepr</p></li>
+<li><p>ASCII pretty printer</p></li>
+<li><p>Unicode pretty printer</p></li>
+<li><p>LaTeX</p></li>
+<li><p>MathML</p></li>
+<li><p>Dot</p></li>
+</ol>
+<p>SymPy objects can also be sent as output to code of various
+languages, such as C, Fortran, Javascript, Theano, and Python.</p>
+<p>SymPy uses Unicode characters to render output in the form of pretty
+print. If you are using the Python console for executing a SymPy
+session, the best pretty printing environment is activated by calling
+the init_session() function.</p>
+<p>&gt;&gt;&gt; from sympy import init_session </p>
+<p>&gt;&gt;&gt; init_session()</p>
+<p>IPython console for SymPy 1.5.1 (Python 3.7.4-64-bit) (ground types:
+python).</p>
+<p>These commands were executed −</p>
+<p>&gt;&gt;&gt; from __future__ import division</p>
+<p>&gt;&gt;&gt; from sympy import *</p>
+<p>&gt;&gt;&gt; x, y, z, t = symbols('x y z t')</p>
+<p>&gt;&gt;&gt; k, m, n = symbols('k m n', integer=True)</p>
+<p>&gt;&gt;&gt; f, g, h = symbols('f g h', cls=Function)</p>
+<p>&gt;&gt;&gt; init_printing()</p>
+<p>Documentation can be found at https://docs.sympy.org/1.5.1/.</p>
+<p>&gt;&gt;&gt; Integral(sqrt(1/x),x)</p>
+<p>∫</p>
+<p>1</p>
+<p>x</p>
+<p>−</p>
+<p>−</p>
+<p>√</p>
+<p>dx</p>
+<p>∫<span class="class_s1XZ">1</span>���</p>
+<p>If LATEX is not installed, but Matplotlib is installed, it will use
+the Matplotlib rendering engine. If Matplotlib is not installed, it uses
+the Unicode pretty printer. However, Jupyter notebook uses MathJax to
+render LATEX.</p>
+<p>In a terminal that does not support Unicode, an ASCII pretty printer
+is used.</p>
+<div id="part0001.xhtml_page_104">
+<img src="image_rsrc1YT.jpg" class="class_s1UC"
+alt="ASCII Pretty Printer" />
+</div>
+<p>To use ASCII printer use pprint() function with use_unicode property
+set to False</p>
+<p>&gt;&gt;&gt; pprint(Integral(sqrt(1/x),x),use_unicode=False)</p>
+<div>
+<img src="image_rsrc1YU.jpg" class="class_s1UJ"
+alt="Unicode Pretty Printer" />
+</div>
+<p>The Unicode pretty printer is also accessed from pprint() and
+pretty(). If the terminal supports Unicode, it is used automatically. If
+pprint() is not able to detect that the terminal supports unicode, you
+can pass use_unicode=True to force it to use Unicode.</p>
+<p>To get the LATEX form of an expression, use latex() function.</p>
+<p>&gt;&gt;&gt; print(latex(Integral(sqrt(1/x),x)))</p>
+<p>\int \sqrt{\frac{1}{x}}\, dx</p>
+<p>You can also use a mathml printer. For that purpose, import
+print_mathml function. A string version is obtained by the mathml()
+function.</p>
+<p>&gt;&gt;&gt; from sympy.printing.mathml import print_mathml </p>
+<p>&gt;&gt;&gt; print_mathml(Integral(sqrt(1/x),x))</p>
+<p>&lt;apply&gt;</p>
+<p>&lt;int/&gt;</p>
+<p>&lt;bvar&gt;</p>
+<p>&lt;ci&gt;x&lt;/ci&gt;</p>
+<p>&lt;/bvar&gt;</p>
+<p>&lt;apply&gt;</p>
+<p>&lt;root/&gt;</p>
+<p>&lt;apply&gt;</p>
+<p>&lt;power/&gt;</p>
+<p>&lt;ci&gt;x&lt;/ci&gt;</p>
+<p>&lt;cn&gt;-1&lt;/cn&gt;</p>
+<p>&lt;/apply&gt;</p>
+<p>&lt;/apply&gt;</p>
+<p>&lt;/apply&gt;</p>
+<p>&gt;&gt;&gt;mathml(Integral(sqrt(1/x),x))</p>
+<p>'&lt;apply&gt;&lt;int/&gt;&lt;bvar&gt;&lt;ci&gt;x&lt;/ci&gt;&lt;/bvar&gt;&lt;apply&gt;&lt;root/&gt;&lt;apply&gt;&lt;power/&gt;&lt;ci&gt;x&lt;/ci&gt;&lt;cn&gt;-1&lt;/cn&gt;&lt;/apply&gt;&lt;/apply&gt;&lt;/apply&gt;'</p>
+<p>Thank You</p>
