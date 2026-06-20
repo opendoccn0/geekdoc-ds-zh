@@ -1,0 +1,28 @@
+name: Dive into data science ： use Python to tackle your toughest business challenges
+name_cn: Python 数据科学实战：应对最具挑战性的商业难题
+slug: dive-into-data-science-use-python-to-tackle-your-toughest-bu
+toc:
+- - '#'
+  - 1. 如今，似乎每个人都想成为数据科学家，每家公司都想雇佣数据科学家。本书将帮助刚进入职场的初学者获得在数据科学领域工作所需的技能。它也能帮助那些已有其他职业、希望横向转型成为数据科学家或在当前岗位上从事更多数据科学工作的人。
+- - '#'
+  - 1 探索性数据分析
+- - '#'
+  - 2 预测
+- - '#'
+  - 3 组间比较
+- - '#'
+  - 4 A/B 测试
+- - '#'
+  - 5 二元分类
+- - '#'
+  - 6 监督学习
+- - '#'
+  - '7'
+- - '#'
+  - 8 网络爬虫
+- - '#'
+  - 9 推荐系统
+- - '#'
+  - '10'
+- - '#'
+  - 11 其他语言中的数据科学
