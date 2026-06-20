@@ -1,0 +1,508 @@
+name: Excel With Python： Unlock Your Inner Range： An Introduction to the integration
+  of Python and Excel
+name_cn: Python Excel 集成入门指南：解锁你的内在潜能
+slug: excel-with-python-unlock-your-inner-range-an-introduction-to
+toc:
+- - '#'
+  - 用 Python 玩转 Excel：释放你的内在潜能
+- - '##'
+  - 目录
+- - '##'
+  - 第 1 章：Python 与 Excel 简介
+- - '###'
+  - 可能的应用
+- - '###'
+  - 结合它们的重要性
+- - '###'
+  - 常见自动化示例
+- - '###'
+  - 关于你的学习之旅
+- - '##'
+  - 第 2 章：设置你的开发环境
+- - '###'
+  - 安装 Python
+- - '###'
+  - Excel 就绪
+- - '###'
+  - 用于 Excel 的 Python 库
+- - '###'
+  - 测试你的设置
+- - '###'
+  - 故障排除与提示
+- - '##'
+  - 第三章：Python 基础
+- - '###'
+  - 理解语法
+- - '###'
+  - 变量和数据类型
+- - '###'
+  - 基础操作
+- - '###'
+  - 控制结构
+- - '###'
+  - Python 中的函数
+- - '##'
+  - 第四章：Excel 基础
+- - '###'
+  - 电子表格基础
+- - '###'
+  - 公式与函数
+- - '###'
+  - 创建图表和图形
+- - '###'
+  - 使用 Excel 管理数据
+- - '####'
+  - 数据排序
+- - '####'
+  - 数据筛选
+- - '####'
+  - 数据验证
+- - '####'
+  - 删除重复项
+- - '####'
+  - 分列
+- - '###'
+  - Excel 高级功能
+- - '####'
+  - 高级函数
+- - '####'
+  - 数据透视表
+- - '####'
+  - 模拟分析
+- - '####'
+  - 表单控件
+- - '####'
+  - 宏
+- - '##'
+  - 第五章：Python 与 Excel 的交互
+- - '###'
+  - 使用 Python 读取 Excel 文件
+- - '####'
+  - pandas 的使用
+- - '####'
+  - 处理多个工作表
+- - '####'
+  - 探索 openpyxl 模块
+- - '###'
+  - 写入 Excel 文件
+- - '####'
+  - 使用 pandas 库
+- - '####'
+  - 写入多个工作表
+- - '####'
+  - 探索 openpyxl 的功能
+- - '###'
+  - 操作 Excel 文件
+- - '####'
+  - 使用 openpyxl 修改单元格内容
+- - '####'
+  - 编辑行和列尺寸
+- - '####'
+  - 应用和更改格式
+- - '####'
+  - 实现 Excel 公式
+- - '###'
+  - 自动化任务
+- - '####'
+  - 使用 Python 编写宏
+- - '####'
+  - 使用 Python 进行任务调度
+- - '####'
+  - 自动化 Excel 报告
+- - '####'
+  - 智能通知
+- - '###'
+  - 故障排除与解决方案
+- - '####'
+  - 处理导入错误
+- - '####'
+  - 排查 Excel 文件未找到问题
+- - '####'
+  - 处理自动化错误
+- - '####'
+  - 调试 Python 脚本
+- - '##'
+  - 示例代码
+- - '###'
+  - 处理格式问题
+- - '##'
+  - 第六章：深入 Python 与 Excel
+- - '###'
+  - 处理不同类型的数据
+- - '####'
+  - 文本类别：字符串及其领域
+- - '####'
+  - 日期与时间的编年史
+- - '####'
+  - 布尔值的舞蹈
+- - '####'
+  - 在 Excel 中集成 Python 脚本
+- - '###'
+  - 使用 XLWings 连接 Python 与 Excel
+- - '####'
+  - XLWings 的炼金术
+- - '####'
+  - 异常处理
+- - '#####'
+  - Python 与 Excel 异常处理的交汇点
+- - '###'
+  - 高级自动化示例
+- - '####'
+  - Practical Example of Financial Forecasting
+- - '####'
+  - 自动化数据清洗与预处理
+- - '#####'
+  - 数据清洗的实际示例
+- - '#####'
+  - 用均值替换 NaN 值
+- - '###'
+  - 调试 Python 脚本
+- - '####'
+  - 使用 pdb 调试 Excel 数据处理脚本
+- - '#####'
+  - 在这里，我们将销售额与一个阈值进行比较
+- - '###'
+  - 使用 Python 和 Excel 进行数据分析简介
+- - '####'
+  - 使用 Pandas 进行数据分析
+- - '#####'
+  - 加载 Excel 文件
+- - '#####'
+  - 使用 pandas 分析数据
+- - '#####'
+  - 将结果集成回 Excel
+- - '####'
+  - 描述性统计
+- - '#####'
+  - Import requisite Python libraries
+- - '#####'
+  - Load data in Excel file
+- - '#####'
+  - Compute Descriptive Statistics
+- - '#####'
+  - Transfer results back to Excel file
+- - '###'
+  - 数据可视化
+- - '####'
+  - Import Python Libraries
+- - '####'
+  - Load data from an Excel file
+- - '####'
+  - Group the data by Product, calculate the total sales
+- - '####'
+  - Create a Bar chart of the Sales
+- - '###'
+  - 定量数据分析
+- - '####'
+  - 导入库
+- - '####'
+  - 从 Excel 加载数据
+- - '####'
+  - 计算销售额的均值和标准差
+- - '####'
+  - 查找销售额高于平均水平的产品
+- - '####'
+  - 定性数据分析
+- - '#####'
+  - Import Library
+- - '#####'
+  - Load Text Data from Excel
+- - '#####'
+  - Define function to calculate sentiment
+- - '#####'
+  - Apply function to reviews
+- - '##'
+  - 第 8 章：高级数据分析
+- - '###'
+  - 多变量分析
+- - '####'
+  - Import Libraries
+- - '####'
+  - Load Excel Data
+- - '####'
+  - Instantiate PCA with 2 Components
+- - '####'
+  - Fit and Transform Data
+- - '####'
+  - Create New DataFrame with Transformed Data
+- - '###'
+  - 假设检验
+- - '####'
+  - Import Libraries
+- - '####'
+  - Load Excel Data
+- - '####'
+  - Perform One-Sample T-Test
+- - '###'
+  - 机器学习基础
+- - '####'
+  - Import Libraries
+- - '####'
+  - Load Excel Data
+- - '####'
+  - Splitting Data
+- - '####'
+  - Initialize and Train Model
+- - '####'
+  - Evaluate Model
+- - '###'
+  - 数据分析案例研究
+- - '####'
+  - Python 脚本：信用风险预测建模
+- - '#####'
+  - 贷款数据
+- - '#####'
+  - 特征变量和目标变量
+- - '#####'
+  - 训练集-测试集划分
+- - '#####'
+  - 随机森林模型
+- - '#####'
+  - 将预测结果保存到 Excel
+- - '###'
+  - 高级分析技巧与窍门
+- - '####'
+  - Python 代码：使用 Pandas 处理大数据
+- - '#####'
+  - 加载大数据
+- - '#####'
+  - 执行操作
+- - '#####'
+  - 导出到 Excel
+- - '####'
+  - Python 代码：创建数据透视表
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 数据透视表
+- - '#####'
+  - 写入 Excel
+- - '###'
+  - 数据清洗简介
+- - '####'
+  - 'Python Code: Detecting Missing Values'
+- - '#####'
+  - Load data
+- - '#####'
+  - Detect missing values
+- - '#####'
+  - View DataFrame with Boolean values indicating missing data
+- - '####'
+  - 'Python Code: Replacing Missing Values'
+- - '#####'
+  - Load data
+- - '#####'
+  - Flexibly replace missing values
+- - '#####'
+  - View cleaned data
+- - '###'
+  - 缺失数据处理
+- - '####'
+  - 'Python Code: Finding Missing Data'
+- - '#####'
+  - Load survey data
+- - '#####'
+  - Detect missing values
+- - '#####'
+  - Display the number of missing values in each column
+- - '####'
+  - 'Python Code: Imputing with Mean'
+- - '#####'
+  - Load survey data
+- - '#####'
+  - Replace missing values with the mean
+- - '#####'
+  - Display cleaned data
+- - '###'
+  - 异常值处理
+- - '####'
+  - 'Python Code: Detecting Outliers using Z-score'
+- - '#####'
+  - Load financial data
+- - '#####'
+  - Calculate Z-scores
+- - '#####'
+  - Find outliers
+- - '#####'
+  - Display the outliers
+- - '####'
+  - 'Python Code: Handling Outliers by Binning'
+- - '#####'
+  - Convert Age to string type
+- - '###'
+  - 数据转换
+- - '####'
+  - 'Python Code: Currency Conversion'
+- - '#####'
+  - Load the dataset
+- - '#####'
+  - Conversion rates
+- - '#####'
+  - Convert to USD
+- - '####'
+  - 'Python Code: Data Transformation using z-score standardization'
+- - '#####'
+  - Compute z-scores
+- - '###'
+  - 为分析准备数据
+- - '####'
+  - 'Python Code: Data Preparation using scikit-learn library'
+- - '#####'
+  - Splitting data into training and test sets
+- - '####'
+  - 'Python Code: Dimensionality Reduction: PCA example'
+- - '#####'
+  - Apply PCA
+- - '##'
+  - 第 10 章：使用 Python 自动化 Excel 任务
+- - '###'
+  - 自动化基础
+- - '####'
+  - 'Python Code: Automating Data Analysis with Pandas'
+- - '#####'
+  - Loading the data
+- - '#####'
+  - Automate descriptive statistics generation
+- - '###'
+  - 自动化任务的实际示例
+- - '####'
+  - Python code to handle missing data
+- - '#####'
+  - Loading the data
+- - '#####'
+  - Fill missing values with the mean of the column
+- - '####'
+  - Python code to merge excel files
+- - '####'
+  - Python Code to refresh excel charts
+- - '#####'
+  - load excel file
+- - '###'
+  - 调度自动化任务
+- - '####'
+  - Python Code to Automate Data Updates
+- - '####'
+  - Python Code to Schedule Email
+- - '####'
+  - 3. 执行定期数据备份
+- - '#####'
+  - Python Code to Perform Data Backup
+- - '###'
+  - 自动化任务故障排除
+- - '####'
+  - 1. 遵守任务计划
+- - '####'
+  - 2. 未处理的异常
+- - '#####'
+  - Python Code to Handle Exceptions
+- - '####'
+  - 3. 环境不一致
+- - '####'
+  - 4. 自动化前彻底测试
+- - '####'
+  - 5. 日志记录和异常通知
+- - '#####'
+  - Python Code to Send Automated Email upon Exception
+- - '###'
+  - Excel 与 Python 自动化最佳实践
+- - '####'
+  - 1. 模块化您的代码
+- - '#####'
+  - Modular Python Code
+- - '####'
+  - 2. 使用版本控制
+- - '####'
+  - 3. 采用错误处理和日志记录
+- - '####'
+  - 4. 考虑可扩展性和可维护性
+- - '####'
+  - 5. 循序渐进地实现自动化
+- - '####'
+  - 6. 为你的代码编写文档
+- - '#####'
+  - Correct way to comment code
+- - '####'
+  - 7. 主动进行代码审查
+- - '##'
+  - 第 11 章：真实项目
+- - '###'
+  - 定制财务仪表板
+- - '####'
+  - Read the data
+- - '####'
+  - Concatenate datasets
+- - '####'
+  - Calculate the KPIs
+- - '####'
+  - Write the KPIs to our dashboard
+- - '###'
+  - 自动化报告生成
+- - '####'
+  - Reading the data
+- - '####'
+  - Filtering the data for a department
+- - '####'
+  - Summarizing the data
+- - '####'
+  - Load workbook
+- - '####'
+  - Add a bar chart for department A
+- - '####'
+  - Save it
+- - '###'
+  - 数据抓取与分析
+- - '####'
+  - Making a GET request
+- - '####'
+  - Parsing HTML content
+- - '####'
+  - Finding specific element
+- - '####'
+  - Writing the data
+- - '###'
+  - 小节 11.4b：库存管理系统（480 字）
+- - '####'
+  - Scraping data
+- - '####'
+  - Data cleaning
+- - '####'
+  - Importing pandas and openpyxl
+- - '####'
+  - Create some data
+- - '####'
+  - Create a Pandas Excel writer using openpyxl as the engine.
+- - '####'
+  - Convert the dataframe to an XlsxWriter Excel object.
+- - '####'
+  - Close the Pandas Excel writer and output the Excel file.
+- - '####'
+  - Schedule the job every day at 08:00.
+- - '###'
+  - 客户数据管理
+- - '####'
+  - Scrape customer data
+- - '####'
+  - Data Cleaning
+- - '####'
+  - Transfer data to Excel
+- - '####'
+  - Write DataFrame to Excel
+- - '####'
+  - Save the excel
+- - '####'
+  - Schedule the job every day at 08:00
+- - '##'
+  - 第 12 章：总结与展望
+- - '###'
+  - 你学到了什么
+- - '###'
+  - 进一步学习的资源
+- - '####'
+  - 像 GitHub 或 GitLab 这样的平台上的开源项目，为应用 Python 和 Excel 提供了独特的视角。参与这些项目可以加深你对 Python
+    和 Excel 协同工作的理解，并提升实际操作能力。
+- - '###'
+  - Python 与 Excel 社区
+- - '###'
+  - Python 与 Excel 在就业市场
+- - '###'
+  - 结语：Python 与 Excel 结合的力量
