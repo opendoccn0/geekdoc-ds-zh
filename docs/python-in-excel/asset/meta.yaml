@@ -1,0 +1,711 @@
+name: Python in Excel
+name_cn: Excel 中的 Python
+slug: python-in-excel
+toc:
+- - '#'
+  - Excel 中的 Python
+- - '##'
+  - 商标
+- - '##'
+  - 警告与免责声明
+- - '##'
+  - 致谢
+- - '##'
+  - 献词
+- - '##'
+  - 内容概览
+- - '##'
+  - 目录
+- - '##'
+  - 第 3 章 Excel 中的 Python
+- - '##'
+  - 第 4 章 使用 Python 编辑器
+- - '##'
+  - 第 5 章 AI 与 Copilot 简介
+- - '##'
+  - 第 6 章 在 Excel 中结合使用 Copilot 与 Python
+- - '##'
+  - 第 7 章 在 Excel 中结合使用 Copilot、Power Query 与 Python
+- - '##'
+  - 后记
+- - '##'
+  - 索引
+- - '##'
+  - 致谢
+- - '##'
+  - 关于作者
+- - '##'
+  - 引言
+- - '###'
+  - 本书适合谁
+- - '###'
+  - 本书的组织结构
+- - '####'
+  - 第 1 章：Python 与 Excel 中的 Python 简介
+- - '####'
+  - 第 2 章：认识 Excel 中的 Python
+- - '####'
+  - 第 3 章：使用 Python 库
+- - '####'
+  - 第 4 章：使用 Python 编辑器
+- - '####'
+  - 第 5 章：AI 与 Copilot 简介
+- - '####'
+  - 第 6 章：在 Excel 中将 Copilot 与 Python 结合使用
+- - '#'
+  - 第 1 章：Python 与 Excel 中的 Python 简介
+- - '##'
+  - 第 7 章：在 Excel 中结合使用 Copilot、Power Query 连接器与 Python
+- - '##'
+  - 后记
+- - '##'
+  - 关于配套内容
+- - '##'
+  - 系统要求
+- - '##'
+  - 勘误、更新和书籍支持
+- - '##'
+  - Python 与 Excel 中的 Python 简介
+- - '###'
+  - Python 的历史和关键特性
+- - '##'
+  - 领会 Python 的关键特性
+- - '##'
+  - 使用 Excel 进行数据分析
+- - '##'
+  - 集成 Python 和 Excel
+- - '####'
+  - 初体验 Copilot
+- - '###'
+  - 总结
+- - '##'
+  - 第 2 章
+- - '##'
+  - 了解 Excel 中的 Python
+- - '#'
+  - 识别 Python in Excel 错误代码
+- - '##'
+  - 访问 Python in Excel
+- - '###'
+  - 使用 Python in Excel 的标准版
+- - '###'
+  - 升级到 Python in Excel 附加许可证
+- - '###'
+  - 解读标准 Python in Excel 中的许可证消息
+- - '##'
+  - 开始使用 Python in Excel
+- - '###'
+  - 单击插入 Python 按钮
+- - '####'
+  - 直接在单元格中输入 Python
+- - '####'
+  - 使用 Python 编辑器
+- - '###'
+  - 在 Excel 中输入 Python 代码
+- - '####'
+  - 尝试一个示例：“Hello World”
+- - '####'
+  - 使用注释
+- - '####'
+  - 初步了解 Excel 中的 Python 错误
+- - '####'
+  - 了解变量
+- - '####'
+  - 理解计算顺序
+- - '####'
+  - 输入列表
+- - '###'
+  - 预加载 Python 库的快速预览
+- - '###'
+  - 使用 NumPy 库定义数组
+- - '####'
+  - 在 Python 中添加换行符
+- - '####'
+  - 查看数组的属性
+- - '####'
+  - 尝试数组示例
+- - '###'
+  - 访问 Excel 实体
+- - '####'
+  - 使用 Python `xl()` 函数提取 Excel 数据
+- - '####'
+  - 处理单元格
+- - '#####'
+  - 使用连续区域
+- - '#####'
+  - 引用 DataFrame
+- - '#####'
+  - 执行 Python 计算
+- - '######'
+  - 选择部分计算选项
+- - '######'
+  - 手动计算
+- - '###'
+  - 使用命名区域标识单元格
+- - '###'
+  - 了解在 Python in Excel 中使用命名区域的限制
+- - '###'
+  - 在 Excel 表中存储数据
+- - '#####'
+  - 引用 Excel 表格
+- - '#####'
+  - 引用动态数组
+- - '#####'
+  - 访问 Power Query 查询中的数据
+- - '#####'
+  - 引用 DataFrame 的元素
+- - '####'
+  - 解决 Excel 实体挑战
+- - '###'
+  - 了解 Excel 中的 Python 错误代码
+- - '####'
+  - '`#PYTHON!`'
+- - '#####'
+  - Help on This Error
+- - '#####'
+  - Show Error Message
+- - '#####'
+  - Show Calculation Steps
+- - '#####'
+  - Edit in Python Editor
+- - '#####'
+  - Ignore Error
+- - '#####'
+  - Edit in Formula Bar
+- - '#####'
+  - Error Checking Options
+- - '####'
+  - '`#BLOCKED!`'
+- - '#####'
+  - 允许连接体验
+- - '#####'
+  - 计算资源错误
+- - '#####'
+  - 连接限制已超出
+- - '#####'
+  - 每日配额已超出
+- - '#####'
+  - 限制已超出
+- - '#####'
+  - 登录失败
+- - '#####'
+  - 不支持
+- - '#####'
+  - Python 函数已禁用
+- - '####'
+  - '`#BUSY!`'
+- - '####'
+  - '`#CALC!`'
+- - '####'
+  - '`#CONNECT!`'
+- - '#####'
+  - 服务不可用
+- - '#####'
+  - 资源不可用
+- - '#####'
+  - 无法上传
+- - '####'
+  - '`#SPILL!`'
+- - '####'
+  - '`#TIMEOUT!`'
+- - '#####'
+  - 公式超时
+- - '#####'
+  - Python 公式超时
+- - '####'
+  - '`#UNKNOWN!`'
+- - '####'
+  - '`#FIELD!`'
+- - '###'
+  - 使用 Python 对象进阶
+- - '####'
+  - 重新审视变量
+- - '####'
+  - 在字符串中存储数据
+- - '####'
+  - 使用数字类型存储数字
+- - '#####'
+  - 使用小数简化
+- - '#####'
+  - 创建和使用复数
+- - '####'
+  - 使用布尔值表示 `True/False` 值
+- - '####'
+  - 使用索引提取部分字符串
+- - '###'
+  - 存储和使用日期
+- - '###'
+  - 创建和使用字典
+- - '####'
+  - 使用元组防止意外修改
+- - '####'
+  - 使用集合查找列表中的唯一值
+- - '#####'
+  - 使用条件表达式
+- - '####'
+  - 使用循环进行计数
+- - '###'
+  - 创建你自己的 Python 函数
+- - '###'
+  - 总结
+- - '##'
+  - 第 3 章
+- - '##'
+  - 使用 Python 库
+- - '###'
+  - 什么是 Python 库？
+- - '###'
+  - 在 Excel 中的 Python 中使用预加载的库
+- - '####'
+  - pandas
+- - '##'
+  - 参数说明
+- - '##'
+  - '`mean()` 函数语法'
+- - '##'
+  - 可能的参数
+- - '##'
+  - 示例说明
+- - '###'
+  - NumPy
+- - '####'
+  - 使用 NumPy 重塑 ndarrays
+- - '##'
+  - Matplotlib
+- - '###'
+  - 条形图示例
+- - '#####'
+  - 箱线图示例
+- - '#####'
+  - 小提琴图示例
+- - '####'
+  - seaborn
+- - '###'
+  - statsmodels
+- - '###'
+  - Microsoft 推荐的 Python 库
+- - '#'
+  - 轻松遍历解析树（父节点、兄弟节点、后代节点）
+- - '###'
+  - 连续频带信号分析
+- - '#####'
+  - 推荐 Python 库的许可
+- - '###'
+  - Python 库许可证
+- - '###'
+  - 总结
+- - '##'
+  - 第 4 章
+- - '##'
+  - 使用 Python 编辑器
+- - '###'
+  - Python 编辑器的简要历史
+- - '###'
+  - 使用 Python 编辑器
+- - '###'
+  - 了解 Python 编辑器
+- - '###'
+  - 探索 Python 编辑器显示选项
+- - '###'
+  - 在 Python 编辑器中输入代码
+- - '###'
+  - 使用 Python 编辑器功能创建代码
+- - '###'
+  - 总结
+- - '##'
+  - 第 5 章：人工智能与 Copilot 简介
+- - '###'
+  - 学习 AI 如何帮助你
+- - '###'
+  - 探索人工智能的演变
+- - '###'
+  - 理解人工智能的类型
+- - '####'
+  - 弱人工智能
+- - '####'
+  - 强人工智能
+- - '####'
+  - 判别式、预测式和生成式人工智能
+- - '#####'
+  - 自然语言处理
+- - '##'
+  - 为 AI 创建有效提示词的技巧
+- - '###'
+  - 聊天机器人
+- - '####'
+  - 聊天机器人回复的潜在问题
+- - '####'
+  - ChatGPT 的功能
+- - '###'
+  - 了解 Microsoft Copilot
+- - '####'
+  - 在 Excel 中启用 Copilot
+- - '####'
+  - 在 Copilot 的帮助下探索数据
+- - '#####'
+  - 了解 Copilot 的数据要求
+- - '#####'
+  - 熟悉 Copilot 窗格
+- - '#####'
+  - 制定有针对性的提示
+- - '###'
+  - 使用 Copilot 协助业务任务
+- - '####'
+  - 使用 Copilot 为财务报告创建可视化
+- - '####'
+  - 使用 Copilot 跟踪项目
+- - '####'
+  - 使用 Copilot 进行决策
+- - '###'
+  - 总结
+- - '##'
+  - 第六章：在 Excel 中结合使用 Copilot 与 Python
+- - '###'
+  - Python in Excel 与 Copilot 的融合
+- - '###'
+  - 使用 Copilot 与 Python in Excel 执行高级分析
+- - '###'
+  - 从 Copilot 高级分析中获得最佳结果
+- - '###'
+  - 使用 Copilot 高级分析的快速模式
+- - '#'
+  - Convert Transaction Date to month for trend analysis
+- - '#'
+  - Aggregate sales by product and month
+- - '#'
+  - Plot sales trends for each product
+- - '####'
+  - 使用 Copilot 高级分析的“深入思考”模式
+- - '#'
+  - 'Step 1: Data Quality & Preprocessing'
+- - '#'
+  - Check for missing values and data types
+- - '#'
+  - Check for unique values in categorical columns
+- - '#'
+  - Ensure Transaction Date is datetime
+- - '#'
+  - Output summary
+- - '#'
+  - Aggregate monthly sales
+- - '#'
+  - Calculate 3-month moving average
+- - '#'
+  - Plot overall monthly sales and moving average
+- - '#'
+  - Group sales by Year, Quarter, and Month
+- - '#'
+  - Pivot for easier comparison
+- - '#'
+  - Show both tables for review
+- - '#'
+  - Group sales by Year and Quarter
+- - '#'
+  - Pivot for easier comparison
+- - '#'
+  - Show table for review
+- - '#'
+  - Group sales by Year and Month
+- - '#'
+  - Pivot for easier comparison
+- - '#'
+  - Show table for review
+- - '###'
+  - 基于计划销售额和实际销售额计算预测
+- - '####'
+  - 移动 Copilot 生成的 Python 洞察
+- - '#####'
+  - 将 Python 单元格复制到另一个工作表
+- - '#####'
+  - 将 Python 代码复制到新单元格
+- - '#'
+  - Plot Planned Sales and Actual Sales, fit linear model, and predict for July
+- - '#'
+  - Prepare data
+- - '#'
+  - Fit linear regression
+- - '#'
+  - Predict for July
+- - '#'
+  - Plot
+- - '####'
+  - 使用 Copilot 修改结果
+- - '#####'
+  - 访问 Copilot 聊天记录
+- - '#####'
+  - 继续分析预测示例中的数据
+- - '###'
+  - 使用汽车销售数据获取洞察并创建仪表板
+- - '####'
+  - 向 Copilot 询问数据概览
+- - '#'
+  - 1\. Total sales and commissions by salesperson
+- - '#'
+  - 2\. Monthly sales trends
+- - '#'
+  - 3\. Most sold car makes and models
+- - '#'
+  - 4\. Distribution of commission rates and earned commissions
+- - '#'
+  - Output all summaries as a dictionary for review
+- - '#'
+  - 2\. Monthly sales trends
+- - '####'
+  - 格式化列名
+- - '#'
+  - 'Function to update column names: replace underscores with spaces and convert
+    to sentence case'
+- - '#'
+  - Apply to all three DataFrames
+- - '#'
+  - 5\. 更新列名的函数：将下划线替换为空格并转换为句首字母大写
+- - '#'
+  - 应用于三个 DataFrame
+- - '####'
+  - 探究数据关系
+- - '#'
+  - 准备回归数据
+- - '#'
+  - 训练线性回归模型
+- - '#'
+  - 预测并计算 R 平方
+- - '#'
+  - 输出模型系数和 R 平方
+- - '#####'
+  - 创建一个简单的仪表板
+- - '###'
+  - 总结
+- - '##'
+  - 第 7 章：在 Excel 中结合使用 Copilot、Power Query 和 Python
+- - '###'
+  - 尝试在 Excel 中的 Python 中使用外部数据
+- - '###'
+  - 了解 Power Query
+- - '###'
+  - 允许 Power Query 为你执行转换
+- - '###'
+  - 使用“视图”选项卡检查数据质量
+- - '###'
+  - 检测和修复错误
+- - '###'
+  - 为 Excel 中的 Python 准备数据
+- - '#####'
+  - 使用分组依据计算数据行数
+- - '#####'
+  - 使用筛选器减少数据集
+- - '####'
+  - 在查询和 Excel 之间创建连接
+- - '###'
+  - 将汽车销售数据提取到 Excel 中的 Python
+- - '####'
+  - 要求 Copilot 将 Excel 中的 Python 与 Power Query 查询连接起来
+- - '####'
+  - 创建 DataFrame 以访问 Power Query 查询
+- - '####'
+  - 要求 Copilot 分析汽车销售数据
+- - '###'
+  - 使用 OData 服务访问 Northwind 数据
+- - '####'
+  - 从同一个 OData 源创建另一个仅连接查询
+- - '###'
+  - 在 Power Query 与 Excel 中的 Python 之间执行转换
+- - '###'
+  - 使用 Power Query 合并 Northwind 数据
+- - '####'
+  - 在 Excel 中使用 Python 合并 Northwind 数据
+- - '#'
+  - Merge df_nw_products with df_nw_categories on 'CategoryID'
+- - '#'
+  - Bar chart for products per category
+- - '#'
+  - Pivot for heatmap
+- - '#'
+  - Heatmap for products by category and supplier
+- - '####'
+  - 从 Copilot 的分析创建 Northwind 仪表板
+- - '###'
+  - 使用 Copilot、Excel 中的 Python 和 Power Query 清理 Kaggle Adventure Works 数据
+- - '#'
+  - Standardize column names
+- - '#'
+  - Remove duplicate rows
+- - '#'
+  - Check and handle missing values (simple fill or drop, depending on context)
+- - '#'
+  - For columns with all missing values, drop them
+- - '#'
+  - For columns with some missing values, fill with appropriate value (mean for numeric,
+    mode for
+- - '#'
+  - Split the single column into separate columns using tab as the delimiter
+- - '#'
+  - Use the first row as header, then drop it from the data
+- - '#'
+  - Show the cleaned and properly structured DataFrame
+- - '#'
+  - Standardize column names
+- - '#'
+  - Remove duplicate rows
+- - '#'
+  - Check and handle missing values (simple fill or drop, depending on context)
+- - '#'
+  - For columns with all missing values, drop them
+- - '#'
+  - For columns with some missing values, fill with appropriate value (mean for numeric,
+    mode for
+- - '#'
+  - Split the single column into separate columns using tab as the delimiter
+- - '#'
+  - Use the first row as header, then drop it from the data
+- - '#'
+  - Convert 'OrderDate' from Excel serial to datetime
+- - '#'
+  - 'Clean ''Sales'' values: remove $ and commas, convert to float'
+- - '#'
+  - Preview cleaned columns
+- - '###'
+  - 总结
+- - '##'
+  - 尾声
+- - '##'
+  - 索引
+- - '###'
+  - 数字
+- - '###'
+  - 符号
+- - '###'
+  - A
+- - '###'
+  - B
+- - '###'
+  - C
+- - '#'
+  - '*CALC! 错误代码，出现于*，95–96'
+- - '#'
+  - 立即计算选项，59
+- - '#'
+  - 计算选项，58–61
+- - '#'
+  - 计算顺序，27
+- - '#'
+  - 汽车销售数据。*另请参阅* 数据
+- - '#'
+  - '`car_sales_data 查询`'
+- - '#'
+  - '`Car_Sales_Data` 工作表，252，266'
+- - '#'
+  - '`car_sales_data.csv` 文件，271'
+- - '#'
+  - 大小写敏感性，20，26
+- - '#'
+  - 单元格引用，使用单元格引用识别 Python 单元格，57
+- - '#'
+  - 单元格。*另请参阅* Python 单元格
+- - '#'
+  - 具有命名区域的单元格，61–64
+- - '#'
+  - 图表，在 Copilot 窗格中返回，215。*另请参阅* 数据透视图可视化；推荐的图表
+- - '#'
+  - 聊天机器人响应，潜在问题，192
+- - '#'
+  - 聊天机器人
+- - '#'
+  - ChatGPT
+- - '#'
+  - 清理和拆分 DataFrame，322
+- - '#'
+  - 清理数据，133。*另请参阅* pandas 预加载库
+- - '#'
+  - 关闭并加载下拉菜单，76
+- - '#'
+  - 代码，开始新行，22
+- - '#'
+  - 编程语言，4–5。*另请参阅* Python 代码
+- - '#'
+  - 协作与共享，329–330
+- - '#'
+  - 颜色，在 Python 代码中使用，178
+- - '#'
+  - 列名，格式化，257–259
+- - '#'
+  - 列
+- - '#'
+  - 逗号分隔符（`,`），与变量一起使用，109
+- - '#'
+  - 命令，识别，23
+- - '#'
+  - 逗号，用于跳过参数，136
+- - '#'
+  - 注释，使用，22
+- - '#'
+  - 配套内容，xix
+- - '#'
+  - 已完成文件，xix
+- - '#'
+  - 复数，112–113。*另请参阅* 数字
+- - '#'
+  - 条件表达式，125
+- - '#'
+  - '`#CONNECT!` 错误代码'
+- - '#'
+  - 连接体验，关闭，93
+- - '#'
+  - 仅连接查询。*另请参阅* Power Query 查询；查询
+- - '#'
+  - 上下文菜单，在 Python 编辑器中打开，183
+- - '#'
+  - 连续区域，50–54
+- - '#'
+  - Copilot
+- - '#'
+  - Copilot 高级分析，获得最佳结果，224–225
+- - '#'
+  - Copilot 和 Excel 中的 Python。*另请参阅* Excel 中的 Python
+- - '#'
+  - Copilot 应用技能窗格，8
+- - '###'
+  - D
+- - '###'
+  - E
+- - '###'
+  - F
+- - '###'
+  - G
+- - '###'
+  - H
+- - '###'
+  - I
+- - '###'
+  - J
+- - '###'
+  - K
+- - '###'
+  - L
+- - '###'
+  - M
+- - '###'
+  - N
+- - '###'
+  - O
+- - '###'
+  - P
+- - '###'
+  - Q
+- - '###'
+  - R
+- - '###'
+  - R
+- - '###'
+  - S
+- - '###'
+  - T
+- - '###'
+  - U
+- - '###'
+  - V
+- - '###'
+  - W
+- - '###'
+  - X
+- - '###'
+  - Z
