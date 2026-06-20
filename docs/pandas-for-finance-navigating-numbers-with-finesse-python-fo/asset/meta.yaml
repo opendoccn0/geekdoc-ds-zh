@@ -1,0 +1,567 @@
+name: Pandas for Finance： Navigating Numbers with Finesse (Python for Finance Book
+  4)
+name_cn: 金融的 Pandas：数字精妙导航（Python 金融系列 第4册）
+slug: pandas-for-finance-navigating-numbers-with-finesse-python-fo
+toc:
+- - '#'
+  - Pandas 金融应用：精妙驾驭数字
+- - '##'
+  - 目录
+- - '##'
+  - 第 1 章：Pandas 与金融简介
+- - '###'
+  - Python 在金融领域的演进
+- - '###'
+  - 数据处理在金融中的重要性
+- - '###'
+  - Pandas 库概述
+- - '###'
+  - 使 Pandas 成为金融分析理想选择的关键特性
+- - '##'
+  - 第 2 章：基本数据结构：Series 与 DataFrame
+- - '###'
+  - Series 简介：类一维数组结构
+- - '###'
+  - Pandas 数据结构详解
+- - '####'
+  - Series：一维标签数组
+- - '####'
+  - DataFrame：二维数组，金融数据分析的主力
+- - '####'
+  - 如何创建和操作这些结构
+- - '###'
+  - 读写数据：CSV、Excel、SQL 等
+- - '####'
+  - 读取 CSV 文件
+- - '####'
+  - 读取 Excel 文件
+- - '####'
+  - 读取 SQL 数据库
+- - '###'
+  - 金融领域的核心 DataFrame 操作
+- - '####'
+  - 创建 DataFrame
+- - '####'
+  - 索引
+- - '####'
+  - 处理缺失数据
+- - '####'
+  - 应用函数
+- - '####'
+  - 排序
+- - '####'
+  - 分组
+- - '####'
+  - 连接与合并
+- - '####'
+  - 可视化
+- - '##'
+  - 第 3 章：使用 Pandas 进行时间序列分析
+- - '###'
+  - 时间作为金融分析的关键因素
+- - '####'
+  - Pandas 中的日期和时间数据类型
+- - '####'
+  - 时间序列特定函数：resample、shift 和 rolling
+- - '###'
+  - 理解并准确使用时间序列函数
+- - '####'
+  - 处理时区和夏令时
+- - '#####'
+  - 1. 时区
+- - '#####'
+  - 2. 夏令时
+- - '###'
+  - 美国东部时区的夏令时转换
+- - '###'
+  - 转换为美国东部时间
+- - '###'
+  - 实际应用：随时间推移的股票价格分析
+- - '####'
+  - 定义数据的时间范围
+- - '####'
+  - 从雅虎财经获取数据
+- - '####'
+  - 计算每日回报率
+- - '####'
+  - 计算波动率
+- - '##'
+  - 第 4 章：高级数据操作技巧
+- - '###'
+  - 分组与聚合数据以生成金融摘要
+- - '####'
+  - 假设 df 是你的 DataFrame，'Company_Name' 和 'Closing_Price' 是列名
+- - '####'
+  - 这将提供每家公司的平均收盘价
+- - '####'
+  - 按多列分组：'Company_Name' 和 'Date'
+- - '####'
+  - 计算每个公司每天的最高收盘价
+- - '####'
+  - 使用 agg() 计算每个分组的多个统计量
+- - '###'
+  - 处理缺失数据：插值与回填技术
+- - '####'
+  - 检查缺失数据
+- - '####'
+  - 使用前向填充填充缺失值
+- - '####'
+  - 使用后向填充填充缺失值
+- - '####'
+  - 使用线性插值填充缺失值
+- - '####'
+  - 使用二次插值填充缺失值
+- - '####'
+  - 使用时间插值填充时间序列数据的缺失值（需要 DateTime 索引）
+- - '###'
+  - 合并、连接和拼接金融数据集
+- - '####'
+  - 沿特定轴拼接 pandas 对象，可选集合逻辑
+- - '####'
+  - 在公共列上合并 pandas 数据框
+- - '####'
+  - 使用不同索引连接 pandas 数据框
+- - '###'
+  - 金融中的数据透视表与交叉表
+- - '####'
+  - 在 pandas 中创建数据透视表
+- - '####'
+  - 在 pandas 中创建交叉表
+- - '###'
+  - 窗口函数及其在金融指标中的应用
+- - '####'
+  - 在 pandas 中计算移动平均线。
+- - '####'
+  - 计算累计回报
+- - '##'
+  - 第 5 章：金融数据可视化
+- - '###'
+  - Matplotlib 和 Seaborn 简介
+- - '####'
+  - 导入必要的库
+- - '####'
+  - 使用 seaborn 创建基本直方图
+- - '###'
+  - 绘制基础金融图表：折线图、条形图和直方图
+- - '####'
+  - 折线图
+- - '#####'
+  - Import necessary libraries
+- - '#####'
+  - Declare the data
+- - '#####'
+  - Create a line chart
+- - '####'
+  - 条形图
+- - '#####'
+  - Import necessary libraries
+- - '#####'
+  - Declare the data
+- - '#####'
+  - Create a bar chart
+- - '####'
+  - 直方图
+- - '#####'
+  - Import necessary libraries
+- - '#####'
+  - Declare the data
+- - '#####'
+  - Create a histogram
+- - '###'
+  - 高级图表：K 线图、热力图和配对图
+- - '####'
+  - K 线图
+- - '#####'
+  - Install mplfinance, a library for drawing candlestick charts
+- - '#####'
+  - Import the library
+- - '#####'
+  - Set the date as the index
+- - '#####'
+  - Draw the candlestick chart
+- - '####'
+  - 热力图
+- - '#####'
+  - Import necessary library
+- - '#####'
+  - Compute the correlation matrix from pandas DataFrame
+- - '#####'
+  - Create a heatmap
+- - '####'
+  - 配对图
+- - '#####'
+  - Import necessary library
+- - '#####'
+  - Create a pair plot
+- - '###'
+  - 金融数据解读的可视化最佳实践
+- - '###'
+  - 从你的信息和受众出发
+- - '###'
+  - 简洁是关键
+- - '###'
+  - 美观且准确
+- - '###'
+  - 以真实比例呈现数据
+- - '###'
+  - 时间序列数据应绘制为时间序列图
+- - '###'
+  - 为你的数据选择合适的图表
+- - '####'
+  - Import necessary libraries
+- - '####'
+  - Load the data - replace 'stock_data.csv' with your file
+- - '####'
+  - Create a line plot
+- - '###'
+  - 创建交互式可视化以获得更动态的视角
+- - '####'
+  - 交互性的魅力
+- - '####'
+  - 选择合适的工具
+- - '####'
+  - 最佳实践与示例
+- - '#####'
+  - Import plotly library
+- - '#####'
+  - Load your data - replace 'stock_data.csv' with your file
+- - '#####'
+  - Create a Candlestick plot
+- - '##'
+  - 第 6 章：使用 Pandas 进行真实世界的金融项目
+- - '###'
+  - 投资组合分析：资产相关性与风险回报概况
+- - '####'
+  - 更聪明地投资：投资组合分析指南
+- - '####'
+  - 投资的阴阳两面：风险与回报
+- - '#####'
+  - Calculate daily returns
+- - '#####'
+  - Annualized returns
+- - '#####'
+  - Annualized risk
+- - '####'
+  - 相关性及其对投资组合的影响
+- - '#####'
+  - 计算相关性
+- - '###'
+  - 金融投资组合与有效前沿
+- - '###'
+  - 算法交易策略回测
+- - '####'
+  - 背景设定：算法交易成为焦点
+- - '####'
+  - 解码回测：使用 Pandas 进行策略测试
+- - '#####'
+  - 计算短期简单移动平均线
+- - '#####'
+  - 计算长期简单移动平均线
+- - '#####'
+  - 创建一个'Signal'列，如果 50 日 SMA 大于 200 日 SMA，则 Signal 为 1，否则为-1。
+- - '#####'
+  - 计算策略回报
+- - '####'
+  - 引导你进行回测：评估策略表现
+- - '###'
+  - 使用 Pandas 进行信用风险建模
+- - '####'
+  - 揭示信用风险：Pandas 角色的序幕
+- - '####'
+  - 揭开面纱：使用 Pandas 进行信用风险建模
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 数据预处理
+- - '#####'
+  - 数据分析
+- - '####'
+  - 深入信用风险：评分与预测建模
+- - '###'
+  - 使用移动平均线预测股票价格
+- - '####'
+  - 踏入市场水域：金融预测的必要性
+- - '###'
+  - 移动平均线概览：基础知识
+- - '###'
+  - 搭建舞台：探索 Pandas 与移动平均线
+- - '####'
+  - Download the data for a stock
+- - '####'
+  - Calculate the 20 days simple moving average
+- - '###'
+  - 从过去到未来：预测股票价格
+- - '####'
+  - Calculating short-term 20 days Simple Moving Average
+- - '####'
+  - Calculating long-term 200 days Simple Moving Average
+- - '####'
+  - detect a golden/death cross
+- - '###'
+  - 使用财务比率分析财务健康状况
+- - '####'
+  - 用比率导航财务格局
+- - '####'
+  - 解码财务比率：基础知识
+- - '####'
+  - Pandas 与财务比率：天作之合
+- - '#####'
+  - Download financial data for a company
+- - '#####'
+  - Calculate the Net Profit Margin
+- - '#####'
+  - Calculate the Current Ratio
+- - '#####'
+  - Calculate the Debt to Equity Ratio
+- - '#####'
+  - Calculate the Return on Assets
+- - '####'
+  - 将数字转化为故事
+- - '##'
+  - 第 7 章：高级金融主题：超越基础 Pandas
+- - '###'
+  - 量化金融简介及其与 Pandas 的相互作用
+- - '####'
+  - 拥抱量化金融：新时代的方法
+- - '###'
+  - Python Pandas：量化金融之旅中的核心助手
+- - '###'
+  - Pandas 实战：让量化金融概念生动起来
+- - '####'
+  - Download financial data for a company
+- - '####'
+  - Calculate the daily returns
+- - '####'
+  - Calculate the annualized average return.
+- - '####'
+  - Calculate the annualized standard deviation (volatility)
+- - '####'
+  - Assume a risk-free rate of 2%
+- - '####'
+  - Calculate Sharpe Ratio
+- - '###'
+  - 量化金融与 Pandas 的共生关系
+- - '###'
+  - 使用 Pandas 进行期权与期货分析
+- - '####'
+  - 探索期货与期权市场
+- - '####'
+  - Pandas：期权与期货分析的强大盟友
+- - '####'
+  - 使用 Pandas 分析期权定价：介绍 Black-Scholes 模型
+- - '#####'
+  - Apply the black_scholes function to each row in the dataframe
+- - '####'
+  - 使用 Pandas 分析期货合约
+- - '####'
+  - 更进一步
+- - '###'
+  - 用于金融预测的蒙特卡洛模拟
+- - '####'
+  - 进入蒙特卡洛的世界
+- - '###'
+  - 理解金融中的蒙特卡洛模拟
+- - '###'
+  - Pandas 如何促进蒙特卡洛模拟
+- - '###'
+  - 构建蒙特卡洛模拟：预测股票价格
+- - '####'
+  - Load historical data
+- - '####'
+  - Calculate the log returns
+- - '####'
+  - Calculate the mean return and volatility
+- - '####'
+  - Number of simulations, and trading days
+- - '####'
+  - Simulating thousands of possible future price scenarios
+- - '####'
+  - Plot a sample of the simulations
+- - '###'
+  - 使用 Pandas 与机器学习进行预测分析
+- - '####'
+  - 机器学习：现代金融不可或缺的一部分
+- - '####'
+  - 金融领域的机器学习方法：监督学习与无监督学习
+- - '####'
+  - Pandas 与机器学习：完美搭配
+- - '####'
+  - 深入探讨：使用 Pandas 和 SkLearn 进行预测分析
+- - '#####'
+  - Load dataset and parse dates
+- - '#####'
+  - Using pandas' shift function for calculating lag features
+- - '#####'
+  - Define features (X) and label (y)
+- - '#####'
+  - Split data into training and testing datasets
+- - '#####'
+  - Define the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Make predictions using test data
+- - '#####'
+  - Evaluate the model
+- - '####'
+  - Pandas 在金融与机器学习中的力量
+- - '###'
+  - 将 Pandas 与其他金融库集成
+- - '####'
+  - Pandas 与金融库的和谐协作
+- - '####'
+  - 增强 Pandas 在金融领域应用的库
+- - '#####'
+  - 1. NumPy
+- - '#####'
+  - 2. SciPy
+- - '#####'
+  - 3. Matplotlib
+- - '#####'
+  - 4. Statsmodels
+- - '#####'
+  - 5. Scikit-learn
+- - '####'
+  - 示例：使用 pandas、numpy 和 matplotlib 进行金融分析
+- - '#####'
+  - Load the financial dataset
+- - '#####'
+  - Compute the Log Returns using numpy
+- - '#####'
+  - Plot a histogram of Log Returns using matplotlib
+- - '####'
+  - 利用 Python 金融生态系统的力量
+- - '##'
+  - 第 8 章：最佳实践
+- - '###'
+  - 确保金融分析中的数据完整性
+- - '####'
+  - 为什么数据完整性很重要
+- - '####'
+  - 理解数据完整性的各个方面
+- - '####'
+  - 确保数据完整性的策略
+- - '#####'
+  - Removing missing values
+- - '#####'
+  - Replacing an inconsistent value
+- - '####'
+  - 将完整性构建到你的金融数据中
+- - '###'
+  - 优化代码性能：加速 Pandas
+- - '####'
+  - 对速度的需求
+- - '###'
+  - Pandas 代码优化技术
+- - '####'
+  - 1. 向量化
+- - '#####'
+  - 向量化操作
+- - '#####'
+  - 非向量化操作
+- - '####'
+  - 2. 使用高效的数据类型
+- - '#####'
+  - 将 object 数据类型转换为 category
+- - '####'
+  - 3. 利用内置函数和方法
+- - '#####'
+  - 使用 Pandas 的 apply 方法
+- - '####'
+  - 4. 减少 DataFrame 的内存占用
+- - '#####'
+  - 将 int64 向下转型为 int32
+- - '####'
+  - 5. 利用 Pandas 的多处理能力
+- - '###'
+  - 突破效率的界限
+- - '###'
+  - 使用 Pandas 进行金融建模时的常见错误
+- - '####'
+  - 更平坦的道路
+- - '####'
+  - 使用 Pandas 进行金融建模时的常见错误
+- - '#####'
+  - 1. 忽视检查数据类型
+- - '######'
+  - 检查数据类型
+- - '#####'
+  - 2. 忽略缺失或损坏的数据
+- - '######'
+  - 检查缺失值
+- - '#####'
+  - 3. 忽略索引错误
+- - '######'
+  - 使用 loc 和 iloc 访问第三行
+- - '#####'
+  - 4. 忽视时间序列数据的特殊性
+- - '######'
+  - 将字符串转换为 datetime 并设置时区
+- - '#####'
+  - 5. 未能验证模型
+- - '######'
+  - 回测一个简单的交易策略
+- - '#####'
+  - 6. 忽视性能优化
+- - '####'
+  - 坚持前行
+- - '###'
+  - 紧跟不断发展的 Pandas 和金融世界的资源
+- - '####'
+  - 持续学习的门户
+- - '####'
+  - 在线资源
+- - '#####'
+  - Pandas 官方文档
+- - '#####'
+  - 访问 Pandas 文档
+- - '#####'
+  - Stack Overflow 的 Pandas 标签
+- - '#####'
+  - 访问 Stack Overflow 的 Pandas 标签
+- - '#####'
+  - Towards Data Science 和 Medium
+- - '#####'
+  - 知名金融专业人士的博客
+- - '#####'
+  - GitHub 仓库
+- - '###'
+  - 社区与群组
+- - '####'
+  - Reddit：r/Python 和 r/pandas
+- - '####'
+  - LinkedIn 群组
+- - '####'
+  - MeetUps 和研讨会
+- - '###'
+  - 学习平台
+- - '####'
+  - Coursera 和 edX
+- - '####'
+  - DataCamp 和 Codecademy
+- - '#####'
+  - 继续你的旅程：高级课程与认证
+- - '###'
+  - 拥抱终身学习的挑战
+- - '###'
+  - 为何选择高级课程与认证？
+- - '###'
+  - 追求高级课程
+- - '####'
+  - 计算金融与金融计量经济学导论
+- - '####'
+  - 使用 Python、Excel 和 MATLAB 进行金融编程
+- - '####'
+  - Yves Hilpisch 的 Python 金融应用
+- - '###'
+  - 获取认证
+- - '####'
+  - 认证 Python 开发者
+- - '####'
+  - CFA®（特许金融分析师）
+- - '####'
+  - 金融领域的人工智能
+- - '###'
+  - 超越课程与认证：真实项目
+- - '###'
+  - 旅程仍在继续……
