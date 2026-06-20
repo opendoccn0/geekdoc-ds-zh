@@ -1,0 +1,275 @@
+name: Data Analytics for Discourse Analysis with Python
+name_cn: Python 话语分析数据指南
+slug: data-analytics-for-discourse-analysis-with-python
+toc:
+- - '#'
+  - Routledge 语言学研究丛书
+- - '#'
+  - 图表
+- - '#'
+  - 表格
+- - '#'
+  - 1 引言
+- - '##'
+  - 定义数据分析
+- - '##'
+  - 用于话语分析的数据分析
+- - '##'
+  - 心理治疗谈话的案例
+- - '##'
+  - 本书大纲
+- - '##'
+  - 量化语言与实施数据分析
+- - '##'
+  - 语言量化：词嵌入
+- - '#'
+  - pre-process data
+- - '#'
+  - calculate tf-idf scores
+- - '#'
+  - perform PCA on scores
+- - '##'
+  - 语言的量化：LIWC 分数
+- - '##'
+  - 从整体来看，这四个摘要变量分数可以被视为勾勒出输入文本的多元社会心理画像。在我们的案例中，这将是一次心理治疗会谈的转录文本。近期研究（Boyd et al.,
+    2020；Huston et al., 2019；Tay, 2020）论证了这些摘要变量在揭示语言如何在治疗及相关体裁（如叙事）中使用的有用性。它们反映了诸如故事如何被讲述、治疗师提供建议时的立场、来访者接受建议时的立场、关系的协商以及情感状态的语言表达等方面。例如，治疗师可能以高度逻辑化的方式（分析性思维）说话，但对其建议有所保留（影响力），并使用更多积极词汇（情感基调），以显得更个人化（真实性）和乐观。因此，这些分数有助于区分语言和互动风格的各种配置。与上述语义标注工具和向量化过程不同，值得注意的是，语法功能词在定义摘要变量方面扮演着相对重要的角色。这源于一个论点：个体和文化层面的社会心理立场，通过功能词而非实义词的选择来索引更为可靠（Tausczik
+    & Pennebaker, 2010）。一个原因是，实义词在很大程度上受限于（任意的）当前话题。这一论点很可能适用于心理治疗转录文本——声称两次会谈相似，是因为说话者表现出相当水平的分析性思维、影响力、真实性和/或情感基调，而不是因为他们碰巧在谈论同一个话题，这会更有用。尽管具有这些有利特点，但应强调的是，量化方案的选择原则上独立于后续的数据分析过程，并应基于对当前情境和目标的整体考量来做出。除了上述向量化技术外，会谈转录文本的其他特征也可以纳入分析师的量化方案，包括人口统计学细节以及专家或来访者对特定治疗过程/结果达成情况的评价。
+- - '##'
+  - Python 简介与基本操作
+- - '##'
+  - 参考文献
+- - '#'
+  - 2 蒙特卡洛模拟
+- - '##'
+  - MCS 简介：炸弹、生日与赌场
+- - '##'
+  - 生日问题
+- - '#'
+  - a function to calculate the probability p given n number of people
+- - '#'
+  - runs the function for n=23. feel free to change the value of n.
+- - '#'
+  - fix the random seed to ensure reproducibility
+- - '#'
+  - a function to check for duplicates in a list of birthdays
+- - '#'
+  - specify no. of people and trials. feel free to change the values.
+- - '#'
+  - a for-loop to generate birthdays and calculate the probability for the specified
+    no. of people and trials
+- - '#'
+  - calculate the final probability as the fraction of all trials where there are
+    duplicates
+- - '#'
+  - a more complex for-loop to track and plot the probability for an increasing number
+    of trials from 0 to n_trials
+- - '#'
+  - plot the outcome (probability) for an increasing number of trials
+- - '##'
+  - 旋转赌场轮盘
+- - '##'
+  - 案例研究：模拟缺失或不完整的转录文本
+- - '###'
+  - 步骤 1：数据与 LIWC 评分
+- - '###'
+  - 步骤 2：采用训练-测试方法进行模拟运行
+- - '#'
+  - load data
+- - '#'
+  - calculate parameters for each variable
+- - '#'
+  - specify no. of sessions and simulations. feel free to change the values.
+- - '#'
+  - a for-loop to draw random variable scores for sessions, calculate and keep track
+    of the mean scores
+- - '#'
+  - Specify number of strata
+- - '#'
+  - a for-loop to draw random variable scores for sessions, calculate and keep track
+    of the mean scores
+- - '###'
+  - 代码与结果分析
+- - '###'
+  - 步骤 3：聚合结果的分析与验证
+- - '##'
+  - 本章使用的 Python 代码
+- - '###'
+  - 生日悖论（解析解）
+- - '###'
+  - 生日悖论（数值解）
+- - '###'
+  - 赌场轮盘模拟
+- - '#'
+  - MCS
+- - '##'
+  - 选项 1：不进行分层抽样以减少方差的模拟。更直接
+- - '##'
+  - 选项 2：进行分层抽样以减少方差的模拟。更复杂
+- - '##'
+  - 参考文献
+- - '#'
+  - 3 聚类分析
+- - '##'
+  - 聚类分析简介：为对象创建分组
+- - '###'
+  - 凝聚式层次聚类（AHC）
+- - '###'
+  - '*k*-均值聚类'
+- - '##'
+  - 案例研究：测量治疗师与客户之间的语言（非）同步性
+- - '###'
+  - 步骤 1：数据与 LIWC 评分
+- - '###'
+  - 第二步：*k*-均值聚类与模型验证
+- - '###'
+  - 步骤 3：情境下的定性分析
+- - '##'
+  - 摘录 1
+- - '##'
+  - 摘录 2
+- - '##'
+  - 本章使用的 Python 代码
+- - '###'
+  - 凝聚层次聚类
+- - '###'
+  - k-means 聚类
+- - '#'
+  - 聚类分析
+- - '##'
+  - 确定最佳聚类数
+- - '##'
+  - 生成肘部图
+- - '##'
+  - 确认视觉检查
+- - '##'
+  - 生成聚类中心与标签
+- - '##'
+  - 获取聚类中心位置
+- - '##'
+  - 使用 PCA 进行降维
+- - '##'
+  - 生成散点图
+- - '#'
+  - 聚类方案的验证
+- - '##'
+  - 通过重建聚类中心进行视觉验证
+- - '##'
+  - 检查并绘制聚类大小
+- - '##'
+  - 用于验证的分类模型
+- - '##'
+  - 参考文献
+- - '#'
+  - 4 分类
+- - '##'
+  - 分类导论：从对象预测群体
+- - '##'
+  - 案例研究：从治疗师-客户语言预测治疗类型
+- - '###'
+  - 步骤 1：数据和 LIWC 评分
+- - '###'
+  - 第二步：*k*-NN 与模型验证
+- - '##'
+  - 本章使用的 Python 代码
+- - '###'
+  - 现有分组的初步可视化
+- - '###'
+  - '*k*-近邻算法流程'
+- - '###'
+  - 确定 k 的最优值
+- - '###'
+  - 模型验证
+- - '##'
+  - 参考文献
+- - '#'
+  - 5 时间序列分析
+- - '##'
+  - 时间序列分析导论：从甘蔗中榨汁
+- - '##'
+  - 时间序列数据的结构与组成部分
+- - '##'
+  - 时间序列模型作为结构签名
+- - '##'
+  - 案例研究：跨会话心理治疗语言的建模与预测
+- - '###'
+  - 步骤 1：检查序列
+- - '###'
+  - 步骤 2：计算(P)ACF
+- - '###'
+  - 步骤 3：识别候选模型
+- - '###'
+  - MA(*k*) 与 AR(*k*) 模型
+- - '###'
+  - 步骤 4：拟合模型并估计参数
+- - '###'
+  - 第 5 步：评估预测准确性、模型拟合度和残差诊断
+- - '###'
+  - 第 6 步：在语境中解释模型
+- - '##'
+  - 本章使用的 Python 代码
+- - '###'
+  - 生成并绘制随机序列
+- - '###'
+  - 计算并绘制(P)ACF
+- - '#'
+  - 计算 (P)ACF
+- - '#'
+  - 绘制 (P)ACF
+- - '##'
+  - 季节性分解
+- - '#'
+  - seasonal decomposition of time series
+- - '##'
+  - 步骤 1：检查序列
+- - '#'
+  - inspect series
+- - '#'
+  - ADF test for stationarity
+- - '#'
+  - Breusch-Pagan test for homoscedasticity
+- - '#'
+  - differencing
+- - '##'
+  - 步骤 2：计算 (P)ACF
+- - '#'
+  - multiple (P)ACF plots
+- - '##'
+  - 步骤 4：拟合模型并估计参数
+- - '#'
+  - remove final three values to form training data
+- - '#'
+  - fit candidate models
+- - '##'
+  - 步骤 5：评估预测准确性、模型拟合度和残差诊断
+- - '#'
+  - predict and forecast values
+- - '#'
+  - plot predicted/forecasted vs. observed values
+- - '#'
+  - MAPE for training dataset (i.e., sessions 1-37)
+- - '#'
+  - MAPE for testing dataset (sessions 38-40)
+- - '#'
+  - R2 for training data
+- - '#'
+  - obtain residuals from model
+- - '#'
+  - residual diagnostic plots
+- - '#'
+  - shapiro-wilk test of normality of residuals
+- - '##'
+  - 参考文献
+- - '#'
+  - 6 结论
+- - '##'
+  - 数据分析：步枪与铁锹
+- - '##'
+  - 在其他话语情境中的应用
+- - '##'
+  - 在项目中结合数据分析技术
+- - '##'
+  - 结语：激发活力、促进协作、赋能发展
+- - '##'
+  - 参考文献
+- - '#'
+  - 索引

@@ -1,0 +1,2608 @@
+name: DataFrame Manipulation： Theory and Applications With Python and Tkinter
+name_cn: Python 与 Tkinter 数据框操作：理论与应用
+slug: dataframe-manipulation-theory-and-applications-with-python-a
+toc:
+- - '#'
+  - 数据框操作：基于 Python 和 Tkinter 的理论与应用
+- - '##'
+  - 关于作者
+- - '##'
+  - 关于本书
+- - '#'
+  - Pandas DataFrame 数据处理与分析项目
+- - '##'
+  - 第二章：DataFrame 过滤
+- - '###'
+  - 项目一：过滤员工数据
+- - '###'
+  - 项目二：过滤销售数据
+- - '###'
+  - 项目三：过滤电影数据
+- - '###'
+  - 项目四：Tkinter GUI 应用程序（销售数据过滤）
+- - '###'
+  - 项目五：Tkinter GUI 应用程序（电影数据过滤）
+- - '###'
+  - 项目六：零售数据分析
+- - '###'
+  - 项目七：Tkinter GUI 应用程序（销售数据可视化）
+- - '##'
+  - 第三章：数据排序与连接
+- - '###'
+  - 项目一：财务数据排序
+- - '###'
+  - 项目二：财务数据 GUI
+- - '###'
+  - 项目三：失业数据生成与排序
+- - '###'
+  - 项目四：失业数据 GUI
+- - '###'
+  - 项目五：温度数据连接
+- - '###'
+  - 项目六：温度数据 GUI
+- - '###'
+  - 项目七：住房数据内连接
+- - '###'
+  - 项目八：住房数据 GUI
+- - '###'
+  - 项目九：医疗数据外连接
+- - '###'
+  - 项目十：医疗数据 GUI
+- - '##'
+  - 第四章：数据分组与聚合
+- - '###'
+  - 项目一：保险数据创建与分组
+- - '###'
+  - 项目二：保险数据 GUI
+- - '###'
+  - 项目三：销售数据聚合
+- - '###'
+  - 项目四：销售数据 GUI
+- - '###'
+  - 项目五：交通数据创建与分析
+- - '###'
+  - 项目六：交通数据 GUI
+- - '##'
+  - 第五章：数据透视与重塑
+- - '###'
+  - 项目一：黄金生产数据透视
+- - '###'
+  - 项目二：黄金生产数据 GUI
+- - '###'
+  - 项目三：股票数据重塑
+- - '###'
+  - 项目四：股票数据 GUI
+- - '##'
+  - 第六章：数据清洗与缺失值处理
+- - '###'
+  - 项目一：道路交通数据清洗
+- - '###'
+  - 项目二：道路交通数据 GUI
+- - '###'
+  - 项目三：电力数据生成与清洗
+- - '###'
+  - 项目四：电力数据 GUI
+- - '#'
+  - 目录
+- - '##'
+  - 引言
+- - '###'
+  - 数据框操作
+- - '####'
+  - 筛选
+- - '#####'
+  - 引言
+- - '#####'
+  - 布尔索引
+- - '#####'
+  - 逻辑运算符
+- - '#####'
+  - 查询方法
+- - '#####'
+  - 筛选列
+- - '#####'
+  - 使用函数
+- - '#####'
+  - 将筛选与其他操作结合
+- - '####'
+  - 排序、连接与合并
+- - '#####'
+  - 排序
+- - '#####'
+  - 连接与合并
+- - '####'
+  - 分组与聚合
+- - '#####'
+  - 引言
+- - '####'
+  - 数据透视与重塑
+- - '#####'
+  - 数据透视
+- - '#####'
+  - 重塑
+- - '####'
+  - 处理缺失数据
+- - '#####'
+  - 引言
+- - '####'
+  - 参考文献
+- - '##'
+  - 引言
+- - '##'
+  - DataFrame 操作
+- - '##'
+  - DataFrame 过滤
+- - '###'
+  - 简介
+- - '#'
+  - DataFrame 过滤技术
+- - '##'
+  - 查询方法
+- - '#'
+  - 示例：使用查询方法过滤 'age' 列大于 30 的行
+- - '##'
+  - 过滤列
+- - '#'
+  - 示例：过滤所有值都大于 0 的列
+- - '##'
+  - 使用函数
+- - '#'
+  - 示例：过滤 'name' 列以 'A' 开头的行
+- - '##'
+  - 将过滤与其他操作结合
+- - '#'
+  - 示例：过滤 'age' 列大于 30 的行并计算平均工资
+- - '#'
+  - 布尔索引
+- - '##'
+  - 示例 2.1：过滤员工数据集
+- - '#'
+  - 示例员工数据
+- - '#'
+  - 使用布尔索引过滤员工
+- - '##'
+  - 示例 2.2：过滤销售数据集
+- - '#'
+  - 示例销售数据
+- - '#'
+  - 使用布尔索引过滤产品
+- - '##'
+  - 示例 2.3：过滤电影数据集
+- - '#'
+  - 示例电影数据
+- - '#'
+  - 使用布尔索引过滤电影
+- - '##'
+  - 示例 2.4：用于过滤销售数据集的 GUI Tkinter
+- - '#'
+  - 示例销售数据
+- - '#'
+  - 用于筛选销售数据的 GUI Tkinter 应用
+- - '##'
+  - 项目概述
+- - '##'
+  - 示例 2.5：用于筛选电影数据集的 GUI Tkinter 应用
+- - '#'
+  - Sample movie data
+- - '#'
+  - Create tkinter window
+- - '#'
+  - Create a frame for user input
+- - '#'
+  - Minimum Year Label and Entry
+- - '#'
+  - Minimum Rating Label and Entry
+- - '#'
+  - Filter Button
+- - '#'
+  - Refresh Button
+- - '#'
+  - Create a frame for displaying the table
+- - '#'
+  - Initialize PandasTable with initial DataFrame
+- - '##'
+  - 1. 初始化 PandasTable
+- - '##'
+  - 2. 主循环
+- - '##'
+  - 逻辑运算符
+- - '###'
+  - 1. 逐元素比较
+- - '###'
+  - 2. 逐元素逻辑运算符
+- - '#'
+  - Filter DataFrame for rows where 'Age' is greater than 30 and 'Gender' is 'Female'
+- - '#'
+  - Update 'Status' column to 'High' for rows where 'Sales' is greater than 1000
+- - '##'
+  - 示例 2.6：识别热门且盈利的产品
+- - '#'
+  - Sample sales data
+- - '#'
+  - Filter products that are popular and profitable
+- - '##'
+  - 示例 2.7：用于识别热门且盈利产品的 GUI Tkinter
+- - '#'
+  - Sample sales data
+- - '#'
+  - Create tkinter window
+- - '#'
+  - Create a frame for user input
+- - '#'
+  - Minimum Quantity Label and Entry
+- - '#'
+  - Minimum Revenue Label and Entry
+- - '#'
+  - Filter Button
+- - '#'
+  - Refresh Button
+- - '#'
+  - Create a frame for displaying the table and graph side by side
+- - '#'
+  - Create a frame for displaying the table on the left side
+- - '#'
+  - Create a frame for displaying the graph on the right side
+- - '#'
+  - Initialize PandasTable with initial DataFrame
+- - '#'
+  - Update bar graph initially
+- - '##'
+  - 组件与功能
+- - '###'
+  - 1. 使用的库
+- - '###'
+  - 2. 示例数据
+- - '###'
+  - 3. 图形用户界面布局
+- - '###'
+  - 4. 函数
+- - '###'
+  - 5. 图形用户界面元素
+- - '##'
+  - 详细步骤
+- - '###'
+  - 1. 初始化
+- - '###'
+  - 2. 显示框
+- - '###'
+  - 3. 表格和图表初始化
+- - '###'
+  - 4. 事件处理
+- - '##'
+  - 示例 2.8：分析员工绩效
+- - '###'
+  - 目标
+- - '#'
+  - Sample employee performance data
+- - '#'
+  - 1. Identify high performers
+- - '#'
+  - 2. Identify employees needing improvement
+- - '#'
+  - 3. Highlight overworked employees
+- - '#'
+  - Display results
+- - '###'
+  - 解释
+- - '##'
+  - 示例 2.9：用于分析员工绩效的 Tkinter 图形用户界面
+- - '#'
+  - 员工绩效分析项目
+- - '##'
+  - 关键组件
+- - '###'
+  - 1. 数据处理
+- - '###'
+  - 2. 图形用户界面布局
+- - '###'
+  - 3. 用户输入
+- - '###'
+  - 4. 数据筛选
+- - '###'
+  - 5. 树形视图（表格）
+- - '###'
+  - 6. 条形图
+- - '##'
+  - 函数
+- - '###'
+  - 1. `filter_data()`
+- - '###'
+  - 2. `refresh_data()`
+- - '###'
+  - 3. `update_treeview(data)`
+- - '###'
+  - 4. `update_bar_graph(data)`
+- - '##'
+  - 执行
+- - '##'
+  - 查询方法
+- - '###'
+  - 基本语法
+- - '##'
+  - 代码实现
+- - '#'
+  - 示例员工绩效数据
+- - '#'
+  - 创建 tkinter 窗口
+- - '#'
+  - 创建用于用户输入的框架
+- - '#'
+  - 最低绩效分数标签和输入框
+- - '#'
+  - 最低经验标签和输入框
+- - '#'
+  - 最低项目数标签和输入框
+- - '#'
+  - 最大工作时间标签和输入框
+- - '#'
+  - 筛选按钮
+- - '#'
+  - 刷新按钮
+- - '#'
+  - 创建用于并排显示表格和图表的框架
+- - '#'
+  - 创建用于在左侧显示表格的框架
+- - '#'
+  - 创建用于在右侧显示图表的框架
+- - '#'
+  - 定义列并创建 Treeview
+- - '#'
+  - 最初更新 Treeview
+- - '#'
+  - 最初更新条形图
+- - '##'
+  - '`query()` 的特点'
+- - '##'
+  - 示例
+- - '###'
+  - 1. 基本过滤
+- - '###'
+  - 2. 组合条件
+- - '#'
+  - 过滤出 A > 5 且 B < 10 的行
+- - '###'
+  - 3. 在表达式中使用变量
+- - '###'
+  - 4. 处理特殊列名
+- - '#'
+  - 列名中包含空格
+- - '###'
+  - 5. 使用 `in` 运算符
+- - '##'
+  - 使用 `query()` 的好处
+- - '##'
+  - 局限性
+- - '##'
+  - 示例 2.10：过滤数据人口
+- - '###'
+  - 场景
+- - '###'
+  - 使用 `query()` 进行过滤
+- - '#'
+  - 示例城市数据
+- - '#'
+  - 使用 query() 过滤 DataFrame
+- - '#'
+  - 显示过滤后的 DataFrame
+- - '###'
+  - 输出
+- - '###'
+  - 解释
+- - '##'
+  - 示例 2.11：用于过滤数据人口的 GUI Tkinter
+- - '#'
+  - 示例城市数据
+- - '#'
+  - 创建 tkinter 窗口
+- - '#'
+  - 创建用于用户输入的框架
+- - '#'
+  - 过滤输入
+- - '#'
+  - 用于过滤 DataFrame 并更新表格和图表的函数
+- - '#'
+  - 用于刷新 DataFrame 并重置表格和图表的函数
+- - '#'
+  - 创建用于并排显示表格和图表的框架
+- - '#'
+  - 创建用于在左侧显示表格的框架
+- - '#'
+  - 创建用于在右侧显示图表的框架
+- - '#'
+  - 定义列并创建 Treeview
+- - '#'
+  - 将数据插入 Treeview，并设置交替行颜色
+- - '#'
+  - 创建人口与城市的条形图，每个条形使用不同颜色
+- - '#'
+  - 筛选和刷新按钮
+- - '#'
+  - 初始更新 Treeview 和图表
+- - '##'
+  - 1. 导入和设置
+- - '##'
+  - 2. 创建示例数据
+- - '##'
+  - 3. 创建主窗口
+- - '##'
+  - 4. 用于用户筛选的输入框架
+- - '##'
+  - 5. 数据筛选函数
+- - '##'
+  - 6. 刷新数据函数
+- - '##'
+  - 7. 创建显示框架
+- - '##'
+  - 8. 数据表（Treeview）
+- - '##'
+  - 9. 创建条形图
+- - '##'
+  - 10. 筛选和刷新按钮
+- - '##'
+  - 11. 初始显示
+- - '##'
+  - 12. 主应用程序循环
+- - '##'
+  - 筛选列
+- - '###'
+  - 筛选列的方法
+- - '####'
+  - 1. 按名称选择特定列
+- - '####'
+  - 2. 使用列索引
+- - '####'
+  - 3. 基于条件筛选列
+- - '####'
+  - 4. 删除不需要的列
+- - '####'
+  - 5. 动态筛选列
+- - '###'
+  - 示例 2.12
+- - '####'
+  - 筛选交通网站数据
+- - '#'
+  - 创建一个包含网站流量数据的 DataFrame
+- - '#'
+  - 基于多个条件进行过滤并选择特定列
+- - '#'
+  - 示例 DataFrame
+- - '#'
+  - 创建 tkinter 窗口
+- - '#'
+  - 创建用于用户输入的框架
+- - '#'
+  - 过滤输入
+- - '#'
+  - 用唯一国家值更新组合框的函数
+- - '#'
+  - 从 DataFrame 获取唯一国家
+- - '#'
+  - 确保列表干净并格式化为字符串
+- - '#'
+  - 用清理后的国家列表更新组合框
+- - '#'
+  - 如果可用，设置默认值
+- - '#'
+  - 过滤 DataFrame 并更新表格和图表的函数
+- - '#'
+  - 用过滤后的数据更新 Treeview
+- - '#'
+  - 用过滤后的数据更新条形图
+- - '#'
+  - 刷新 DataFrame 并重置表格和图表的函数
+- - '#'
+  - 创建用于并排显示表格和图表的框架
+- - '#'
+  - 创建用于在左侧显示表格的框架
+- - '#'
+  - 创建用于在右侧显示图表的框架
+- - '#'
+  - 定义列并创建 Treeview
+- - '#'
+  - 将数据插入 Treeview
+- - '#'
+  - 清除现有行
+- - '#'
+  - 插入新行，行颜色交替
+- - '#'
+  - 为访问量、页面浏览量、独立用户数和收入创建单独的条形图
+- - '#'
+  - 绘制访问量
+- - '#'
+  - 绘制页面浏览量
+- - '#'
+  - 绘制独立用户数
+- - '#'
+  - 绘制收入
+- - '#'
+  - 清除之前的画布内容
+- - '#'
+  - 将条形图嵌入 Tkinter GUI
+- - '##'
+  - 筛选与刷新按钮
+- - '##'
+  - 使用原始数据初始化组合框、树状视图和图表
+- - '##'
+  - 组件与功能
+- - '###'
+  - 1. 数据准备
+- - '###'
+  - 2. Tkinter 图形用户界面设置
+- - '###'
+  - 3. 输入框架
+- - '###'
+  - 4. 按钮
+- - '###'
+  - 5. 函数
+- - '###'
+  - 6. 布局与嵌入
+- - '###'
+  - 7. 初始化
+- - '##'
+  - 总结
+- - '##'
+  - 示例 2.14：生成网络流量的合成数据集
+- - '#'
+  - 定义行数
+- - '#'
+  - 生成随机日期
+- - '#'
+  - 为其他列生成随机数据
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 保存到 Excel
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 设置数据生成
+- - '###'
+  - 3. 生成随机日期
+- - '###'
+  - 4. 为其他列生成随机数据
+- - '#'
+  - 用于分析网络流量合成数据集的 Tkinter 图形用户界面
+- - '#'
+  - Read data from Excel
+- - '#'
+  - Convert 'Date' to datetime format and extract month
+- - '#'
+  - Aggregate data by month
+- - '#'
+  - Create tkinter window
+- - '#'
+  - Create a frame for user input
+- - '#'
+  - Filter inputs
+- - '#'
+  - Function to update combobox with unique country values
+- - '#'
+  - Function to filter DataFrame and update table and graphs
+- - '#'
+  - Function to refresh DataFrame and reset table and graphs
+- - '#'
+  - Create a frame for displaying the table and graphs side by side
+- - '#'
+  - Create a frame for displaying the table on the left side
+- - '#'
+  - Create a frame for displaying the graphs on the right side
+- - '#'
+  - Define columns and create Treeview
+- - '#'
+  - Insert data into Treeview
+- - '#'
+  - Create separate bar graphs for Visits, Page Views, Unique Users, and Revenue
+- - '#'
+  - Filter and Refresh Buttons
+- - '##'
+  - 总结
+- - '#'
+  - 使用原始数据初始化组合框、树状视图和图表
+- - '##'
+  - 总结
+- - '##'
+  - 使用函数
+- - '###'
+  - 使用 `apply()` 和 Lambda 函数：
+- - '#'
+  - 示例 DataFrame
+- - '#'
+  - 过滤年龄大于 30 的行
+- - '###'
+  - 使用单独定义的自定义函数：
+- - '#'
+  - 应用自定义函数过滤 DataFrame
+- - '###'
+  - 为什么使用这种方法？
+- - '##'
+  - 示例 2.16
+- - '###'
+  - 过滤世界食物数据
+- - '#'
+  - 步骤 1：生成合成世界粮食数据
+- - '#'
+  - 定义行数
+- - '#'
+  - 生成随机数据
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 步骤 2：将数据保存到 Excel
+- - '#'
+  - 步骤 3：使用 `apply()` 和自定义函数筛选 DataFrame
+- - '#'
+  - 定义自定义函数
+- - '#'
+  - 应用自定义函数筛选 DataFrame
+- - '#'
+  - 可选：将筛选后的 DataFrame 保存到新的 Excel 文件
+- - '#'
+  - 示例 2.17：用于筛选世界粮食数据的 Tkinter GUI
+- - '#'
+  - 生成合成世界粮食数据
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 将 DataFrame 保存到 Excel
+- - '#'
+  - 从 Excel 读取数据
+- - '#'
+  - 使用 apply() 根据条件创建新列的示例
+- - '#'
+  - 添加一个新列，根据产量规模对食品类型进行分类
+- - '#'
+  - 创建 tkinter 窗口
+- - '#'
+  - 创建用于用户输入的框架
+- - '#'
+  - 筛选输入
+- - '#'
+  - 用唯一的国家值更新组合框的函数
+- - '#'
+  - 判断一行是否满足筛选条件的函数
+- - '#'
+  - 筛选 DataFrame 并更新表格和图表的函数
+- - '#'
+  - 刷新 DataFrame 并重置表格和图表的函数
+- - '#'
+  - 创建一个框架，用于并排显示表格和图表
+- - '#'
+  - 创建一个框架，用于在左侧显示表格
+- - '#'
+  - 代码结构与功能说明
+- - '##'
+  - 1. 导入库
+- - '##'
+  - 2. 读取数据
+- - '##'
+  - 3. 添加新列
+- - '##'
+  - 4. 创建主窗口
+- - '##'
+  - 5. 设置用户输入区域
+- - '##'
+  - 6. 定义函数
+- - '##'
+  - 7. 创建显示框架
+- - '##'
+  - 8. 设置 Treeview 部件
+- - '##'
+  - 9. 创建和更新图表
+- - '##'
+  - 10. 添加按钮
+- - '##'
+  - 11. 最终设置
+- - '#'
+  - Create a frame for displaying the graphs on the right side
+- - '#'
+  - Define columns and create Treeview
+- - '#'
+  - Insert data into Treeview
+- - '#'
+  - Filter and Refresh Buttons
+- - '#'
+  - Adjust the grid column weights to ensure buttons expand properly
+- - '#'
+  - Initialize Combobox, Treeview, and Graphs with original data
+- - '#'
+  - 网格配置与初始化
+- - '##'
+  - 1. 启动应用程序
+- - '#'
+  - 将筛选与其他操作结合使用
+- - '##'
+  - 1. 筛选
+- - '##'
+  - 2. 排序
+- - '##'
+  - 3. 分组
+- - '##'
+  - 4. 聚合
+- - '##'
+  - 结合这些操作
+- - '##'
+  - 优势
+- - '#'
+  - 示例 2.18
+- - '##'
+  - 筛选和聚合世界食品数据
+- - '#'
+  - 'Step 1: Generate Synthetic Dataset'
+- - '#'
+  - Create DataFrame
+- - '#'
+  - 'Step 2: Save the DataFrame to an Excel file'
+- - '#'
+  - 'Step 3: Filter for a Specific Food Type (e.g., ''Wheat'')'
+- - '#'
+  - 'Step 4: Group by Country and Aggregate the Results'
+- - '#'
+  - 'Step 5: Display the Grouped and Aggregated Data'
+- - '#'
+  - Optionally, save the grouped data to a new Excel file
+- - '#'
+  - 示例 2.19
+- - '##'
+  - 用于筛选和聚合世界食品数据的 GUI Tkinter
+- - '#'
+  - File path
+- - '#'
+  - Check if file exists
+- - '#'
+  - Clean up the 'Food Type' column in the DataFrame
+- - '#'
+  - Tkinter GUI 应用程序：食品数据分析
+- - '##'
+  - 代码实现
+- - '#'
+  - Save to Excel
+- - '#'
+  - Keep a copy of the original DataFrame
+- - '#'
+  - Tkinter GUI
+- - '##'
+  - 详细解释
+- - '###'
+  - 库和文件路径
+- - '###'
+  - 数据生成或加载
+- - '###'
+  - 图形用户界面设置和功能
+- - '#'
+  - 图表：使用 matplotlib 绘制数据。该图形通过 `FigureCanvasTkAgg` 显示。
+- - '##'
+  - 1. 填充列表框和组合框：
+- - '##'
+  - 2. 更新和刷新数据：
+- - '##'
+  - 3. 更新表格：
+- - '##'
+  - 4. 绘制图表：
+- - '##'
+  - 主程序
+- - '###'
+  - 主执行：初始化并运行 Tkinter 应用程序：
+- - '#'
+  - 示例 2.20
+- - '##'
+  - 筛选和聚合合成森林数据
+- - '#'
+  - 'Step 1: Generate Synthetic Dataset'
+- - '#'
+  - Example list of Indonesian provinces
+- - '#'
+  - Example list of forest types
+- - '#'
+  - Randomly generated data for forest area and tree count
+- - '#'
+  - Create DataFrame
+- - '#'
+  - 'Step 2: Save the DataFrame to an Excel file'
+- - '#'
+  - 'Step 3: Filter for a Specific Forest Type (e.g., ''Tropical Rainforest'')'
+- - '#'
+  - 'Step 4: Group by Province and Aggregate the Results'
+- - '#'
+  - Flatten the MultiIndex columns
+- - '#'
+  - 'Step 5: Display the Grouped and Aggregated Data'
+- - '#'
+  - Optionally, save the grouped data to a new Excel file
+- - '###'
+  - 1. 生成合成数据集：
+- - '###'
+  - 2. 将数据框保存到 Excel 文件：
+- - '###'
+  - 3. 筛选特定森林类型的数据：
+- - '###'
+  - 4. 按省份分组并聚合结果：
+- - '###'
+  - 5. 显示和保存分组数据：
+- - '#'
+  - 示例 2.21
+- - '##'
+  - 用于筛选和聚合合成森林数据的 GUI Tkinter
+- - '#'
+  - File path
+- - '#'
+  - Check if file exists
+- - '#'
+  - Keep a copy of the original DataFrame
+- - '#'
+  - Tkinter GUI
+- - '#'
+  - 森林数据图形用户界面应用程序
+- - '##'
+  - 导入与文件路径设置
+- - '##'
+  - 检查现有数据文件
+- - '##'
+  - 使用 Tkinter 设置图形用户界面
+- - '##'
+  - 图形用户界面方法
+- - '##'
+  - 主执行代码
+- - '##'
+  - 图形用户界面实现代码
+- - '#'
+  - Create a frame for the table and scrollbars
+- - '#'
+  - Table to display DataFrame
+- - '#'
+  - Vertical scrollbar
+- - '#'
+  - Horizontal scrollbar
+- - '#'
+  - Create a Figure and add two subplots
+- - '#'
+  - Set titles for subplots
+- - '#'
+  - Load initial data
+- - '#'
+  - 主执行块
+- - '#'
+  - 数据框排序、连接与合并
+- - '##'
+  - 排序
+- - '###'
+  - 创建数据框
+- - '#'
+  - 从字典创建 DataFrame
+- - '###'
+  - 排序数据框
+- - '####'
+  - 1. 按列值排序
+- - '#'
+  - 按年龄升序排序
+- - '#'
+  - 按年龄降序排序
+- - '#'
+  - 先按城市排序，然后在每个城市内按年龄排序
+- - '####'
+  - 2. 按索引排序
+- - '#'
+  - 按行索引排序
+- - '###'
+  - 附加排序功能
+- - '#'
+  - 将 NaN 值放在最前面进行排序
+- - '###'
+  - 总结
+- - '##'
+  - 示例 3.1 排序合成财务数据
+- - '###'
+  - 导入和设置
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '###'
+  - 生成合成数据
+- - '#'
+  - 生成合成数据
+- - '###'
+  - 创建数据框
+- - '#'
+  - 创建 DataFrame
+- - '###'
+  - 排序数据框
+- - '#'
+  - 按月收入降序排序
+- - '###'
+  - 保存到 Excel
+- - '#'
+  - 将排序后的 DataFrame 保存到 Excel 文件
+- - '##'
+  - 总结
+- - '##'
+  - 示例 3.2
+- - '###'
+  - 用于排序合成财务数据的 GUI Tkinter
+- - '#'
+  - Set a random seed for reproducibility
+- - '#'
+  - Generate synthetic data
+- - '#'
+  - Create DataFrame
+- - '###'
+  - 1. 导入
+- - '###'
+  - 2. 数据生成
+- - '###'
+  - 3. MonetaryDataGUI 类
+- - '####'
+  - '`__init__` 方法'
+- - '##'
+  - 主程序执行
+- - '##'
+  - 主要功能概述
+- - '##'
+  - 示例 3.3
+- - '###'
+  - 按索引排序合成失业数据
+- - '#'
+  - Set a random seed for reproducibility
+- - '#'
+  - Generate synthetic data
+- - '#'
+  - Generate random unemployment data
+- - '#'
+  - Create DataFrame
+- - '#'
+  - Sort the DataFrame by index (regions)
+- - '#'
+  - Save to Excel
+- - '##'
+  - 示例 3.4
+- - '###'
+  - 用于按索引排序合成失业数据的 GUI Tkinter
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 生成合成失业数据
+- - '#'
+  - 生成随机失业数据
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 按索引（地区）对 DataFrame 进行排序
+- - '#'
+  - 保存到 Excel
+- - '#'
+  - UnemploymentDataGUI 类
+- - '#'
+  - 主执行程序
+- - '#'
+  - 代码解释
+- - '##'
+  - 1. 导入所需库
+- - '##'
+  - 2. 设置随机种子
+- - '##'
+  - 3. 生成合成数据
+- - '##'
+  - 4. 创建并排序 DataFrame
+- - '##'
+  - 5. 将数据保存到 Excel 文件
+- - '##'
+  - 6. 创建 `UnemploymentDataGUI` 类
+- - '###'
+  - a) 初始化 GUI
+- - '###'
+  - b) 为失业率标签页创建控件
+- - '#'
+  - GUI 组件与数据合并
+- - '##'
+  - GUI 组件
+- - '###'
+  - c) 创建年份标签页的组件
+- - '###'
+  - d) 刷新数据
+- - '###'
+  - e) 更新表格
+- - '###'
+  - f) 绘制图表
+- - '##'
+  - 运行 GUI
+- - '#'
+  - 连接与合并
+- - '##'
+  - 连接 (`pd.concat`)
+- - '#'
+  - 垂直连接
+- - '#'
+  - 水平连接
+- - '##'
+  - 合并 (`pd.merge`)
+- - '###'
+  - 内连接示例
+- - '###'
+  - 外连接示例
+- - '###'
+  - 左连接示例
+- - '###'
+  - 右连接示例
+- - '##'
+  - 连接 (`df.join`)
+- - '##'
+  - 选择正确的方法
+- - '##'
+  - 实际考虑因素
+- - '##'
+  - 示例 3.5
+- - '###'
+  - 使用不同国家的合成温度数据连接数据框
+- - '###'
+  - 1. 生成合成温度数据
+- - '#'
+  - 定义国家列表
+- - '#'
+  - 为每个国家生成合成温度数据
+- - '#'
+  - 创建一个 DataFrame
+- - '###'
+  - 2. 创建额外的数据框
+- - '#'
+  - 创建另一个结构相似但值不同的数据框
+- - '#'
+  - 创建另一个 DataFrame
+- - '###'
+  - 3. 连接数据框
+- - '#'
+  - 连接数据框
+- - '###'
+  - 4. 保存到 Excel
+- - '#'
+  - 将数据框保存到 Excel 文件
+- - '###'
+  - 总结
+- - '##'
+  - 示例 3.6
+- - '###'
+  - 使用 Tkinter 图形界面连接不同国家的合成温度数据
+- - '#'
+  - 生成合成温度数据
+- - '#'
+  - 定义国家和月份
+- - '#'
+  - 创建数据框
+- - '#'
+  - 连接数据框
+- - '#'
+  - Tkinter 应用程序
+- - '#'
+  - Tkinter 温度数据查看器代码详解
+- - '##'
+  - 1. 导入模块
+- - '##'
+  - 2. 数据生成函数
+- - '##'
+  - 3. 定义数据并创建 DataFrame
+- - '##'
+  - 4. 创建 Tkinter 应用程序类
+- - '##'
+  - 5. 创建表格标签页
+- - '##'
+  - 6. 创建图表标签页
+- - '##'
+  - 7. 创建筛选标签页
+- - '##'
+  - 8. 更新表格方法
+- - '##'
+  - 9. 更新图表方法
+- - '##'
+  - 10. 应用筛选器方法
+- - '##'
+  - 11. 重置筛选器方法
+- - '##'
+  - 12. 更新筛选表格方法
+- - '##'
+  - 13. 主程序入口
+- - '##'
+  - 9. 更新绘图方法
+- - '##'
+  - 10. 应用筛选器方法
+- - '##'
+  - 11. 重置筛选器方法
+- - '##'
+  - 12. 更新筛选器表格方法
+- - '##'
+  - 13. 运行应用程序
+- - '##'
+  - 示例 3.7
+- - '###'
+  - 使用合成住房数据对数据框执行内连接
+- - '###'
+  - 示例场景
+- - '###'
+  - 分步代码
+- - '#'
+  - 'Step 1: Generate Synthetic Data'
+- - '#'
+  - Create synthetic housing data
+- - '#'
+  - Create synthetic owner data
+- - '#'
+  - Generate dataframes
+- - '#'
+  - 'Step 2: Perform Inner Join'
+- - '#'
+  - 'Step 3: Save to Excel'
+- - '###'
+  - 解释
+- - '###'
+  - 结果
+- - '##'
+  - 示例 3.8
+- - '###'
+  - 用于对合成住房数据执行内连接的 GUI Tkinter
+- - '#'
+  - Generate synthetic data functions
+- - '#'
+  - 房屋数据查看器脚本
+- - '##'
+  - 1. 导入模块
+- - '##'
+  - 2. 数据生成函数
+- - '##'
+  - 3. 数据生成与合并
+- - '#'
+  - 生成数据框
+- - '##'
+  - 4. 主应用类
+- - '##'
+  - 5. 应用程序入口点
+- - '###'
+  - 3. 合并数据框
+- - '###'
+  - 4. Tkinter 应用程序类
+- - '###'
+  - 5. 创建标签页
+- - '####'
+  - 数据表标签页
+- - '####'
+  - 筛选器标签页
+- - '####'
+  - 图表标签页
+- - '###'
+  - 6. 更新方法
+- - '###'
+  - 7. 筛选器管理
+- - '##'
+  - 8. 数据保存
+- - '##'
+  - 9. 运行应用程序
+- - '##'
+  - 示例 3.9
+- - '###'
+  - 使用合成医疗数据对数据框执行外连接
+- - '####'
+  - 生成合成医疗数据集
+- - '#'
+  - 生成合成患者数据
+- - '#'
+  - 生成合成医疗记录数据
+- - '#'
+  - 生成数据框
+- - '#'
+  - 执行外连接
+- - '#'
+  - 保存到 Excel
+- - '####'
+  - 解释
+- - '##'
+  - 示例 3.10
+- - '###'
+  - 用于对合成医疗数据执行外连接的 GUI Tkinter
+- - '#'
+  - 生成合成数据函数
+- - '#'
+  - 生成数据框
+- - '#'
+  - Tkinter 应用程序
+- - '#'
+  - 让我们详细分解代码的每个部分
+- - '##'
+  - 导入和数据生成
+- - '###'
+  - 1. 导入
+- - '###'
+  - 2. 生成合成数据
+- - '###'
+  - 3. 生成 DataFrame 并合并
+- - '###'
+  - Tkinter 应用程序类
+- - '####'
+  - 4. 主应用程序类
+- - '####'
+  - 5. 表格标签页
+- - '####'
+  - 6. 过滤器标签页
+- - '####'
+  - 7. 图表标签页
+- - '####'
+  - 8. 更新表格
+- - '##'
+  - 9. 更新筛选表
+- - '##'
+  - 10. 更新绘图
+- - '##'
+  - 11. 应用筛选器
+- - '##'
+  - 12. 重置筛选器
+- - '##'
+  - 13. 保存筛选后的数据
+- - '##'
+  - 14. 获取筛选后的数据
+- - '##'
+  - 应用程序执行
+- - '###'
+  - 15. 主代码块
+- - '##'
+  - 示例 3.11
+- - '###'
+  - 对包含合成医院数据的数据框执行左连接
+- - '#'
+  - Function to generate hospital data
+- - '#'
+  - Function to generate doctor data
+- - '#'
+  - Generate the datasets
+- - '#'
+  - Perform a left join on 'HospitalID'
+- - '#'
+  - Save the result to an Excel file
+- - '##'
+  - 示例 3.12
+- - '###'
+  - 使用 Tkinter 图形界面在合成医院数据上执行左连接
+- - '#'
+  - Generate synthetic hospital data
+- - '#'
+  - Generate synthetic doctor data
+- - '#'
+  - Generate the datasets
+- - '#'
+  - Perform a left join on 'HospitalID'
+- - '#'
+  - Save the result to an Excel file
+- - '##'
+  - 代码详解
+- - '###'
+  - 1. 导入必要的库
+- - '###'
+  - 2. 生成合成医院数据
+- - '###'
+  - 3. 生成合成医生数据
+- - '###'
+  - 4. 生成并合并数据集
+- - '###'
+  - 5. 将合并后的数据保存到 Excel 文件
+- - '###'
+  - 6. 创建 Tkinter GUI
+- - '###'
+  - 7. 创建数据表标签页
+- - '###'
+  - 8. 创建过滤器标签页
+- - '##'
+  - 9. 创建图表选项卡
+- - '##'
+  - 10. 更新 GUI 组件的辅助函数
+- - '##'
+  - 11. 运行应用程序
+- - '##'
+  - 示例 3.13：对合成大学数据执行右连接
+- - '###'
+  - 分步实现
+- - '###'
+  - Python 代码
+- - '#'
+  - Generate synthetic university data
+- - '#'
+  - Generate synthetic student data
+- - '#'
+  - Generate the datasets
+- - '#'
+  - Perform a right join on 'UniversityID'
+- - '#'
+  - Save the result to an Excel file
+- - '###'
+  - 解释
+- - '##'
+  - 示例 3.14：用于对合成大学数据执行右连接的 GUI Tkinter
+- - '#'
+  - Generate synthetic university data
+- - '#'
+  - Generate synthetic student data
+- - '#'
+  - Generate the datasets
+- - '#'
+  - Perform a right join on 'UniversityID'
+- - '#'
+  - Save the result to an Excel file
+- - '#'
+  - Tkinter Application
+- - '##'
+  - 1. 导入语句
+- - '##'
+  - 2. 数据生成函数
+- - '###'
+  - '`generate_university_data(num_universities)`'
+- - '###'
+  - '`generate_student_data(num_students, num_universities)`'
+- - '##'
+  - 3. 数据合并与导出
+- - '##'
+  - 4. Tkinter 应用程序类：`UniversityApp`
+- - '###'
+  - 初始化
+- - '###'
+  - '`create_table_tab()`'
+- - '#'
+  - DataFrame 分组与聚合
+- - '##'
+  - 简介
+- - '###'
+  - 1. 分组的概念
+- - '##'
+  - 选项卡创建方法
+- - '###'
+  - '`create_table_tab(self)`'
+- - '###'
+  - '`create_filter_tab(self)`'
+- - '###'
+  - '`create_graph_tab(self)`'
+- - '###'
+  - '`create_university_tab(self)`'
+- - '###'
+  - '`create_location_tab(self)`'
+- - '##'
+  - 数据更新方法
+- - '##'
+  - 筛选和保存方法
+- - '##'
+  - 5. 运行应用程序
+- - '#'
+  - 分组
+- - '##'
+  - 基本语法和步骤
+- - '###'
+  - 创建 DataFrame
+- - '#'
+  - Sample DataFrame
+- - '###'
+  - 分组数据
+- - '##'
+  - 对分组数据的操作
+- - '###'
+  - 聚合
+- - '###'
+  - 多重聚合
+- - '###'
+  - 转换
+- - '###'
+  - 过滤
+- - '##'
+  - 高级分组
+- - '###'
+  - 按多列分组
+- - '###'
+  - 使用聚合和多重函数进行分组
+- - '##'
+  - 理解 GroupBy 对象
+- - '##'
+  - 总结
+- - '##'
+  - 示例 4.1：使用合成保险数据进行分组
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Create larger synthetic insurance dataset
+- - '#'
+  - Group by State and Coverage_Type
+- - '#'
+  - Print a sample of the groups (to avoid overwhelming output)
+- - '#'
+  - Save DataFrame to Excel using to_excel()
+- - '###'
+  - 导入库
+- - '###'
+  - 设置随机种子以确保可重复性
+- - '###'
+  - 定义记录数量
+- - '###'
+  - 创建合成保险数据集
+- - '###'
+  - 生成合成数据
+- - '###'
+  - 创建 DataFrame
+- - '###'
+  - 分组 DataFrame
+- - '###'
+  - 打印分组样本
+- - '###'
+  - 将 DataFrame 保存到 Excel 文件
+- - '###'
+  - 打印确认信息
+- - '###'
+  - 示例 4.2：用于分组合成保险数据的 Tkinter GUI
+- - '#'
+  - Generate the synthetic insurance dataset
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a frame for the table
+- - '#'
+  - Create a Treeview widget for displaying the DataFrame
+- - '#'
+  - Scrollbars for the Treeview
+- - '#'
+  - Define the columns in the Treeview
+- - '#'
+  - Function to update the Treeview with alternating row colors
+- - '#'
+  - Create a frame for filters and buttons
+- - '#'
+  - Filter options
+- - '#'
+  - Button to apply filters
+- - '#'
+  - Button to save the filtered data
+- - '#'
+  - 代码详解
+- - '##'
+  - 1. 导入与数据生成
+- - '##'
+  - 2. 数据集生成
+- - '##'
+  - 3. 主应用窗口
+- - '##'
+  - 4. 表格框架与 Treeview 控件
+- - '###'
+  - 滚动条
+- - '###'
+  - Treeview 列
+- - '###'
+  - 使用交替行颜色更新 Treeview
+- - '##'
+  - 5. 筛选器与按钮
+- - '###'
+  - 筛选函数
+- - '###'
+  - 保存数据函数
+- - '##'
+  - 6. 数据可视化
+- - '##'
+  - 7. 运行 Tkinter 事件循环
+- - '##'
+  - 总结
+- - '#'
+  - 示例 4.3
+- - '##'
+  - 使用合成销售数据进行分组聚合
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Define a larger set of products
+- - '#'
+  - Create synthetic sales dataset
+- - '#'
+  - Group by Region, Product, and Salesperson, then aggregate sales amount and count
+    of sales
+- - '#'
+  - Save the aggregated DataFrame to an Excel file
+- - '##'
+  - 1. 导入库和初始化随机种子
+- - '##'
+  - 2. 定义数据集参数
+- - '##'
+  - 3. 生成合成销售数据集
+- - '##'
+  - 4. 分组和聚合数据
+- - '##'
+  - 5. 保存到 Excel
+- - '##'
+  - 示例 4.4：用于分组聚合合成销售数据的 Tkinter GUI
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Define a larger set of products
+- - '#'
+  - Create synthetic sales dataset
+- - '#'
+  - Group by Region, Product, and Salesperson, then aggregate sales amount and count
+    of sales
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a frame for the raw data table
+- - '#'
+  - Create a Treeview widget for displaying the raw DataFrame
+- - '#'
+  - Scrollbars for the raw data Treeview
+- - '#'
+  - Define the columns in the raw data Treeview
+- - '#'
+  - Function to update the raw data Treeview with alternating row colors
+- - '#'
+  - Apply styles for row colors
+- - '#'
+  - Create a frame for the aggregated data table
+- - '#'
+  - Create a Treeview widget for displaying the grouped DataFrame
+- - '#'
+  - Scrollbars for the grouped data Treeview
+- - '#'
+  - Define the columns in the grouped data Treeview
+- - '#'
+  - Function to update the grouped data Treeview with alternating row colors
+- - '#'
+  - Apply styles for row colors
+- - '#'
+  - Create a frame for filters and buttons
+- - '#'
+  - Filter options
+- - '#'
+  - Button to apply filters
+- - '#'
+  - Button to save the filtered data
+- - '#'
+  - Create a frame for data visualization
+- - '#'
+  - Function to create and display a plot
+- - '#'
+  - 用于生成图表的按钮
+- - '#'
+  - 运行 Tkinter 事件循环
+- - '##'
+  - 导入模块
+- - '##'
+  - 数据集创建
+- - '##'
+  - 数据聚合
+- - '##'
+  - Tkinter GUI 设置
+- - '##'
+  - 原始数据表
+- - '##'
+  - 更新原始数据 Treeview 的函数
+- - '##'
+  - 聚合数据表
+- - '##'
+  - 更新聚合数据 Treeview 的函数
+- - '##'
+  - 筛选控件
+- - '##'
+  - 示例 4.5
+- - '###'
+  - 使用合成运输数据进行分组和多重聚合
+- - '#'
+  - 代码目的与概述
+- - '##'
+  - 代码详解
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 设置随机种子
+- - '###'
+  - 3. 定义记录数和实体数量
+- - '###'
+  - 4. 创建路线和车辆列表
+- - '###'
+  - 5. 生成合成数据
+- - '###'
+  - 6. 创建 DataFrame
+- - '###'
+  - 7. 分组和聚合数据
+- - '###'
+  - 8. 展平多级索引列
+- - '###'
+  - 9. 将数据保存到 Excel
+- - '###'
+  - 10. 打印确认信息
+- - '##'
+  - 总结
+- - '#'
+  - 交通数据分析图形用户界面
+- - '##'
+  - 实现代码
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Create synthetic transportation dataset
+- - '#'
+  - Group by Vehicle and Route, then aggregate distance and duration
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a frame for raw data table
+- - '#'
+  - Create a Treeview widget for displaying the raw DataFrame
+- - '#'
+  - Scrollbars for the raw data Treeview
+- - '#'
+  - Define the columns in the raw data Treeview
+- - '#'
+  - Function to update the raw data Treeview with alternating row colors
+- - '#'
+  - Create a frame for aggregated data table
+- - '#'
+  - Create a Treeview widget for displaying the grouped DataFrame
+- - '#'
+  - Scrollbars for the grouped data Treeview
+- - '#'
+  - Define the columns in the grouped data Treeview
+- - '#'
+  - Function to update the grouped data Treeview with alternating row colors
+- - '#'
+  - Create a frame for filters and buttons
+- - '#'
+  - Filter options
+- - '#'
+  - Function to apply filters and update the data views
+- - '#'
+  - 将筛选后的数据保存到 Excel 的函数
+- - '#'
+  - 创建用于数据可视化的框架
+- - '#'
+  - 创建并显示图表的函数
+- - '#'
+  - 启动 Tkinter 事件循环
+- - '##'
+  - 1. 导入库
+- - '##'
+  - 2. 生成合成数据
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 定义记录数量
+- - '#'
+  - 创建合成的交通数据集
+- - '##'
+  - 3. 分组和聚合数据
+- - '#'
+  - 按车辆和路线分组，然后聚合距离和时长
+- - '##'
+  - 4. 创建主应用程序窗口
+- - '##'
+  - 5. 创建原始数据框架
+- - '##'
+  - 6. 为原始数据创建 Treeview
+- - '##'
+  - 7. 为原始数据添加滚动条
+- - '##'
+  - 8. 为原始数据 Treeview 定义列
+- - '##'
+  - 9. 使用交替行颜色更新原始数据 Treeview
+- - '##'
+  - 10. 创建用于聚合数据的框架
+- - '##'
+  - 11. 创建用于聚合数据的 Treeview
+- - '##'
+  - 12. 为聚合数据添加滚动条
+- - '##'
+  - 13. 为聚合数据 Treeview 定义列
+- - '##'
+  - 14. 使用交替行颜色更新聚合数据 Treeview
+- - '##'
+  - 15. 创建用于筛选器和按钮的框架
+- - '##'
+  - 16. 添加筛选控件
+- - '##'
+  - 17. 添加筛选功能
+- - '##'
+  - 18. 添加绘图功能
+- - '##'
+  - 示例 4.7
+- - '###'
+  - 使用合成营销数据进行高级多列分组和多聚合
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Define a larger set of campaigns and channels
+- - '#'
+  - Create synthetic marketing dataset
+- - '#'
+  - Group by Campaign and Channel, then aggregate Sales and Clicks
+- - '#'
+  - Flatten the MultiIndex columns
+- - '#'
+  - Save the aggregated DataFrame to an Excel file
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 设置随机种子以确保可重复性
+- - '###'
+  - 3. 定义记录数量
+- - '###'
+  - 4. 定义更大的活动和渠道集合
+- - '###'
+  - 5. 创建合成营销数据集
+- - '###'
+  - 6. 按活动和渠道分组，然后聚合销售额和点击量
+- - '###'
+  - 7. 展平多级索引列
+- - '###'
+  - 8. 将聚合后的 DataFrame 保存到 Excel 文件
+- - '###'
+  - 9. 打印确认消息
+- - '##'
+  - 示例 4.8
+- - '###'
+  - 用于高级多列分组与多聚合操作的 GUI Tkinter（基于合成营销数据）
+- - '#'
+  - 数据可视化与图形用户界面实现
+- - '##'
+  - 代码实现
+- - '#'
+  - Set a seed for reproducibility
+- - '#'
+  - Define the number of records
+- - '#'
+  - Define a larger set of campaigns and channels
+- - '#'
+  - Create synthetic marketing dataset
+- - '#'
+  - Group by Campaign and Channel, then aggregate Sales and Clicks
+- - '#'
+  - Save the aggregated DataFrame to an Excel file
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a frame for raw data table
+- - '#'
+  - Create a Treeview widget for displaying the raw DataFrame
+- - '#'
+  - Scrollbars for the raw data Treeview
+- - '#'
+  - Define the columns in the raw data Treeview
+- - '#'
+  - Function to update the raw data Treeview with alternating row colors
+- - '#'
+  - Create a frame for aggregated data table
+- - '#'
+  - Create a Treeview widget for displaying the grouped DataFrame
+- - '#'
+  - Scrollbars for the grouped data Treeview
+- - '#'
+  - Define the columns in the grouped data Treeview
+- - '#'
+  - Function to update the grouped data Treeview with alternating row colors
+- - '#'
+  - Create a frame for filters and buttons
+- - '#'
+  - Filter options
+- - '#'
+  - Function to apply filters and update the data views
+- - '#'
+  - Function to save filtered data to Excel
+- - '#'
+  - 为数据可视化创建框架
+- - '##'
+  - 绘制数据的函数
+- - '##'
+  - 启动 Tkinter 事件循环
+- - '##'
+  - 导入语句
+- - '##'
+  - 数据生成
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 定义记录数量
+- - '#'
+  - 定义更大的活动和渠道集合
+- - '#'
+  - 创建合成营销数据集
+- - '##'
+  - 数据聚合与导出
+- - '#'
+  - 按活动和渠道分组，然后聚合销售额和点击量
+- - '#'
+  - 将聚合后的 DataFrame 保存到 Excel 文件
+- - '##'
+  - 图形用户界面设置
+- - '#'
+  - 创建主应用程序窗口
+- - '##'
+  - 原始数据表
+- - '#'
+  - 为原始数据表创建框架
+- - '#'
+  - 创建 Treeview 控件以显示原始 DataFrame
+- - '#'
+  - 原始数据 Treeview 的滚动条
+- - '#'
+  - 定义原始数据 Treeview 中的列
+- - '#'
+  - 更新原始数据表的函数
+- - '#'
+  - 聚合数据表
+- - '#'
+  - 为聚合数据表创建一个框架
+- - '#'
+  - 创建一个 Treeview 控件以显示分组后的 DataFrame
+- - '#'
+  - 为聚合数据 Treeview 添加滚动条
+- - '#'
+  - 定义聚合数据 Treeview 中的列
+- - '#'
+  - 筛选器和按钮
+- - '#'
+  - 为筛选器和按钮创建一个框架
+- - '#'
+  - 筛选选项
+- - '#'
+  - 数据筛选函数
+- - '#'
+  - 应用筛选器并更新数据视图的函数
+- - '#'
+  - 将数据保存到 Excel 的函数
+- - '#'
+  - 将筛选后的数据保存到 Excel 的函数
+- - '##'
+  - 数据可视化
+- - '###'
+  - 为数据可视化创建框架
+- - '###'
+  - 绘制数据的函数
+- - '##'
+  - 主循环
+- - '#'
+  - 启动 Tkinter 事件循环
+- - '##'
+  - 示例 4.9
+- - '###'
+  - 使用合成天气数据进行高级多列分组和多聚合
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 定义记录数量
+- - '#'
+  - 定义一组城市和天气状况
+- - '#'
+  - 创建合成天气数据集
+- - '#'
+  - 按城市和天气状况分组，然后聚合温度和湿度
+- - '#'
+  - 展平多级索引列
+- - '#'
+  - 将聚合后的 DataFrame 保存到 Excel 文件
+- - '###'
+  - 聚合操作说明
+- - '###'
+  - 展平多级索引列
+- - '###'
+  - 将聚合后的 DataFrame 保存到 Excel 文件
+- - '###'
+  - 打印确认信息
+- - '##'
+  - 示例 4.10
+- - '###'
+  - GUI Tkinter 高级分组：多列与多聚合（合成天气数据）
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 定义记录数量
+- - '#'
+  - 定义一组城市和天气状况
+- - '#'
+  - 创建合成天气数据集
+- - '#'
+  - 按城市和天气状况分组，然后聚合温度和湿度
+- - '#'
+  - 创建主应用程序窗口
+- - '#'
+  - 创建用于选项卡的笔记本控件
+- - '#'
+  - 选项卡 1：原始数据
+- - '#'
+  - 创建用于显示原始 DataFrame 的 Treeview 控件
+- - '#'
+  - 原始数据 Treeview 的滚动条
+- - '#'
+  - 定义原始数据 Treeview 中的列
+- - '#'
+  - 用于更新原始数据 Treeview 并设置交替行颜色的函数
+- - '#'
+  - 选项卡 2：聚合数据
+- - '#'
+  - 创建用于显示分组 DataFrame 的 Treeview 控件
+- - '#'
+  - 分组数据 Treeview 的滚动条
+- - '#'
+  - 定义分组数据 Treeview 中的列
+- - '#'
+  - 用于更新分组数据 Treeview 并设置交替行颜色的函数
+- - '#'
+  - 选项卡 3：输入数据
+- - '#'
+  - 创建用于数据输入的控件
+- - '##'
+  - 图形用户界面设置
+- - '##'
+  - 数据输入函数
+- - '##'
+  - 选项卡 4：绘制数据
+- - '#'
+  - Create a frame for data visualization
+- - '#'
+  - Start the Tkinter event loop
+- - '##'
+  - 详细解释
+- - '###'
+  - 导入与设置
+- - '###'
+  - 数据生成
+- - '###'
+  - 数据聚合
+- - '###'
+  - 图形用户界面设置
+- - '###'
+  - 选项卡 1：原始数据
+- - '###'
+  - 更新原始数据树形视图
+- - '##'
+  - 选项卡 2：聚合数据
+- - '###'
+  - 更新聚合数据树形视图
+- - '##'
+  - 选项卡 3：输入数据
+- - '###'
+  - 添加数据函数
+- - '##'
+  - 选项卡 4：绘图数据
+- - '###'
+  - 绘图数据函数
+- - '##'
+  - 完成应用程序
+- - '##'
+  - 数据透视与重塑
+- - '###'
+  - 数据透视
+- - '####'
+  - 1. 理解数据格式
+- - '####'
+  - 2. 使用 `pivot()` 进行数据透视
+- - '####'
+  - 3. 使用 `pivot_table()` 处理重复项
+- - '####'
+  - 4. 重置索引
+- - '####'
+  - 5. 使用 `melt()` 进行逆透视
+- - '####'
+  - 6. 实际用例
+- - '###'
+  - 重塑
+- - '####'
+  - 1. 数据透视
+- - '####'
+  - 2. 融合
+- - '####'
+  - 3. 堆叠
+- - '####'
+  - 4. 逆堆叠
+- - '####'
+  - 5. 连接
+- - '##'
+  - 6. 合并与连接
+- - '##'
+  - 7. 转置
+- - '##'
+  - 8. 使用 `set_index()` 和 `reset_index()` 更改索引
+- - '##'
+  - 示例 5.1
+- - '###'
+  - 使用合成黄金数据集透视 DataFrame
+- - '#'
+  - 用于可重复性的种子
+- - '#'
+  - 生成一个更复杂、更大的合成数据集
+- - '#'
+  - 使用多列透视 DataFrame 以确保更多唯一的组合
+- - '#'
+  - 将原始和透视后的 DataFrame 保存到 Excel
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 用于可重复性的种子
+- - '###'
+  - 3. 生成一个更复杂、更大的合成数据集
+- - '###'
+  - 4. 透视 DataFrame
+- - '###'
+  - 5. 将原始和透视后的 DataFrame 保存到 Excel
+- - '##'
+  - 示例 5.2
+- - '###'
+  - 用于透视合成黄金数据集数据框的 GUI Tkinter
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - Generate a more complex, larger synthetic dataset
+- - '#'
+  - Summary DataFrames
+- - '##'
+  - 代码功能概述
+- - '##'
+  - 导入所需库
+- - '##'
+  - 生成合成数据集
+- - '#'
+  - 为可重复性设置随机种子
+- - '#'
+  - 生成一个更复杂、更大的合成数据集
+- - '##'
+  - 创建 DataFrame
+- - '##'
+  - 创建汇总 DataFrame
+- - '#'
+  - 汇总 DataFrame
+- - '##'
+  - 定义 RichTkinterApp 类
+- - '###'
+  - 初始化（`__init__` 方法）
+- - '###'
+  - 创建年份汇总标签页
+- - '#'
+  - 滚动条
+- - '#'
+  - 定义列
+- - '###'
+  - 创建国家分布标签页
+- - '###'
+  - 创建区域分布标签页
+- - '###'
+  - 创建年份分布标签页
+- - '###'
+  - 更新原始数据表
+- - '###'
+  - 更新透视数据表
+- - '###'
+  - 更新国家汇总表
+- - '###'
+  - 更新区域汇总表
+- - '###'
+  - 更新年份汇总表
+- - '##'
+  - 主循环
+- - '##'
+  - GUI 组件与标签页创建
+- - '###'
+  - 创建标签页
+- - '####'
+  - 1. 原始数据标签页
+- - '####'
+  - 2. 数据透视标签页
+- - '####'
+  - 3. 国家摘要标签页
+- - '####'
+  - 4. 区域摘要标签页
+- - '####'
+  - 5. 年份摘要标签页
+- - '####'
+  - 6. 国家分布标签页
+- - '####'
+  - 7. 区域分布标签页
+- - '####'
+  - 8. 年份分布标签页
+- - '###'
+  - 更新方法
+- - '#'
+  - 运行应用程序
+- - '#'
+  - 示例 5.3 使用合成股票数据集对数据框进行逆透视
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - Create a larger synthetic dataset
+- - '#'
+  - Convert to DataFrame
+- - '#'
+  - Unpivot the DataFrame
+- - '#'
+  - Save both the original and unpivoted DataFrames to separate Excel sheets
+- - '##'
+  - 1. 导入库
+- - '##'
+  - 2. 设置随机种子以确保可重复性
+- - '##'
+  - 3. 创建合成数据集
+- - '##'
+  - 4. 转换为数据框
+- - '##'
+  - 5. 对数据框进行逆透视
+- - '##'
+  - 6. 将数据框保存到 Excel
+- - '##'
+  - 7. 打印确认信息
+- - '#'
+  - 示例 5.4 用于逆透视合成股票数据集数据框的 Tkinter GUI
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - Create a larger synthetic dataset
+- - '#'
+  - Convert to DataFrame
+- - '#'
+  - Unpivot the DataFrame
+- - '#'
+  - Calculate summary statistics
+- - '#'
+  - Save both the original and unpivoted DataFrames to separate Excel sheets
+- - '##'
+  - 导入库
+- - '##'
+  - 数据准备
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - Create a larger synthetic dataset
+- - '#'
+  - Convert to DataFrame
+- - '##'
+  - 数据转换
+- - '#'
+  - Unpivot the DataFrame
+- - '##'
+  - 汇总统计
+- - '#'
+  - Calculate summary statistics
+- - '##'
+  - 将数据保存到 Excel
+- - '#'
+  - Save both the original and unpivoted DataFrames to separate Excel sheets
+- - '##'
+  - Tkinter 应用程序类：`RichTkinterApp`
+- - '##'
+  - 创建标签页
+- - '##'
+  - 创建未透视数据标签页
+- - '##'
+  - 创建摘要标签页
+- - '##'
+  - 创建图表标签页
+- - '##'
+  - 绘制股票价格
+- - '##'
+  - 绘制股票价格分布
+- - '##'
+  - 更新表格
+- - '#'
+  - 主应用程序
+- - '##'
+  - 示例 5.5：使用合成心脏病数据集堆叠数据框
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - 'Step 1: Generate a Synthetic Heart Disease Dataset'
+- - '#'
+  - Generate synthetic data
+- - '#'
+  - Create DataFrame
+- - '#'
+  - 'Step 2: Stack the DataFrame'
+- - '#'
+  - To stack the DataFrame, we will convert some columns into a more compact format
+- - '#'
+  - Here, we'll stack 'Cholesterol_Level' and 'Blood_Pressure' into a long format
+- - '#'
+  - Create a DataFrame for stacking 'Cholesterol_Level' and 'Blood_Pressure'
+- - '#'
+  - 'Step 3: Save the DataFrame to Excel'
+- - '#'
+  - Save both the original and stacked DataFrames to separate sheets
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 用于可重现性的种子
+- - '###'
+  - 3. 生成合成心脏病数据集
+- - '###'
+  - 4. 生成合成数据
+- - '###'
+  - 5. 创建数据框
+- - '###'
+  - 6. 堆叠数据框
+- - '###'
+  - 7. 将数据框保存到 Excel
+- - '###'
+  - 8. 将数据框保存到 Excel
+- - '#'
+  - 用于堆叠合成心脏病数据集的 Tkinter 图形用户界面
+- - '##'
+  - 数据保存
+- - '##'
+  - 确认消息
+- - '##'
+  - 示例 5.6：图形用户界面应用程序代码
+- - '#'
+  - Seed for reproducibility
+- - '#'
+  - Generate synthetic heart disease dataset
+- - '#'
+  - 代码与解释
+- - '##'
+  - 代码片段
+- - '##'
+  - 代码解释
+- - '###'
+  - 导入与数据生成
+- - '###'
+  - GUI 类定义
+- - '###'
+  - 创建标签页
+- - '##'
+  - 更新表格
+- - '##'
+  - 主程序执行
+- - '#'
+  - 处理缺失数据
+- - '##'
+  - 简介
+- - '##'
+  - 1. 识别缺失数据
+- - '###'
+  - a. 检测缺失数据
+- - '###'
+  - b. 理解缺失数据模式
+- - '##'
+  - 2. 处理缺失数据
+- - '###'
+  - 2.1 删除缺失数据
+- - '####'
+  - 删除行
+- - '####'
+  - 删除列
+- - '###'
+  - 2.2 填充缺失数据
+- - '##'
+  - 3. 检查结果
+- - '###'
+  - 示例
+- - '#'
+  - 创建一个包含缺失值的 DataFrame
+- - '#'
+  - 识别缺失值
+- - '#'
+  - 删除包含任何缺失值的行
+- - '#'
+  - 用每列的均值填充缺失值
+- - '#'
+  - 插值填充缺失值
+- - '###'
+  - 注意事项
+- - '###'
+  - 示例 6.1
+- - '#'
+  - 步骤 1：生成一个更大的合成道路交通事故数据集
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 引入一些缺失数据
+- - '#'
+  - 步骤 2：通过删除包含任何缺失值的行来处理缺失数据
+- - '#'
+  - 步骤 3：将清理后的 DataFrame 保存到 Excel 文件
+- - '####'
+  - 导入
+- - '####'
+  - 步骤 1：生成一个更大的合成道路交通事故数据集
+- - '#'
+  - 基于道路交通事故数据集的 GUI Tkinter 缺失数据处理（删除行）
+- - '##'
+  - 步骤 1：生成更大的合成道路交通事故数据集
+- - '##'
+  - 创建 DataFrame
+- - '##'
+  - 引入一些缺失数据
+- - '##'
+  - 步骤 2：通过删除包含任何缺失值的行来处理缺失数据
+- - '##'
+  - 步骤 3：将清洗后的 DataFrame 保存到 Excel 文件
+- - '##'
+  - 最终输出
+- - '##'
+  - GUI 实现
+- - '#'
+  - Function to display a DataFrame in a Treeview with alternating row colors
+- - '#'
+  - Function to create summary statistics
+- - '#'
+  - 创建分布图的函数
+- - '#'
+  - 创建主应用窗口
+- - '#'
+  - 创建一个 Notebook（标签页界面）
+- - '#'
+  - 添加标签页
+- - '#'
+  - 在相应的标签页中显示数据框
+- - '#'
+  - 在汇总标签页中显示汇总统计信息
+- - '#'
+  - 在图形标签页中显示分布图
+- - '#'
+  - 运行应用
+- - '##'
+  - 1. 导入所需库
+- - '##'
+  - 2. 生成合成道路交通数据集
+- - '##'
+  - 3. 清洗数据集
+- - '##'
+  - 4. 创建 Tkinter GUI
+- - '##'
+  - 5. 显示数据框
+- - '##'
+  - 6. 生成并显示汇总统计信息
+- - '##'
+  - 7. 创建并显示分布图
+- - '##'
+  - 8. 运行应用程序
+- - '##'
+  - 示例 6.3
+- - '###'
+  - 通过使用合成电力数据集填充来处理缺失数据
+- - '#'
+  - 项目概述
+- - '##'
+  - 代码实现
+- - '#'
+  - 'Step 1: Generate the Enlarged Synthetic Electricity Dataset'
+- - '#'
+  - Introduce missing values
+- - '#'
+  - 'Step 2: Handle Missing Data by Filling It'
+- - '#'
+  - 'Step 3: Save the DataFrame to Excel'
+- - '##'
+  - 代码详解
+- - '###'
+  - 1. 导入所需库
+- - '###'
+  - 2. 设置随机种子
+- - '###'
+  - 3. 生成日期范围
+- - '###'
+  - 4. 定义区域
+- - '###'
+  - 5. 创建数据字典
+- - '###'
+  - 6. 创建 DataFrame
+- - '###'
+  - 7. 引入缺失值
+- - '###'
+  - 8. 处理缺失数据
+- - '###'
+  - 9. 将 DataFrame 保存到 Excel
+- - '###'
+  - 10. 输出消息
+- - '##'
+  - 示例 6.4
+- - '#'
+  - 项目概述
+- - '##'
+  - GUI 功能
+- - '##'
+  - 代码实现
+- - '#'
+  - 步骤 1：生成扩大的合成电力数据集
+- - '#'
+  - 引入缺失值
+- - '#'
+  - 步骤 2：通过填充处理缺失数据
+- - '#'
+  - 步骤 3：将数据框保存到 Excel
+- - '#'
+  - 在 Treeview 中显示数据框并交替行颜色的函数
+- - '#'
+  - 定义标题
+- - '#'
+  - 插入数据并交替行颜色
+- - '#'
+  - 创建摘要统计的函数
+- - '#'
+  - 生成摘要统计并转置以与列对齐
+- - '#'
+  - 插入 'Statistic' 列作为索引
+- - '#'
+  - 确保所有列名都是字符串
+- - '#'
+  - 使用正确的列创建 Treeview
+- - '#'
+  - 定义标题
+- - '#'
+  - 将摘要统计插入 Treeview，不交替行颜色
+- - '#'
+  - 创建分布图的函数
+- - '#'
+  - 创建时间序列图的函数
+- - '#'
+  - 创建主应用程序窗口
+- - '#'
+  - 创建 Notebook（标签页界面）
+- - '#'
+  - 添加标签页
+- - '#'
+  - 在相应标签页中显示数据框
+- - '#'
+  - 在摘要标签页中显示摘要统计
+- - '#'
+  - 在图表标签页中显示分布图
+- - '#'
+  - 在时间序列标签页中显示时间序列图
+- - '#'
+  - 运行应用程序
+- - '##'
+  - 代码解释
+- - '###'
+  - 导入库并设置警告
+- - '##'
+  - 导入模块
+- - '##'
+  - 数据生成与处理
+- - '###'
+  - 步骤 1：生成放大的合成电力数据集
+- - '##'
+  - 处理缺失数据
+- - '###'
+  - 引入缺失值
+- - '###'
+  - 步骤 2：通过填充处理缺失数据
+- - '##'
+  - 将 DataFrame 保存到 Excel
+- - '###'
+  - 步骤 3：将 DataFrame 保存到 Excel
+- - '##'
+  - 函数定义
+- - '###'
+  - 显示 DataFrame
+- - '#'
+  - Define headings
+- - '#'
+  - Insert data with alternating row colors
+- - '###'
+  - 汇总统计
+- - '#'
+  - Generate summary statistics and transpose to align with columns
+- - '#'
+  - Insert a 'Statistic' column for the index
+- - '#'
+  - Ensure all column names are strings
+- - '#'
+  - Create Treeview with the correct columns
+- - '#'
+  - Define headings
+- - '#'
+  - Insert summary statistics into the Treeview without alternating row colors
+- - '###'
+  - 分布图
+- - '##'
+  - 分布图
+- - '##'
+  - 时间序列图
+- - '##'
+  - 创建并运行 Tkinter 应用程序
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a Notebook (tabbed interface)
+- - '#'
+  - Add tabs
+- - '#'
+  - Display dataframes in the respective tabs
+- - '#'
+  - Display summary statistics in the summary tab
+- - '#'
+  - Display distribution graphs in the graphs tab
+- - '#'
+  - Display time-series graphs in the time-series tab
+- - '#'
+  - Run the application
+- - '##'
+  - 示例 6.5
+- - '#'
+  - 项目概述
+- - '##'
+  - 代码实现
+- - '#'
+  - 设置随机种子以确保可重复性
+- - '#'
+  - 生成一年的日期范围
+- - '#'
+  - 定义地区
+- - '#'
+  - 创建合成数据
+- - '#'
+  - 引入缺失值
+- - '#'
+  - 通过填充处理缺失数据
+- - '#'
+  - 将 DataFrame 保存为 Excel 文件
+- - '##'
+  - 代码详解
+- - '###'
+  - 1. 导入库
+- - '###'
+  - 2. 设置随机种子
+- - '###'
+  - 3. 生成日期范围
+- - '###'
+  - 4. 定义地区
+- - '###'
+  - 5. 创建合成数据
+- - '###'
+  - 6. 创建 DataFrame
+- - '###'
+  - 7. 引入缺失值
+- - '###'
+  - 8. 通过填充处理缺失数据
+- - '###'
+  - 9. 将 DataFrame 保存为 Excel
+- - '##'
+  - 示例 6.6
+- - '#'
+  - 项目概述
+- - '#'
+  - 'Step 1: Generate the Synthetic Wind Power Dataset'
+- - '#'
+  - Introduce missing values
+- - '#'
+  - 'Step 2: Handle Missing Data by Filling It'
+- - '#'
+  - 'Step 3: Save the DataFrame to Excel'
+- - '#'
+  - Function to display a DataFrame in a Treeview with alternating row colors
+- - '#'
+  - Function to create summary statistics
+- - '#'
+  - Function to create distribution graphs
+- - '#'
+  - Function to create time-series graphs
+- - '#'
+  - Create the main application window
+- - '#'
+  - Create a Notebook (tabbed interface)
+- - '#'
+  - Add tabs
+- - '#'
+  - Display dataframes in the respective tabs
+- - '#'
+  - Display summary statistics in the summary tab
+- - '#'
+  - 在图表标签页中显示分布图
+- - '#'
+  - 在时间序列标签页中显示时间序列图
+- - '#'
+  - 运行应用程序
+- - '##'
+  - 导入与警告过滤
+- - '##'
+  - 步骤 1：生成合成风电数据集
+- - '###'
+  - 引入缺失值
+- - '##'
+  - 步骤 2：通过填充处理缺失数据
+- - '##'
+  - 步骤 3：将 DataFrame 保存到 Excel
+- - '##'
+  - 函数定义
+- - '###'
+  - 显示 DataFrame
+- - '###'
+  - 汇总统计
+- - '###'
+  - 分布图
+- - '###'
+  - 时间序列图
+- - '##'
+  - 主应用程序窗口
