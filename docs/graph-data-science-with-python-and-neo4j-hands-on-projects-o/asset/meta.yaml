@@ -1,0 +1,380 @@
+name: Graph Data Science with Python and Neo4j： Hands-on Projects on Python and Neo4j
+  Integration for Data Visualization and Analysis Using Graph Data Science for Building
+  Enterprise Strategies
+name_cn: Python 与 Neo4j 图数据科学：基于 Python 和 Neo4j 集成的数据可视化与分析实战项目，运用图数据科学构建企业战略
+slug: graph-data-science-with-python-and-neo4j-hands-on-projects-o
+toc:
+- - '#'
+  - 图数据科学
+- - '#'
+  - Python 与 Neo4j 实战项目
+- - '#'
+  - Timothy Eastridge
+- - '#'
+  - 献词
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于技术审校者
+- - '#'
+  - 致谢
+- - '#'
+  - 前言
+- - '##'
+  - 第三章 将数据导入 Neo4j 图数据库
+- - '##'
+  - 第四章 Cypher 查询语言
+- - '##'
+  - 第五章 可视化图网络
+- - '##'
+  - 第六章 使用 ChatGPT 丰富数据
+- - '##'
+  - 第七章 Neo4j 向量索引与检索增强生成（RAG）
+- - '##'
+  - 第八章 Neo4j 中的图算法
+- - '##'
+  - 第九章 使用嵌入的推荐引擎
+- - '##'
+  - 第十章 欺诈检测
+- - '##'
+  - 结语总结：图数据科学的未来
+- - '#'
+  - 作者寄语
+- - '#'
+  - 获取免费电子书
+- - '#'
+  - 下载代码包和彩色图片
+- - '#'
+  - '[`github.com/ava-orange-education/Graph-Data-Science-with-Python-and-Neo4j`](https://github.com/ava-orange-education/Graph-Data-Science-with-Python-and-Neo4j)'
+- - '#'
+  - 勘误
+- - '#'
+  - 您知道吗
+- - '#'
+  - 盗版
+- - '#'
+  - 您有兴趣与我们合作著书吗？
+- - '#'
+  - 评论
+- - '#'
+  - 第 1 章
+- - '##'
+  - 图数据科学导论
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 数据科学与机器学习
+- - '###'
+  - 定义图
+- - '##'
+  - 图结构的重要性
+- - '##'
+  - 介绍 Neo4j 图数据库
+- - '##'
+  - 知识图谱
+- - '##'
+  - 介绍 Python 编程语言
+- - '##'
+  - 结论
+- - '##'
+  - 多项选择题
+- - '##'
+  - 答案
+- - '#'
+  - 第 2 章
+- - '##'
+  - Python 和 Neo4j 入门
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 安装和设置 Python 和 Neo4j
+- - '###'
+  - 安装 Python
+- - '####'
+  - 使用 Python 的“`Hello-World`”示例
+- - '###'
+  - 使用常用库执行 Python 代码
+- - '####'
+  - Creating a Pandas DataFrame
+- - '####'
+  - Plotting the data points from the DataFrame using Matplotlib
+- - '####'
+  - Plotting the line using Matplotlib
+- - '####'
+  - Adding labels and title
+- - '####'
+  - Display the plot
+- - '####'
+  - Performing a simple linear regression using scikit-learn
+- - '####'
+  - Using SciPy to perform a simple t-test
+- - '###'
+  - 使用 Conda 集成新库
+- - '###'
+  - Neo4j 中的 Cypher 简介
+- - '###'
+  - 安装 GDS 和 APOC 插件
+- - '###'
+  - 安装和设置 Neo4j 数据库
+- - '###'
+  - 在本地机器上安装 Neo4j Desktop
+- - '###'
+  - Neo4j Aura 数据库简介
+- - '###'
+  - 将 Python 连接到 Neo4j
+- - '###'
+  - 本地部署或云配置
+- - '###'
+  - 总结
+- - '#'
+  - 第 3 章
+- - '##'
+  - 将数据导入 Neo4j 图数据库
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 了解 Neo4j 图数据库
+- - '###'
+  - Neo4j 在图数据科学方面的特性和优势
+- - '###'
+  - 图数据库术语和概念
+- - '###'
+  - Cypher 查询语言简介
+- - '###'
+  - 数据导入
+- - '###'
+  - Neo4j 中的数据转换和预处理
+- - '###'
+  - 使用 Cypher 创建数据
+- - '###'
+  - 将数据导入 Neo4j Aura
+- - '###'
+  - 使用 Admin Import 将数据导入 Neo4j Desktop
+- - '###'
+  - 使用 CSV 和 Python 将数据导入 Neo4j
+- - '###'
+  - 使用 Pandas 将数据导入 Neo4j
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 4 章
+- - '##'
+  - Cypher 查询语言
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - Cypher 查询的关键元素
+- - '###'
+  - Cypher 入门
+- - '###'
+  - 使用 Cypher 查询个人数据
+- - '###'
+  - 使用 Cypher 查询食谱数据
+- - '###'
+  - 使用 Cypher 进行高级查询和数据操作
+- - '###'
+  - 高级过滤
+- - '###'
+  - 度函数
+- - '###'
+  - 图投影
+- - '###'
+  - 创建 `SIMILAR_RECIPE` 关系
+- - '####'
+  - 取消长时间运行的查询
+- - '####'
+  - 在执行前解释查询
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 5 章
+- - '##'
+  - 图网络可视化
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 使用 Bloom 进行图可视化
+- - '###'
+  - 设置 Neo4j Bloom
+- - '###'
+  - 在 Bloom 中保存 Cypher 查询
+- - '###'
+  - 格式化你的 Bloom 可视化
+- - '###'
+  - Bloom 中基于规则的格式化
+- - '###'
+  - 在 Bloom 中使用 Expand 和 Scene Actions 扩展节点
+- - '###'
+  - 使用 Power BI 进行可视化
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 6 章
+- - '##'
+  - 使用 ChatGPT 丰富 Neo4j 数据
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - ChatGPT 入门
+- - '###'
+  - ChatGPT API 与 Neo4j 数据库集成
+- - '####'
+  - 连接 ChatGPT
+- - '####'
+  - example with a system message
+- - '####'
+  - 在 Aura DB 中导入数据库
+- - '####'
+  - 专利数据库的探索性数据分析（EDA）
+- - '###'
+  - 使用 ChatGPT 丰富 Neo4j 数据
+- - '####'
+  - Loop through the dataframe and apply the summary function
+- - '####'
+  - Display the updated dataframe with summaries
+- - '####'
+  - Update node summary
+- - '####'
+  - Loop through DataFrame and update each node
+- - '###'
+  - 创建专利摘要的嵌入向量
+- - '###'
+  - 降低嵌入向量的维度
+- - '####'
+  - Create a dataframe from the reduced embeddings
+- - '####'
+  - Plot using Plotly
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 7 章
+- - '##'
+  - Neo4j 向量索引与检索增强生成 (RAG)
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - Neo4j 向量索引
+- - '###'
+  - 向量嵌入的数据准备
+- - '####'
+  - URL of Tesla’s 10-K filing
+- - '####'
+  - extract text section “Item 1 - Business” from 10-K
+- - '###'
+  - 将数据作为向量嵌入存储在 Neo4j 中
+- - '###'
+  - 从嵌入中丰富知识图谱
+- - '###'
+  - 使用`Streamlit`的语义搜索应用
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 8 章
+- - '##'
+  - Neo4j 中的图算法
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 中心性
+- - '###'
+  - PageRank
+- - '###'
+  - 社区检测
+- - '###'
+  - Louvain 层次聚类
+- - '###'
+  - 相似性
+- - '###'
+  - Jaccard 相似性指数
+- - '###'
+  - 链接预测
+- - '###'
+  - Adamic-Adar 指数
+- - '###'
+  - 网络嵌入与图神经网络
+- - '###'
+  - GraphSAGE
+- - '####'
+  - Plot using Plotly with cluster colors
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 9 章
+- - '##'
+  - 使用嵌入的推荐引擎
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 专利推荐
+- - '###'
+  - 加载专利数据
+- - '###'
+  - 专利的 RAG 检索
+- - '###'
+  - 专利的`RetrievalQA`链
+- - '###'
+  - 结论
+- - '###'
+  - 要点回顾
+- - '#'
+  - 第 10 章
+- - '##'
+  - 欺诈检测
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 欺诈检测数据集的探索性分析
+- - '###'
+  - 数据工程
+- - '###'
+  - 用于欺诈检测的图数据科学
+- - '###'
+  - 结论
+- - '###'
+  - 选择题
+- - '###'
+  - 答案
+- - '#'
+  - 结束摘要
+- - '##'
+  - 图数据科学的未来
+- - '###'
+  - 引言
+- - '###'
+  - 图技术的演进
+- - '###'
+  - 本书的关键要点
+- - '#'
+  - 索引
