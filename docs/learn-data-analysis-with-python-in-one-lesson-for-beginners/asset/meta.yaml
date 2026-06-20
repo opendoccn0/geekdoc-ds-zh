@@ -1,0 +1,50 @@
+name: Learn Data Analysis With Python In One Lesson： for beginners
+name_cn: ' python 数据分析入门指南'
+slug: learn-data-analysis-with-python-in-one-lesson-for-beginners
+toc:
+- - '#'
+  - 目录
+- - '#'
+  - 数据分析概览
+- - '##'
+  - 什么是数据分析
+- - '##'
+  - 为什么你应该学习数据分析
+- - '###'
+  - 数据分析师的角色
+- - '##'
+  - 数据分析的应用
+- - '###'
+  - 数据分析的类型
+- - '##'
+  - 数据分析的步骤
+- - '##'
+  - 为什么选择 Python 进行数据分析
+- - '#'
+  - Python 数据分析环境
+- - '##'
+  - 环境搭建
+- - '#'
+  - Python 数据结构
+- - '##'
+  - 序列：列表和元组
+- - '##'
+  - 字典和集合
+- - '##'
+  - 循环和推导式
+- - '#'
+  - Python 数据分析库
+- - '##'
+  - 包概览
+- - '##'
+  - Numpy 概览
+- - '##'
+  - Pandas 概览
+- - '##'
+  - Matplotlib 概览
+- - '#'
+  - Python 数据分析真实案例
+- - '##'
+  - 人口分析——数据聚合
+- - '##'
+  - 天气分析——数据整理
