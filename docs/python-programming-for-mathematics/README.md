@@ -1,4 +1,4 @@
-# 数学的 Python 编程
+# Python 数学编程
 
 > 原文：[Python Programming for Mathematics]()
 > 

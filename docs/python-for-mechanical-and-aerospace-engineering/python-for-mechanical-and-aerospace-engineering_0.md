@@ -1,36 +1,5 @@
+# 机械与航空航天工程的 Python
 
-# 面向机械与航空航天工程的 Python
-
-作者：Alex Kenan
-
-通过抓取铝合金信息网站、绘制卫星轨道图、创建单位转换图形用户界面、绘制翼型坐标图、将程序发布为 PDF 等方式，学习 Python 最受欢迎的一些库，如`BeautifulSoup`、`Matplotlib`、`Numpy`、`Requests`和`Tkinter`！
-
-https://pymae.github.io
-
-**面向机械与航空航天工程的 Python**
-ISBN 978-1-7360606-0-5
-版权所有 © 2020 Alexander Kenan。保留部分权利。本作品采用知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议授权。
-详情请参阅 http://creativecommons.org/licenses/by-nc-sa/4.0/ 以及“尾声”章节。
-
-![](img/image-35spyrcq.png)
-https://pymae.github.io
-pythonforengineering@gmail.com
-
-## 目录
-
-- 第 1 章：Python 简介
-- 第 1.5 章：FizzBuzz
-- 第 2 章：绘制可用推力与所需推力图
-- 第 3 章：绘制火箭发射过程中的动压图
-- 第 4 章：获取并绘制翼型坐标
-- 第 5 章：二维和三维中的双体轨道建模
-- 第 6 章：单位转换
-- 第 7 章：网络抓取简介
-- 第 8 章：相机快门效应建模
-- 第 9 章：使用 Pweave 编写报告
-- 尾声
-- 关于作者
-- 法律声明
 
 ## 第 1 章：Python 简介
 

@@ -1,15 +1,7 @@
+# 数据分析 Python：Pandas、Numpy 与 Matplotlib 解锁指南
 
 ![](img/Image00000.jpg)
 
-![](img/Image00000.jpg)
-
-# Python 数据分析：利用 Pandas、Numpy 和 Matplotlib 解锁洞察
-
-Randolph K. Herman
-
-## 版权所有 2025，Randolph K. Herman
-
-保留所有权利。未经版权所有者事先书面许可，不得以任何形式或任何方式（电子、机械、影印、录制或其他方式）复制、存储在检索系统中或传播本书的任何部分。
 
 # 前言
 

@@ -1,7 +1,6 @@
+# Python 数据科学：从数据整理到可视化
 
 ![](img/image_rsrc6GR.jpg)
-
-### Python 数据科学：从数据整理到可视化
 
 # 前言
 

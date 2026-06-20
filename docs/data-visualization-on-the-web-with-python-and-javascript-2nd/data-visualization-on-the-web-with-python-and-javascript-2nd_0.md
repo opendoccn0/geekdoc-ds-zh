@@ -1,36 +1,7 @@
+# Python 和 Javascript Web 数据可视化指南（第 2 版）
 
 ![](img/cover.png)
 
-# 使用 Python 和 JavaScript 进行 Web 数据可视化
-
-作者：Kyran Dale
-
-版权所有 © 2023 Kyran Dale Limited。保留所有权利。
-
-由 O’Reilly Media, Inc.出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O’Reilly 书籍可用于教育、商业或销售推广用途。大多数书名也提供在线版本（[`oreilly.com`](http://oreilly.com/)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 `corporate@oreilly.com`。
-
-*   组稿编辑：Michelle Smith
-*   开发编辑：Shira Evans
-*   制作编辑：Greg Hyman
-*   内页设计师：David Futato
-*   封面设计师：Karen Montgomery
-*   插画师：Kate Dullea
-*   2016 年 7 月：第一版
-*   2022 年 12 月：第二版
-
-# 早期发布修订历史
-
-*   2021-09-29：首次发布
-
-发布详情请参见 [`oreilly.com/catalog/errata.csp?isbn=9781098111878`](http://oreilly.com/catalog/errata.csp?isbn=9781098111878)。
-
-O’Reilly 标志是 O’Reilly Media, Inc.的注册商标。*使用 Python 和 JavaScript 进行 Web 数据可视化*、封面图片及相关商业外观是 O’Reilly Media, Inc.的商标。
-
-虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书内容而造成的任何损害。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-11180-9
 
 # 第 1 章 使用 Matplotlib 可视化数据
 

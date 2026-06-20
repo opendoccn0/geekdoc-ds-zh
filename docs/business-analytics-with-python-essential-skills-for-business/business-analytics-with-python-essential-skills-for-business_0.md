@@ -1,3 +1,4 @@
+# Python 商业分析：商业学生必备技能
 
 ![](img/Ebook-cover-RGB.jpg)
 
@@ -11300,54 +11301,3 @@ sim_menu.add_command(label = "Start", command = start_simulation)
 *   收益率 302
 
 *   z 分数标准化 175, 176
-
-## 出版者注
-
-我们已尽一切努力确保本书在付印时所含信息的准确性，出版者和作者对任何错误或遗漏概不负责，无论其成因如何。对于因使用或不使用本出版物中的材料而对任何人造成的任何损失或损害，编辑、出版者或作者均不承担责任。
-
-本书于 2025 年首次在英国和美国由 Kogan Page Limited 出版。
-
-除根据 1988 年《版权、设计和专利法》允许的研究或私人学习、批评或评论之目的的任何合理使用外，未经出版者事先书面许可，不得以任何形式或任何方式复制、存储或传播本出版物；或根据 CLA 发布的条款和许可进行影印复制。有关超出这些条款的复制查询，请通过以下地址发送给出版者：
-
-### Kogan Page
-
-Kogan Page Ltd, 2nd Floor, 45 Gee Street, London EC1V 3RS, United Kingdom
-
-Kogan Page Inc, 8 W 38th Street, Suite 90, New York, NY 10018, USA
-
-[www.koganpage.com](http://www.koganpage.com)
-
-### 欧盟代表 (GPSR)
-
-Authorised Rep Compliance Ltd, Ground Floor, 71 Lower Baggot Street, Dublin D02 P593, Ireland
-
-[www.arccompliance.com](http://www.arccompliance.com)
-
-Kogan Page 图书使用来自可持续森林的纸张印刷
-
-© Kogan Page, 2025
-
-Bowei Chen 和 Gerhard Kling 根据 1988 年《版权、设计和专利法》确认其作为本作品作者的权利。
-
-### ISBNs
-
-精装本 978 1 3986 1728 5
-
-平装本 978 1 3986 1717 9
-
-电子书 978 1 3986 1727 8
-
-### 英国图书馆编目出版数据
-
-本书的 CIP 记录可从英国图书馆获取。
-
-### 美国国会图书馆控制号
-
-2024058291
-
-由 Integra Software Services, Pondicherry 排版
-
-印刷生产由 Jellyfish 管理
-
-由 CPI Group (UK) Ltd, Croydon CR0 4YY 印刷和装订
-

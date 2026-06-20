@@ -1,27 +1,7 @@
+# Python GUI 机器学习与深度学习甲状腺疾病分类与预测速成课
 
 ![](img/cover.jpg)
 
-![img](img/cover.jpg)
-
-# 数据科学速成课程：使用 Python GUI 进行机器学习和深度学习的甲状腺疾病分类与预测
-
-第二版
-
-VIVIAN SIAHAAN
-
-RISMON HASIHOLAN SIANIPAR
-
-版权所有 © 2023 BALIGE Publishing
-
-保留所有权利。未经出版商事先书面许可，不得以任何形式或任何方式复制、存储在检索系统中或传播本书的任何部分，除非在评论文章或评论中嵌入简短引文的情况。在准备本书时，已尽一切努力确保所提供信息的准确性。但是，本书所含信息的销售不附带任何明示或暗示的保证。作者、BALIGE Publishing 或其经销商和分销商均不对因本书直接或间接造成的任何损害或声称造成的损害承担责任。BALIGE Publishing 已通过适当使用大写字母提供了本书中提及的所有公司和产品的商标信息。但是，BALIGE Publishing 无法保证此信息的准确性。
-
-出版日期：2023 年 7 月
-
-生产参考号：21070223
-
-由 BALIGE Publishing Ltd. 出版
-
-BALIGE，北苏门答腊
 
 ## 关于作者
 

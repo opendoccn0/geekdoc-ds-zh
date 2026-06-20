@@ -1,41 +1,7 @@
+#  Python 文本挖掘：文本处理、词嵌入、文本分类与机器翻译实战
  
- ![](img/cover.jpg)
+![](img/cover.jpg)
 
-![image](img/cover.jpg)
-
-# Python
-
-文本挖掘
-
-![](img/line.jpg)
-
-## *执行文本处理、词嵌入、文本分类和机器翻译*
-
-![](img/line.jpg)
-
-# Alexandra George
-
-![](img/logo.jpg)
-
-[www.bpbonline.com](http://www.bpbonline.com)
-
-**2022 年第一版**
-
-**版权所有 © BPB Publications, India**
-
-**ISBN: 978-93-89898-781**
-
-保留所有权利。未经出版商事先书面许可，不得以任何形式或任何方式复制、分发或传播本出版物的任何部分，也不得将其存储在数据库或检索系统中，但程序清单除外，程序清单可以输入、存储和在计算机系统中执行，但不得通过出版、影印、录音或任何电子和机械手段进行复制。
-
-**责任限制与免责声明**
-
-本书中包含的信息真实、正确，且符合作者和出版商的最佳认知。作者已尽一切努力确保这些出版物的准确性，但出版商不对本书中任何信息引起的任何损失或损害承担责任。
-
-本书中提及的所有商标均承认为其各自所有者的财产，但 BPB Publications 无法保证此信息的准确性。
-
-![](img/logo1.jpg)
-
-[www.bpbonline.com](http://www.bpbonline.com/)
 
 # 献给
 
