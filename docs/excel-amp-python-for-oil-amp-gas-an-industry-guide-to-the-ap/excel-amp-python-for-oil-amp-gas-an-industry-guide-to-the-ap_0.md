@@ -1,45 +1,5 @@
+# 石油天然气行业的 Excel 与 Python 应用指南
 
-![](img/image_rsrc2JK.jpg)
-
-# 石油天然气行业的 Excel 与 Python
-
-Hayden Van Der Post
-
-Reactive Publishing
-
-![](img/image_rsrc2JM.jpg)
-
-献给我的女儿，愿她知晓一切皆有可能。
-
-## 目录
-
-扉页
-
-献词
-
-第 1 章 引言：释放 Excel 与 Python 在石油天然气行业的力量
-
-第 2 章 Python 基础
-
-第 3 章 使用 Python 进行数据分析
-
-第 4 章 整合 Excel 与 Python
-
-第 5 章 使用 Python 进行高级数据分析
-
-第 6 章 报告与可视化
-
-第 7 章 Excel 高级功能
-
-第 8 章 实际应用
-
-第 9 章 数据安全与伦理
-
-第 10 章 资源与进一步学习：数据源与代码库
-
-示例代码与练习
-
-参考文献与延伸阅读
 
 ## 第 1 章 引言：释放 Excel 与 Python 在石油天然气行业的力量
 

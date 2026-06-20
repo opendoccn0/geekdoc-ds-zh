@@ -1,41 +1,6 @@
+# Python Excel 集成入门指南：解锁你的内在潜能
 
 ![](img/image_rsrc1UJ.jpg)
-
-# 用 Python 玩转 Excel：释放你的内在潜能
-
-Hayden Van Der Post
-
-Reacative Publishing
-
-![](img/image_rsrc1UK.jpg)
-
-献给我的女儿，愿她知晓一切皆有可能。
-
-## 目录
-
-扉页
-
-献词
-
-第 1 章：Python 与 Excel 简介
-
-第 2 章：搭建你的开发环境
-
-第 3 章：Python 基础
-
-第 4 章：Excel 核心要点
-
-第 5 章：Python 与 Excel 的交互
-
-第 6 章：Python 在 Excel 中的深度应用
-
-第 8 章：高级数据分析
-
-第 10 章：用 Python 自动化 Excel 任务
-
-第 11 章：实战项目
-
-第 12 章：总结与展望
 
 ## 第 1 章：Python 与 Excel 简介
 

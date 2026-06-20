@@ -1,73 +1,7 @@
+# Excel 2024： Python、数据透视表与更多：您的 2024 年 Excel 综合指南
 
 ![](img/image_rsrc4CG.jpg)
 
-# Excel 2024
-
-## Python、数据透视表及其他
-
-Hayden Van Der Post
-
-Johann Strauss
-
-Reactive Publishing
-
-![](img/image_rsrc4CH.jpg)
-
-献给我的女儿，愿她知晓一切皆有可能。
-
-"Excel：在这里，'单元格'的限制实际上带来了数据分析的自由。记住，一个好的电子表格就像一瓶佳酿：它会随着岁月和恰当的'窖藏'管理而愈发醇美。"
-
-Johann Strauss
-
-## 目录
-
-扉页
-
-献词
-
-题记
-
-前言
-
-第 1 章：Excel 简介
-
-第 2 章：Excel 基础函数入门
-
-第 3 章：高级公式与函数
-
-第 4 章：数据分析与可视化
-
-第 5 章：Excel 中的 Python 入门
-
-第 6 章：PY 函数
-
-第 7 章：使用 Pandas 进行高级 Excel 操作
-
-第 8 章：使用 Python 自动化 Excel 任务
-
-第 9 章：使用宏和 VBA 实现自动化
-
-第 10 章：Excel 与外部数据
-
-第 11 章：使用模板和加载项提升生产力
-
-第 12 章：Excel 的未来
-
-Excel 补充资源
-
-指南 1 - Excel 核心函数
-
-指南 2 - Excel 键盘快捷键
-
-Python 编程指南
-
-指南 3 - Python 安装
-
-指南 4 - 用 Python 创建预算程序
-
-指南 5 - 用 Python 创建预测程序
-
-指南 6 - 在 Excel 中集成 Python
 
 ## 前言
 
