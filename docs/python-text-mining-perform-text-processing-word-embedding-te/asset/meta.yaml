@@ -1,0 +1,1082 @@
+name: Python Text Mining： Perform Text Processing, Word Embedding, Text Classification
+  and Machine Translation
+name_cn: ' Python 文本挖掘：文本处理、词嵌入、文本分类与机器翻译实战'
+slug: python-text-mining-perform-text-processing-word-embedding-te
+toc:
+- - '##'
+  - 分析要点
+- - '##'
+  - 修复后的变更目录
+- - '#'
+  - Python
+- - '##'
+  - '*执行文本处理、词嵌入、文本分类和机器翻译*'
+- - '#'
+  - Alexandra George
+- - '#'
+  - 献给
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于审校者
+- - '#'
+  - 致谢
+- - '#'
+  - 前言
+- - '###'
+  - 第七章：使用深度学习的文本分类
+- - '###'
+  - 第八章：推荐引擎
+- - '###'
+  - 第九章：机器翻译
+- - '###'
+  - 第十章：迁移学习
+- - '#'
+  - 代码包和彩色图片
+- - '##'
+  - '[`rebrand.ly/3b0b66`](https://rebrand.ly/3b0b66)'
+- - '#'
+  - 勘误
+- - '#'
+  - 盗版
+- - '#'
+  - 如果您有兴趣成为作者
+- - '#'
+  - 评论
+- - '#'
+  - 第一章
+- - '##'
+  - 基本文本预处理技术
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 数据准备
+- - '###'
+  - 项目 1：Twitter 数据分析
+- - '####'
+  - 数据抓取
+- - '####'
+  - 数据预处理
+- - '####'
+  - 导入必要的包
+- - '####'
+  - HTML 解析
+- - '####'
+  - 移除重音字符
+- - '####'
+  - 展开缩略词
+- - '####'
+  - 词形还原和词干提取
+- - '####'
+  - 失败案例
+- - '####'
+  - 移除特殊字符
+- - '####'
+  - 移除停用词
+- - '####'
+  - 处理表情符号或颜文字
+- - '####'
+  - 表情符号移除
+- - '####'
+  - 文本缩略语
+- - '####'
+  - Twitter 数据处理
+- - '####'
+  - 提取用户标签和话题标签
+- - '###'
+  - 项目 2：In-shots 数据预处理
+- - '####'
+  - 导入必要的包
+- - '####'
+  - 设置用于数据提取的 URL
+- - '####'
+  - 从 URL 抓取数据的函数
+- - '####'
+  - 导入包
+- - '####'
+  - 结论
+- - '###'
+  - 习题
+- - '###'
+  - 选择题
+- - '###'
+  - 答案
+- - '#'
+  - 第 2 章
+- - '##'
+  - 文本到数字
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 特征编码或工程
+- - '###'
+  - 独热编码
+- - '###'
+  - 语料库
+- - '###'
+  - 代码
+- - '###'
+  - 创建文本语料库
+- - '###'
+  - 一些基本的预处理
+- - '###'
+  - Min_df
+- - '###'
+  - Max_df
+- - '###'
+  - 局限性
+- - '###'
+  - 词袋模型
+- - '###'
+  - 代码
+- - '###'
+  - 使用 sklearn 执行词袋模型
+- - '###'
+  - 独热编码与词袋模型的区别
+- - '###'
+  - 局限性
+- - '###'
+  - N-gram 模型
+- - '###'
+  - TF-IDF
+- - '###'
+  - 代码
+- - '###'
+  - 独热编码
+- - '###'
+  - 词袋模型
+- - '###'
+  - N-gram 词袋模型
+- - '###'
+  - 项目 -2
+- - '###'
+  - 加载数据集
+- - '###'
+  - 一些基本预处理
+- - '###'
+  - TF-IDF
+- - '###'
+  - 独热编码、词袋模型和 TF-IDF 的比较
+- - '###'
+  - 结论
+- - '###'
+  - 习题
+- - '###'
+  - 选择题
+- - '###'
+  - 答案
+- - '#'
+  - 第 3 章
+- - '##'
+  - 词嵌入
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 词向量或词嵌入
+- - '###'
+  - 词嵌入与 TF-IDF 的区别
+- - '###'
+  - 使用词嵌入进行特征工程
+- - '###'
+  - Word2Vec
+- - '###'
+  - 代码
+- - '###'
+  - 从 Gensim 导入 Word2Vec 模型
+- - '###'
+  - t-SNE
+- - '###'
+  - 词语相似度数据框
+- - '###'
+  - 全局向量（GloVe）模型
+- - '####'
+  - 那么，既然已经有 Word2Vec 了，为什么还要用 GloVe 呢？
+- - '####'
+  - GloVe 如何克服 Word2Vec 的这一缺点？
+- - '###'
+  - 使用 Spacy 的 GloVe 模型
+- - '###'
+  - 加载下载的向量模型
+- - '###'
+  - 词向量数据框
+- - '###'
+  - t-SNE 可视化
+- - '###'
+  - 词相似度数据框
+- - '###'
+  - fastText
+- - '###'
+  - 使用 Gensim 实现 fastText
+- - '###'
+  - Set values for various parameters
+- - '###'
+  - t-SNE 可视化
+- - '###'
+  - visualize embeddings
+- - '###'
+  - 使用 FastText 找出异常词
+- - '###'
+  - Word2Vec、GloVe 和 FastText 的区别
+- - '###'
+  - 使用预训练词嵌入
+- - '###'
+  - 导入必要的库
+- - '###'
+  - 加载 Word2Vec 模型
+- - '###'
+  - 样本数据初始化
+- - '###'
+  - 预处理和分词
+- - '###'
+  - lower case and remove special characters\whitespaces
+- - '###'
+  - tokenize document
+- - '###'
+  - filter stopwords out of document
+- - '###'
+  - re-create document from filtered tokens
+- - '###'
+  - 提取唯一单词列表
+- - '###'
+  - t-SNE 可视化
+- - '###'
+  - visualize embeddings
+- - '###'
+  - 提取唯一单词列表
+- - '###'
+  - 移除不在词汇表中的单词
+- - '###'
+  - t-SNE 可视化
+- - '###'
+  - visualize embeddings
+- - '###'
+  - 结论
+- - '###'
+  - 项目
+- - '#'
+  - 第四章
+- - '##'
+  - 主题建模
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 主题建模
+- - '####'
+  - 单位矩阵
+- - '####'
+  - 酉矩阵
+- - '####'
+  - 特征值和特征向量
+- - '###'
+  - 奇异值分解
+- - '###'
+  - define a matrix
+- - '###'
+  - SVD
+- - '###'
+  - 潜在语义索引
+- - '###'
+  - from nltk.corpus import stopwords
+- - '###'
+  - Expand contractions
+- - '###'
+  - Removing unwanted characters
+- - '###'
+  - Work with only nouns. Use NLTK to get only nouns in the corpus
+- - '###'
+  - Further cleaning, removing stopwords, lemmatizing
+- - '###'
+  - TF-IDF 向量化
+- - '###'
+  - 构建 SVD 模型
+- - '###'
+  - SVD represent documents and terms in vectors
+- - '###'
+  - 查看主题以及对主题有贡献的词语
+- - '###'
+  - LSI 的优点和缺点
+- - '###'
+  - 潜在狄利克雷分配
+- - '####'
+  - 简介
+- - '####'
+  - 工作原理
+- - '###'
+  - from nltk.corpus import stopwords
+- - '###'
+  - from nltk.stem import PorterStemmer
+- - '####'
+  - 关于数据
+- - '####'
+  - 一些预处理
+- - '###'
+  - Check how many rows have missing values for consumer_complaint_
+- - '###'
+  - narrative column
+- - '###'
+  - extract only the relevant column for this project
+- - '###'
+  - Exclude all rows with null
+- - '###'
+  - removing HTML tags from data
+- - '###'
+  - Expand contractions
+- - '###'
+  - Create a doc id for merging the results back to the original file
+- - '###'
+  - Get the word count for each document
+- - '###'
+  - Get the word count for each document
+- - '###'
+  - Summary statistics
+- - '###'
+  - just to get a sizable data to work with in this tutorial
+- - '###'
+  - Removing unwanted characters
+- - '###'
+  - Top 20 most frequent words
+- - '###'
+  - Work with only nouns. Use NLTK to get only nouns in the corpus
+- - '###'
+  - Further cleaning, removing stopwords, lemmatizing
+- - '###'
+  - 查看出现频率最高的 20 个词
+- - '###'
+  - let us see the top 20 words after cleaning
+- - '###'
+  - 一些 EDA
+- - '###'
+  - 生成二元词组（BoW）
+- - '###'
+  - barplot of most freq words
+- - '###'
+  - Most frequently Co-occurring words
+- - '###'
+  - Convert most freq words to dataframe for visuals
+- - '###'
+  - for bigram wordcloud
+- - '###'
+  - barplot of most freq words
+- - '###'
+  - LDA 模型拟合
+- - '###'
+  - Merge the theme with the top_ten
+- - '###'
+  - 使用 Gensim 进行 LDA 及其可视化
+- - '###'
+  - '!{sys.executable} -m spacy download en'
+- - '###'
+  - Gensim
+- - '###'
+  - NLTK Stop words
+- - '###'
+  - 导入数据
+- - '###'
+  - 一些预处理
+- - '###'
+  - Check how many rows have missing values for consumer_complaint_
+- - '###'
+  - narrative column
+- - '###'
+  - extract only the relevant column for this project
+- - '###'
+  - Exclude all rows with null
+- - '###'
+  - removing HTML tags from data
+- - '###'
+  - Expand contractions
+- - '###'
+  - Create a doc id for merging the results back to the original file
+- - '###'
+  - Get the word count for each document
+- - '###'
+  - Get the word count for each document
+- - '###'
+  - Summary statistics
+- - '###'
+  - just to get a sizable data to work with in this tutorial
+- - '###'
+  - Removing unwanted characters
+- - '###'
+  - Top 20 most frequent words
+- - '###'
+  - Work with only nouns. Use NLTK to get only nouns in the corpus
+- - '###'
+  - Further cleaning, removing stopwords, lemmatizing
+- - '###'
+  - 扩展停用词并构建 n-gram 模型
+- - '###'
+  - Build the bigram and trigram models
+- - '###'
+  - higher threshold fewer phrases.
+- - '###'
+  - remove stopwords once more after lemmatization
+- - '###'
+  - 创建词项文档频率和 LDA 模型
+- - '###'
+  - Create Dictionary
+- - '###'
+  - 'Create Corpus: Term Document Frequency'
+- - '###'
+  - Build LDA model
+- - '###'
+  - 主导主题识别
+- - '###'
+  - 显示设置，以在列中显示更多字符
+- - '###'
+  - 重置索引
+- - '###'
+  - 格式化
+- - '###'
+  - 显示
+- - '###'
+  - 显示设置，以在列中显示更多字符
+- - '###'
+  - 重置索引
+- - '###'
+  - 格式化
+- - '###'
+  - 显示
+- - '###'
+  - PyLDAvis
+- - '####'
+  - 可视化
+- - '###'
+  - LDA 的缺点
+- - '###'
+  - 非负矩阵分解（NMF从技术角度说，NMF是一种矩阵分解方法，它要求分解后的矩阵元素均为非负数。这种非负性约束使得NMF能够产生基于部分的表示，更符合人类对数据的认知方式。在文本挖掘中，NMF常用于主题建模，其结果比LSI更具可解释性。NMF的优化目标通常是最小化原始矩阵与重构矩阵之间的Frobenius范数或KL散度。NMF的计算通常采用迭代算法，如乘法更新规则或交替最小二乘法。NMF的一个重要应用是图像处理中的特征提取，但在文本分析中，它同样表现出色，能够发现文档集合中的潜在主题。NMF的局限性包括需要预先指定主题数量，以及对初始化敏感等。此外，NMF在处理大规模数据时可能面临计算效率问题。尽管如此，NMF因其直观性和可解释性，在多个领域得到了广泛应用。）
+- - '####'
+  - 代码
+- - '####'
+  - 导入必要的库
+- - '###'
+  - from nltk.corpus import stopwords
+- - '###'
+  - from nltk.stem import PorterStemmer
+- - '###'
+  - nltk.download('averaged_perceptron_tagger')
+- - '###'
+  - nltk.download('wordnet')
+- - '####'
+  - 一些预处理
+- - '###'
+  - 检查有多少行在 consumer_complaint_
+- - '###'
+  - narrative 列中有缺失值
+- - '###'
+  - 仅提取与此项目相关的列
+- - '###'
+  - 排除所有包含空值的行
+- - '###'
+  - 从数据中移除 HTML 标签
+- - '###'
+  - 展开缩略形式
+- - '###'
+  - 创建文档 ID，以便将结果合并回原始文件
+- - '###'
+  - 获取每个文档的词数
+- - '###'
+  - 获取每个文档的词数
+- - '###'
+  - 汇总统计
+- - '###'
+  - 只是为了在本教程中获得一个合适规模的数据集
+- - '###'
+  - 移除不需要的字符
+- - '###'
+  - 前 20 个最频繁的词
+- - '###'
+  - 仅使用名词。使用 NLTK 仅获取语料库中的名词
+- - '###'
+  - 进一步清洗，移除停用词，进行词形还原
+- - '###'
+  - 查看最常用的 20 个词
+- - '###'
+  - 一些探索性数据分析（EDA）
+- - '###'
+  - 生成二元词组（BoW）
+- - '###'
+  - 构建 TF-IDF 向量化器
+- - '###'
+  - 用 TF-IDF 权重可视化排名
+- - '###'
+  - NMF 建模
+- - '###'
+  - NMF 的缺点
+- - '###'
+  - 结论
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '###'
+  - 项目
+- - '#'
+  - 第 5 章
+- - '##'
+  - 无监督情感分类
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 基于词典的方法
+- - '###'
+  - 关于数据集
+- - '###'
+  - 加载必要的库
+- - '###'
+  - 导入数据集
+- - '###'
+  - 一些预处理
+- - '###'
+  - 定义函数以执行以下操作
+- - '###'
+  - 观点词典
+- - '###'
+  - 导入观点词典
+- - '###'
+  - 将评论分词为句子，并形成句子和评论 ID
+- - '###'
+  - 情感分类
+- - '###'
+  - 将情感转换为评论级别
+- - '###'
+  - 将数据集中的情感代码转换为情感
+- - '###'
+  - 评估
+- - '###'
+  - SentiWordNet 词典
+- - '###'
+  - Defining the word
+- - '###'
+  - list of phrases that use the word in context
+- - '###'
+  - 执行 SentiWordNet 的函数
+- - '###'
+  - 情感分类
+- - '###'
+  - 评估
+- - '###'
+  - TextBlob
+- - '###'
+  - 预测与评估
+- - '###'
+  - AFINN
+- - '####'
+  - 导入必要的库
+- - '####'
+  - 情感分类与评估
+- - '###'
+  - VADER
+- - '###'
+  - display detailed sentiment statistics
+- - '###'
+  - 样本预测
+- - '###'
+  - 词典模型总结
+- - '###'
+  - 基于词典的情感分类的局限性
+- - '###'
+  - 结论
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '#'
+  - 第 6 章
+- - '##'
+  - 使用机器学习的文本分类
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 监督学习
+- - '###'
+  - 监督学习算法的类型
+- - '###'
+  - 关于数据集
+- - '###'
+  - 加载必要的库
+- - '###'
+  - Models Library
+- - '###'
+  - Model Evaluation
+- - '###'
+  - Hyperparameter optimization
+- - '###'
+  - Other
+- - '###'
+  - 导入数据集
+- - '###'
+  - 预处理
+- - '###'
+  - Spell Correct Algorithm
+- - '###'
+  - import the module
+- - '###'
+  - create object
+- - '###'
+  - 执行 TF-IDF
+- - '####'
+  - 模型构建
+- - '###'
+  - 模型拟合
+- - '####'
+  - 逻辑回归
+- - '###'
+  - Lasso 正则化
+- - '###'
+  - 岭正则化
+- - '###'
+  - 弹性网络分类器
+- - '###'
+  - 朴素贝叶斯算法
+- - '###'
+  - K – 近邻算法
+- - '###'
+  - 决策树
+- - '###'
+  - 随机森林
+- - '###'
+  - Ada Boost
+- - '###'
+  - 梯度提升机
+- - '###'
+  - XG-Boost
+- - '###'
+  - 网格搜索
+- - '###'
+  - Create the parameter grid based on the results of random search
+- - '###'
+  - Create a based model
+- - '###'
+  - Instantiate the grid search model
+- - '###'
+  - Fit the model
+- - '###'
+  - 结论
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '###'
+  - 项目
+- - '#'
+  - 第 7 章
+- - '##'
+  - 使用深度学习进行文本分类
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 了解神经网络
+- - '###'
+  - 用于情感分类的神经网络
+- - '###'
+  - 使用 TF-IDF 的神经网络
+- - '###'
+  - 安装库
+- - '###'
+  - 导入库
+- - '###'
+  - Model Evaluation
+- - '###'
+  - 导入数据集
+- - '###'
+  - 预处理
+- - '###'
+  - 训练集、测试集和验证集
+- - '###'
+  - 执行 TF-IDF
+- - '###'
+  - 模型构建
+- - '###'
+  - 线性回归
+- - '###'
+  - 增加维度
+- - '###'
+  - 激活函数
+- - '###'
+  - 模型拟合
+- - '###'
+  - 交叉验证
+- - '###'
+  - 基于 word2vec 的神经网络
+- - '###'
+  - 数据拆分
+- - '###'
+  - 创建 Word2Vec 模型
+- - '###'
+  - Word2Vec 模型拟合
+- - '###'
+  - 创建词向量
+- - '###'
+  - 填充序列
+- - '###'
+  - 构建 ANN 模型
+- - '###'
+  - 'now: model.output_shape == (None, 64, 32, 32)'
+- - '###'
+  - 'now: model.output_shape == (None, 65536) #64*32*32'
+- - '###'
+  - 模型拟合
+- - '###'
+  - 交叉验证
+- - '###'
+  - 使用 LSTM 进行情感分析
+- - '###'
+  - 导入数据集
+- - '###'
+  - 预处理
+- - '###'
+  - 数据分割和填充
+- - '###'
+  - Use the Keras tokenizer
+- - '###'
+  - Pad the data
+- - '###'
+  - LSTM 模型构建
+- - '###'
+  - 交叉验证
+- - '###'
+  - 结果对比
+- - '###'
+  - 结论
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '#'
+  - 第 8 章
+- - '##'
+  - 推荐引擎
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 应用
+- - '###'
+  - 推荐系统的分类
+- - '###'
+  - 基于简单规则的推荐器
+- - '###'
+  - 关于数据集
+- - '###'
+  - 安装和加载必要的库
+- - '###'
+  - 导入数据集
+- - '###'
+  - 构建基于简单规则的推荐系统
+- - '###'
+  - 计算提供推荐所需的最少投票数
+- - '###'
+  - 根据阈值过滤记录
+- - '###'
+  - 加权评分计算
+- - '###'
+  - 计算每部电影加权评分的函数
+- - '###'
+  - 将计算应用于过滤后的记录
+- - '###'
+  - 定义一个新特征'score'，并用
+- - '###'
+  - weighted_rating()计算其值
+- - '###'
+  - 基于内容的
+- - '###'
+  - 使用文档相似度
+- - '###'
+  - 关于数据集
+- - '###'
+  - 安装并加载必要的库
+- - '###'
+  - 导入数据集
+- - '###'
+  - 一些预处理
+- - '###'
+  - 转为小写并移除特殊字符\空白字符
+- - '###'
+  - 对文档进行分词
+- - '###'
+  - 从文档中过滤停用词
+- - '###'
+  - 从过滤后的词元重新创建文档
+- - '###'
+  - 将预处理函数应用于 description 字段
+- - '###'
+  - 提取 TF-IDF 特征
+- - '###'
+  - 计算成对文档相似度
+- - '###'
+  - 构建电影推荐器
+- - '###'
+  - 查找电影 id
+- - '###'
+  - 获取电影相似度
+- - '###'
+  - 获取前 5 个相似电影 ID
+- - '###'
+  - 获取前 5 部电影
+- - '###'
+  - 返回前 5 部电影
+- - '###'
+  - 使用词嵌入
+- - '###'
+  - FastText
+- - '###'
+  - 生成文档级嵌入
+- - '###'
+  - 基于协同过滤的方法
+- - '####'
+  - 基于用户的
+- - '####'
+  - 基于物品的
+- - '###'
+  - 关于数据集
+- - '###'
+  - 安装和加载必要的库
+- - '###'
+  - 导入数据集
+- - '###'
+  - 推荐系统的优势
+- - '###'
+  - 结论
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '#'
+  - 第 9 章
+- - '##'
+  - 机器翻译
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 应用
+- - '###'
+  - MT 的类型
+- - '###'
+  - 现成可用的库
+- - '###'
+  - TextBlob
+- - '###'
+  - LangDetect
+- - '###'
+  - Fasttext
+- - '###'
+  - 序列到序列建模
+- - '###'
+  - 关于数据集
+- - '###'
+  - 安装和加载必要的库
+- - '###'
+  - 导入数据集
+- - '###'
+  - function to read raw text file
+- - '###'
+  - open the file
+- - '###'
+  - read all text
+- - '###'
+  - split a text into sentences
+- - '###'
+  - 预处理
+- - '###'
+  - Remove punctuation
+- - '###'
+  - convert text to lowercase
+- - '###'
+  - empty lists
+- - '###'
+  - populate the lists with sentence lengths
+- - '###'
+  - function to build a tokenizer
+- - '###'
+  - prepare english tokenizer
+- - '###'
+  - prepare french tokenizer
+- - '###'
+  - encode and pad sequences
+- - '###'
+  - integer encode sequences
+- - '###'
+  - pad sequences with 0 values
+- - '###'
+  - split data into train and test set
+- - '###'
+  - prepare training data
+- - '###'
+  - prepare validation data
+- - '###'
+  - 模型构建（使用 LSTM）
+- - '###'
+  - build NMT model
+- - '###'
+  - model compilation
+- - '###'
+  - train model
+- - '###'
+  - 结论
+- - '###'
+  - 练习
+- - '###'
+  - 问题
+- - '###'
+  - 答案
+- - '#'
+  - 第 10 章
+- - '##'
+  - 迁移学习
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '###'
+  - 目标
+- - '###'
+  - 通用句子编码器
+- - '####'
+  - 目标
+- - '####'
+  - 什么是 transformer，我们需要它吗？
+- - '###'
+  - 深度平均网络（Deep Averaging Network, DAN）
+- - '###'
+  - 关于数据
+- - '###'
+  - pre_processor
+- - '###'
+  - Column Non-Null Count Dtype
+- - '###'
+  - 数据预处理
+- - '###'
+  - 基于 Transformer 的双向编码器表示（Bidirectional Encoder Representation from Transformer,
+    BERT）
+- - '###'
+  - BERT 的必要性是什么？
+- - '###'
+  - BERT 的核心理念
+- - '###'
+  - 为什么 BERT 如此强大？
+- - '###'
+  - BERT 架构
+- - '###'
+  - 文本处理
+- - '###'
+  - 预训练任务
+- - '###'
+  - 导入和安装必要的库
+- - '###'
+  - official tokenization script created by the Google team
+- - '###'
+  - 用于编码和构建模型的函数：
+- - '###'
+  - 模型构建：
+- - '###'
+  - 输出：
+- - '###'
+  - 微调
+- - '###'
+  - 缺点
+- - '###'
+  - 结论
+- - '###'
+  - 多项选择题
+- - '###'
+  - 答案
+- - '###'
+  - 项目
+- - '#'
+  - 索引
+- - '##'
+  - A
+- - '##'
+  - B
+- - '###'
+  - 潜在语义索引（LSI）
+- - '###'
+  - 基于词典的情感分类
+- - '##'
+  - M
+- - '###'
+  - 机器翻译（MT） 251
+- - '###'
+  - 机器翻译器
+- - '###'
+  - 掩码语言模型（MLM） 280, 283
+- - '###'
+  - 矩阵 89
+- - '##'
+  - N
+- - '###'
+  - 朴素贝叶斯算法 183-185
+- - '###'
+  - 神经网络
+- - '###'
+  - 神经网络，结合 TF-IDF 203
+- - '###'
+  - 神经网络，结合 Word2vec 213
+- - '###'
+  - 自然语言处理（NLP）
+- - '###'
+  - 非负矩阵分解（NMF） 124, 125
+- - '##'
+  - O
+- - '###'
+  - 独热编码 31
+- - '###'
+  - 观点词典 145
+- - '##'
+  - P
+- - '###'
+  - 预训练词嵌入
+- - '###'
+  - BERT 预训练任务
+- - '##'
+  - R
+- - '###'
+  - 推荐系统 228, 229
+- - '###'
+  - 循环神经网络（RNNs） 272
+- - '##'
+  - S
+- - '##'
+  - T
+- - '##'
+  - U
+- - '##'
+  - V
+- - '##'
+  - W
