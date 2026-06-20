@@ -1,0 +1,3222 @@
+<p><img src="Images/cover.png" /></p>
+<p><span id="cover.xhtml"></span></p>
+<div id="cover.xhtml_Cover">
+<img src="Images/cover.png" />
+</div>
+<p><span id="titlepage01.xhtml"></span></p>
+<div id="titlepage01.xhtml_sbo-rt-content">
+
+</div>
+<p><span id="copyright-page01.xhtml"></span></p>
+<div id="copyright-page01.xhtml_sbo-rt-content">
+<section class="copyright-page" data-type="copyright-page"
+data-pdf-bookmark="Data Visualization on the Web with Python and JavaScript">
+<div id="copyright-page01.xhtml_idm45515963008472" class="preface">
+<h1>Data Visualization on the Web with Python and JavaScript</h1>
+<p>by <span class="firstname">Kyran </span> <span
+class="surname">Dale</span></p>
+<p>Copyright © 2023 Kyran Dale Limited. All rights reserved.</p>
+<!--<p class='printlocation'>Printed in the United States of America.</p>-->
+<p>Published by <span class="publishername">O’Reilly Media, Inc.</span>,
+1005 Gravenstein Highway North, Sebastopol, CA 95472.</p>
+<p>O’Reilly books may be purchased for educational, business, or sales
+promotional use. Online editions are also available for most titles (<a
+href="http://oreilly.com/">http://oreilly.com</a>). For more
+information, contact our corporate/institutional sales department:
+800-998-9938 or <span
+data-type="email"><em>corporate@oreilly.com</em></span>.</p>
+<ul>
+<li><span class="staffrole">Acquisitions Editor:</span> Michelle
+Smith</li>
+<li><span class="staffrole">Development Editor:</span> Shira Evans</li>
+<li><span class="staffrole">Production Editor:</span> Greg Hyman</li>
+<li><span class="staffrole">Interior Designer:</span> David Futato</li>
+<li><span class="staffrole">Cover Designer:</span> Karen Montgomery</li>
+<li><span class="staffrole">Illustrator:</span> Kate Dullea</li>
+</ul>
+<ul>
+<li><span class="printedition">July 2016:</span> First Edition</li>
+<li><span class="printedition">December 2022:</span> Second Edition</li>
+</ul>
+<!--Add additional revdate spans below as needed.-->
+<h1 class="revisions">Revision History for the Early Release</h1>
+<ul>
+<li><span class="revdate">2021-09-29:</span> First Release</li>
+</ul>
+<p>See <a
+href="http://oreilly.com/catalog/errata.csp?isbn=9781098111878">http://oreilly.com/catalog/errata.csp?isbn=9781098111878</a>
+for release details.</p>
+<div class="legal">
+<p>The O’Reilly logo is a registered trademark of O’Reilly Media, Inc.
+<em>Data Visualization on the Web with Python and JavaScript</em>, the
+cover image, and related trade dress are trademarks of O’Reilly Media,
+Inc.</p>
+<p>While the publisher and the author have used good faith efforts to
+ensure that the information and instructions contained in this work are
+accurate, the publisher and the author disclaim all responsibility for
+errors or omissions, including without limitation responsibility for
+damages resulting from the use of or reliance on this work. Use of the
+information and instructions contained in this work is at your own risk.
+If any code samples or other technology this work contains or describes
+is subject to open source licenses or the intellectual property rights
+of others, it is your responsibility to ensure that your use thereof
+complies with such licenses and/or rights.
+<!--PROD: Uncomment the following sentence if appropriate and add it to the 
+        above para:-->
+<!--This book is not intended as [legal/medical/financial; use the appropriate
+        reference] advice. Please consult a qualified professional if you 
+        require [legal/medical/financial] advice.--></p>
+</div>
+<div class="copyright-bottom">
+<p>978-1-098-11180-9</p>
+<!--<p class='printer'>[LSI]</p>-->
+</div>
+</div>
+</section>
+</div>
+<p><span id="ch01.xhtml"></span></p>
+<div id="ch01.xhtml_sbo-rt-content">
+<div id="ch01.xhtml_chapter_matplotlib" class="chapter">
+<h1><span class="label">Chapter 1. </span>Visualizing Data with
+Matplotlib</h1>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch01.xhtml_idm45515961949592" class="sidebar">
+<h5>A Note for Early Release Readers</h5>
+<p>With Early Release ebooks, you get books in their earliest form—the
+author’s raw and unedited content as they write—so you can take
+advantage of these technologies long before the official release of
+these titles.</p>
+<p>This will be the 10th chapter of the final book.</p>
+<p>If you have comments about how we might improve the content and/or
+examples in this book, or if you notice missing material within this
+chapter, please reach out to the editor at <a
+href="mailto:sevans@oreilly.com">sevans@oreilly.com</a>.</p>
+</section>
+</aside>
+<p><span id="ch01.xhtml_idm45515961947096" data-type="indexterm"
+data-primary="data visualization (dataviz)"
+data-secondary="tools presented" data-see="also Matplotlib"></span>As a
+data visualizer, one of the best ways to come to grips with your data is
+to visualize it interactively, using the full range of charts and plots
+that have evolved to summarize and refine datasets. Conventionally, the
+fruits of this exploratory phase are then presented as static figures,
+but increasingly they are used to construct more engaging interactive
+web-based charts, such as the cool D3 visualizations you have probably
+seen (one of which we’ll be building in [Link to Come]).</p>
+<p><span id="ch01.xhtml_idm45515964356472" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="benefits of"></span>Python’s
+Matplotlib and its family of extensions (such as the statistically
+focused Seaborn) form a mature and very customizable plotting ecosystem.
+Matplotlib plots can be used interactively by IPython (the Qt and
+Notebook versions), providing a very powerful and intuitive way of
+finding interesting nuggets in your data. In this chapter we’ll
+introduce Matplotlib and one of its great extensions, Seaborn.</p>
+<section data-type="sect1"
+data-pdf-bookmark="Pyplot and Object-Oriented Matplotlib">
+<section id="ch01.xhtml_idm45515964501784" class="sect1">
+<h1>Pyplot and Object-Oriented Matplotlib</h1>
+<p><span id="ch01.xhtml_idm45515964500072" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="creating plots in"></span>Matplotlib can be more than a
+little confusing, especially if you start randomly sampling examples
+online. The main complicating factor is that there are two main ways to
+create plots, which are similar enough to be confused but different
+enough to lead to a lot of frustrating errors. The first way uses a
+global state machine to interact directly with Matplotlib’s
+<code>pyplot</code> module. The second, object-oriented approach uses
+the more familiar notion of figure and axes classes to provide a
+programmatic alternative. I’ll clarify their differences in the sections
+ahead, but as a rough rule of thumb, if you’re working interactively
+with single plots, <code>pyplot</code>’s global state is a convenient
+shortcut. For all other occasions, it makes sense to explicitly declare
+your figures and axes using the object-oriented approach.</p>
+</section>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Starting an Interactive Session">
+<div id="ch01.xhtml_idm45515961953096" class="sect1">
+<h1>Starting an Interactive Session</h1>
+<p>We will be using a <a href="http://jupyter.org">Jupyter notebook</a>
+for our interactive visualization. Use the following command to start a
+session:</p>
+<pre data-type="programlisting"><code>$ jupyter notebook</code></pre>
+<p>You can then use one of the <a
+href="http://bit.ly/1UAH8on">Matplotlib magic commands</a> within the
+IPython session to enable interactive Matplotlib. On its own,
+<code>%matplotlib</code> will use the default GUI backend to create a
+plotting window, but you can specify the backend directly. The following
+should work on standard and Qt console IPython:<sup><a
+href="#ch01.xhtml_idm45515964353240"
+id="ch01.xhtml_idm45515964353240-marker"
+data-type="noteref">1</a></sup></p>
+<pre data-type="programlisting"><code>%matplotlib [qt | osx | wx ...]</code></pre>
+<p>To get inline graphics in the Notebook or Qt console, you can use the
+<code>inline</code> directive. Note that with inline plots, you can’t
+amend them after creation, unlike the standalone Matplotlib window:</p>
+<pre data-type="programlisting"><code>%matplotlib inline</code></pre>
+<p>Whether you are using Matplotlib interactively or in Python programs,
+you’ll use similar imports:</p>
+<pre data-type="programlisting" data-code-language="python"><code>import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt</code></pre>
+<section class="note" data-type="note">
+<h6>Note</h6>
+<p>You will find many examples of Matplotlib using <code>pylab</code>.
+Pylab is a convenience module that bulk-imports
+<code>matplotlib.pyplot</code> (for plotting) and NumPy in a single
+namespace. Pylab is pretty much deprecated now, but even were it not,
+I’d still recommend avoiding this namespace and merging and importing
+<code>pyplot</code> and <code>numpy</code> explicitly.</p>
+</section>
+<p>While NumPy and Pandas are not mandatory, Matplotlib is designed to
+play well with them, handling NumPy <code>array</code>s and, by
+association, Pandas <code>Series</code>.</p>
+<p>The ability to create inline plots is key to enjoyable interaction
+with Matplotlib, and we achieve this in IPython with the following
+“magic”<sup><a href="#ch01.xhtml_idm45515963260664"
+id="ch01.xhtml_idm45515963260664-marker" data-type="noteref">2</a></sup>
+injunction:</p>
+<pre data-type="programlisting"><code>In [0]: %matplotlib inline</code></pre>
+<p>Your Matplotlib plots will now be inserted into your IPython
+workflow. This works with Qt and Notebook versions. In the Notebooks,
+the plots are incorporated into the active cell.</p>
+<section data-type="tip">
+<h1>Amending Plots</h1>
+<p>In inline mode, after an IPython cell or (multi-line) input has been
+run, the drawing context is flushed. This means you cannot change the
+plot from a previous cell or input using the <code>gcf</code> (get
+current figure) method but have to repeat all the plot commands with any
+additions or amendments in a new input/cell.</p>
+</section>
+</div>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Interactive Plotting with Pyplot’s Global State">
+<section id="ch01.xhtml_idm45515964409112" class="sect1">
+<h1>Interactive Plotting with Pyplot’s Global State</h1>
+<p><span id="ch01.xhtml_MPLinteract10" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="interactive plotting"></span>The <code>pyplot</code>
+module provides a global state that you can manipulate
+interactively.<sup><a href="#ch01.xhtml_idm45515964168872"
+id="ch01.xhtml_idm45515964168872-marker" data-type="noteref">3</a></sup>
+This is intended for use in interactive data exploration and is best
+when you are creating simple plots, usually containing single figures.
+<code>pyplot</code> is convenient and many of the examples you’ll see
+use it, but for more complex plotting Matplotlib’s object-oriented API
+(which we’ll see shortly) comes into its own. Before demoing use of the
+global plot, let’s create some random data to display, courtesy of
+Panda’s useful <code>period_range</code> method:</p>
+<pre data-type="programlisting" data-code-language="python"><code>from datetime import datetime
+
+x = pd.period_range(datetime.now(), periods=200, freq=&#39;d&#39;) 
+x = x.to_timestamp().to_pydatetime() 
+y = np.random.randn(200, 3).cumsum(0) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO1-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO1-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Creates a Pandas <code>datetime</code> index with 200 day
+(<code>d</code>) elements, starting from the current time
+(<code>datetime.now()</code>).</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO1-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO1-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Converts <code>datetime</code> index to Python
+<code>datetimes</code>.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO1-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO1-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Creates three 200-element random arrays summed along the 0 axis.</p>
+</dd>
+</dl>
+<p>We now have a y-axis with 200 time slots and three random arrays for
+the complementary x values. These are provided as separate arguments to
+the <code>(line)plot</code> method:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.plot(x, y)</code></pre>
+<p>This gives us the not particularly inspiring chart shown in <a
+href="#ch01.xhtml_mpl_3lines_default" data-type="xref">Figure 1-1</a>.
+Note how Matplotlib deals naturally with a multidimensional NumPy line
+array.</p>
+<figure>
+<div id="ch01.xhtml_mpl_3lines_default" class="figure">
+<img src="Images/dvpj_1001.png" width="1920" height="1440"
+alt="dvpj 1001" />
+<h6><span class="label">Figure 1-1. </span>Default line plot</h6>
+</div>
+</figure>
+<p>Although Matplotlib’s defaults are, by general consensus, less than
+ideal, one of its strengths is the sheer amount of customization you can
+perform. This is why there is a rich ecosystem of chart libraries that
+wrap Matplotlib with better defaults, more attractive color schemes, and
+more. Let’s see some of this customization in action by using vanilla
+Matplotlib to tailor our default plot.</p>
+<section data-type="sect2" data-pdf-bookmark="Configuring Matplotlib">
+<section id="ch01.xhtml_idm45515961913480" class="sect2">
+<h2>Configuring Matplotlib</h2>
+<p><span id="ch01.xhtml_idm45515961912040" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="configuring"></span>Matplotlib
+provides a wide range of <a
+href="http://bit.ly/1ZWSMKA">configurations</a>, which can be specified
+in a <a href="http://bit.ly/1UTaxJ1"><code>matplotlibrc</code> file</a>
+or dynamically, through the dictionary-like <code>rcParams</code>
+variable. Here we change the width and default color of our plot
+lines:</p>
+<pre data-type="programlisting" data-code-language="python"><code>import matplotlib as mpl
+mpl.rcParams[&#39;lines.linewidth&#39;] = 2
+mpl.rcParams[&#39;lines.color&#39;] = &#39;r&#39; # red</code></pre>
+<p>You can find a sample <code>matplotlibrc</code> file at the <a
+href="http://bit.ly/21r1YHF">main site</a>.</p>
+<p>As well as using the <code>rcParams</code> variable, you can use the
+<code>gcf</code> (get current figure) method to grab the currently
+active figure and manipulate it directly.</p>
+<p>Let’s see a little example of configuration, setting the current
+figure’s size.</p>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Setting the Figure’s Size">
+<section id="ch01.xhtml_idm45515961856952" class="sect2">
+<h2>Setting the Figure’s Size</h2>
+<p><span id="ch01.xhtml_idm45515961855784" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="setting figure sizes"></span><span
+id="ch01.xhtml_idm45515961854808" data-type="indexterm"
+data-primary="figures"
+data-secondary="setting sizes in Matplotlib"></span>If your plot’s
+default readability is poor or the width-to-height ratio suboptimal, you
+will want to change its size. By default, Matplotlib uses inches for its
+plotting size. This makes sense when you consider the many backends
+(often vector-graphic-based) that Matplotlib can save to. Here we use
+<code>pyplot</code> to set the figure size to eight by four inches,
+using <code>rcParams</code> and <code>gcf</code>:</p>
+<pre data-type="programlisting" data-code-language="python"><code># set figure size to 8 by 4 inches
+plt.rcParams[&#39;figure.figsize&#39;] = (8,4)
+plt.gcf().set_size_inches(8, 4)</code></pre>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Points, Not Pixels">
+<section id="ch01.xhtml_idm45515961809960" class="sect2">
+<h2>Points, Not Pixels</h2>
+<p><span id="ch01.xhtml_idm45515961804088" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="point measurements in"></span>Matplotlib uses points,
+not pixels, to measure the size of its figures. This is the accepted
+measure for print-quality publications, and Matplotlib is used to
+deliver publication-quality images.</p>
+<p>By default a point is approximately 1/72 of an inch wide, but
+Matplotlib allows you to adjust this by changing the dots-per-inch (dpi)
+for any figures generated. The higher this number, the better the
+quality of the image. For the purpose of the inline figures shown
+interactively during IPython sessions, the resolution is usually a
+product of the backend engine being used to generate the plots (e.g.,
+Qt, WXAgg, tkinter). See <a
+href="https://matplotlib.org/stable/tutorials/introductory/usage.html#backend">here</a>
+for an explanation of backends.</p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Labels and Legends">
+<section id="ch01.xhtml_idm45515961801032" class="sect2">
+<h2>Labels and Legends</h2>
+<p><a href="#ch01.xhtml_mpl_3lines_default"
+data-type="xref">Figure 1-1</a> <span id="ch01.xhtml_idm45515961798760"
+data-type="indexterm" data-primary="Matplotlib"
+data-secondary="labels and legends in"></span>needs, among other things,
+to tell us what the lines mean. Matplotlib has a handy legend box for
+line labeling, which, like most things Matplotlib, is heavily
+configurable. Labeling our three lines involves a little indirection as
+the <code>plot</code> method only takes one label, which it applies to
+all lines generated. Usefully, the plot command returns all
+<code>Line2D</code> objects created. These can be used by the
+<code>legend</code> method to set individual labels.</p>
+<pre data-type="programlisting" data-code-language="python"><code>plots = plt.plot(x,y)
+plots
+Out:
+[&lt;matplotlib.lines.Line2D at 0x9b31a90&gt;,
+ &lt;matplotlib.lines.Line2D at 0x9b4da90&gt;,
+ &lt;matplotlib.lines.Line2D at 0x9b4dcd0&gt;]</code></pre>
+<p>The <a
+href="https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.legend.html"><code>legend</code></a>
+method can set labels, suggest a location for the legend box, and
+configure a number of other things:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.legend(plots, (&#39;foo&#39;, &#39;bar&#39;, &#39;baz&#39;), 
+           loc=&#39;best&#39;, 
+           framealpha=0.5, 
+           prop={&#39;size&#39;:&#39;small&#39;, &#39;family&#39;:&#39;monospace&#39;}) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO2-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO2-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Sets the labels for our three plots.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO2-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO2-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Using the <code>best</code> location should avoid obscuring
+lines.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO2-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO2-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Sets the legend’s transparency.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO2-4"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO2-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>Here we adjust the font properties of the legend.<sup><a
+href="#ch01.xhtml_idm45515961595944"
+id="ch01.xhtml_idm45515961595944-marker"
+data-type="noteref">4</a></sup></p>
+</dd>
+</dl>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Titles and Axes Labels">
+<section id="ch01.xhtml_sect_mpl_titles" class="sect2">
+<h2>Titles and Axes Labels</h2>
+<p><span id="ch01.xhtml_idm45515961592840" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="titles and axes labels in"></span>Adding a title and
+label for your axes is as easy as can be:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.title(&#39;Random trends&#39;)
+plt.xlabel(&#39;Date&#39;)
+plt.ylabel(&#39;Cum. sum&#39;)</code></pre>
+<p>You can add some text with the <code>figtext</code> method:<sup><a
+href="#ch01.xhtml_idm45515961584360"
+id="ch01.xhtml_idm45515961584360-marker"
+data-type="noteref">5</a></sup></p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.figtext(0.995, 0.01, 
+            u&#39;© Acme designs 2021&#39;,
+            ha=&#39;right&#39;, va=&#39;bottom&#39;) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO3-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO3-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>The location of the text proportionate to figure size.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO3-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO3-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Horizontal (<code>ha</code>) and vertical (<code>va</code>)
+alignment.</p>
+</dd>
+</dl>
+<p>The complete code is shown in <a
+href="#ch01.xhtml_mpl_3lines_custom_code"
+data-type="xref">Example 1-1</a> and the resulting chart in <a
+href="#ch01.xhtml_mpl_3lines_custom"
+data-type="xref">Figure 1-2</a>.</p>
+<section id="ch01.xhtml_mpl_3lines_custom_code" data-type="example">
+<h5><span class="label">Example 1-1. </span>Customized line chart</h5>
+<pre data-type="programlisting" data-code-language="python"><code>plots = plt.plot(x, y)
+plt.legend(plots, (&#39;foo&#39;, &#39;bar&#39;, &#39;baz&#39;), loc=&#39;best,
+                    framealpha=0.25,
+                    prop={&#39;size&#39;:&#39;small&#39;, &#39;family&#39;:&#39;monospace&#39;})
+plt.gcf().set_size_inches(8, 4)
+plt.title(&#39;Random trends&#39;)
+plt.xlabel(&#39;Date&#39;)
+plt.ylabel(&#39;Cum. sum&#39;)
+plt.grid(True) 
+plt.figtext(0.995, 0.01, u&#39;\u00a9 Acme Designs 2021&#39;,
+ha=&#39;right&#39;, va=&#39;bottom&#39;)
+plt.tight_layout() </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO4-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO4-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>This will add a dotted grid to the figure, marking the axis
+ticks.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO4-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO4-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>The <a href="http://bit.ly/1Qc75KX"><code>tight_layout</code>
+method</a> should guarantee that all your plot elements are within the
+figure box. Otherwise, you might find tick-labels or legends
+truncated.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_3lines_custom" class="figure">
+<img src="Images/dvpj_1002.png" width="2400" height="1200"
+alt="dvpj 1002" />
+<h6><span class="label">Figure 1-2. </span>Customized line chart</h6>
+</div>
+</figure>
+<p>We used the <code>tight_layout</code> method in <a
+href="#ch01.xhtml_mpl_3lines_custom_code"
+data-type="xref">Example 1-1</a> to prevent plot elements from being
+obscured or truncated. <code>tight_layout</code> has been known to cause
+problems with some systems, particularly OS X. If you have any problems,
+this <a
+href="https://github.com/matplotlib/matplotlib/issues/1852">issue
+thread</a> may help. As of now, the best advice is to use the
+<code>set_tight_layout</code> method on the current figure:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.gcf().set_tight_layout(True)</code></pre>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Saving Your Charts">
+<section id="ch01.xhtml_idm45515961593928" class="sect2">
+<h2>Saving Your Charts</h2>
+<p><span id="ch01.xhtml_idm45515961170888" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="saving charts"></span>One area
+where Matplotlib shines is in saving your plots, providing many output
+formats.<sup><a href="#ch01.xhtml_idm45515961169672"
+id="ch01.xhtml_idm45515961169672-marker" data-type="noteref">6</a></sup>
+The available formats depend on the backends available, but generally
+PNG, PDF, PS, EPS, and SVG are <span
+class="keep-together">supported</span>.</p>
+<p>Saving is as simple as this:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.tight_layout() # force plot into figure dimensions
+plt.savefig(&#39;mpl_3lines_custom.svg&#39;)</code></pre>
+<p><span id="ch01.xhtml_idm45515961436728" data-type="indexterm"
+data-primary="" data-startref="MPLinteract10"></span>You can set the
+format explicitly using <code>format="svg"</code>, but Matplotlib
+understands the <em>.svg</em> suffix. To avoid truncated labels, use the
+<code>tight_layout</code> method.<sup><a
+href="#ch01.xhtml_idm45515961396952"
+id="ch01.xhtml_idm45515961396952-marker"
+data-type="noteref">7</a></sup></p>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Figures and Object-Oriented Matplotlib">
+<section id="ch01.xhtml_idm45515964579512" class="sect1">
+<h1>Figures and Object-Oriented Matplotlib</h1>
+<p><span id="ch01.xhtml_Foop10" data-type="indexterm"
+data-primary="figures" data-secondary="OOP approach to"></span><span
+id="ch01.xhtml_MLPoop10" data-type="indexterm" data-primary="Matplotlib"
+data-secondary="OOP approach to figures"></span>As just shown,
+interactively manipulating Pyplot’s global state works fine for quick
+data sketching and single-plot work. However, if you want to have more
+control over your charts, Matplotlib’s <code>figure</code> and
+<code>axes</code> OOP approach is the way to go. Most of the more
+advanced plotting demos you see will be done this way.</p>
+<p>In essence, with OOP Matplotlib we are dealing with a
+<code>figure</code>, which you can think of as a drawing area with one
+or more axes (or plots) embedded in it. Both <code>figure</code>s and
+<code>axes</code> have properties that can be independently specified.
+In this sense, the interactive <code>pyplot</code> route discussed
+earlier was plotting to a single axis of a global figure.</p>
+<p>We can create a figure by using Pyplot’s <code>figure</code>
+method:</p>
+<pre data-type="programlisting" data-code-language="python"><code>fig = plt.figure(
+          figsize=(8, 4), # figure size in inches
+          dpi=200, # dots per inch
+          tight_layout=True, # fit axes, labels, etc. to canvas
+          linewidth=1, edgecolor=&#39;r&#39; # 1 pixel wide, red border
+          )</code></pre>
+<p>As you can see, figures share a subset of properties with the global
+<code>pyplot</code> module. These can be set on creation of the figure
+or through similar methods (i.e., <code>fig.text()</code> as opposed to
+<code>plt.fig_text()</code>). Each <code>figure</code> can have multiple
+axes, each of which is analogous to the single, global plot state but
+with the considerable advantage that multiple axes can exist on one
+figure, each with independent properties.</p>
+<section data-type="sect2" data-pdf-bookmark="Axes and Subplots">
+<section id="ch01.xhtml_mpl_axes_subplots" class="sect2">
+<h2>Axes and Subplots</h2>
+<p><span id="ch01.xhtml_MLPaxes10" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="axes and subplots"></span>The
+<code>figure.add_axes</code> method allows precise control over the
+position of axes within a figure (e.g., enabling you to embed a smaller
+plot within the main). Positioning of plot elements uses a 0 → 1
+coordinate system, where 1 is the width or height of the figure. You can
+specify the position using a four-element list or tuple to set
+bottom-left and top-right bounds [bottom(h*0.2), left(w*0.2),
+top(h*0.8), right(w*0.8)]:</p>
+<pre data-type="programlisting" data-code-language="python"><code>fig.add_axes([0.2, 0.2, 0.8, 0.8])</code></pre>
+<p><a href="#ch01.xhtml_mpl_add_axes_code"
+data-type="xref">Example 1-2</a> shows the code needed to insert smaller
+axes into larger ones, using our random test data. The result is shown
+in <a href="#ch01.xhtml_mpl_add_axes"
+data-type="xref">Figure 1-3</a>.</p>
+<section id="ch01.xhtml_mpl_add_axes_code" data-type="example">
+<h5><span class="label">Example 1-2. </span>A plot insert with
+figure.axes</h5>
+<pre data-type="programlisting" data-code-language="python"><code>fig = plt.figure(figsize=(8,4))
+# --- Main Axes
+ax = fig.add_axes([0.1, 0.1, 0.8, 0.8])
+ax.set_title(&#39;Main Axes with Insert Child Axes&#39;)
+ax.plot(x, y[:,0]) 
+ax.set_xlabel(&#39;Date&#39;)
+ax.set_ylabel(&#39;Cum. sum&#39;)
+# --- Inserted Axes
+ax = fig.add_axes([0.15, 0.15, 0.3, 0.3])
+ax.plot(x, y[:,1], color=&#39;g&#39;) # &#39;g&#39; for green
+ax.set_xticks([]); </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO5-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO5-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>This selects the first column of our random NumPy y-data.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO5-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO5-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Removes the x ticks and labels from our embedded plot.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_add_axes" class="figure">
+<img src="Images/dvpj_1003.png" width="2400" height="1200"
+alt="dvpj 1003" />
+<h6><span class="label">Figure 1-3. </span>Inserted plot with
+figure.add_axes</h6>
+</div>
+</figure>
+<p>Although <code>add_axes</code> gives us a lot of scope for
+fine-tuning the appearance of our charts, most of the time Matplotlib’s
+built-in grid-layout system makes life much easier.<sup><a
+href="#ch01.xhtml_idm45515960906456"
+id="ch01.xhtml_idm45515960906456-marker" data-type="noteref">8</a></sup>
+The simplest option is to use <code>figure.subplots</code>, which allows
+you to specify row-column layouts of equal-sized plots. If you want a
+grid with different-sized plots, the <code>gridspec</code> module is
+your go-to.</p>
+<p>Calling <code>subplots</code> without arguments returns a figure with
+single axes. This is closest in use to using the Pyplot state machine.
+<a href="#ch01.xhtml_mpl_3lines_custom_axes_code"
+data-type="xref">Example 1-3</a> shows the figure and axes equivalent to
+the <code>pyplot</code> demo in <a
+href="#ch01.xhtml_mpl_3lines_custom_code"
+data-type="xref">Example 1-1</a>, producing the chart in <a
+href="#ch01.xhtml_mpl_3lines_custom" data-type="xref">Figure 1-2</a>.
+Note the use of “setter” methods for <code>figure</code> and
+<code>axes</code>.</p>
+<section id="ch01.xhtml_mpl_3lines_custom_axes_code"
+data-type="example">
+<h5><span class="label">Example 1-3. </span>Plotting with single figure
+and axes</h5>
+<pre data-type="programlisting" data-code-language="python"><code>figure, ax = plt.subplots()
+plots = ax.plot(x, y, label=&#39;&#39;)
+figure.set_size_inches(8, 4)
+ax.legend(plots, (&#39;foo&#39;, &#39;bar&#39;, &#39;baz&#39;), loc=&#39;best&#39;, framealpha=0.25,
+prop={&#39;size&#39;:&#39;small&#39;, &#39;family&#39;:&#39;monospace&#39;})
+ax.set_title(&#39;Random trends&#39;)
+ax.set_xlabel(&#39;Date&#39;)
+ax.set_ylabel(&#39;Cum. sum&#39;)
+ax.grid(True)
+figure.text(0.995, 0.01, u&#39;\u00a9 Acme Designs 2021&#39;,
+ha=&#39;right&#39;, va=&#39;bottom&#39;)
+figure.tight_layout()</code></pre>
+</section>
+<p>Calling <code>subplots</code> with arguments for number of rows
+(<code>nrows</code>) and columns (<code>ncols</code>) (as shown in <a
+href="#ch01.xhtml_mpl_subplots_code" data-type="xref">Example 1-4</a>)
+allows multiple plots to be placed on a grid layout (see the results in
+<a href="#ch01.xhtml_mpl_subplots" data-type="xref">Figure 1-4</a>). The
+call to <code>subplots</code> returns the figure and an array of axes,
+in row-column order. In the example, we specify one column so
+<code>axes</code> is a single array of three stacked axes. We make use
+of Python’s handy <code>zip</code> method to produce three dictionaries
+with line data. <a
+href="https://docs.python.org/3.3/library/functions.html#zip"><code>zip</code></a>
+takes lists or tuples of length <em>n</em> and returns <em>n</em> lists,
+formed by matching the elements by order:</p>
+<pre data-type="programlisting" data-code-language="python"><code>letters = [&#39;a&#39;, &#39;b&#39;]
+numbers = [1, 2]
+zip(letters, numbers)
+Out:
+[(&#39;a&#39;, 1), (&#39;b&#39;, 2)]</code></pre>
+<p>In the <code>for</code> loop, we use <code>enumerate</code> to supply
+an index <code>i</code>, which we use to select an axis by row, using
+our zipped <code>labelled_data</code> to provide the plot
+properties.</p>
+<p>Note the shared x- and y-axes specified in the <code>subplots</code>
+call. This allows easy comparison of the three charts, particularly on
+the now normalized y-axis. To avoid redundant x labels, we only call
+<code>set_xlabel</code> on the last row, using Python’s handy negative
+indexing.</p>
+<section id="ch01.xhtml_mpl_subplots_code" data-type="example">
+<h5><span class="label">Example 1-4. </span>Using subplots</h5>
+<pre data-type="programlisting" data-code-language="python"><code>fig, axes = plt.subplots(
+                    nrows=3, ncols=1, 
+                    sharex=True, sharey=True, 
+                    figsize=(8, 8))
+labelled_data = zip(y.transpose(), 
+                    (&#39;foo&#39;, &#39;bar&#39;, &#39;baz&#39;), (&#39;b&#39;, &#39;g&#39;, &#39;r&#39;))
+fig.suptitle(&#39;Three Random Trends&#39;, fontsize=16)
+for i, ld in enumerate(labelled_data):
+    ax = axes[i]
+    ax.plot(x, ld[0], label=ld[1], color=ld[2])
+    ax.set_ylabel(&#39;Cum. sum&#39;)
+    ax.legend(loc=&#39;upper left&#39;, framealpha=0.5,
+              prop={&#39;size&#39;:&#39;small&#39;})
+axes[-1].set_xlabel(&#39;Date&#39;) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO6-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO6-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Specifies a subplot grid of three rows by one column.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO6-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO6-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>We want to share x- and y-axes, automatically adjusting limits for
+easy comparison.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO6-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO6-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Switch y to row-column and zip the line data, labels, and line colors
+together.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO6-4"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO6-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>Labels the last of the shared x-axes.</p>
+</dd>
+</dl>
+</section>
+<p>Now that we’ve covered the two ways in which IPython and Matplotlib
+engage interactively, using the global state (accessed through
+<code>plt</code>) and the object-oriented API, let’s look at a few of
+the common plot types you’ll use to explore your datasets.<span
+id="ch01.xhtml_idm45515960240776" data-type="indexterm" data-primary=""
+data-startref="Foop10"></span><span id="ch01.xhtml_idm45515960239800"
+data-type="indexterm" data-primary=""
+data-startref="MLPoop10"></span><span id="ch01.xhtml_idm45515960238856"
+data-type="indexterm" data-primary=""
+data-startref="MLPaxes10"></span></p>
+<figure>
+<div id="ch01.xhtml_mpl_subplots" class="figure">
+<img src="Images/dvpj_1004.png" width="2400" height="2400"
+alt="dvpj 1004" />
+<h6><span class="label">Figure 1-4. </span>Three subplots</h6>
+</div>
+</figure>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Plot Types">
+<section id="ch01.xhtml_idm45515961122920" class="sect1">
+<h1>Plot Types</h1>
+<p>As well as the line plot just demonstrated, Matplotlib has a number
+of plot types available. I’ll now demonstrate a few of the ones commonly
+used in exploratory data visualization.</p>
+<section data-type="sect2" data-pdf-bookmark="Bar Charts">
+<section id="ch01.xhtml_idm45515960234328" class="sect2">
+<h2>Bar Charts</h2>
+<p><span id="ch01.xhtml_MPLplotbar10" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="plot types"
+data-tertiary="bar charts"></span><span id="ch01.xhtml_barharts10"
+data-type="indexterm" data-primary="bar charts (Matplotlib)"></span>The
+humble bar chart is a staple for a lot of visual data exploration. As
+with most of Matplotlib charts, there’s a good deal of customization
+possible. We’ll now run through a few variants to give you the gist.</p>
+<p>The code in <a href="#ch01.xhtml_mpl_barchart_code"
+data-type="xref">Example 1-5</a> produces the bar chart in <a
+href="#ch01.xhtml_mpl_barchart" data-type="xref">Figure 1-5</a>. Note
+that you have to specify your own bar and label locations. This kind of
+flexibility is beloved by hardcore Matplotlibbers and is pretty easy to
+get the hang of. Nevertheless, it’s the sort of thing that can get
+tedious. It’s trivial to write some helper methods here, and there are
+many libraries that wrap Matplotlib and make things a little more
+user-friendly. As we’ll see in <a
+href="#ch02.xhtml_chapter_pandas_exploring"
+data-type="xref">Chapter 2</a>, Panda’s built-in Matplotlib-based plots
+are quite a bit simpler to use.</p>
+<section id="ch01.xhtml_mpl_barchart_code" data-type="example">
+<h5><span class="label">Example 1-5. </span>A simple bar chart</h5>
+<pre data-type="programlisting" data-code-language="python"><code>labels = [&quot;Physics&quot;, &quot;Chemistry&quot;, &quot;Literature&quot;, &quot;Peace&quot;]
+foo_data =   [3, 6, 10, 4]
+
+bar_width = 0.5
+xlocations = np.array(range(len(foo_data))) + bar_width 
+plt.bar(xlocations, foo_data, width=bar_width)
+plt.yticks(range(0, 12))
+plt.xticks(xlocations, labels) 
+plt.title(&quot;Prizes won by Fooland&quot;)
+plt.gca().get_xaxis().tick_bottom()
+plt.gca().get_yaxis().tick_left()
+plt.gcf().set_size_inches((8, 4))</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO7-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO7-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Here we create the middle bar locations, two <code>bar_width</code>’s
+apart.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO7-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO7-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>This places tick labels at the middle of the bars.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_barchart" class="figure">
+<img src="Images/dvpj_1005.png" width="2400" height="1200"
+alt="dvpj 1005" />
+<h6><span class="label">Figure 1-5. </span>A simple bar chart</h6>
+</div>
+</figure>
+<p>Bar charts with multiple groups are particularly useful. In <a
+href="#ch01.xhtml_mpl_barchart_multi_code"
+data-type="xref">Example 1-6</a>, we add some more country data (for a
+mythical Barland) and use the <code>subplots</code> method to produce
+grouped bar charts (see <a href="#ch01.xhtml_mpl_barchart_multi"
+data-type="xref">Figure 1-6</a>). Once again we specify the bar
+locations manually, adding two bar groups—this time with
+<code>ax.bar</code>. Note that our axes’ x-limits are automatically
+rescaled in a sensible fashion, at increments of 0.5:</p>
+<pre data-type="programlisting" data-code-language="python"><code>ax.get_xlim()
+# Out: (-0.5, 3.5)</code></pre>
+<p>Use the respective setter methods (<code>set_xlim</code>, in this
+case) if autoscaling doesn’t achieve the desired look.</p>
+<section id="ch01.xhtml_mpl_barchart_multi_code" data-type="example">
+<h5><span class="label">Example 1-6. </span>Creating a grouped bar
+chart</h5>
+<pre data-type="programlisting" data-code-language="python"><code>labels = [&quot;Physics&quot;, &quot;Chemistry&quot;, &quot;Literature&quot;, &quot;Peace&quot;]
+foo_data = [3, 6, 10, 4]
+bar_data = [8, 3, 6, 1]
+
+fig, ax = plt.subplots(figsize=(8, 4))
+bar_width = 0.4 
+xlocs = np.arange(len(foo_data))
+ax.bar(xlocs-bar_width, foo_data, bar_width,
+       color=&#39;#fde0bc&#39;, label=&#39;Fooland&#39;) 
+ax.bar(xlocs, bar_data, bar_width, color=&#39;peru&#39;, label=&#39;Barland&#39;)
+#--- ticks, labels, grids, and title
+ax.set_yticks(range(12))
+ax.set_xticks(ticks=range(len(foo_data)))
+ax.set_xticklabels(labels)
+ax.yaxis.grid(True)
+ax.legend(loc=&#39;best&#39;)
+ax.set_ylabel(&#39;Number of prizes&#39;)
+fig.suptitle(&#39;Prizes by country&#39;)
+fig.tight_layout(pad=2) 
+fig.savefig(&#39;mpl_barchart_multi.png&#39;, dpi=200) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO8-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO8-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>With a width of <code>1</code> for our two-bar groups, this bar width
+gives 0.1 bar padding.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO8-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO8-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Matplotlib supports standard HTML colors, taking hex values or a
+name.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO8-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO8-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>We use the <code>pad</code> argument to specify padding around the
+figure as a fraction of the font size.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO8-4"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO8-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>This saves the figure at the high resolution of 200 dots per
+inch.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_barchart_multi" class="figure">
+<img src="Images/dvpj_1006.png" width="2400" height="1200"
+alt="dvpj 1006" />
+<h6><span class="label">Figure 1-6. </span>Grouped bar charts</h6>
+</div>
+</figure>
+<p>It’s often useful to use horizontal bars, particularly if there are a
+lot of them and/or you are using tick labels, which are likely to run
+into one another if placed on the same line. Turning <a
+href="#ch01.xhtml_mpl_barchart_multi" data-type="xref">Figure 1-6</a> on
+its side is easy enough, requiring only that we replace the
+<code>bar</code> method with its horizontal counterpart
+<code>barh</code> and switch the axis labels and limits (see <a
+href="#ch01.xhtml_mpl_barchart_multi_h"
+data-type="xref">Figure 1-7</a>).</p>
+<section id="ch01.xhtml_mpl_barchart_multi_h_code" data-type="example">
+<h5><span class="label">Example 1-7. </span>Converting <a
+href="#ch01.xhtml_mpl_barchart_multi_code"
+data-type="xref">Example 1-6</a> to horizontal bars</h5>
+<pre data-type="programlisting" data-code-language="python"><code># ...
+ylocs = np.arange(len(foo_data))
+ax.barh(ylocs-bar_width, foo_data, bar_width, color=&#39;#fde0bc&#39;,
+        label=&#39;Fooland&#39;) 
+ax.barh(ylocs, bar_data, bar_width, color=&#39;peru&#39;, label=&#39;Barland&#39;)
+# --- labels, grids and title, then save
+ax.set_xticks(range(12)) 
+ax.set_yticks(ticks=ylocs-bar_width/2)
+ax.set_yticklabels(labels)
+ax.xaxis.grid(True)
+ax.legend(loc=&#39;best&#39;)
+ax.set_xlabel(&#39;Number of prizes&#39;)
+# ...</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO9-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO9-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>To create a horizontal bar chart, we use <code>barh</code> in place
+of <code>bar</code>.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO9-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO9-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>A horizontal chart necessitates swapping the horizontal and vertical
+axes.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_barchart_multi_h" class="figure">
+<img src="Images/dvpj_1007.png" width="2400" height="1200"
+alt="dvpj 1007" />
+<h6><span class="label">Figure 1-7. </span>Turning the bars on their
+side</h6>
+</div>
+</figure>
+<p>Stacked bars are easy to achieve in Matplotlib.<sup><a
+href="#ch01.xhtml_idm45515959716216"
+id="ch01.xhtml_idm45515959716216-marker" data-type="noteref">9</a></sup>
+<a href="#ch01.xhtml_mpl_barchart_multi_stack_code"
+data-type="xref">Example 1-8</a> converts <a
+href="#ch01.xhtml_mpl_barchart_multi" data-type="xref">Figure 1-6</a> to
+a stacked form; <a href="#ch01.xhtml_mpl_barchart_multi_stack"
+data-type="xref">Figure 1-8</a> shows the result. The trick is to use
+the bottom argument to <code>bar</code> to set the bottom of the raised
+bars as the top of the previous group.</p>
+<section id="ch01.xhtml_mpl_barchart_multi_stack_code"
+data-type="example">
+<h5><span class="label">Example 1-8. </span>Converting <a
+href="#ch01.xhtml_mpl_barchart_multi_code"
+data-type="xref">Example 1-6</a> to stacked bars</h5>
+<pre data-type="programlisting" data-code-language="python"><code># ...
+bar_width = 0.8
+xlocs = np.arange(len(foo_data))
+ax.bar(xlocs, foo_data, bar_width, color=&#39;#fde0bc&#39;, 
+       label=&#39;Fooland&#39;)
+ax.bar(xlocs, bar_data, bar_width, color=&#39;peru&#39;,    
+       label=&#39;Barland&#39;, bottom=foo_data)
+# --- labels, grids and title, then save
+ax.set_yticks(range(18))
+ax.set_xticks(ticks=xlocs)
+ax.set_xticklabels(labels)
+# ...</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO10-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO10-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>The <code>foo_data</code> and <code>bar_data</code> bar groups share
+the same x-locations.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO10-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO10-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>The bottom of the <code>bar_data</code> group is the top of the
+<code>foo_data</code>, providing stacked bars.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_barchart_multi_stack" class="figure">
+<img src="Images/dvpj_1008.png" width="2400" height="1200"
+alt="dvpj 1008" />
+<h6><span class="label">Figure 1-8. </span>Stacked bar chart</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Scatter Plots">
+<div id="ch01.xhtml_idm45515960233704" class="sect2">
+<h2>Scatter Plots</h2>
+<p><span id="ch01.xhtml_idm45515959560456" data-type="indexterm"
+data-primary="" data-startref="barharts10"></span><span
+id="ch01.xhtml_idm45515959559480" data-type="indexterm" data-primary=""
+data-startref="MPLplotbar10"></span><span
+id="ch01.xhtml_MLPplotscatter10" data-type="indexterm"
+data-primary="Matplotlib" data-secondary="plot types"
+data-tertiary="scatter plots"></span><span id="ch01.xhtml_scatter10"
+data-type="indexterm"
+data-primary="scatter plots (Matplotlib)"></span>Another useful chart is
+the scatter plot, which takes 2D arrays of points with options for point
+size, color, and more.</p>
+<p><a href="#ch01.xhtml_mpl_scatter_code"
+data-type="xref">Example 1-9</a> shows the code for a quick scatter
+plot, using Matplotlib autoscaling for x and y limits. We create a noisy
+line by adding normally distributed random numbers (sigma of 10). <a
+href="#ch01.xhtml_mpl_scatterplot" data-type="xref">Figure 1-9</a> shows
+the resulting chart.</p>
+<section id="ch01.xhtml_mpl_scatter_code" data-type="example">
+<h5><span class="label">Example 1-9. </span>A simple scatter plot</h5>
+<pre data-type="programlisting" data-code-language="python"><code>num_points = 100
+gradient = 0.5
+x = np.array(range(num_points))
+y = np.random.randn(num_points) * 10 + x*gradient 
+fig, ax = plt.subplots(figsize=(8, 4))
+ax.scatter(x, y) 
+
+fig.suptitle(&#39;A Simple Scatterplot&#39;)</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO11-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO11-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p><code>randn</code> gives normally distributed random numbers, which
+we scale to be within 0 and 10 and to which we then add an x-dependent
+value.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO11-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO11-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>The equally sized x and y arrays provide the point coordinates.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_scatterplot" class="figure">
+<img src="Images/dvpj_1009.png" width="2400" height="1200"
+alt="dvpj 1009" />
+<h6><span class="label">Figure 1-9. </span>A simple scatter plot</h6>
+</div>
+</figure>
+<p>We can adjust the size and color of individual points by passing an
+array of marker sizes and color indices to the current default colormap.
+One thing to note, which can be confusing, is that we are specifying the
+area of the markers’ bounding boxes, not the circles’ diameters. This
+means if we want points to double the diameter of the circles, we must
+increase the size by a factor of four.<sup><a
+href="#ch01.xhtml_idm45515959441752"
+id="ch01.xhtml_idm45515959441752-marker"
+data-type="noteref">10</a></sup> In <a
+href="#ch01.xhtml_mpl_scatter_sc_code"
+data-type="xref">Example 1-10</a>, we add size and color information to
+our simple scatter plot, producing <a href="#ch01.xhtml_mpl_scatter_sc"
+data-type="xref">Figure 1-10</a>.</p>
+<section id="ch01.xhtml_mpl_scatter_sc_code" data-type="example">
+<h5><span class="label">Example 1-10. </span>Adjusting point size and
+color</h5>
+<pre data-type="programlisting" data-code-language="python"><code>num_points = 100
+gradient = 0.5
+x = np.array(range(num_points))
+y = np.random.randn(num_points) * 10 + x*gradient
+fig, ax = plt.subplots(figsize=(8, 4))
+colors = np.random.rand(num_points) 
+size = np.pi * (2 + np.random.rand(num_points) * 8) ** 2 
+ax.scatter(x, y, s=size, c=colors, alpha=0.5) 
+fig.suptitle(&#39;Scatterplot with Color and Size Specified&#39;)</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO12-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO12-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>This produces 100 random color values between 0 and 1 for the default
+colormap.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO12-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO12-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>We use the power notation <code>**</code> to square values between 2
+and 10, the width range for our markers.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO12-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO12-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>We use the <code>alpha</code> argument to make our markers
+half-transparent.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_scatter_sc" class="figure">
+<img src="Images/dvpj_1010.png" width="2400" height="1200"
+alt="dvpj 1010" />
+<h6><span class="label">Figure 1-10. </span>Adjusting point size and
+color</h6>
+</div>
+</figure>
+<section data-type="tip">
+<h1>Matplotlib Colormaps</h1>
+<p>Matplotlib has a huge variety of colormaps available, the choice of
+which can significantly improve the quality of your visualization. See
+<a
+href="https://matplotlib.org/stable/tutorials/colors/colormaps.html">the
+colormap docs</a> for details.</p>
+</section>
+<section data-type="sect3" data-pdf-bookmark="Adding a regression line">
+<section id="ch01.xhtml_idm45515959240696" class="sect3">
+<h3>Adding a regression line</h3>
+<p>A regression line is a simple predictive model of the correlation
+between two variables, in this case the x and y coordinates of our
+scatter plot. The line is essentially a best fit through the points of
+the plot, and adding one to a scatter plot is a useful dataviz technique
+and a good way to demo Matplotlib, NumPy interaction.</p>
+<p>In <a href="#ch01.xhtml_mpl_scatter_regression_code"
+data-type="xref">Example 1-11</a> NumPy’s very useful
+<code>polyfit</code> function is used to generate the gradient and
+constant of a best-fit line for the points defined by the x and y
+arrays. We then plot this line on the same axes as the scatter plot (see
+<a href="#ch01.xhtml_mpl_scatter_regression"
+data-type="xref">Figure 1-11</a>).</p>
+<section id="ch01.xhtml_mpl_scatter_regression_code"
+data-type="example">
+<h5><span class="label">Example 1-11. </span>Scatter plot with
+regression line</h5>
+<pre data-type="programlisting" data-code-language="python"><code>num_points = 100
+gradient = 0.5
+x = np.array(range(num_points))
+y = np.random.randn(num_points) * 10 + x*gradient
+fig, ax = plt.subplots(figsize=(8, 4))
+ax.scatter(x, y)
+m, c = np.polyfit(x, y ,1) 
+ax.plot(x, m*x + c) 
+fig.suptitle(&#39;Scatterplot With Regression-line&#39;)</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO13-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO13-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>We use NumPy’s <code>polyfit</code> in 1D to get a line gradient
+(<code>m</code>) and constant (<code>c</code>) for a best-fit line
+through our random points.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO13-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO13-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Use the gradient and constant to plot a line on the scatter plot’s
+axes (<code>y</code> = <code>mx</code> + <code>c</code>).</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_scatter_regression" class="figure">
+<img src="Images/dvpj_1011.png" width="2400" height="1200"
+alt="dvpj 1011" />
+<h6><span class="label">Figure 1-11. </span>Scatter plot with regression
+line</h6>
+</div>
+</figure>
+<p>It’s generally a good idea to plot confidence intervals when doing
+line regression. This gives an idea of how reliable the line fit is,
+based on the number and distribution of the points. Confidence intervals
+can be achieved with Matplotlib and NumPy, but it is a little awkward.
+Luckily, there is a library built on Matplotlib that has extra,
+specialized functions for statistical analysis and data visualization
+and, in the opinion of many, looks a lot better than Matplotlib’s
+defaults. That library is Seaborn, which we are going to take a quick
+look at now.<span id="ch01.xhtml_idm45515959185032"
+data-type="indexterm" data-primary=""
+data-startref="scatter10"></span><span id="ch01.xhtml_idm45515959188296"
+data-type="indexterm" data-primary=""
+data-startref="MLPplotscatter10"></span></p>
+</section>
+</section>
+</div>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Seaborn">
+<section id="ch01.xhtml_mpl_seaborn" class="sect1">
+<h1>Seaborn</h1>
+<p><span id="ch01.xhtml_MLPseaborn10" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="Seaborn library for"></span><span
+id="ch01.xhtml_idm45515959163176" data-type="indexterm"
+data-primary="Matplotlib"
+data-secondary="ggplot library for"></span><span
+id="ch01.xhtml_idm45515959162232" data-type="indexterm"
+data-primary="ggplot library"></span><span
+id="ch01.xhtml_idm45515959180984" data-type="indexterm"
+data-primary="Bokeh"></span>There are a number of libraries that wrap
+the powerful plotting abilities of Matplotlib in a more user-friendly
+guise<sup><a href="#ch01.xhtml_idm45515959180056"
+id="ch01.xhtml_idm45515959180056-marker"
+data-type="noteref">11</a></sup> and, as important for us data
+visualizers, play nicely with Pandas:</p>
+<ul>
+<li><p><a href="http://bokeh.pydata.org/en/latest/"><em>Bokeh</em></a>
+is an interactive visualization library with the Web in mind, producing
+browser-rendered output and therefore playing very nicely with IPython
+Notebook. It’s a great achievement, with a design philosophy similar to
+D3’s.<sup><a href="#ch01.xhtml_idm45515959193720"
+id="ch01.xhtml_idm45515959193720-marker"
+data-type="noteref">12</a></sup></p></li>
+</ul>
+<p><span id="ch01.xhtml_idm45515959192120" data-type="indexterm"
+data-primary="Statsmodels library"></span><span
+id="ch01.xhtml_idm45515959191416" data-type="indexterm"
+data-primary="SciPy (Sciency Python) library"
+data-secondary="Seaborn library and"></span><span
+id="ch01.xhtml_idm45515959199576" data-type="indexterm"
+data-primary="Seaborn library" data-secondary="benefits of"></span>But
+for the kind of interactive, exploratory dataviz necessary to get a feel
+for your data and suggest visualizations, I recommend <a
+href="http://stanford.edu/~mwaskom/software/seaborn/index.html">Seaborn</a>.
+Seaborn extends Matplotlib with some powerful statistical plots and is
+well integrated with the PyData stack, playing nicely with NumPy,
+Pandas, and the statistical routines found in Scipy and <a
+href="http://statsmodels.sourceforge.net/stable/">Statsmodels</a>.</p>
+<p>One of the nice things about Seaborn is that it doesn’t hide the
+Matplotlib API, allowing you to tweak your charts with Matplotlib’s
+extensive tools. In this sense, it’s not a replacement for Matplotlib
+and the relevant skills, but a very impressive extension.</p>
+<p><span id="ch01.xhtml_SBwork10" data-type="indexterm"
+data-primary="Seaborn library" data-secondary="working with"></span>To
+work with Seaborn, simply extend your standard Matplotlib imports:</p>
+<pre data-type="programlisting" data-code-language="python"><code>import numpy as np
+import pandas as pd
+import seaborn as sns # relies on matplotlib
+import matplotlib as mpl
+import matplotlib.pyplot as plt</code></pre>
+<p>Matplotlib provides a number of plotting styles which can be invoked
+by calling a <code>use</code> method with a style key. Let’s set the
+current style to Seaborn’s default, which will provide a subtle gray
+grid to the charts:</p>
+<pre data-type="programlisting" data-code-language="python"><code>matplotlib.style.use(&#39;seaborn&#39;)</code></pre>
+<p>You can checkout all available styles and their visual effects <a
+href="https://matplotlib.org/stable/gallery/style_sheets/style_sheets_reference.html">here</a>.</p>
+<p>Many of Seaborn’s functions are designed to accept a Pandas
+<code>DataFrame</code>, allowing you to specify, for example, the column
+values describing 2D scattered points. Let’s take our existing x and y
+arrays from <a href="#ch01.xhtml_mpl_scatter_code"
+data-type="xref">Example 1-9</a> and use them to make some dummy
+data.</p>
+<pre data-type="programlisting" data-code-language="python"><code>data = pd.DataFrame({&#39;dummy x&#39;:x, &#39;dummy y&#39;:y})</code></pre>
+<p>We now have some <code>data</code> with columns of x
+(<code>'dummy_x'</code>) and y (<code>'dummy_y'</code>) values. <a
+href="#ch01.xhtml_mpl_scatter_seaborn_code"
+data-type="xref">Example 1-12</a> demonstrates the use of Seaborn’s
+dedicated linear regression plot <code>lmplot</code>, which produces the
+chart in <a href="#ch01.xhtml_mpl_scatter_seaborn"
+data-type="xref">Figure 1-12</a>. Note that for some Seaborn plots, to
+adjust figure size we pass a size (height) in inches and an aspect ratio
+(width/height). Note also that Seaborn shares <code>pyplot</code>’s
+global <span class="keep-together">context</span>.</p>
+<section id="ch01.xhtml_mpl_scatter_seaborn_code" data-type="example">
+<h5><span class="label">Example 1-12. </span>Linear regression plot with
+Seaborn</h5>
+<pre data-type="programlisting" data-code-language="python"><code>data = pd.DataFrame({&#39;dummy x&#39;:x, &#39;dummy y&#39;:y})
+sns.lmplot(data=data, x=&#39;dummy x&#39;, y=&#39;dummy y&#39;, 
+           height=4, aspect=2) 
+plt.tight_layout() 
+plt.savefig(&#39;mpl_scatter_seaborn.png&#39;) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO14-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO14-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>The <code>x</code> and <code>y</code> arguments specify the column
+names of the <code>DataFrame</code> data which define the coordinates of
+the plot points.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO14-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO14-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>To set figure size, we provide the height in inches and an aspect
+ratio of width/height.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO14-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO14-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Seaborn shares the <code>pyplot</code> global context, allowing you
+to save its plots as you would Matplotlib’s.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch01.xhtml_mpl_scatter_seaborn" class="figure">
+<img src="Images/dvpj_1012.png" width="2400" height="1200"
+alt="dvpj 1012" />
+<h6><span class="label">Figure 1-12. </span>Linear regression plot with
+Seaborn</h6>
+</div>
+</figure>
+<p>As you would expect from a library that places an emphasis on
+attractive-looking plots, Seaborn allows a lot of visual customization.
+Let’s make a few changes to the look of <a
+href="#ch01.xhtml_mpl_scatter_seaborn" data-type="xref">Figure 1-12</a>
+and adjust the confidence interval to the <a
+href="https://en.wikipedia.org/wiki/Standard_error">standard error</a>
+estimate of 68% (see <a href="#ch01.xhtml_mpl_scatter_seaborn_custom"
+data-type="xref">Figure 1-13</a> for the result):</p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.lmplot(data=data, x=&#39;dummy x&#39;, y=&#39;dummy y&#39;, height=4, aspect=2,
+           scatter_kws={&quot;color&quot;: &quot;slategray&quot;}, 
+           line_kws={&quot;linewidth&quot;: 2, &quot;linestyle&quot;:&#39;--&#39;, 
+                     &quot;color&quot;: &quot;seagreen&quot;},
+           markers=&#39;D&#39;, 
+           ci=68) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO15-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO15-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Provide the scatter plot component’s keyword arguments, setting our
+points’ color to slate gray.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO15-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO15-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Provide the line plot component’s keyword arguments, setting line
+width and style.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO15-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO15-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Sets the plot markers to diamonds using Matplotlib marker code
+<em>D</em>.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO15-4"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO15-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>We set a confidence interval of 68%, the standard error <span
+class="keep-together">estimate</span>.</p>
+</dd>
+</dl>
+<figure>
+<div id="ch01.xhtml_mpl_scatter_seaborn_custom" class="figure">
+<img src="Images/dvpj_1013.png" width="2400" height="1200"
+alt="dvpj 1013" />
+<h6><span class="label">Figure 1-13. </span>Customizing the Seaborn
+scatter plot</h6>
+</div>
+</figure>
+<p>Seaborn offers a number of useful plots beyond Matplotlib’s basic
+set. Let’s take a look at one of the most interesting, using Seaborn’s
+<code>FacetGrid</code> to plot reflections of multidimensional
+data.<span id="ch01.xhtml_idm45515958663640" data-type="indexterm"
+data-primary="" data-startref="SBwork10"></span></p>
+<section data-type="sect2" data-pdf-bookmark="FacetGrids">
+<section id="ch01.xhtml_idm45515958662664" class="sect2">
+<h2>FacetGrids</h2>
+<p><span id="ch01.xhtml_SBLfacet10" data-type="indexterm"
+data-primary="Seaborn library"
+data-secondary="FacetGrids in"></span><span id="ch01.xhtml_facet10"
+data-type="indexterm" data-primary="FacetGrids (Seaborn)"></span><span
+id="ch01.xhtml_idm45515958658904" data-type="indexterm"
+data-primary="lattice plots"></span><span
+id="ch01.xhtml_idm45515958658536" data-type="indexterm"
+data-primary="trellis plots"></span>Often referred to as “lattice” or
+“trellis” plotting, the ability to draw multiple instances of the same
+plot on different subsets of your dataset is a good way to get a
+bird’s-eye view of your data. Large amounts of information can be
+presented in one plot, and relationships between the different
+dimensions can be quickly apprehended. This technique is related to the
+<a href="https://en.wikipedia.org/wiki/Small_multiple">small
+multiples</a> popularized by Edward Tufte.</p>
+<p><code>FacetGrid</code>s require the data to be in the form of a
+Pandas <code>DataFrame</code> (see [Link to Come]) and in a form
+referred to by Hadley Whickam, creator of ggplot, as “tidy,” meaning
+each column in the <code>DataFrame</code> should be a variable and each
+row an observation.</p>
+<p>Let’s use Tips, one of Seaborn’s test datasets,<sup><a
+href="#ch01.xhtml_idm45515958654120"
+id="ch01.xhtml_idm45515958654120-marker"
+data-type="noteref">13</a></sup> to show a <code>FacetGrid</code> in
+action. Tips is a small set of data showing the distribution of tips by
+various dimensions, such as day of the week or whether the customer was
+a smoker. First let’s load our Tips dataset into a Pandas
+<code>DataFrame</code> using the <code>load_dataset</code> method:</p>
+<pre data-type="programlisting" data-code-language="python"><code>In [0]: tips = sns.load_dataset(&#39;tips&#39;)
+Out[0]:
+     total_bill   tip     sex smoker   day    time  size
+0         16.99  1.01  Female     No   Sun  Dinner     2
+1         10.34  1.66    Male     No   Sun  Dinner     3
+2         21.01  3.50    Male     No   Sun  Dinner     3
+3         23.68  3.31    Male     No   Sun  Dinner     2
+...</code></pre>
+<p>To create a <code>FacetGrid</code>, we specify the <code>tips</code>
+<code>DataFrame</code> and a column of interest, such as the smoking
+status of the customer. This column will be used to create our plot
+groups; in this case, <code>'smoker=Yes'</code> and
+<code>'smoker=No'</code>. We then use the grid’s <code>map</code> method
+to create multiple scatter plots of tip size against total bill.</p>
+<pre data-type="programlisting" data-code-language="python"><code>g = sns.FacetGrid(tips, col=&quot;smoker&quot;, height=4, aspect=1)
+g.map(plt.scatter, &quot;total_bill&quot;, &quot;tip&quot;) </code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO16-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO16-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p><code>map</code> takes a plot class, in this case
+<code>scatter</code>, and two (<code>tips</code>) dimensions required
+for this scatter plot.</p>
+</dd>
+</dl>
+<p>This produces the two scatter plots shown in <a
+href="#ch01.xhtml_mpl_facetgrid_1" data-type="xref">Figure 1-14</a>, one
+for each smoker status, with tips and total bills correlated.</p>
+<figure>
+<div id="ch01.xhtml_mpl_facetgrid_1" class="figure">
+<img src="Images/dvpj_1014.png" width="2400" height="1200"
+alt="dvpj 1014" />
+<h6><span class="label">Figure 1-14. </span>A Seaborn FacetGrid using
+scatter plots</h6>
+</div>
+</figure>
+<p>We can include another dimension of the <code>tips</code> data by
+specifying the marker to be used in our scatter plots. Let’s make it a
+red diamond for females and a blue square for males:</p>
+<pre data-type="programlisting" data-code-language="python"><code>pal = dict(Female=&#39;red&#39;, Male=&#39;blue&#39;)
+g = sns.FacetGrid(tips, col=&quot;smoker&quot;,
+                  hue=&quot;sex&quot;, hue_kws={&quot;marker&quot;: [&quot;D&quot;, &quot;s&quot;]}, 
+                  palette=pal, height=4, aspect=1, )
+g.map(plt.scatter, &quot;total_bill&quot;, &quot;tip&quot;, alpha=.4)
+g.add_legend();</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO17-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO17-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Adds a marker color (<code>hue</code>) for the <code>sex</code>
+dimension with diamond (<code>D</code>) and square (<code>s</code>)
+shapes, and uses our color palette (<code>pal</code>) to make them red
+and blue.</p>
+</dd>
+</dl>
+<figure>
+<div id="ch01.xhtml_mpl_facetgrid_2" class="figure">
+<img src="Images/dvpj_1015.png" width="2796" height="1200"
+alt="dvpj 1015" />
+<h6><span class="label">Figure 1-15. </span>Scatter plot with diamond
+and square markers for sex</h6>
+</div>
+</figure>
+<p>We can use rows as well as columns to create subsets of the data by
+dimension. Combining the two allows, with the help of a
+<code>regplot</code>,<sup><a href="#ch01.xhtml_idm45515958369592"
+id="ch01.xhtml_idm45515958369592-marker"
+data-type="noteref">14</a></sup> five dimensions to be explored:</p>
+<pre data-type="programlisting" data-code-language="python"><code>pal = dict(Female=&#39;red&#39;, Male=&#39;blue&#39;)
+g = sns.FacetGrid(tips, col=&quot;smoker&quot;, row=&quot;time&quot;, 
+                  hue=&quot;sex&quot;, hue_kws={&quot;marker&quot;: [&quot;D&quot;, &quot;s&quot;]},
+                  palette=pal, height=4, aspect=1, )
+g.map(sns.regplot, &quot;total_bill&quot;, &quot;tip&quot;, alpha=.4)
+g.add_legend();</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO18-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO18-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Adds a time row to separate tips by lunch and dinner.</p>
+</dd>
+</dl>
+<p><a href="#ch01.xhtml_mpl_facetgrid_tips3"
+data-type="xref">Figure 1-16</a> shows four <code>regplot</code>s
+producing a linear-regression model fit with confidence intervals for
+Female and Male hue-groups. The plot titles show the data subset being
+used, each row having the same time and smoker status.</p>
+<figure>
+<div id="ch01.xhtml_mpl_facetgrid_tips3" class="figure">
+<img src="Images/dvpj_1016.png" width="2796" height="2400"
+alt="dvpj 1016" />
+<h6><span class="label">Figure 1-16. </span>Visualizing five
+dimensions</h6>
+</div>
+</figure>
+<p>We can achieve the same effect using the <code>lmplot</code> we saw
+in <a href="#ch01.xhtml_mpl_scatter_seaborn_code"
+data-type="xref">Example 1-12</a>, which wraps the functionality of
+<code>FacetGrid</code> and <code>regplot</code> for convenience. The
+following code produces <a href="#ch01.xhtml_mpl_facetgrid_tips3"
+data-type="xref">Figure 1-16</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>pal = dict(Female=&#39;red&#39;, Male=&#39;blue&#39;)
+sns.lmplot(x=&quot;total_bill&quot;, y=&quot;tip&quot;, hue=&quot;sex&quot;,\
+markers=[&quot;D&quot;, &quot;s&quot;], 
+           col=&quot;smoker&quot;, row=&quot;time&quot;, data=tips, palette=pal,
+           height=4, aspect=1
+           );</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO19-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO19-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Note the use of a <code>markers</code> keyword as opposed to the
+<code>kws_hue</code> dictionary we used with the <code>FacetGrid</code>
+plot.</p>
+</dd>
+</dl>
+<p><code>lmplot</code> offers a nice shortcut to producing
+<code>FacetGrid</code> <code>regplot</code>s, but
+<code>FacetGrid</code>’s <code>map</code> allows you to use the full
+panoply of Seaborn and Matplotlib charts to create plots on dimensional
+subsets. It’s a very powerful technique and a great way to drill down
+into your data.<span id="ch01.xhtml_idm45515958091000"
+data-type="indexterm" data-primary=""
+data-startref="facet10"></span><span id="ch01.xhtml_idm45515958090024"
+data-type="indexterm" data-primary=""
+data-startref="SBLfacet10"></span></p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Pairgrids">
+<section id="ch01.xhtml_idm45515958661752" class="sect2">
+<h2>Pairgrids</h2>
+<p><span id="ch01.xhtml_SLpairgrid10" data-type="indexterm"
+data-primary="Seaborn library" data-secondary="Pairgrids"></span><span
+id="ch01.xhtml_pairgrids10" data-type="indexterm"
+data-primary="Pairgrids (Seaborn)"></span>Pairgrids are another rather
+cool Seaborn plot type that provide a way to quickly assess
+multidimensional data. Unlike with <code>FacetGrid</code>s, you don’t
+divide the dataset into subsets that are then compared by designated
+dimensions. With Pairgrids, the dataset’s dimensions are all compared
+pair-wise in a square grid. By default all dimensions are compared, but
+you can specify which ones get plotted by providing a list to the
+<code>vars</code> parameter when declaring the Pairgrid.<sup><a
+href="#ch01.xhtml_idm45515958045176"
+id="ch01.xhtml_idm45515958045176-marker"
+data-type="noteref">15</a></sup></p>
+<p>Let’s demonstrate the utility of this pair-wise comparison by using
+the classic Iris dataset, showing some vital statistics for a set
+containing members of three Iris species. First we’ll load the example
+<span class="keep-together">dataset</span>:</p>
+<pre data-type="programlisting" data-code-language="python"><code>In [0]: iris = sns.load_dataset(&#39;iris&#39;)
+In [1]: iris.head()
+Out[1]:
+   sepal_length sepal_width  petal_length  petal_width  species
+0           5.1         3.5           1.4          0.2   setosa
+1           4.9         3.0           1.4          0.2   setosa
+2           4.7         3.2           1.3          0.2   setosa
+...</code></pre>
+<p>To capture the relationship between petal and sepal dimensions by
+species, we first create a <code>PairGrid</code> object, set its hue to
+<code>species</code>, and then use its mapping methods to create plots
+on and off the diagonal of the pair-wise grid, producing the charts in
+<a href="#ch01.xhtml_mpl_pairgrid_iris"
+data-type="xref">Figure 1-17</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.set_theme(font_scale=1.5) 
+g = sns.PairGrid(iris, hue=&quot;species&quot;) 
+g.map_diag(plt.hist) 
+g.map_offdiag(plt.scatter) 
+g.add_legend();</code></pre>
+<dl>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO20-1"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO20-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Tweaks the font size using Seaborn’s <code>set_theme</code> method
+(see <a
+href="https://seaborn.pydata.org/generated/seaborn.set_theme.html#seaborn.set_theme">here</a>
+to see the full list of available tweaks).</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO20-2"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO20-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Sets the markers and subbars to be colored by species.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO20-3"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO20-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Places histograms of the species’ dimensions on the grid’s <span
+class="keep-together">diagonal</span>.</p>
+</dd>
+<dt><a href="#ch01.xhtml_co_visualizing_data_with_matplotlib_CO20-4"
+id="ch01.xhtml_callout_visualizing_data_with_matplotlib_CO20-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>Uses standard scatter plots to compare the dimensions of the
+diagonal.</p>
+</dd>
+</dl>
+<p>As you can see in <a href="#ch01.xhtml_mpl_pairgrid_iris"
+data-type="xref">Figure 1-17</a>, a few lines of Seaborn goes a long way
+in creating a richly informative set of plots correlating the different
+Iris metrics. This plot is known as a <a
+href="http://bit.ly/1XuexDu">scatter-plot matrix</a> and is a great way
+of finding linear correlations between pairs of variables in a
+multivariate set. As it stands, there is redundancy in the grid: for
+example, plots for <code>sepal_width-petal_length</code> and
+<code>petal_length-septal_width</code>. <code>PairGrid</code> gives you
+the opportunity to use the redundant plots above or below the main
+diagonal to provide a different reflection of the data. Check out some
+of the examples <a href="http://stanford.io/1YydS2V">at the Seaborn
+docs</a> for more info.<sup><a href="#ch01.xhtml_idm45515957861816"
+id="ch01.xhtml_idm45515957861816-marker"
+data-type="noteref">16</a></sup></p>
+<p>I’ve covered a few of the Seaborn plots in this section, and you’ll
+be seeing a few more when we explore our Nobel Prize dataset in the next
+chapter. But Seaborn has a lot of other very handy and very powerful
+plotting tools, mainly of a statistical nature. For further
+investigation, I’d recommend starting with the <a
+href="http://stanford.io/28L8ezk">main Seaborn documentation</a>. There
+are some nice examples, a well-documented API, and some good tutorials
+that should complement what you’ve learned in this chapter.<span
+id="ch01.xhtml_idm45515957859320" data-type="indexterm" data-primary=""
+data-startref="MLPseaborn10"></span><span
+id="ch01.xhtml_idm45515957858472" data-type="indexterm" data-primary=""
+data-startref="SLpairgrid10"></span><span
+id="ch01.xhtml_idm45515957857624" data-type="indexterm" data-primary=""
+data-startref="pairgrids10"></span></p>
+<figure>
+<div id="ch01.xhtml_mpl_pairgrid_iris" class="figure">
+<img src="Images/dvpj_1017.png" width="3582" height="3000"
+alt="dvpj 1017" />
+<h6><span class="label">Figure 1-17. </span>Pairgrid summation of Iris
+measures</h6>
+</div>
+</figure>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Summary">
+<section id="ch01.xhtml_idm45515959190472" class="sect1">
+<h1>Summary</h1>
+<p>This chapter introduced Matplotlib, Python’s plotting powerhouse.
+It’s a big, mature library with lots of documentation and an active
+community. If you have a particular customization in mind, chances are
+there’s an example out there somewhere. I’d recommend firing up a <a
+href="http://jupyter.org">Jupyter Notebook</a> and playing around with a
+dataset.</p>
+<p>We saw how Seaborn extends Matplotlib with some useful statistical
+methods and that it has what many consider to be superior aesthetics. It
+also allows access to the Matplotlib figure and axes internals, allowing
+full customization if required.</p>
+<p>In the next chapter we’ll use Matplotlib along with Pandas to explore
+our freshly scraped and cleaned Nobel dataset. We’ll use some of the
+plot types demonstrated in this chapter and see a few useful new
+ones.</p>
+</section>
+</section>
+<div data-type="footnotes">
+<p><sup><a href="#ch01.xhtml_idm45515964353240-marker">1</a></sup> If
+you have errors trying to start a GUI session, try changing the backend
+setting (e.g., if using OS X and <code>%matplotlib qt</code> doesn’t
+work, try <code>%matplotlib osx</code>).</p>
+<p><sup><a href="#ch01.xhtml_idm45515963260664-marker">2</a></sup>
+IPython has a large number of such functions to enable a whole slew of
+useful extras to the vanilla Python interpreter. Check them out <a
+href="https://ipython.org/ipython-doc/dev/interactive/tutorial.html">on
+the IPython website</a>.</p>
+<p><sup><a href="#ch01.xhtml_idm45515964168872-marker">3</a></sup> This
+was inspired by <a
+href="http://uk.mathworks.com/products/matlab/">Matlab</a>.</p>
+<p><sup><a href="#ch01.xhtml_idm45515961595944-marker">4</a></sup> See
+<a href="https://matplotlib.org/stable/api/font_manager_api.html">the
+docs</a> for more details.</p>
+<p><sup><a href="#ch01.xhtml_idm45515961584360-marker">5</a></sup> See
+<a href="http://bit.ly/1YyaMMr">the Matplotlib website</a> for
+details.</p>
+<p><sup><a href="#ch01.xhtml_idm45515961169672-marker">6</a></sup> As
+well as providing many formats, it also understands <a
+href="https://www.latex-project.org/">LaTex</a> math mode, which means
+you can use mathematical symbols in the titles, legends, and the like.
+This is one of the reasons Matplotlib is much beloved by academics, as
+it is quite capable of journal-quality images.</p>
+<p><sup><a href="#ch01.xhtml_idm45515961396952-marker">7</a></sup> More
+details are available on the <a
+href="https://matplotlib.org/stable/tutorials/intermediate/tight_layout_guide.html">Matplotlib
+website</a>.</p>
+<p><sup><a href="#ch01.xhtml_idm45515960906456-marker">8</a></sup> The
+handy <code>tight_layout</code> option assumes grid-layout subplots.</p>
+<p><sup><a href="#ch01.xhtml_idm45515959716216-marker">9</a></sup> It’s
+questionable whether stacked bar charts are a particularly good way of
+appreciating groups of data. See <a
+href="https://solomonmg.github.io/post/whento-use-stacked-barcharts/">Solomon
+Messing’s blog</a> for a nice discussion and one example of “good”
+use.</p>
+<p><sup><a href="#ch01.xhtml_idm45515959441752-marker">10</a></sup>
+Setting marker size, rather than width or radius, is actually a good
+default, making it proportional to whatever value we are trying to
+reflect.</p>
+<p><sup><a href="#ch01.xhtml_idm45515959180056-marker">11</a></sup> It’s
+generally agreed that Matplotlib’s defaults aren’t that great and making
+them better is an easy win for any wrapper.</p>
+<p><sup><a href="#ch01.xhtml_idm45515959193720-marker">12</a></sup> Both
+D3 and Bokeh tip their hats to the classic visualization text, Leland
+Wilkinson’s <em>The Grammar of Graphics</em> (Springer).</p>
+<p><sup><a href="#ch01.xhtml_idm45515958654120-marker">13</a></sup>
+Seaborn has a number of handy datasets, which you can find <a
+href="https://github.com/mwaskom/seaborn-data">on GitHub</a>.</p>
+<p><sup><a href="#ch01.xhtml_idm45515958369592-marker">14</a></sup>
+<code>regplot</code> is equivalent to <code>lmplot</code>, used in <a
+href="#ch01.xhtml_mpl_scatter_seaborn_code"
+data-type="xref">Example 1-12</a>. The latter combines
+<code>regplot</code> and <code>FacetGrid</code> for convenience.</p>
+<p><sup><a href="#ch01.xhtml_idm45515958045176-marker">15</a></sup>
+There are also <code>x_vars</code> and <code>y_vars</code> parameters
+enabling you to specify nonsquare grids.</p>
+<p><sup><a href="#ch01.xhtml_idm45515957861816-marker">16</a></sup> For
+the curious, there’s a D3 example which builds a scatter-plot matrix at
+the <a href="https://bl.ocks.org/mbostock/3213173">bl.ocks.org
+site</a>.</p>
+</div>
+</div>
+</div>
+<p><span id="ch02.xhtml"></span></p>
+<div id="ch02.xhtml_sbo-rt-content">
+<div id="ch02.xhtml_chapter_pandas_exploring" class="chapter">
+<h1><span class="label">Chapter 2. </span>Exploring Data with
+Pandas</h1>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch02.xhtml_idm45515957850520" class="sidebar">
+<h5>A Note for Early Release Readers</h5>
+<p>With Early Release ebooks, you get books in their earliest form—the
+author’s raw and unedited content as they write—so you can take
+advantage of these technologies long before the official release of
+these titles.</p>
+<p>This will be the 11th chapter of the final book.</p>
+<p>If you have comments about how we might improve the content and/or
+examples in this book, or if you notice missing material within this
+chapter, please reach out to the editor at <a
+href="mailto:sevans@oreilly.com">sevans@oreilly.com</a>.</p>
+</section>
+</aside>
+<p><span id="ch02.xhtml_Pexplore11" data-type="indexterm"
+data-primary="Pandas" data-secondary="exploring data with"></span>In the
+previous chapter, we cleaned the Nobel Prize dataset that we scraped
+from Wikipedia in [Link to Come]. Now it’s time to start exploring our
+shiny new dataset, looking for interesting patterns, stories to tell,
+and anything else that could form the basis for an interesting
+visualization.</p>
+<p><span id="ch02.xhtml_idm45515957844104" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="discovering stories"></span>First off, let’s try to
+clear our minds and take a long, hard look at the data to hand to get a
+broad idea of the visualizations suggested. <a
+href="#ch02.xhtml_explore_JSON" data-type="xref">Example 2-1</a> shows
+the form of the Nobel dataset, with categorical, temporal, and
+geographical data.</p>
+<section id="ch02.xhtml_explore_JSON" data-type="example">
+<h5><span class="label">Example 2-1. </span>Our cleaned Nobel Prize
+dataset</h5>
+<pre data-type="programlisting" data-code-language="python"><code>[{
+ &#39;category&#39;: u&#39;Physiology or Medicine&#39;,
+ &#39;date_of_birth&#39;: u&#39;8 October 1927&#39;,
+ &#39;date_of_death&#39;: u&#39;24 March 2002&#39;,
+ &#39;gender&#39;: &#39;male&#39;,
+ &#39;link&#39;: u&#39;http://en.wikipedia.org/wiki/C%C3%A9sar_Milstein&#39;,
+ &#39;name&#39;: u&#39;C\xe9sar Milstein&#39;,
+ &#39;country&#39;: u&#39;Argentina&#39;,
+ &#39;place_of_birth&#39;: u&#39;Bah\xeda Blanca ,  Argentina&#39;,
+ &#39;place_of_death&#39;: u&#39;Cambridge , England&#39;,
+ &#39;year&#39;: 1984,
+ &#39;born_in&#39;: NaN
+ },
+ ...
+ }]</code></pre>
+</section>
+<p><span id="ch02.xhtml_idm45515957839176" data-type="indexterm"
+data-primary="stories, discovering"></span>The data in <a
+href="#ch02.xhtml_explore_JSON" data-type="xref">Example 2-1</a>
+suggests a number of <em>stories</em> we might want to investigate,
+among them:</p>
+<ul>
+<li><p>Gender disparities among the prize winners</p></li>
+<li><p>National trends (e.g., which country has most prizes in
+Economics)</p></li>
+<li><p>Details about individual winners, such as their average age on
+receiving the prize or life expectancy</p></li>
+<li><p>Geographical journey from place of birth to adopted country using
+the <code>born_in</code> and <code>country</code> fields</p></li>
+</ul>
+<p>These investigative lines form the basis for the coming sections,
+which will probe the dataset by asking questions of it, such as “How
+many women other than Marie Curie have won the Nobel Prize for
+Physics?,” “Which countries have the most prizes per capita rather than
+absolute?,” and “Is there a historical trend to prizes by nation, a
+changing of the guard from old (science) world (big European nations) to
+new (US and upcoming Asians)?” Before beginning our explorations, let’s
+ready our tools and load our Nobel Prize dataset.</p>
+<section data-type="sect1" data-pdf-bookmark="Starting to Explore">
+<section id="ch02.xhtml_idm45515957773880" class="sect1">
+<h1>Starting to Explore</h1>
+<p>To start our exploration, let’s fire up a Jupyter notebook from the
+command line:</p>
+<pre data-type="programlisting"><code>$ jupyter notebook</code></pre>
+<p>We’ll use the <em>magic</em> <code>matplotlib</code> command to
+enable inline plotting:</p>
+<pre data-type="programlisting" data-code-language="python"><code>%matplotlib inline</code></pre>
+<p>Then import the standard set of data exploration modules:</p>
+<pre data-type="programlisting" data-code-language="python"><code>import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import json
+import matplotlib
+import seaborn as sns</code></pre>
+<p>Now we’ll make a few adjustments to the plotting parameters and the
+general look and feel of the charts. Make sure to change the style
+<em>before</em> adjusting figure sizes, fonts and the rest:</p>
+<pre data-type="programlisting" data-code-language="python"><code>matplotlib.style.use(&#39;seaborn&#39;) 
+
+plt.rcParams[&#39;figure.figsize&#39;] = (8, 4) 
+plt.rcParams[&#39;font.size&#39;] = &#39;12&#39;</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO1-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO1-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>We’ll use the seaborn theming for our charts, arguably more
+attractive than Matplotlib’s default.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO1-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO1-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>Sets the default plotting size to eight inches by four.</p>
+</dd>
+</dl>
+<p>At the end of [Link to Come], we saved our clean dataset as a
+<code>json</code> file. Let’s load the clean data into a Pandas
+<code>DataFrame</code>, ready to begin exploring.</p>
+<pre data-type="programlisting" data-code-language="python"><code>df = pd.read_json(open(&#39;data/nobel_winners_cleaned.json&#39;))</code></pre>
+<p>Let’s get some basic information about our dataset’s structure:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df.info()
+
+&amp;lt;class &#39;pandas.core.frame.DataFrame&#39;&amp;gt;
+RangeIndex: 858 entries, 0 to 857
+Data columns (total 13 columns):
+ #   Column          Non-Null Count  Dtype
+---  ------          --------------  -----
+ 0   category        858 non-null    object
+ 1   country         858 non-null    object
+ 2   date_of_birth   858 non-null    datetime64[ns, UTC]
+ 3   date_of_death   559 non-null    datetime64[ns, UTC]
+ 4   gender          858 non-null    object
+ 5   link            858 non-null    object
+ 6   name            858 non-null    object
+ 7   place_of_birth  831 non-null    object
+ 8   place_of_death  524 non-null    object
+ 9   text            858 non-null    object
+ 10  year            858 non-null    int64
+ 11  award_age       858 non-null    int64
+ 12  born_in         102 non-null    object
+dtypes: datetime64[ns, UTC](2), int64(2), object(9)
+memory usage: 87.3+ KB</code></pre>
+<p>Note that our dates of birth and death columns have the standard
+Pandas datatype of <code>object</code>. In order to make date
+comparisons, we’ll need to convert those to the datetime type,
+<code>datetime64</code>. We can use Pandas’ <a
+href="http://pandas.pydata.org/pandas-docs/stable/generated/pandas.to_datetime.html"><code>to_datetime</code></a>
+method to achieve this conversion:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df.date_of_birth = pd.to_datetime(df.date_of_birth)
+df.date_of_death = pd.to_datetime(df.date_of_death)</code></pre>
+<p>Running <code>df.info()</code> should now show two datetime
+columns:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df.info()
+
+...
+date_of_birth     858 non-null datetime64[ns, UTC] 
+date_of_death     559 non-null datetime64[ns, UTC]
+...</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO2-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO2-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p><a
+href="https://en.wikipedia.org/wiki/Coordinated_Universal_Time">UTC</a>
+is the primary time standard by which the world regulates clocks and
+time. It’s almost always desirable to work to this standard.</p>
+</dd>
+</dl>
+<p><code>to_datetime</code> usually works without needing extra
+arguments, but it’s worth checking the converted columns to make sure.
+In the case of our Nobel Prize dataset, everything checks out.<span
+id="ch02.xhtml_idm45515957294552" data-type="indexterm" data-primary=""
+data-startref="DEenv11"></span><span id="ch02.xhtml_idm45515957293576"
+data-type="indexterm" data-primary=""
+data-startref="IPenv11"></span></p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Plotting with Pandas">
+<section id="ch02.xhtml_idm45515957772936" class="sect1">
+<h1>Plotting with Pandas</h1>
+<p><span id="ch02.xhtml_idm45515957291400" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="integrated plotting"></span><span
+id="ch02.xhtml_idm45515957290424" data-type="indexterm"
+data-primary="integrated plotting"></span><span
+id="ch02.xhtml_idm45515957289752" data-type="indexterm"
+data-primary="Pandas"
+data-secondary="integrated plotting in"></span>Both Pandas
+<code>Series</code> and <code>DataFrame</code>s have integrated
+plotting, which wraps the most common Matplotlib charts, a few of which
+we explored in the last chapter. This makes it easy to get quick visual
+feedback as you interact with your <code>DataFrame</code>. And if you
+want to visualize something a little more complicated, the Pandas
+containers will play nicely with vanilla Matplotlib. You can also adapt
+the plots produced by Pandas using standard Matplotlib
+customizations.</p>
+<p>Let’s look at an example of Pandas’ integrated plotting, starting
+with a basic plot of gender disparity in Nobel Prize wins. Notoriously,
+the Nobel Prize has been distributed unequally among the sexes. Let’s
+get a quick feel for that disparity by using a bar plot on the
+<em>gender</em> category. <a href="#ch02.xhtml_explore_gender_code"
+data-type="xref">Example 2-2</a> produces <a
+href="#ch02.xhtml_explore_gender" data-type="xref">Figure 2-1</a>,
+showing the huge difference, with men receiving 811 of the 858 prizes in
+our dataset.</p>
+<section id="ch02.xhtml_explore_gender_code" data-type="example">
+<h5><span class="label">Example 2-2. </span>Using Pandas’ integrated
+plotting to see gender disparities</h5>
+<pre data-type="programlisting" data-code-language="python"><code>by_gender = df.groupby(&#39;gender&#39;)
+by_gender.size().plot(kind=&#39;bar&#39;)</code></pre>
+</section>
+<figure>
+<div id="ch02.xhtml_explore_gender" class="figure">
+<img src="Images/dvpj_1101.png" width="2400" height="1200"
+alt="dvpj 1101" />
+<h6><span class="label">Figure 2-1. </span>Prize counts by gender</h6>
+</div>
+</figure>
+<p>In <a href="#ch02.xhtml_explore_gender_code"
+data-type="xref">Example 2-2</a>, the <code>Series</code> produced by
+the gender group’s <code>size</code> method has its own integrated
+<code>plot</code> method, which turns the raw numbers into a chart:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_gender.size()
+Out:
+gender
+female     47
+male      811
+dtype: int64</code></pre>
+<p>In addition to the default line plot, the Pandas <code>plot</code>
+method takes a <code>kind</code> argument to select among other possible
+plots. Among the more commonly used are:</p>
+<ul>
+<li><p><code>bar</code> or <code>barh</code> (<em>h</em> for horizontal)
+for bar plots</p></li>
+<li><p><code>hist</code> for a histogram</p></li>
+<li><p><code>box</code> for a box plot</p></li>
+<li><p><code>scatter</code> for scatter plots</p></li>
+</ul>
+<p>You can find a full list of Pandas’ integrated plots <a
+href="http://pandas.pydata.org/pandas-docs/stable/visualization.html#other-plots">in
+the docs</a> as well as some Pandas plotting functions that take
+<code>DataFrame</code>s and <code>Series</code> as arguments.</p>
+<p>Let’s extend our investigation into gender disparities and start
+extending our plotting know-how.</p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Gender Disparities">
+<section id="ch02.xhtml_idm45515957292376" class="sect1">
+<h1>Gender Disparities</h1>
+<p><span id="ch02.xhtml_DEgender11" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="gender disparities"></span><span
+id="ch02.xhtml_idm45515957114808" data-type="indexterm"
+data-primary="Pandas" data-secondary="groupby method"></span>Let’s break
+down the gender numbers shown in <a href="#ch02.xhtml_explore_gender"
+data-type="xref">Figure 2-1</a> by category of prize. Pandas’
+<code>groupby</code> method can take a list of columns to group by, with
+each group being accessed by multiple keys.</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_cat_gen = df.groupby([&#39;category&#39;,&#39;gender&#39;])
+
+by_cat_gen.get_group((&#39;Physics&#39;, &#39;female&#39;))[[&#39;name&#39;, &#39;year&#39;]] 
+Out:
+                       name  year
+269    Maria Goeppert-Mayer  1963
+612  Marie Skłodowska-Curie  1903</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO3-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO3-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Gets a group using a <code>category</code> and <code>gender</code>
+key.</p>
+</dd>
+</dl>
+<p>Using the <code>size</code> method to get the size of these groups
+returns a <code>Series</code> with a <code>MultiIndex</code> that labels
+the values by both category and gender:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_cat_gen.size()
+Out:
+category                gender
+Chemistry               female      4
+                        male      167
+Economics               female      1
+                        male       74
+...
+Physiology or Medicine  female     11
+                        male      191
+dtype: int64</code></pre>
+<p>We can plot this multi-indexed <code>Series</code> directly, using
+<code>hbar</code> as the <code>kind</code> argument to produce a
+horizontal bar chart. This code produces <a
+href="#ch02.xhtml_explore_cat_gen" data-type="xref">Figure 2-2</a>:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_cat_gen.size().plot(kind=&#39;barh&#39;)</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_cat_gen" class="figure">
+<img src="Images/dvpj_1102.png" width="2400" height="1200"
+alt="dvpj 1102" />
+<h6><span class="label">Figure 2-2. </span>Plotting multikey groups</h6>
+</div>
+</figure>
+<p><a href="#ch02.xhtml_explore_cat_gen" data-type="xref">Figure 2-2</a>
+is a little crude and makes comparing gender disparities harder than it
+should be. Let’s go about refining our charts to make those disparities
+clearer.</p>
+<section data-type="sect2" data-pdf-bookmark="Unstacking Groups">
+<section id="ch02.xhtml_idm45515956871000" class="sect2">
+<h2>Unstacking Groups</h2>
+<p><a href="#ch02.xhtml_explore_cat_gen" data-type="xref">Figure 2-2</a>
+<span id="ch02.xhtml_Punstack11" data-type="indexterm"
+data-primary="Pandas" data-secondary="unstacking groups in"></span>isn’t
+the easiest chart to read, even were we to improve the sorting of the
+bars. Handily, Pandas <code>Series</code> have a cool
+<code>unstack</code> method that takes the multiple indices—in this
+case, gender and category—and uses them as columns and indices,
+respectively, to create a new <code>DataFrame</code>. Plotting this
+<code>DataFrame</code> gives a much more usable plot, as it compares
+prize wins by gender. The following code produces <a
+href="#ch02.xhtml_explore_cat_gen_unstack"
+data-type="xref">Figure 2-3</a>:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_cat_gen.size().unstack().plot(kind=&#39;barh&#39;)</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_cat_gen_unstack" class="figure">
+<img src="Images/dvpj_1103.png" width="2400" height="1200"
+alt="dvpj 1103" />
+<h6><span class="label">Figure 2-3. </span>Unstacked Series of group
+sizes</h6>
+</div>
+</figure>
+<p>Let’s improve <a href="#ch02.xhtml_explore_cat_gen_unstack"
+data-type="xref">Figure 2-3</a> by ordering the bar groups by number of
+female winners (low to high) and adding a total winners bar group for
+comparison. <a href="#ch02.xhtml_explore_cat_gen_sort_code"
+data-type="xref">Example 2-3</a> produces the chart in <a
+href="#ch02.xhtml_explore_cat_gen_sort"
+data-type="xref">Figure 2-4</a>.</p>
+<section id="ch02.xhtml_explore_cat_gen_sort_code" data-type="example">
+<h5><span class="label">Example 2-3. </span>Sorting and summing our
+gender groups</h5>
+<pre data-type="programlisting" data-code-language="python"><code>cat_gen_sz = by_cat_gen.size().unstack()
+cat_gen_sz[&#39;total&#39;] = cat_gen_sz.sum(axis=1) 
+cat_gen_sz = cat_gen_sz.sort_values(by=&#39;female&#39;, ascending=True) 
+cat_gen_sz[[&#39;female&#39;, &#39;total&#39;, &#39;male&#39;]].plot(kind=&#39;barh&#39;)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO4-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO4-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Sums the male and female totals. The <code>axis</code> argument is
+<code>0</code> for index sum, <code>1</code> for columns.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO4-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO4-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>Sorts the rows using the <code>female</code> field, from low to
+high.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch02.xhtml_explore_cat_gen_sort" class="figure">
+<img src="Images/dvpj_1104.png" width="2400" height="1200"
+alt="dvpj 1104" />
+<h6><span class="label">Figure 2-4. </span>Bars ordered by number of
+female winners</h6>
+</div>
+</figure>
+<p>Ignoring Economics, a recent and contentious addition to the Nobel
+Prize categories, <a href="#ch02.xhtml_explore_cat_gen_sort"
+data-type="xref">Figure 2-4</a> shows that the largest discrepancy in
+the number of male and female prize winners is in Physics, with only two
+female winners. Let’s remind ourselves who they are:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df[(df.category == &#39;Physics&#39;) &amp; (df.gender == &#39;female&#39;)]\
+    [[&#39;name&#39;, &#39;country&#39;,&#39;year&#39;]]
+
+Out:
+                       name    country  year
+269    Maria Goeppert-Mayer  United States  1963
+612  Marie Skłodowska-Curie         Poland  1903</code></pre>
+<p>While most people will have heard of Marie Curie, who is actually one
+of the four illustrious winners of two Nobel Prizes, few have heard of
+Maria Goeppert-Mayer.<sup><a href="#ch02.xhtml_idm45515956705896"
+id="ch02.xhtml_idm45515956705896-marker" data-type="noteref">1</a></sup>
+This ignorance is surprising, given the drive to encourage women into
+science. I would want my visualization to enable people to discover and
+learn a little about Maria Goeppert-Mayer.<span
+id="ch02.xhtml_idm45515956662696" data-type="indexterm" data-primary=""
+data-startref="Punstack11"></span></p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Historical Trends">
+<section id="ch02.xhtml_idm45515956870408" class="sect2">
+<h2>Historical Trends</h2>
+<p><span id="ch02.xhtml_historical11" data-type="indexterm"
+data-primary="historical trends"></span>It would be interesting to see
+if there has been any increase in female prize allocation in recent
+years. One way to visualize this would be as grouped bars over time.
+Let’s run up a quick plot, using <code>unstack</code> as in <a
+href="#ch02.xhtml_explore_cat_gen_unstack"
+data-type="xref">Figure 2-3</a> but using the year and gender
+columns.</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_gender = df.groupby([&#39;year&#39;,&#39;gender&#39;])
+year_gen_sz = by_year_gender.size().unstack()
+year_gen_sz.plot(kind=&#39;bar&#39;, figsize=(16,4))</code></pre>
+<p><a href="#ch02.xhtml_explore_year_gen"
+data-type="xref">Figure 2-5</a>, the hard-to-read plot produced, is only
+functional. The trend of female prize distributions can be observed, but
+the plot has many problems. Let’s use Matplotlib’s and Pandas’ eminent
+flexibility to fix them.</p>
+<figure>
+<div id="ch02.xhtml_explore_year_gen" class="figure">
+<img src="Images/dvpj_1105.png" width="4800" height="1200"
+alt="dvpj 1105" />
+<h6><span class="label">Figure 2-5. </span>Prizes by year and
+gender</h6>
+</div>
+</figure>
+<p>The first thing we need to do is reduce the number of x-axis labels.
+By default, Matplotlib will label each bar or bar group of a bar plot,
+which in the case of our hundred years of prizes creates a mess of
+labels. What we need is the ability to thin out the number of axis
+labels as desired. There are various ways to do this in Matplotlib; I’ll
+demonstrate the one I’ve found to be most reliable. It’s the sort of
+thing you’re going to want to reuse, so it makes sense to stick it in a
+dedicated function. <a href="#ch02.xhtml_explore_thin_axis"
+data-type="xref">Example 2-4</a> shows a function to reduce the number
+of ticks on our x-axis.</p>
+<section id="ch02.xhtml_explore_thin_axis" data-type="example">
+<h5><span class="label">Example 2-4. </span>Reducing the number of
+x-axis labels</h5>
+<pre data-type="programlisting" data-code-language="python"><code>def thin_xticks(ax, tick_gap=10, rotation=45):
+    &quot;&quot;&quot; Thin x-ticks and adjust rotation &quot;&quot;&quot;
+    ticks = ax.xaxis.get_ticklocs() 
+    ticklabels = [l.get_text()\
+                  for l in ax.xaxis.get_ticklabels()] 
+    ax.xaxis.set_ticks(ticks[::tick_gap]) 
+    ax.xaxis.set_ticklabels(ticklabels[::tick_gap],\ 
+                            rotation=rotation) 
+    ax.figure.show()</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO5-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO5-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Gets the existing locations and labels of the x-ticks, currently one
+per bar.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO5-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO5-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>Sets the new tick locations and labels at an interval of
+<code>tick_gap</code> (default <code>10</code>).</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO5-5"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO5-3" class="co"><img
+src="Images/3.png" width="12" height="12" alt="3" /></a></dt>
+<dd>
+<p>Rotates the labels for readability, by default on an upward <span
+class="keep-together">diagonal</span>.</p>
+</dd>
+</dl>
+</section>
+<p>As well as needing to reduce the number of ticks, the x-axis in <a
+href="#ch02.xhtml_explore_year_gen" data-type="xref">Figure 2-5</a> has
+a discontinuous range, missing the years 1939–1945 of WWII, during which
+no Nobel Prizes were presented. We want to see such gaps, so we need to
+set the x-axis range manually to include all years from the start of the
+Nobel Prize to the current day.</p>
+<p>The current unstacked group sizes use an automatic year index:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_gender = df.groupby([&#39;year&#39;, &#39;gender&#39;])
+by_year_gender.size().unstack()
+Out:
+gender  female  male
+year
+1901       NaN     6.0
+1902       NaN     7.0
+...
+2014         2.0    11.0
+[111 rows x 2 columns]</code></pre>
+<p>In order to see any gaps in the prize distribution, all we have to do
+is reindex this <code>Series</code> with one containing the full range
+of years:</p>
+<pre data-type="programlisting" data-code-language="python"><code>new_index = pd.Index(np.arange(1901, 2015), name=&#39;year&#39;) 
+by_year_gender = df.groupby([&#39;year&#39;,&#39;gender&#39;])
+year_gen_sz = by_year_gender.size().unstack()
+  .reindex(new_index) </code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO6-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO6-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Here we create a full-range index named <code>year</code>, covering
+all the Nobel Prize years.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO6-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO6-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>We replace our discontinuous index with the new continuous one.</p>
+</dd>
+</dl>
+<p>Another problem with <a href="#ch02.xhtml_explore_year_gen"
+data-type="xref">Figure 2-5</a> is the excessive number of bars.
+Although we do get male and female bars side by side, it looks messy and
+has aliasing artifacts too. It’s better to have dedicated male and
+female plots but stacked so as to allow easy comparison. We can achieve
+this using the subplotting method we saw in <a
+href="#ch01.xhtml_mpl_axes_subplots" data-type="xref">“Axes and
+Subplots”</a>, using the Pandas data but customizing the plot using our
+Matplotlib know-how. <a href="#ch02.xhtml_explore_year_gen_stack_code"
+data-type="xref">Example 2-5</a> shows how to do this, producing the
+plot in <a href="#ch02.xhtml_explore_year_gen_stack"
+data-type="xref">Figure 2-6</a>.</p>
+<section id="ch02.xhtml_explore_year_gen_stack_code"
+data-type="example">
+<h5><span class="label">Example 2-5. </span>Stacked gender prizes by
+year</h5>
+<pre data-type="programlisting" data-code-language="python"><code>new_index = pd.Index(np.arange(1901, 2015), name=&#39;year&#39;)
+by_year_gender = df.groupby([&#39;year&#39;,&#39;gender&#39;])
+
+year_gen_sz = by_year_gender.size().unstack().reindex(new_index)
+
+fig, axes = plt.subplots(nrows=2, ncols=1, 
+            sharex=True, sharey=True, figsize=(16, 8)) 
+
+ax_f = axes[0]
+ax_m = axes[1]
+
+fig.suptitle(&#39;Nobel Prize-winners by gender&#39;, fontsize=16)
+
+ax_f.bar(year_gen_sz.index, year_gen_sz.female) 
+ax_f.set_ylabel(&#39;Female winners&#39;)
+
+ax_m.bar(year_gen_sz.index, year_gen_sz.male)
+ax_m.set_ylabel(&#39;Male winners&#39;)
+
+ax_m.set_xlabel(&#39;Year&#39;)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO7-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO7-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Creates two axes, on a two (row) by one (column) grid.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO7-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO7-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>We’ll share the x- and y-axes, which will make comparisons between
+the two plots sensible.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO7-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO7-3" class="co"><img
+src="Images/3.png" width="12" height="12" alt="3" /></a></dt>
+<dd>
+<p>We provide the axis’s bar chart (<code>bar</code>) method with the
+continuous year index and the unstacked gender columns.</p>
+</dd>
+</dl>
+</section>
+<figure>
+<div id="ch02.xhtml_explore_year_gen_stack" class="figure">
+<img src="Images/dvpj_1106.png" width="4800" height="2400"
+alt="dvpj 1106" />
+<h6><span class="label">Figure 2-6. </span>Prizes by year and gender, on
+two stacked axes</h6>
+</div>
+</figure>
+<p>So the take-home from our investigation into gender distributions is
+that there is a huge discrepancy but, as shown by <a
+href="#ch02.xhtml_explore_year_gen_stack"
+data-type="xref">Figure 2-6</a>, a slight improvement in recent years.
+Moreover, with Economics being an outlier, the difference is greatest in
+the sciences. Given the fairly small number of female prize winners,
+there’s not a lot more to be seen here.</p>
+<p>Let’s now take a look at national trends in prize wins and see if
+there are any interesting nuggets for visualization.<span
+id="ch02.xhtml_idm45515956013480" data-type="indexterm" data-primary=""
+data-startref="DEgender11"></span><span
+id="ch02.xhtml_idm45515956012504" data-type="indexterm" data-primary=""
+data-startref="historical11"></span></p>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="National Trends">
+<section id="ch02.xhtml_idm45515957117160" class="sect1">
+<h1>National Trends</h1>
+<p><span id="ch02.xhtml_DEnational11" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="national trends"></span><span id="ch02.xhtml_nat11"
+data-type="indexterm" data-primary="national trends"></span>The obvious
+starting point in looking at national trends is to plot the absolute
+number of prize winners. This is easily done in one line of Pandas,
+broken up here for ease of reading:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df.groupby(&#39;country&#39;).size().order(ascending=False)\
+        .plot(kind=&#39;bar&#39;, figsize=(12,4))</code></pre>
+<p>This produces <a href="#ch02.xhtml_explore_nat_abs"
+data-type="xref">Figure 2-7</a>, showing the United States with the
+lion’s share of prizes.</p>
+<p>The absolute number of prizes will be bound to favor countries with
+large populations. Let’s look at a fairer comparison, visualizing prizes
+per capita.</p>
+<figure>
+<div id="ch02.xhtml_explore_nat_abs" class="figure">
+<img src="Images/dvpj_1107.png" width="3600" height="1200"
+alt="dvpj 1107" />
+<h6><span class="label">Figure 2-7. </span>Absolute prize wins by
+country</h6>
+</div>
+</figure>
+<section data-type="sect2" data-pdf-bookmark="Prize Winners per Capita">
+<section id="ch02.xhtml_idm45515955965992" class="sect2">
+<h2>Prize Winners per Capita</h2>
+<p>The absolute number of prize winners is bound to favor larger
+countries, which raises the question, how do the numbers stack up if we
+account for population sizes? In order to test prize haul per capita, we
+need to divide the absolute prize numbers by population size. In [Link
+to Come], we downloaded some country data from the Web and stored it to
+MongoDB. Let’s retrieve it now and use it to produce a plot of prizes
+relative to population size.</p>
+<p>First let’s get the national group sizes, with country names as index
+labels:</p>
+<pre data-type="programlisting" data-code-language="python"><code>nat_group = df.groupby(&#39;country&#39;)
+ngsz = nat_group.size()
+ngsz.index
+Out:
+Index([u&#39;Argentina&#39;, u&#39;Australia&#39;, u&#39;Austria&#39;, u&#39;Azerbaijan&#39;,...</code></pre>
+<p>Now let’s load our country data into a <code>DataFrame</code> and
+remind ourselves of the data it contains:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df_countries = pd.read_json(&#39;data/winning_country_data.json&#39;,\
+                            orient=&#39;index&#39;)
+
+df_countries.loc[&#39;Japan&#39;] # coutries indexed by name
+
+Out:
+gini                   38.1
+name                  Japan
+alpha3Code              JPN
+area               377930.0
+latlng        [36.0, 138.0]
+capital               Tokyo
+population        127080000
+Name: Japan, dtype: object</code></pre>
+<p>Our country dataset is already indexed to its <code>name</code>
+column. If we add to it the <code>ngsz</code> national group-size
+<code>Series</code>, which also has a country name index, the two will
+combine on the shared indices, giving our country data a new
+<code>nobel_wins</code> column. We can then use this new column to
+create a <code>nobel_wins_per_capita</code> by dividing it by population
+size:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df_countries = df_countries.set_index(&#39;name&#39;)
+df_countries[&#39;nobel_wins&#39;] = ngsz
+df_countries[&#39;nobel_wins_per_capita&#39;] =\
+    df_countries.nobel_wins / df_countries.population</code></pre>
+<p>We now need only sort the <code>df_countries</code>
+<code>DataFrame</code> by its new <code>nobel_wins_per_cap</code> column
+and plot the Nobel Prize wins per capita, producing <a
+href="#ch02.xhtml_explore_per_cap" data-type="xref">Figure 2-8</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>df.countries.sort_values(by=&#39;nobel_wins_per_capita&#39;,\
+    ascending=False).nobel_per_capita.plot(kind=&#39;bar&#39;,\
+    figsize=(12, 4))</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_per_cap" class="figure">
+<img src="Images/dvpj_1108.png" width="3600" height="1200"
+alt="dvpj 1108" />
+<h6><span class="label">Figure 2-8. </span>National prize numbers per
+capita</h6>
+</div>
+</figure>
+<p>This shows the Caribbean Island of Saint Lucia taking top place. Home
+to the Nobel Prize–winning poet <a
+href="https://en.wikipedia.org/wiki/Derek_Walcott">Derek Walcott</a>,
+its small population of 175,000 gives it a high Nobel Prizes per
+capita.</p>
+<p>Let’s see how things stack up with the larger countries by filtering
+the results for countries that have won more than two Nobel Prizes:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df_countries[df_countries.nobel_wins &gt; 2]\
+        .sort_values(by=&#39;nobel_wins_per_capita&#39;, ascending=False)\
+        .nobel_wins_per_capita.plot(kind=&#39;bar&#39;)</code></pre>
+<p>The results in <a href="#ch02.xhtml_explore_per_cap_filter"
+data-type="xref">Figure 2-9</a> show the Scandinavian countries and
+Switzerland punching above their weight.</p>
+<figure>
+<div id="ch02.xhtml_explore_per_cap_filter" class="figure">
+<img src="Images/dvpj_1109.png" width="2400" height="1200"
+alt="dvpj 1109" />
+<h6><span class="label">Figure 2-9. </span>National prize numbers per
+capita, filtered for three or more wins</h6>
+</div>
+</figure>
+<p>Changing the metric for national prize counts from absolute to per
+capita makes a big difference. Let’s now refine our search a little and
+focus on the prize categories, looking for interesting nuggets
+there.</p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Prizes by Category">
+<section id="ch02.xhtml_idm45515955965368" class="sect2">
+<h2>Prizes by Category</h2>
+<p>Let’s drill down a bit into the absolute prize data and look at wins
+by category. This will require grouping by country and category columns,
+getting the size of those groups, unstacking the resulting
+<code>Series</code> and then plotting the columns of the resulting
+<code>DataFrame</code>. First we get our categories with country group
+sizes:</p>
+<pre data-type="programlisting" data-code-language="python"><code>nat_cat_sz = df.groupby([&#39;country&#39;, &#39;category&#39;]).size()
+.unstack()
+nat_cat_sz
+Out:
+category     Chemistry  Economics  Literature  Peace  \...
+country
+Argentina            1        NaN         NaN      2
+Australia          NaN          1           1    NaN
+Austria              3          1           1      2
+Azerbaijan         NaN        NaN         NaN    NaN
+Bangladesh         NaN        NaN         NaN      1</code></pre>
+<p>We then use the <code>nat_cat_sz</code> <code>DataFrame</code> to
+produce subplots for the six Nobel Prize categories:</p>
+<pre data-type="programlisting" data-code-language="python"><code>COL_NUM = 2
+ROW_NUM = 3
+
+fig, axes = plt.subplots(ROW_NUM, COL_NUM, figsize=(12,12))
+
+for i, (label, col) in enumerate(nat_cat_sz.iteritems()): 
+    ax = axes[int(i/COL_NUM), i%COL_NUM]
+    col = col.order(ascending=False)[:10] 
+    col.plot(kind=&#39;barh&#39;, ax=ax)
+    ax.set_title(label)
+
+plt.tight_layout() </code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO8-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO8-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p><code>iteritems</code> returns an iterator for the
+<code>DataFrames</code> columns in form of (column_label, column)
+tuples.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO8-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO8-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p><code>order</code> orders the column’s <code>Series</code> by first
+making a copy. It is the equivalent of
+<code>sort(inplace=False)</code>.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO8-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO8-3" class="co"><img
+src="Images/3.png" width="12" height="12" alt="3" /></a></dt>
+<dd>
+<p><code>tight_layout</code> should prevent label overlaps among the
+subplots. If you have any problems with <code>tight_layout</code>, see
+the end of <a href="#ch01.xhtml_sect_mpl_titles"
+data-type="xref">“Titles and Axes Labels”</a>.</p>
+</dd>
+</dl>
+<p>This produces the plots in <a href="#ch02.xhtml_explore_nat_cat"
+data-type="xref">Figure 2-10</a>.</p>
+<p>A couple of interesting nuggets from <a
+href="#ch02.xhtml_explore_nat_cat" data-type="xref">Figure 2-10</a> are
+the United States’ overwhelming dominance of the Economics prize,
+reflecting a post-WWII economic consensus, and France’s leadership of
+the Literature prize.</p>
+<figure>
+<div id="ch02.xhtml_explore_nat_cat" class="figure">
+<img src="Images/dvpj_1110.png" width="3600" height="3600"
+alt="dvpj 1110" />
+<h6><span class="label">Figure 2-10. </span>Prizes by country and
+category</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Historical Trends in Prize Distribution">
+<section id="ch02.xhtml_idm45515955360936" class="sect2">
+<h2>Historical Trends in Prize Distribution</h2>
+<p>Now that we know the aggregate prize stats by country, are there any
+interesting historical trends to the prize distribution? Let’s explore
+this with some line plots.</p>
+<p>First, let’s increase the default font size to 20 points to make the
+plot labels more legible:</p>
+<pre data-type="programlisting" data-code-language="python"><code>plt.rcParams[&#39;font.size&#39;] = 20</code></pre>
+<p>We’re going to be looking at prize distribution by year and country,
+so we’ll need a new unstacked <code>DataFrame</code> based on these two
+columns. As previously, we add a <code>new_index</code> to give
+continuous years:</p>
+<pre data-type="programlisting" data-code-language="python"><code>new_index = pd.Index(np.arange(1901, 2015), name=&#39;year&#39;)
+
+by_year_nat_sz = df.groupby([&#39;year&#39;, &#39;country&#39;])\
+    .size().unstack().reindex(new_index)</code></pre>
+<p>The trend we’re interested in is the cumulative sum of Nobel Prizes
+by country over its history. We can further explore trends in individual
+categories, but for now we’ll look at the total for all. Pandas has a
+handy <code>cumsum</code> method for just this. Let’s take the United
+States column and plot it:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_nat_sz[&#39;United States&#39;].cumsum().plot()</code></pre>
+<p>This produces the chart in <a href="#ch02.xhtml_explore_cumsum_us"
+data-type="xref">Figure 2-11</a>.</p>
+<figure>
+<div id="ch02.xhtml_explore_cumsum_us" class="figure">
+<img src="Images/dvpj_1111.png" width="2400" height="1200"
+alt="dvpj 1111" />
+<h6><span class="label">Figure 2-11. </span>Cumulative sum of US prize
+winners over time</h6>
+</div>
+</figure>
+<p>The gaps in the line plot are where the fields are <code>NaN</code>,
+years when the US won no prizes. The <code>cumsum</code> algorithm
+returns <code>NaN</code> here. Let’s fill those in with a zero to remove
+the gaps:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_nat_sz[&#39;United States&#39;].fillna(0)
+    .cumsum().plot()</code></pre>
+<p>This produces the cleaner chart shown in <a
+href="#ch02.xhtml_explore_cumsum_us_gapless"
+data-type="xref">Figure 2-12</a>.</p>
+<figure>
+<div id="ch02.xhtml_explore_cumsum_us_gapless" class="figure">
+<img src="Images/dvpj_1112.png" width="2400" height="1200"
+alt="dvpj 1112" />
+<h6><span class="label">Figure 2-12. </span>Cumulative sum of US prize
+winners over time</h6>
+</div>
+</figure>
+<p>Let’s compare the US prize rate with that of the rest of the
+world:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_nat_sz = df.groupby([&#39;year&#39;, &#39;country&#39;])
+    .size().unstack().fillna(0)
+
+not_US = by_year_nat_sz.columns.tolist() 
+not_US.remove(&#39;United States&#39;)
+
+by_year_nat_sz[&#39;Not US&#39;] = by_year_nat_sz[not_US].sum(axis=1) 
+ax = by_year_nat_sz[[&#39;United States&#39;, &#39;Not US&#39;]]\
+    .cumsum().plot()</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO9-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO9-1" class="co"><img
+src="Images/1.png" width="12" height="12" alt="1" /></a></dt>
+<dd>
+<p>Gets the list of country column names and removes United States.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO9-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO9-2" class="co"><img
+src="Images/2.png" width="12" height="12" alt="2" /></a></dt>
+<dd>
+<p>Uses our list of non-US country names to create a
+<code>'Not_US'</code> column, the sum of all the prizes for countries in
+the <code>not_US</code> list.</p>
+</dd>
+</dl>
+<p>This code produces the chart shown in <a
+href="#ch02.xhtml_explore_cumsum_us_notus"
+data-type="xref">Figure 2-13</a>.</p>
+<figure>
+<div id="ch02.xhtml_explore_cumsum_us_notus" class="figure">
+<img src="Images/dvpj_1113.png" width="2400" height="1200"
+alt="dvpj 1113" />
+<h6><span class="label">Figure 2-13. </span>United States versus rest of
+world prize hauls</h6>
+</div>
+</figure>
+<p>Where the <code>'Not_US'</code> haul shows a steady increase over the
+years of the prize, the US shows a rapid increase around the end of
+World War II. Let’s investigate that further, looking at regional
+differences. We’ll focus on the two or three largest winners for North
+America, Europe, and Asia:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_year_nat_sz = df.groupby([&#39;year&#39;, &#39;country&#39;])\
+    .size().unstack().reindex(new_index).fillna(0)
+
+regions = [ 
+    {&#39;label&#39;:&#39;N. America&#39;,
+      &#39;countries&#39;:[&#39;United States&#39;, &#39;Canada&#39;]},
+    {&#39;label&#39;:&#39;Europe&#39;,
+     &#39;countries&#39;:[&#39;United Kingdom&#39;, &#39;Germany&#39;, &#39;France&#39;]},
+    {&#39;label&#39;:&#39;Asia&#39;,
+     &#39;countries&#39;:[&#39;Japan&#39;, &#39;Russia&#39;, &#39;India&#39;]}
+]
+
+for region in regions: 
+    by_year_nat_sz[region[&#39;label&#39;]] =\
+        by_year_nat_sz[region[&#39;countries&#39;]].sum(axis=1)
+
+by_year_nat_sz[[r[&#39;label&#39;] for r in regions]].cumsum()\
+  .plot() </code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO10-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO10-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Our continental country list created by selecting the biggest two or
+three winners in the three continents compared.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO10-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO10-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Creates a new column with a region label for each <code>dict</code>
+in the <code>regions</code> list, summing its <code>countries</code>
+members.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO10-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO10-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Plots the cumulative sum of all the new region columns.</p>
+</dd>
+</dl>
+<p>This gives us the plot in <a
+href="#ch02.xhtml_explore_cumsum_regions"
+data-type="xref">Figure 2-14</a>. The rate of Asia’s prize haul has
+increased slightly over the years, but the main point of note is North
+America’s huge increase in prizes around the mid-1940s, overtaking a
+declining Europe in total prizes around the mid-1980s.</p>
+<figure>
+<div id="ch02.xhtml_explore_cumsum_regions" class="figure">
+<img src="Images/dvpj_1114.png" width="2400" height="1200"
+alt="dvpj 1114" />
+<h6><span class="label">Figure 2-14. </span>Historical prize trends by
+region</h6>
+</div>
+</figure>
+<p>Let’s improve the resolution of the previous national plots by
+summarizing the prize rates for the 16 biggest winners, excluding the
+outlying United States:</p>
+<pre data-type="programlisting" data-code-language="python"><code>COL_NUM = 4
+ROW_NUM = 4
+
+by_nat_sz = df.groupby(&#39;country&#39;).size()
+by_nat_sz.sort_values(ascending=False,\
+    inplace=True)  
+
+fig, axes = plt.subplots(COL_NUM, ROW_NUM,\ 
+    sharex=True, sharey=True, 
+    figsize=(12,12))
+
+for i, nat in enumerate(by_nat.index[1:17]): 
+    ax = axes[i/COL_NUM, i%ROW_NUM]
+    by_year_nat_sz[nat].cumsum().plot(ax=ax) 
+    ax.set_title(nat)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO11-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO11-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Sorts our country groups from highest to lowest win hauls.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO11-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO11-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Gets a 4×4 grid of axes with shared x- and y-axes for normalized
+comparison.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO11-4"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO11-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Enumerates over the sorted index from second row (1), excluding the
+US (0).</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO11-5"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO11-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>Selects the <code>nat</code> country name column and plots its
+cumulative sum of prizes on the grid axis <code>ax</code>.</p>
+</dd>
+</dl>
+<p>This produces <a href="#ch02.xhtml_explore_nat_grid"
+data-type="xref">Figure 2-15</a>, which shows some nations like Japan,
+Australia, and Israel on the rise historically, while others flatten
+off.</p>
+<figure>
+<div id="ch02.xhtml_explore_nat_grid" class="figure">
+<img src="Images/dvpj_1115.png" width="3600" height="3600"
+alt="dvpj 1115" />
+<h6><span class="label">Figure 2-15. </span>Prize rates for the 16
+largest national winners after the US</h6>
+</div>
+</figure>
+<p>Another good way to summarize national prize rates over time is by
+using a heatmap and dividing the totals by decade. The Seaborn library
+provides a good heatmap. Let’s import it and use its <code>set</code>
+method to increase the font size of its labels by scaling them:</p>
+<pre data-type="programlisting" data-code-language="python"><code>import seaborn as sns
+
+sns.set(font_scale = 1.3)</code></pre>
+<p>The division of data into chunks is also known as <a
+href="https://en.wikipedia.org/wiki/Data_binning"><em>binning</em></a>,
+as it creates <em>bins</em> of data. Pandas has a handy <code>cut</code>
+method for just this job, taking a column of continuous values—in our
+case, Nobel Prize years—and returning ranges of a specified size. You
+can supply the <code>DataFrame</code>’s <code>groupby</code> method with
+the result of <code>cut</code> and it will group by the range of indexed
+values. The following code produces <a
+href="#ch02.xhtml_explore_heatmap_nat_year"
+data-type="xref">Figure 2-16</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>bins = np.arange(df.year.min(), df.year.max(), 10) 
+
+by_year_nat_binned = df.groupby(&#39;country&#39;,\
+    [pd.cut(df.year, bins, precision=0)])\ 
+    .size().unstack().fillna(0)
+
+plt.figure(figsize=(8, 8))
+
+sns.heatmap(\
+  by_year_nat_binned[by_year_nat_binned.sum(axis=1) &gt; 2],\ 
+  cmap=&#39;rocket_r&#39;) </code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO12-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO12-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Gets our bin ranges for the decades from 1901 (1901, 1911,
+1921…).</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO12-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO12-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Cuts our Nobel Prize years into decades using the <code>bins</code>
+ranges with <code>precision</code> set to <code>0</code>, to give
+integer years.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO12-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO12-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Before heatmapping, we filter for those countries with over two Nobel
+Prizes.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO12-4"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO12-4"
+class="co"><img src="Images/4.png" width="12" height="12"
+alt="4" /></a></dt>
+<dd>
+<p>We use the continuous <em>rocket_r</em> heatmap to highlight the
+differences. Check out all the Pandas color palettes <a
+href="https://seaborn.pydata.org/tutorial/color_palettes.html">here</a>.</p>
+</dd>
+</dl>
+<p><a href="#ch02.xhtml_explore_heatmap_nat_year"
+data-type="xref">Figure 2-16</a> captures some interesting trends, such
+as Russia’s brief flourishing in the 1950s, which petered out around the
+1980s.</p>
+<p>Now that we’ve investigated the Nobel Prize nations, let’s turn our
+attention to the individual winners. Are there any interesting things we
+can discover about them using the data at hand?<span
+id="ch02.xhtml_idm45515954392760" data-type="indexterm" data-primary=""
+data-startref="nat11"></span><span id="ch02.xhtml_idm45515954391912"
+data-type="indexterm" data-primary=""
+data-startref="NPVdist11"></span><span id="ch02.xhtml_idm45515954391064"
+data-type="indexterm" data-primary=""
+data-startref="DEnational11"></span></p>
+<figure>
+<div id="ch02.xhtml_explore_heatmap_nat_year" class="figure">
+<img src="Images/dvpj_1116.png" width="3600" height="3600"
+alt="dvpj 1116" />
+<h6><span class="label">Figure 2-16. </span>Nations’ Nobel Prize hauls
+by decade</h6>
+</div>
+</figure>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Age and Life Expectancy of Winners">
+<section id="ch02.xhtml_idm45515955360024" class="sect1">
+<h1>Age and Life Expectancy of Winners</h1>
+<p><span id="ch02.xhtml_DEage11" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="age/life expectancy"></span>We have the date of birth
+for all our winners and the date of death for 559 of them. Combined with
+the year in which they won their prizes, we have a fair amount of
+individual data to mine. Let’s investigate the age distribution of
+winners and try to glean some idea of the winners’ longevity.</p>
+<section data-type="sect2" data-pdf-bookmark="Age at Time of Award">
+<section id="ch02.xhtml_idm45515954385912" class="sect2">
+<h2>Age at Time of Award</h2>
+<p>In [Link to Come] we added an <code>'award_age'</code> column to our
+Nobel Prize dataset by subtracting the winners’ ages from their prize
+years. A quick and easy win is to use Pandas’ histogram plot to assess
+this distribution:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df[&#39;award_age&#39;].hist(bins=20)</code></pre>
+<p>Here we require that the age data be divided into 20 bins. This
+produces <a href="#ch02.xhtml_explore_hist_award_age"
+data-type="xref">Figure 2-17</a>, showing that the early 60s is a sweet
+spot for the prize and if you haven’t achieved it by 100, it probably
+isn’t going to happen. Note the outlier around 20, which is the recently
+awarded 17-year-old recipient of the Peace Prize, <a
+href="https://en.wikipedia.org/wiki/Malala_Yousafzai">Malala
+Yousafzai</a>.</p>
+<figure>
+<div id="ch02.xhtml_explore_hist_award_age" class="figure">
+<img src="Images/dvpj_1117.png" width="2400" height="1200"
+alt="dvpj 1117" />
+<h6><span class="label">Figure 2-17. </span>Distribution of ages at time
+of award</h6>
+</div>
+</figure>
+<p>We can use Seaborn’s <code>displot</code> to get a better feel for
+the distribution, adding a kernel density estimate (KDE)<sup><a
+href="#ch02.xhtml_idm45515954372232"
+id="ch02.xhtml_idm45515954372232-marker" data-type="noteref">2</a></sup>
+to the histogram. The following one-liner produces <a
+href="#ch02.xhtml_explore_hist_award_age_kde"
+data-type="xref">Figure 2-18</a>, showing that our sweet spot is around
+60 years of age:</p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.displot(df[&#39;award_age&#39;], kde=True, height=4, aspect=2)</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_hist_award_age_kde" class="figure">
+<img src="Images/dvpj_1118.png" width="2400" height="1200"
+alt="dvpj 1118" />
+<h6><span class="label">Figure 2-18. </span>Distribution of ages at time
+of award with KDE superimposed</h6>
+</div>
+</figure>
+<p>A <a href="https://en.wikipedia.org/wiki/Box_plot">box plot</a> is a
+good way of visualizing continuous data, showing the quartiles, the
+first and third marking the edges of the box and the second quartile (or
+median average) marking the line in the box. Generally, as in <a
+href="#ch02.xhtml_explore_boxplot_age_gen"
+data-type="xref">Figure 2-19</a>, the horizontal end lines (known as the
+whisker ends) indicate the max and min of the data. Let’s use a Seaborn
+box plot and divide the prizes by gender:</p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.boxplot(df, x=&#39;gender&#39;, y=&#39;award_age&#39;)</code></pre>
+<p>This produces <a href="#ch02.xhtml_explore_boxplot_age_gen"
+data-type="xref">Figure 2-19</a>, which shows that the distributions by
+gender are similar, with women having a slightly lower average age. Note
+that with far fewer female prize winners, their statistics are subject
+to a good deal more uncertainty.</p>
+<figure>
+<div id="ch02.xhtml_explore_boxplot_age_gen" class="figure">
+<img src="Images/dvpj_1119.png" width="2400" height="1200"
+alt="dvpj 1119" />
+<h6><span class="label">Figure 2-19. </span>Ages of prize winners by
+gender</h6>
+</div>
+</figure>
+<p>Seaborn’s rather nice violinplot combines the conventional box plot
+with a kernel density estimation to give a more refined view of the
+breakdown by age and gender. The following code produces <a
+href="#ch02.xhtml_explore_violin_age_gen"
+data-type="xref">Figure 2-20</a>.<span id="ch02.xhtml_idm45515954298520"
+data-type="indexterm" data-primary=""
+data-startref="NPVagetime11"></span></p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.violinplot(data=df, x=&#39;gender&#39;, y=&#39;award_age&#39;)</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_violin_age_gen" class="figure">
+<img src="Images/dvpj_1120.png" width="2400" height="1200"
+alt="dvpj 1120" />
+<h6><span class="label">Figure 2-20. </span>Violinplots of prize-age
+distribution by gender</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Life Expectancy of Winners">
+<section id="ch02.xhtml_idm45515954385320" class="sect2">
+<h2>Life Expectancy of Winners</h2>
+<p>Now let’s look at the longevity of Nobel Prize winners, by
+subtracting the available dates of death from their respective dates of
+birth. We’ll store this data in a new <code>'age_at_death'</code>
+column:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df[&#39;age_at_death&#39;] = (df.date_of_death - df.date_of_birth)\
+                     .dt.days/365 </code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO13-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO13-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p><code>datetime64</code> data can be added and subtracted in a
+sensible fashion, producing a Pandas <code>timedelta</code> column. We
+can use its <code>dt</code> method to get the interval in days, dividing
+this by 365 to get the age at death as a float.</p>
+</dd>
+</dl>
+<p>We make a copy of the <code>'age_at_death'</code> column,<sup><a
+href="#ch02.xhtml_idm45515954180120"
+id="ch02.xhtml_idm45515954180120-marker" data-type="noteref">3</a></sup>
+removing all empty <code>NaN</code> rows. This can then be used to make
+the histogram and KDE shown in <a href="#ch02.xhtml_explore_hist_aad"
+data-type="xref">Figure 2-21</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>age_at_death = df[df.age_at_death.notnull()].age_at_death 
+
+sns.displot(age_at_death, bins=40, kde=True, aspect=2, height=4)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO14-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO14-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Removes all <code>NaN</code>s to clean the data and reduce plotting
+errors (e.g., <code>distplot</code> fails with <code>NaN</code>s).</p>
+</dd>
+</dl>
+<figure>
+<div id="ch02.xhtml_explore_hist_aad" class="figure">
+<img src="Images/dvpj_1121.png" width="2400" height="1200"
+alt="dvpj 1121" />
+<h6><span class="label">Figure 2-21. </span>Life expectancy of the Nobel
+Prize winners</h6>
+</div>
+</figure>
+<p><a href="#ch02.xhtml_explore_hist_aad"
+data-type="xref">Figure 2-21</a> shows the Nobel Prize winners to be a
+remarkably long-lived bunch, with an average age in the early 80s. This
+is all the more impressive given that the large majority of winners are
+men, who have considerably lower average life expectancies in the
+general population than women. One contributary factor to this longevity
+is the selection bias we saw earlier. Nobel Prize winners aren’t
+generally honored until they’re in their late 50s and 60s, which removes
+the subpopulation who died before having the chance to be acknowledged,
+pushing up the longevity figures.</p>
+<p><a href="#ch02.xhtml_explore_hist_aad"
+data-type="xref">Figure 2-21</a> shows some centenarians among the prize
+winners. Let’s find them:</p>
+<pre data-type="programlisting"><code>df[df.age_at_death &gt; 100][[&#39;name&#39;, &#39;category&#39;, &#39;year&#39;]]
+Out:
+                     name                category  year
+101          Ronald Coase               Economics  1991
+328   Rita Levi-Montalcini  Physiology or Medicine 1986</code></pre>
+<p>Now let’s superimpose a couple of KDEs to show differences in
+mortality for male and female recipients:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df_temp = df_temp[df.age_at_death.notnull()] 
+sns.kdeplot(df_temp[df_temp.gender == &#39;male&#39;]
+    .age_at_death, shade=True, label=&#39;male&#39;)
+sns.kdeplot(df_temp[df_temp.gender == &#39;female&#39;]
+    .age_at_death, shade=True, label=&#39;female&#39;)
+
+plt.legend()</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO15-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO15-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Creates a <code>DataFrame</code> with only valid
+<code>'age_at_death'</code> fields.</p>
+</dd>
+</dl>
+<p>This produces <a href="#ch02.xhtml_explore_aad_kde"
+data-type="xref">Figure 2-22</a>, which, allowing for the small number
+of female winners and flatter distribution, shows the male and female
+averages to be close. Female Nobel Prize winners seem to live relatively
+shorter lives than their counterparts in the general population.</p>
+<figure>
+<div id="ch02.xhtml_explore_aad_kde" class="figure">
+<img src="Images/dvpj_1122.png" width="2400" height="1200"
+alt="dvpj 1122" />
+<h6><span class="label">Figure 2-22. </span>Nobel Prize winner life
+expectancies by gender</h6>
+</div>
+</figure>
+<p>A violinplot provides another perspective, shown in <a
+href="#ch02.xhtml_explore_aad_violin"
+data-type="xref">Figure 2-23</a>.</p>
+<pre data-type="programlisting" data-code-language="python"><code>sns.violinplot(data=df, x=&#39;gender&#39;, y=&#39;age_at_death&#39;,\
+               aspect=2, height=4)</code></pre>
+<figure>
+<div id="ch02.xhtml_explore_aad_violin" class="figure">
+<img src="Images/dvpj_1123.png" width="2400" height="1200"
+alt="dvpj 1123" />
+<h6><span class="label">Figure 2-23. </span>Winner life expectancies by
+gender</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Increasing Life Expectancies over Time">
+<section id="ch02.xhtml_idm45515954236440" class="sect2">
+<h2>Increasing Life Expectancies over Time</h2>
+<p>Let’s do a little historical demographic analysis by seeing if
+there’s a correlation between the date of birth of our Nobel Prize
+winners and their life expectancy. We’ll use one of Seaborn’s
+<code>lmplot</code>s to provide a scatter plot and line-fitting with
+confidence intervals (see <a href="#ch01.xhtml_mpl_seaborn"
+data-type="xref">“Seaborn”</a>).</p>
+<pre data-type="programlisting" data-code-language="python"><code>df_temp = df[df.age_at_death.notnull()] 
+data = pd.DataFrame( 
+    {&#39;age at death&#39;:df_temp.age_at_death,
+     &#39;date of birth&#39;:df_temp.date_of_birth.dt.year})
+sns.lmplot(data=data, x=&#39;date of birth&#39;, y=&#39;age at death&#39;,
+  height=6, aspect=1.5)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO16-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO16-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Creates a temporary <code>DataFrame</code>, removing all the rows
+with no <code>'age_at_death'</code> field.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO16-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO16-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>Creates a new <code>DataFrame</code> with only the two columns of
+interest from the refined <code>df_temp</code>. We grab only the year
+from the <code>date_of_birth</code>, using its <a
+href="http://pandas.pydata.org/pandas-docs/stable/basics.html#basics-dt-accessors"><code>dt</code>
+accessor</a>.</p>
+</dd>
+</dl>
+<p>This produces <a href="#ch02.xhtml_explore_birth_death"
+data-type="xref">Figure 2-24</a>, showing an increase in life expectancy
+of a decade or so over the prize’s duration.<span
+id="ch02.xhtml_idm45515953819048" data-type="indexterm" data-primary=""
+data-startref="DEage11"></span><span id="ch02.xhtml_idm45515953818104"
+data-type="indexterm" data-primary=""
+data-startref="NPVexpect11"></span></p>
+<figure>
+<div id="ch02.xhtml_explore_birth_death" class="figure">
+<img src="Images/dvpj_1124.png" width="2700" height="1800"
+alt="dvpj 1124" />
+<h6><span class="label">Figure 2-24. </span>Correlating date of birth
+with age at death</h6>
+</div>
+</figure>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="The Nobel Diaspora">
+<section id="ch02.xhtml_idm45515953798312" class="sect1">
+<h1>The Nobel Diaspora</h1>
+<p><span id="ch02.xhtml_DEbirth11" data-type="indexterm"
+data-primary="data exploration"
+data-secondary="birth vs. current country"></span>While cleaning our
+Nobel Prize dataset in [Link to Come], we found duplicate entries
+recording the winner’s place of birth and country at time of winning. We
+preserved these, giving us 104 winners whose country at time of winning
+was different from their country of birth. Is there a story to tell
+here?</p>
+<p>A good way to visualize the movement patterns from the winners’
+country of birth to their adopted country is by using a heatmap to show
+all <code>born_in</code>/<code>country</code> pairs. The following code
+produces the heatmap in <a href="#ch02.xhtml_explore_diaspora"
+data-type="xref">Figure 2-25</a>:</p>
+<pre data-type="programlisting" data-code-language="python"><code>by_bornin_nat = df[df.born_in.notnull()].groupby(\ 
+    [&#39;born_in&#39;, &#39;country&#39;]).size().unstack()
+by_bornin_nat.index.name = &#39;Born in&#39; 
+by_bornin_nat.columns.name = &#39;Moved to&#39;
+plt.figure(figsize=(12, 12))
+
+ax = sns.heatmap(by_bornin_nat, vmin=0, vmax=8, cmap=&quot;crest&quot;,\ 
+                 linewidth=0.5)
+ax.set_title(&#39;The Nobel Diaspora&#39;)</code></pre>
+<dl>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO17-1"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO17-1"
+class="co"><img src="Images/1.png" width="12" height="12"
+alt="1" /></a></dt>
+<dd>
+<p>Selects all rows with a <code>'born_in'</code> field, and forms
+groups on this and the country column.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO17-2"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO17-2"
+class="co"><img src="Images/2.png" width="12" height="12"
+alt="2" /></a></dt>
+<dd>
+<p>We rename the row index and column names to make them more
+descriptive.</p>
+</dd>
+<dt><a href="#ch02.xhtml_co_exploring_data_with_pandas_CO17-3"
+id="ch02.xhtml_callout_exploring_data_with_pandas_CO17-3"
+class="co"><img src="Images/3.png" width="12" height="12"
+alt="3" /></a></dt>
+<dd>
+<p>Seaborn’s <code>heatmap</code> attempts to set the correct bounds for
+the data, but in this case, we must manually adjust the limits
+(<code>vmin</code> and <code>vmax</code>) to see all the cells.</p>
+</dd>
+</dl>
+<p><a href="#ch02.xhtml_explore_diaspora"
+data-type="xref">Figure 2-25</a> shows some interesting patterns, which
+tell a tale of persecution and sanctuary. First, the United States is
+the overwhelming recipient of relocated Nobel winners, followed by the
+United Kingdom. Note that the biggest contingents for both (except
+cross-border traffic from Canada) are from Germany. Italy, Hungary, and
+Austria are the next largest groups. Examining the individuals in these
+groups shows that the majority were displaced as a result of the rise of
+antisemitic fascist regimes in the run-up to World War II and the
+increasing persecution of Jewish minorities.</p>
+<figure>
+<div id="ch02.xhtml_explore_diaspora" class="figure">
+<img src="Images/dvpj_1125.png" width="3600" height="3600"
+alt="dvpj 1125" />
+<h6><span class="label">Figure 2-25. </span>The Nobel Prize
+diaspora</h6>
+</div>
+</figure>
+<p>To take an example, all four of the Nobel winners who moved from
+Germany to the United Kingdom were German research scientists with
+Jewish ancestry who moved in response to the Nazis’ rise to power:</p>
+<pre data-type="programlisting" data-code-language="python"><code>df[(df.born_in == &#39;Germany&#39;) &amp; (df.country == &#39;United Kingdom&#39;)]
+    [[&#39;name&#39;, &#39;date_of_birth&#39;, &#39;category&#39;]]
+
+Out:
+                    name date_of_birth                category
+119  Ernst Boris Chain    1906-06-19  Physiology or Medicine
+484   Hans Adolf Krebs    1900-08-25  Physiology or Medicine
+486           Max Born    1882-12-11                 Physics
+503       Bernard Katz    1911-03-26  Physiology or Medicine</code></pre>
+<p>Ernst Chain pioneered the industrial production of penicillin. Hans
+Krebs discovered the Krebs cycle, one of the most important discoveries
+in biochemistry, which regulates the energy production of cells. Max
+Born was one of the pioneers of quantum mechanics, and Bernard Katz
+uncovered the fundamental properties of synaptic junctions in
+neurons.</p>
+<p>There are many such illustrious names among the winning emigrants.
+One interesting discovery is the number of prize winners who were part
+of the famous <a
+href="https://en.wikipedia.org/wiki/Kindertransport">Kindertransport</a>,
+an organized rescue effort that took place nine months before the
+outbreak of WWII and saw 10,000 Jewish children from Germany, Austria,
+Czechoslovakia, and Poland transported to the United Kingdom. Of these
+children, four went on to win a Nobel Prize.</p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Summary">
+<section id="ch02.xhtml_idm45515953797720" class="sect1">
+<h1>Summary</h1>
+<p>In this chapter, we explored our Nobel Prize dataset, probing the key
+fields of gender, category, country, and year (of prize) looking for
+interesting trends and stories we can tell or enable visually. We used a
+fair number of Matplotlib (by way of Pandas) and Seaborn’s plots, from
+basic bar charts to more complicated statistical summaries like
+violinplots and heatmaps. Mastery of these tools and the others in the
+Python chart armory will allow you to quickly get the feel of your
+datasets, which is a prerequisite to building a visualization around
+them. We found more than enough stories in the data to suggest a web
+visualization. In the next chapter we will imagine and design just such
+a Nobel Prize winner visualization, cherry-picking the nuggets gained in
+this chapter.</p>
+</section>
+</section>
+<div data-type="footnotes">
+<p><sup><a href="#ch02.xhtml_idm45515956705896-marker">1</a></sup>
+Anecdotally, no one I have asked in person or in talk audiences has
+known the name of the <em>other</em> female Nobel Prize winner for
+Physics.</p>
+<p><sup><a href="#ch02.xhtml_idm45515954372232-marker">2</a></sup> See
+<a
+href="https://en.wikipedia.org/wiki/Kernel_density_estimation">Wikipedia</a>
+for details. Essentially the data is smoothed and a probability density
+function derived.</p>
+<p><sup><a href="#ch02.xhtml_idm45515954180120-marker">3</a></sup> We
+are ignoring leap years and other subtle, complicating factors in
+deriving years from days.</p>
+</div>
+</div>
+</div>
+<p><span id="colophon01.xhtml"></span></p>
+<div id="colophon01.xhtml_sbo-rt-content">
+<section class="abouttheauthor colophon" data-type="colophon"
+data-pdf-bookmark="About the Author">
+<section id="colophon01.xhtml_idm45515957851480" class="colophon">
+<h1>About the Author</h1>
+<p><strong>Kyran Dale</strong> is a jobbing programmer, ex-research
+scientist, recreational hacker, independent researcher, occasional
+entrepreneur, cross-country runner and improving jazz pianist. During 15
+odd years as a research scientist he hacked a lot of code, learned a lot
+of libraries and settled on some favorite tools. These days he finds
+Python, JavaScript, and a little C++ goes a long way to solving most
+problems out there. He specializes in fast-prototyping and feasibility
+studies, with an algorithmic bent but is happy to just build cool
+things.</p>
+</section>
+</section>
+</div>
