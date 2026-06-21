@@ -1,0 +1,1134 @@
+name: MASTER PYTHON DATA SCIENCE Edition 2024： From Fundamentals to Advanced Applications
+  with AI Virtual Tutoring＊
+name_cn: Python 数据科学精通指南 2024 版：从基础到高级应用，附 AI 虚拟辅导
+slug: master-python-data-science-edition-2024-from-fundamentals-to
+toc:
+- - '#'
+  - 精通 Python 数据科学
+- - '###'
+  - 从基础到应用
+- - '###'
+  - 进阶：AI 虚拟导师*
+- - '#'
+  - 作者：迭戈·罗德里格斯
+- - '##'
+  - 重要说明
+- - '##'
+  - 致辞！
+- - '###'
+  - 您好，亲爱的读者！
+- - '##'
+  - 关于作者
+- - '##'
+  - 前言
+- - '##'
+  - 书籍介绍
+- - '###'
+  - 更新内容的重要性
+- - '###'
+  - 对职业的重要性
+- - '###'
+  - 章节内容概览
+- - '#'
+  - 聚类与降维
+- - '##'
+  - 第 10 章：自然语言处理（NLP）
+- - '##'
+  - 第 11 章：Python 深度学习
+- - '##'
+  - 第 12 章：高级深度学习应用
+- - '##'
+  - 第 13 章：大数据与 Python
+- - '##'
+  - 第 14 章：从头到尾的数据科学项目
+- - '##'
+  - 第 15 章：数据科学中的伦理与责任
+- - '###'
+  - 虚拟辅导的独特之处：IAGO MASTER PYTHON DATA SCIENCE
+- - '###'
+  - 虚拟辅导的创新功能
+- - '###'
+  - 学习之旅的邀请
+- - '##'
+  - 总结
+- - '###'
+  - 第 1 章：Python 数据科学导论
+- - '###'
+  - 第 2 章：数据科学的 Python 基础
+- - '###'
+  - 第 3 章：数据操作与清洗
+- - '###'
+  - 第 4 章：探索性数据分析（EDA）
+- - '###'
+  - 第 5 章：数据可视化
+- - '###'
+  - 第 6 章：机器学习导论
+- - '###'
+  - 第 7 章：回归模型
+- - '###'
+  - 第 8 章：分类模型
+- - '###'
+  - 第 9 章：聚类与降维
+- - '###'
+  - 第 10 章：自然语言处理（NLP）
+- - '###'
+  - 第 11 章：Python 深度学习
+- - '###'
+  - 第 12 章：高级深度学习应用
+- - '###'
+  - 第 13 章：大数据与 Python
+- - '###'
+  - 第 14 章：从头到尾的数据科学项目
+- - '###'
+  - 第 15 章：数据科学中的伦理与责任
+- - '###'
+  - 总结
+- - '##'
+  - 第 1 章：Python 数据科学导论
+- - '###'
+  - 数据科学的历史与演变
+- - '###'
+  - Python 在数据科学中的作用
+- - '###'
+  - 开发环境配置
+- - '###'
+  - 核心库介绍
+- - '##'
+  - 第 2 章：数据科学的 Python 基础
+- - '###'
+  - 数据结构
+- - '###'
+  - 流程控制
+- - '####'
+  - 循环 for
+- - '####'
+  - 循环 while
+- - '#####'
+  - 函数与模块
+- - '######'
+  - 函数定义
+- - '######'
+  - 函数调用
+- - '######'
+  - 文件：meu_modulo.py
+- - '######'
+  - 导入并使用模块
+- - '######'
+  - 目录结构
+- - '######'
+  - my_package/
+- - '######'
+  - ├── __init__.py
+- - '######'
+  - ├── modulo1.py
+- - '######'
+  - └── modulo2.py
+- - '######'
+  - __init__.py 的内容
+- - '######'
+  - 使用包
+- - '#####'
+  - 使用特定库进行数据操作
+- - '######'
+  - 创建数组
+- - '######'
+  - 算术运算
+- - '######'
+  - 创建 DataFrame
+- - '######'
+  - DataFrame 操作
+- - '######'
+  - 创建数据
+- - '######'
+  - 创建图表
+- - '##'
+  - 第三章：数据操作与清洗
+- - '####'
+  - 数据处理与清洗的重要性
+- - '####'
+  - '`Pandas` 基本操作'
+- - '#####'
+  - 从字典创建 DataFrame
+- - '#####'
+  - 从 CSV 文件读取数据
+- - '#####'
+  - 访问一列
+- - '#####'
+  - 访问多列
+- - '#####'
+  - 访问特定行
+- - '####'
+  - 数据清洗
+- - '#####'
+  - 检查空值
+- - '#####'
+  - 用特定值填充空值
+- - '#####'
+  - 删除包含空值的行
+- - '#####'
+  - 检查重复项
+- - '#####'
+  - 删除重复项
+- - '#####'
+  - 检查数据类型
+- - '#####'
+  - 转换数据类型
+- - '#####'
+  - 删除空白
+- - '#####'
+  - 转换为大写
+- - '####'
+  - 数据转换
+- - '#####'
+  - 计算收入
+- - '#####'
+  - 按产品分组并计算销售总和
+- - '#####'
+  - 创建另一个用于合并的 DataFrame
+- - '#####'
+  - 合并 DataFrame
+- - '####'
+  - 实践案例：数据集的完整清洗与转换
+- - '#####'
+  - 从 CSV 读取数据
+- - '#####'
+  - 检查空值
+- - '#####'
+  - 用平均销售额填充空值
+- - '#####'
+  - 删除重复项
+- - '#####'
+  - 检查数据类型
+- - '#####'
+  - 将'Date'列转换为日期时间格式
+- - '##'
+  - 5. 数据转换
+- - '#####'
+  - 计算收入，增长 10%
+- - '#####'
+  - 按产品分组并计算销售额总和
+- - '##'
+  - 6. 与附加数据合并
+- - '#####'
+  - 附加数据
+- - '#####'
+  - 合并数据框
+- - '#'
+  - 第 4 章：探索性数据分析（EDA）
+- - '##'
+  - 探索性数据分析的重要性
+- - '##'
+  - 描述性统计
+- - '###'
+  - 集中趋势度量
+- - '#####'
+  - 创建一个 DataFrame
+- - '#####'
+  - 计算平均值、中位数和众数
+- - '###'
+  - 离散程度度量
+- - '#####'
+  - 计算标准差、方差和极差
+- - '##'
+  - 使用 Matplotlib 进行数据可视化
+- - '###'
+  - 折线图
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建折线图
+- - '###'
+  - 直方图
+- - '#####'
+  - 创建直方图
+- - '###'
+  - 柱状图
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建柱状图
+- - '###'
+  - 箱线图
+- - '#####'
+  - 创建箱线图
+- - '##'
+  - 使用 Seaborn 进行数据可视化
+- - '###'
+  - 散点图
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建散点图
+- - '###'
+  - 密度图
+- - '#####'
+  - 创建密度图
+- - '###'
+  - 成对图
+- - '#####'
+  - 创建成对图
+- - '###'
+  - 热力图
+- - '#####'
+  - 创建相关性热力图
+- - '##'
+  - 模式和趋势的识别
+- - '###'
+  - 时间序列分析
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建 DataFrame
+- - '#####'
+  - 绘制时间序列
+- - '###'
+  - 异常值分析
+- - '#####'
+  - 使用箱线图识别异常值
+- - '###'
+  - 相关性分析
+- - '#####'
+  - 计算相关性
+- - '#####'
+  - 使用热力图查看相关性
+- - '####'
+  - 实践案例：数据集的完整探索性分析
+- - '#####'
+  - 从 CSV 读取数据
+- - '#####'
+  - 获取统计摘要
+- - '#####'
+  - 销售额和利润直方图
+- - '#####'
+  - 销售额与利润的散点图
+- - '#####'
+  - 计算并可视化相关性
+- - '#####'
+  - 将'Month'列转换为日期时间格式
+- - '#####'
+  - 绘制销售额时间序列图
+- - '##'
+  - 第五章：数据可视化
+- - '####'
+  - 数据可视化的重要性
+- - '####'
+  - 使用 Plotly 创建交互式图表
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建交互式折线图
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建交互式柱状图
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 创建交互式散点地图
+- - '####'
+  - 使用 Dash 构建仪表板
+- - '#####'
+  - 启动 Dash 应用
+- - '#####'
+  - 示例数据
+- - '#####'
+  - 应用布局
+- - '#####'
+  - 根据月份选择更新输出的回调
+- - '#####'
+  - 运行应用
+- - '#####'
+  - 示例数据
+- - '####'
+  - 可视化大型数据集
+- - '#####'
+  - 读取大型数据集
+- - '#####'
+  - 执行数据操作
+- - '##'
+  - 可视化示例
+- - '#####'
+  - Generate a large set of example data
+- - '#####'
+  - Create a line chart with large data sets
+- - '###'
+  - 实践案例：创建完整的仪表板
+- - '###'
+  - 结论
+- - '##'
+  - 第六章：机器学习简介
+- - '###'
+  - 机器学习基础
+- - '###'
+  - 数据准备
+- - '#####'
+  - Read data from a CSV file
+- - '#####'
+  - Check missing values
+- - '#####'
+  - Fill missing values ​​with column average
+- - '#####'
+  - Check data types
+- - '#####'
+  - Convert columns to appropriate types if necessary
+- - '#####'
+  - Normalize data
+- - '###'
+  - 划分训练集和测试集
+- - '#####'
+  - Split data into training and testing sets
+- - '###'
+  - Scikit-Learn 简介
+- - '#####'
+  - Example data
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Example data
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Calculate evaluation metrics
+- - '####'
+  - 实践案例：机器学习的完整应用
+- - '#####'
+  - 计算评估指标
+- - '##'
+  - 第 7 章
+- - '##'
+  - 回归模型
+- - '####'
+  - 回归理论
+- - '####'
+  - 使用 Scikit-Learn 实现
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 划分自变量(X)和因变量(y)
+- - '#####'
+  - 划分训练集和测试集
+- - '#####'
+  - 创建并训练模型
+- - '#####'
+  - 在测试集上进行预测
+- - '#####'
+  - 评估模型性能
+- - '#####'
+  - 创建多项式转换器
+- - '#####'
+  - 转换特征
+- - '#####'
+  - 创建并训练模型
+- - '#####'
+  - 在测试集上进行预测
+- - '#####'
+  - 评估模型性能
+- - '####'
+  - 性能评估
+- - '#####'
+  - 计算 MAE
+- - '####'
+  - 结果解释
+- - '#####'
+  - 获取模型系数
+- - '#####'
+  - 计算残差
+- - '#####'
+  - 绘制残差图
+- - '####'
+  - 实践案例：线性回归和多项式回归的完整实现
+- - '#####'
+  - 标准化数据
+- - '##'
+  - 第 8 章：分类模型
+- - '###'
+  - 基本分类概念
+- - '###'
+  - 逻辑回归
+- - '#####'
+  - Load the data
+- - '#####'
+  - Split into independent (X) and dependent (y) variables
+- - '#####'
+  - Split into training and testing sets
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - K-近邻（KNN）
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 支持向量机（SVM）
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 决策树
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 随机森林
+- - '#####'
+  - Create and train the model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 评估指标
+- - '###'
+  - 评估指标
+- - '#####'
+  - 计算混淆矩阵
+- - '#####'
+  - 绘制混淆矩阵
+- - '####'
+  - 实践案例：分类模型的完整实现
+- - '##'
+  - 第 9 章 聚类与降维
+- - '####'
+  - 聚类
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 选择特征
+- - '#####'
+  - 应用 K-Means
+- - '#####'
+  - 绘制簇
+- - '#####'
+  - 创建连接矩阵
+- - '#####'
+  - 绘制树状图
+- - '####'
+  - 降维
+- - '##'
+  - 2. 计算协方差矩阵。
+- - '##'
+  - 3. 计算协方差矩阵的特征值和特征向量。
+- - '##'
+  - 4. 将特征值按降序排序，并选择前 K 个特征向量以构成主成分矩阵。
+- - '##'
+  - 5. 转换原始数据。
+- - '###'
+  - PCA 示例：
+- - '#####'
+  - Load the data
+- - '#####'
+  - Select features
+- - '#####'
+  - Apply PCA
+- - '#####'
+  - Plot the main components
+- - '###'
+  - t-SNE（t-分布随机邻域嵌入）：
+- - '###'
+  - t-SNE 示例：
+- - '#####'
+  - Apply t-SNE
+- - '#####'
+  - Plot t-SNE components
+- - '##'
+  - 实践案例：聚类与降维的完整实现
+- - '###'
+  - 实施步骤：
+- - '####'
+  - 1. 加载数据：
+- - '####'
+  - 2. 数据探索与清洗：
+- - '####'
+  - 3. 数据准备：
+- - '####'
+  - 4. 应用 K-Means：
+- - '#####'
+  - Plotar os clusters
+- - '####'
+  - 5. 应用层次聚类：
+- - '#####'
+  - Plotar o dendrograma
+- - '#####'
+  - Apply Hierarchical Clustering
+- - '#####'
+  - Plotar os clusters
+- - '####'
+  - 6. 应用 PCA：
+- - '#####'
+  - Plot the main components
+- - '####'
+  - 7. 应用 t-SNE：
+- - '#####'
+  - Plot t-SNE components
+- - '##'
+  - 第 10 章：自然语言处理（NLP）
+- - '###'
+  - 自然语言处理基础
+- - '###'
+  - 文本预处理
+- - '####'
+  - 使用 NLTK 进行预处理的示例：
+- - '#####'
+  - Download required resources
+- - '#####'
+  - Example text
+- - '#####'
+  - Tokenization
+- - '#####'
+  - Removal of Stop Words
+- - '#####'
+  - Lemmatization
+- - '###'
+  - 情感分析
+- - '####'
+  - 使用 NLTK 进行情感分析的示例：
+- - '#####'
+  - Initialize sentiment analyzer
+- - '#####'
+  - Example text
+- - '#####'
+  - Analyze feelings
+- - '####'
+  - 使用 SpaCy 进行情感分析的示例：
+- - '#####'
+  - Load the SpaCy model
+- - '#####'
+  - Add SpacyTextBlob to the SpaCy pipeline
+- - '#####'
+  - Example text
+- - '#####'
+  - Process the text
+- - '#####'
+  - Analyze feelings
+- - '###'
+  - 语言模型
+- - '####'
+  - 使用 NLTK 进行语言模型的示例：
+- - '#####'
+  - Example text
+- - '#####'
+  - Tokenize the text
+- - '#####'
+  - 生成二元组
+- - '#####'
+  - 计算二元组的频率
+- - '#####'
+  - 加载 SpaCy 模型
+- - '#####'
+  - 示例文本
+- - '#####'
+  - 处理文本
+- - '#####'
+  - 提取命名实体
+- - '####'
+  - NLP 库：NLTK 和 SpaCy
+- - '#####'
+  - 下载所需资源
+- - '#####'
+  - 示例单词
+- - '#####'
+  - 使用 WordNet 查找同义词
+- - '#####'
+  - 加载 SpaCy 模型
+- - '#####'
+  - 示例文本
+- - '#####'
+  - 处理文本
+- - '#####'
+  - 分词
+- - '#####'
+  - 词形还原
+- - '#####'
+  - 依存分析
+- - '####'
+  - 实践案例：NLP 的完整应用
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 检查空值
+- - '#####'
+  - 移除空值
+- - '#####'
+  - 下载所需资源
+- - '#####'
+  - 预处理函数
+- - '#####'
+  - 分词
+- - '#####'
+  - 移除停用词
+- - '#####'
+  - 词形还原
+- - '#####'
+  - 应用预处理
+- - '#####'
+  - 初始化情感分析器
+- - '#####'
+  - 情感分析函数
+- - '#####'
+  - 应用情感分析
+- - '#####'
+  - 情感直方图
+- - '##'
+  - 第 11 章
+- - '##'
+  - 使用 Python 进行深度学习
+- - '####'
+  - 深度学习基础
+- - '####'
+  - 人工神经网络
+- - '####'
+  - TensorFlow 和 Keras 简介
+- - '#####'
+  - 加载数据
+- - '#####'
+  - 预处理数据
+- - '#####'
+  - 创建模型
+- - '#####'
+  - 编译模型
+- - '#####'
+  - 训练模型
+- - '#####'
+  - 评估模型
+- - '####'
+  - 构建简单的深度学习模型
+- - '#####'
+  - Generate dummy data
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Create the model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '#####'
+  - Generate dummy data
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Create the model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '####'
+  - 卷积神经网络（CNN）的实现
+- - '#####'
+  - Load the data
+- - '#####'
+  - Preprocess the data
+- - '#####'
+  - Create the model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '####'
+  - 实践案例：用于图像分类的深度学习模型的构建与训练
+- - '#####'
+  - Load the data
+- - '#####'
+  - Preprocess the data
+- - '#####'
+  - Create the model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '##'
+  - 第 12 章：高级深度学习应用
+- - '####'
+  - 卷积神经网络（CNN）
+- - '#####'
+  - Load and prepare data (using Fashion MNIST as an example)
+- - '#####'
+  - Create the CNN model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '####'
+  - 循环神经网络（RNNs）
+- - '#####'
+  - Generate dummy data for text classification
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Create the RNN model
+- - '#####'
+  - Compile the model
+- - '#####'
+  - Train the model
+- - '#####'
+  - Evaluate the model
+- - '####'
+  - 计算机视觉中的实际应用
+- - '#####'
+  - Load pre-trained YOLO model and classes
+- - '#####'
+  - Process the image
+- - '#####'
+  - Perform object detection
+- - '#####'
+  - Analyze the results
+- - '#####'
+  - Aplicar Non-Maximum Suppression
+- - '#####'
+  - Display the image with the detections
+- - '####'
+  - 文本处理中的实际应用
+- - '#####'
+  - Load pre-trained BERT model for sentiment analysis
+- - '#####'
+  - Analyze feelings in example texts
+- - '#####'
+  - Load MarianMT template for English to French translation
+- - '#####'
+  - Example text for translation
+- - '#####'
+  - Tokenize and translate text
+- - '#####'
+  - Set the OpenAI API key
+- - '#####'
+  - Example text for generation
+- - '#####'
+  - Generate text with GPT-3
+- - '####'
+  - 实践案例：实现一个完整的目标检测与情感分析系统
+- - '#####'
+  - We will use a pre-existing image dataset such as COCO or VOC to train an object
+    detection model
+- - '#####'
+  - Follow the pre-processing, training and evaluation steps of the YOLO model, as
+    described previously
+- - '#####'
+  - Use the BERT model for sentiment analysis, as described previously
+- - '#####'
+  - Integration of the object detection model and sentiment analysis system into a
+    web or mobile application
+- - '#####'
+  - that allows users to upload images and text, and receive object detection and
+    sentiment analysis results in real time
+- - '#####'
+  - Deploy the application using a framework like Flask for the web or a mobile platform
+    like Android or iOS
+- - '##'
+  - 第 13 章：大数据与 Python
+- - '####'
+  - 大数据简介
+- - '##'
+  - 大数据的特征
+- - '###'
+  - Hadoop 与 MapReduce
+- - '#####'
+  - mapper.py
+- - '#####'
+  - reducer.py
+- - '###'
+  - Spark
+- - '#####'
+  - 创建一个 Spark 会话
+- - '#####'
+  - 从 CSV 文件加载数据
+- - '#####'
+  - 显示前几条记录
+- - '#####'
+  - 执行 SQL 查询
+- - '#####'
+  - 从列表创建一个 RDD
+- - '#####'
+  - 应用转换和操作
+- - '###'
+  - 分布式处理技术
+- - '#####'
+  - 从文本文件加载数据
+- - '#####'
+  - 应用 Map 和 Reduce 函数
+- - '#####'
+  - 显示结果
+- - '#####'
+  - 从 CSV 文件加载数据
+- - '#####'
+  - 使用 DataFrames 执行操作
+- - '#####'
+  - 执行 SQL 查询
+- - '###'
+  - 实践应用：使用 PySpark 进行日志分析
+- - '#####'
+  - 创建一个 Spark 会话
+- - '#####'
+  - 从日志文件加载数据
+- - '#####'
+  - 从每行日志中提取 URL 的函数
+- - '#####'
+  - 提取 URL 并过滤空值
+- - '#####'
+  - 统计每个页面的访问次数
+- - '#####'
+  - 显示结果
+- - '#####'
+  - 按访问次数降序对页面进行排序
+- - '#####'
+  - 显示最受欢迎的页面
+- - '##'
+  - 第 14 章
+- - '##'
+  - 从头到尾的数据科学项目
+- - '###'
+  - 问题定义
+- - '####'
+  - 数据收集与准备
+- - '#####'
+  - Load data from a CSV file
+- - '#####'
+  - Check missing values
+- - '#####'
+  - Fill missing values ​​with column average
+- - '#####'
+  - Normalize numeric variables
+- - '#####'
+  - Convert categorical variables into dummy variables
+- - '####'
+  - 建模
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Train the Random Forest model
+- - '#####'
+  - Make predictions on the test set
+- - '####'
+  - 评估
+- - '#####'
+  - Calculate evaluation metrics
+- - '####'
+  - 结果呈现
+- - '#####'
+  - Bar chart to show the importance of features
+- - '#####'
+  - Confusion Matrix
+- - '####'
+  - 实践案例：电信公司客户流失预测
+- - '#####'
+  - Load data from a CSV file
+- - '#####'
+  - Check missing values ​​and fill
+- - '#####'
+  - Normalize numeric variables
+- - '#####'
+  - Convert categorical variables into dummy variables
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Train the Random Forest model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Calculate evaluation metrics
+- - '#####'
+  - Importance of Features
+- - '#####'
+  - Confusion Matrix
+- - '##'
+  - 第 15 章：数据科学中的伦理与责任
+- - '####'
+  - 数据科学中的最佳实践
+- - '##'
+  - 责任与问责
+- - '##'
+  - 与利益相关者沟通
+- - '##'
+  - 损害最小化
+- - '##'
+  - 最佳实践示例
+- - '#####'
+  - Documentation of the data collection process
+- - '#####'
+  - Example documentation
+- - '##'
+  - 数据隐私
+- - '###'
+  - 数据隐私原则
+- - '###'
+  - 数据匿名化示例
+- - '#####'
+  - Load example data
+- - '#####'
+  - Anonymize data
+- - '##'
+  - 机器学习模型中的偏见
+- - '###'
+  - 偏见类型
+- - '###'
+  - 偏见缓解
+- - '###'
+  - 偏见缓解示例
+- - '#####'
+  - Load example data
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Apply oversampling with SMOTE
+- - '##'
+  - 法规
+- - '###'
+  - 主要法规
+- - '###'
+  - 法规原则
+- - '###'
+  - GDPR 合规示例
+- - '#####'
+  - Function to obtain user consent
+- - '#####'
+  - Request consent
+- - '##'
+  - 实践案例：在数据科学项目中实施道德实践
+- - '###'
+  - 数据收集与准备
+- - '#####'
+  - Load data from a CSV file
+- - '#####'
+  - Check missing values and fill
+- - '#####'
+  - Anonymize data
+- - '#####'
+  - Normalize numeric variables
+- - '#####'
+  - Convert categorical variables into dummy variables
+- - '###'
+  - 偏见缓解
+- - '#####'
+  - Split data into training and testing sets
+- - '#####'
+  - Apply oversampling with SMOTE
+- - '###'
+  - 建模与评估
+- - '#####'
+  - Train the Random Forest model
+- - '#####'
+  - Make predictions on the test set
+- - '#####'
+  - Calculate evaluation metrics
+- - '###'
+  - 结果展示
+- - '#####'
+  - Importance of Features
+- - '#####'
+  - Confusion Matrix
+- - '###'
+  - 法规合规
+- - '#####'
+  - Function to obtain user consent
+- - '#####'
+  - Request consent
+- - '##'
+  - 总结
+- - '###'
+  - 主要内容概述
+- - '###'
+  - 关于数据科学持续重要性的思考
+- - '###'
+  - 鼓励持续实践与学习
+- - '###'
+  - 致谢
+- - '##'
+  - 虚拟辅导完整手册
+- - '###'
+  - 重要提示！
+- - '###'
+  - IAGO - 精通 Python 数据科学自定义手册
+- - '#'
+  - IAGO 使用指南
+- - '##'
+  - 访问 IAGO
+- - '##'
+  - 在桌面设备上使用
+- - '###'
+  - 1. 打开浏览器
+- - '###'
+  - 2. 初始界面
+- - '###'
+  - 3. 文本交互
+- - '###'
+  - 4. 语音交互
+- - '###'
+  - 5. 文件上传
+- - '##'
+  - 在手机上使用
+- - '###'
+  - 1. 打开浏览器
+- - '###'
+  - 2. 初始界面
+- - '###'
+  - 3. 文本交互
+- - '###'
+  - 4. 语音交互
+- - '###'
+  - 5. 文件上传
+- - '##'
+  - 从 Play Store 和 Apple Store 下载应用
+- - '###'
+  - 对于 Android 设备：
+- - '####'
+  - 1. 访问 Play Store
+- - '####'
+  - 2. 安装
+- - '####'
+  - 3. 访问 IAGO
+- - '###'
+  - 对于 iOS 设备：
+- - '####'
+  - 1. 访问 App Store
+- - '####'
+  - 2. 安装
+- - '####'
+  - 3. 访问 IAGO
+- - '##'
+  - 交互与功能
+- - '###'
+  - 内容个性化
+- - '###'
+  - 关于书籍章节和主题的问题
+- - '###'
+  - 学习监督辅导
+- - '###'
+  - 实践练习和测验
+- - '##'
+  - 安全与隐私
+- - '##'
+  - 技术支持
+- - '##'
+  - 解释与透明度
+- - '##'
+  - 查看作者的其他著作
