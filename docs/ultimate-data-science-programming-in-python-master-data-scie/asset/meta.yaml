@@ -1,0 +1,2168 @@
+name: Ultimate Data Science Programming in Python ： Master data science libraries
+  with 300+ programs, 2 projects, and EDA GUI tools
+name_cn: Python 数据科学编程终极指南：掌握数据科学库，含 300+ 程序、2 个项目与 EDA 图形界面工具
+slug: ultimate-data-science-programming-in-python-master-data-scie
+toc:
+- - '#'
+  - 责任限制与免责声明
+- - '#'
+  - 献词
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于审稿人
+- - '#'
+  - 致谢
+- - '#'
+  - 前言
+- - '#'
+  - 第 1 章：在 Python 中使用数据科学库的环境设置
+- - '##'
+  - 简介
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - Python 简介
+- - '##'
+  - Python 安装
+- - '##'
+  - 在 Windows 上为 Jupyter Notebook 进行安装设置
+- - '##'
+  - Jupyter Notebook 的见解
+- - '#'
+  - Jupyter Notebook 单元格类型与 VSCode 安装配置
+- - '##'
+  - Raw NBConvert 单元格
+- - '##'
+  - 标题单元格
+- - '##'
+  - 在 Windows 上安装 VSCode 的步骤
+- - '##'
+  - 使用 VSCode 的演示程序
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 2 章 探索 Python 中的 Numpy 库用于数据科学
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - 列表和 numpy 数组的共同点
+- - '#'
+  - 列表和 NumPy 数组有几个相似之处，以下列举了一些：
+- - '##'
+  - 区分列表和 NumPy 数组的对比
+- - '##'
+  - 创建 NumPy 数组的过程
+- - '###'
+  - 使用列表创建一维数组
+- - '#'
+  - creating a 1-D array using a list
+- - '###'
+  - 使用元组创建一维数组
+- - '#'
+  - Creating a 1-D array using tuple
+- - '###'
+  - 使用嵌套列表创建二维数组
+- - '#'
+  - creating a 2-D array using nested list
+- - '#'
+  - list containing elements of different data type
+- - '###'
+  - 使用特定 dtype 创建数组
+- - '#'
+  - int type
+- - '#'
+  - float type
+- - '#'
+  - 'bool type : True for non-empty string and number, False for empty string and
+    0'
+- - '#'
+  - complex type
+- - '#'
+  - str type
+- - '###'
+  - 创建对象类型的数组
+- - '#'
+  - 数据类型与对象类型
+- - '##'
+  - 使用 `arange()` 函数创建一维数组
+- - '##'
+  - 使用 `linspace()` 函数创建数组
+- - '#'
+  - evenly spaced values of no. of samples as 50 between 0 and 2 which includes both
+    0 and 2
+- - '#'
+  - 3 evenly spaced values between 0 and 2 and also including both 0 and 2
+- - '#'
+  - 3 evenly spaced values between 0 and 2 and also including 0 but excluding 2
+- - '#'
+  - 3 evenly spaced values between 0 and 2 and also including 0 but excluding 2 and
+    also returning spacing
+- - '#'
+  - 5 values between 2 to 50 including both 2 and 50 with equally spacing int type
+    values with spacing as 12.0
+- - '##'
+  - 在 numpy 中使用 `zeros()` 函数
+- - '#'
+  - Creating 1-D array with zeros
+- - '#'
+  - Creating 2-D array with zeros
+- - '#'
+  - Creating 3-D array with zeros
+- - '#'
+  - Creating 4-D array with zeros
+- - '##'
+  - 在 numpy 中使用 `ones()` 函数
+- - '#'
+  - NumPy 数组创建函数
+- - '##'
+  - 使用 `ones()` 函数
+- - '#'
+  - 使用 ones 创建一维数组
+- - '#'
+  - 使用 ones 创建二维数组
+- - '#'
+  - 使用 ones 创建三维数组
+- - '##'
+  - 使用 `full()` 函数
+- - '#'
+  - 创建一维数组
+- - '#'
+  - 创建二维数组
+- - '#'
+  - 创建三维数组
+- - '##'
+  - 使用 `eye()` 函数
+- - '#'
+  - 使用默认值 k = 0 创建二维数组
+- - '#'
+  - 使用 k = 1 创建二维数组
+- - '#'
+  - 使用 k = 2 创建二维数组
+- - '#'
+  - 使用 k = -1 创建二维数组
+- - '#'
+  - 使用 k = -2 创建二维数组
+- - '##'
+  - 使用 `diag()` 函数
+- - '#'
+  - 提取二维对角线元素
+- - '#'
+  - 一维数组使用提供的元素和对角数组构造二维数组；
+- - '#'
+  - 此处剩余元素全部填充为零。
+- - '##'
+  - 使用 `empty()` 函数
+- - '##'
+  - '`zeros()` 与 `empty()` 函数的对比'
+- - '##'
+  - 使用 `random` 模块创建 `ndarray`
+- - '###'
+  - '`randint()`'
+- - '#'
+  - NumPy 随机数生成与数组操作
+- - '##'
+  - 随机整数生成
+- - '#'
+  - np.random module examples
+- - '#'
+  - single random integer value generation in the range between 20 to 29
+- - '#'
+  - 1-D nd-array creation of size 5 with random values from 10 to 19
+- - '#'
+  - 2-D array with high as None and random values from 0 to 49 with shape as (3,4)
+- - '#'
+  - memory utilization is improved using dtype
+- - '##'
+  - 数组洗牌
+- - '#'
+  - 'print(help(mynp.random.shuffle)) # This will display help of shuffle function'
+- - '#'
+  - shuffling of 1-D array
+- - '#'
+  - shuffling of 2-D array -- shuffling around axis0
+- - '##'
+  - 其他随机函数
+- - '##'
+  - 视图与副本的区别
+- - '#'
+  - Example of view
+- - '#'
+  - Example of copy
+- - '##'
+  - ndarray 元素访问
+- - '#'
+  - We will be accessing elements of 3-D numpy array
+- - '#'
+  - '1. using indexing: single element access, zero based indexing supporting both
+    +ve and -ve'
+- - '#'
+  - '2. using slicing: elements group which are in order'
+- - '#'
+  - '3. using advanced indexing: elements group which are not ordered (arbitrary elements)'
+- - '#'
+  - In order to access 3-D array arbitrary elements use
+- - '#'
+  - myndarray[[二维数组索引],[行索引],[列索引]]
+- - '##'
+  - 4. 使用基于条件的选择：根据条件选择数组元素
+- - '#'
+  - 并且 array[condition] 会返回结果
+- - '##'
+  - 遍历 ndarray 的元素
+- - '#'
+  - 方法 1：使用 Python 循环进行迭代
+- - '#'
+  - 我们正在迭代三维数组的元素
+- - '#'
+  - 方法 2：使用 nditer()函数进行迭代：numpy 库中的一个类，只需一个循环即可迭代任意 n 维数组
+- - '#'
+  - 方法 3：使用 ndenumerate()函数进行迭代
+- - '#'
+  - 此函数除了元素外还会返回索引，作为多维索引迭代器返回，产生索引元组与对应的数组值
+- - '##'
+  - numpy 中的算术运算符
+- - '#'
+  - 执行加法
+- - '#'
+  - 执行减法
+- - '#'
+  - 执行乘法
+- - '#'
+  - 执行除法
+- - '#'
+  - 执行地板除法
+- - '#'
+  - 执行取模
+- - '#'
+  - 执行幂运算
+- - '##'
+  - numpy 中的广播概念
+- - '#'
+  - Broadcasting of 1-D array
+- - '#'
+  - myarr1 is [21 22 23]
+- - '#'
+  - on broadcasting myarr2 becomes [10 10 10]
+- - '#'
+  - answer becomes [31 32 33]
+- - '#'
+  - myarr3 is [21 22 23]
+- - '#'
+  - '[24 25 26]'
+- - '#'
+  - on broadcasting myarr4 becomes [10 12 13]
+- - '#'
+  - '[10 12 13]'
+- - '#'
+  - answer becomes [31 34 36]
+- - '#'
+  - '[34 37 39]'
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '##'
+  - 参考文献
+- - '#'
+  - 第 3 章 探索 Numpy 中的数组操作
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '#'
+  - 向 ndarray 插入元素
+- - '##'
+  - 目标
+- - '##'
+  - numpy 中的数组操作函数/变量
+- - '###'
+  - reshape()
+- - '#'
+  - 'print(help(mynp.reshape)) # --- 将显示 reshape 函数的帮助信息'
+- - '###'
+  - resize()
+- - '#'
+  - print(help(mynp.resize))
+- - '###'
+  - flatten()
+- - '#'
+  - print(help(mynp.ndarray.flatten))
+- - '###'
+  - flat 变量
+- - '#'
+  - 迭代
+- - '###'
+  - ravel()
+- - '##'
+  - '`transpose()`'
+- - '##'
+  - 多个数组合并为单个数组
+- - '###'
+  - '`concatenate()`'
+- - '#'
+  - After concatenation, using the 'out' parameter, we can store
+- - '#'
+  - the result in an array, but the result and out must be in the same shape.
+- - '##'
+  - stack()
+- - '#'
+  - print(help(mynp.stack))
+- - '#'
+  - Take 1st row from 1st array and make it 1st row of the stacked array
+- - '#'
+  - Take 2nd row from 2nd array and make it 2nd row of the stacked array
+- - '#'
+  - Combine these 2 rows and repeat the remaining rows of the arrays
+- - '#'
+  - axis-1 means row wise in each 2-D array
+- - '#'
+  - axis-2 means column wise in each 2-D array
+- - '##'
+  - vstack()
+- - '#'
+  - print(help(mynp.vstack))
+- - '##'
+  - hstack()
+- - '#'
+  - print(help(mynp.hstack))
+- - '##'
+  - dstack()
+- - '#'
+  - print(help(mynp.dstack))
+- - '##'
+  - numpy 中的数组分割
+- - '#'
+  - NumPy 数组分割
+- - '##'
+  - '`split()`'
+- - '##'
+  - '`vsplit()`'
+- - '##'
+  - '`hsplit()`'
+- - '##'
+  - '`dsplit()`'
+- - '#'
+  - print(help(mynp.dsplit))
+- - '##'
+  - '`array_split()`'
+- - '#'
+  - print(help(mynp.array_split))
+- - '#'
+  - 10 %3 = 1 subarray having size as 10//3 + 1 = 4
+- - '#'
+  - and rest 2 subarray of each size 10//3 = 3
+- - '#'
+  - 'Concept: # a % n sub-arrays of size a//n + 1 where a: length and n sections'
+- - '#'
+  - NumPy 数组操作
+- - '##'
+  - 数组分割
+- - '#'
+  - and the rest of size a//n
+- - '#'
+  - 'Concept: # 5 % 4 (1) sub-arrays of size 5//4 + 1 = 2'
+- - '#'
+  - and the rest (3) subarrays of size 5//4 = 1
+- - '##'
+  - NumPy 中 ndarray 的排序
+- - '#'
+  - print(help(mynp.sort))
+- - '##'
+  - NumPy 中 ndarray 的元素搜索
+- - '###'
+  - '`where()` 函数'
+- - '###'
+  - 基于条件的选择
+- - '#'
+  - print(help(mynp.where))
+- - '#'
+  - using where function
+- - '#'
+  - condition based selection
+- - '##'
+  - 向 ndarray 插入元素
+- - '###'
+  - '`insert()` 函数'
+- - '#'
+  - print(help(mynp.insert))
+- - '#'
+  - If axis not defined for 2-D array, then 2D will be flattened to 1-D
+- - '#'
+  - and then insertion will happen
+- - '#'
+  - NumPy 数组操作与线性代数
+- - '##'
+  - 数组插入操作
+- - '###'
+  - 当 `axis = 0` 或 `-2` 时，广播后将插入行
+- - '###'
+  - 当 `axis = 1` 或 `-1` 时，广播后将插入列
+- - '##'
+  - 数组追加操作
+- - '###'
+  - '`append()` 函数'
+- - '#'
+  - print(help(mynp.append))
+- - '##'
+  - 从 NumPy 的 ndarray 中删除元素
+- - '###'
+  - '`delete()` 函数'
+- - '#'
+  - print(help(mynp.delete))
+- - '##'
+  - 使用 `dot` 函数进行矩阵乘法
+- - '#'
+  - print(help(mynp.dot))
+- - '##'
+  - 在 NumPy 中使用 `linalg` 模块
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第四章 探索用于 Python 数据科学的 Scipy 库
+- - '##'
+  - 简介
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - numpy 和 scipy 之间的区别
+- - '##'
+  - 探索 scipy 常量
+- - '#'
+  - '`scipy.constants` 模块中的单位'
+- - '##'
+  - 公制单位
+- - '##'
+  - 力
+- - '##'
+  - 二进制单位
+- - '##'
+  - 角度
+- - '##'
+  - 质量
+- - '##'
+  - 时间
+- - '##'
+  - 压力
+- - '##'
+  - 长度
+- - '##'
+  - 体积
+- - '##'
+  - 速度
+- - '##'
+  - 温度
+- - '##'
+  - 能量
+- - '##'
+  - 功率
+- - '##'
+  - 面积
+- - '##'
+  - scipy 中的优化器
+- - '#'
+  - 求方程的根：x + cos(x)
+- - '#'
+  - 定义目标函数
+- - '#'
+  - 定义约束条件
+- - '#'
+  - 定义边界
+- - '#'
+  - 定义约束字典
+- - '#'
+  - 初始猜测值
+- - '#'
+  - 使用 SLSQP 方法最小化目标函数
+- - '#'
+  - 打印优化结果
+- - '##'
+  - 约束与边界定义
+- - '##'
+  - scipy 中的稀疏数据与稀疏矩阵
+- - '###'
+  - 块稀疏行矩阵
+- - '#'
+  - 创建一个稠密矩阵
+- - '#'
+  - 将稠密矩阵转换为 BSR 格式
+- - '###'
+  - 坐标列表矩阵
+- - '###'
+  - 压缩稀疏列矩阵
+- - '#'
+  - 创建一个 3x3 的 CSC 矩阵
+- - '###'
+  - 压缩稀疏行矩阵
+- - '#'
+  - print(help(myscpy.csr_matrix))
+- - '###'
+  - 对角稀疏矩阵
+- - '#'
+  - scipy.sparse 稀疏矩阵与图算法
+- - '##'
+  - 对角线稀疏矩阵 (DIA)
+- - '#'
+  - Create a diagonal matrix
+- - '##'
+  - 字典键稀疏矩阵 (DOK)
+- - '#'
+  - Create an empty DOK matrix with shape (3, 3)
+- - '#'
+  - Set some non-zero elements
+- - '#'
+  - elements access
+- - '#'
+  - Converting DOK matrix to a dense matrix
+- - '##'
+  - 基于行的链表稀疏矩阵 (LIL)
+- - '#'
+  - Create an empty LIL matrix with shape (3, 3)
+- - '#'
+  - Set some non-zero elements
+- - '#'
+  - elements access
+- - '#'
+  - Converting LIL matrix to a dense matrix
+- - '##'
+  - scipy 中的图
+- - '##'
+  - 邻接矩阵
+- - '###'
+  - connected_components 方法
+- - '###'
+  - Dijkstra 方法
+- - '###'
+  - Floyd_Warshall 方法
+- - '#'
+  - type print(help(myscpy.csgraph.connected_components))
+- - '#'
+  - to find the shortest path from a given starting node (index 0)
+- - '#'
+  - to all other nodes in a graph represented by the mynewarr array.
+- - '#'
+  - here The return_predecessors parameter is set to True, which means
+- - '#'
+  - that the algorithm will also return the predecessor nodes for each node in the
+    shortest path
+- - '#'
+  - to discover the shortest path between all pair of nodes
+- - '#'
+  - in a graph represented by the mynewarr array.
+- - '##'
+  - scipy 中的空间数据
+- - '##'
+  - 三角剖分函数
+- - '#'
+  - 三角剖分图使用 `myvar_simplices` 中的 x 坐标、y 坐标和单纯形进行绘制。这会创建一个由三角形连接各点的图，然后我们使用 x 坐标和 y
+    坐标绘制这些点，颜色设置为蓝色。这会将各个点添加到图中。
+- - '##'
+  - 在 scipy 中集成
+- - '###'
+  - 单积分
+- - '#'
+  - print(help(myscpy.quad))
+- - '###'
+  - 多重积分
+- - '##'
+  - scipy 中的插值
+- - '##'
+  - 一维插值
+- - '#'
+  - print(help(myscpy.interp1d))
+- - '##'
+  - 样条插值
+- - '#'
+  - Creating Sample data points
+- - '##'
+  - splrep 函数
+- - '##'
+  - splev 函数
+- - '#'
+  - print(help(myscpy.splrep))
+- - '#'
+  - print(help(myscpy.splev))
+- - '#'
+  - 指定已知数据点
+- - '#'
+  - 使用 splrep 进行样条插值
+- - '#'
+  - 生成用于插值的新 x 值
+- - '#'
+  - 在新的 x 值处计算样条值
+- - '#'
+  - 绘制已知数据点
+- - '#'
+  - 绘制插值结果
+- - '#'
+  - 设置图表标签和标题
+- - '#'
+  - 添加图例
+- - '#'
+  - 显示图表
+- - '#'
+  - 第 5 章 使用 Matplotlib 库进行线图探索
+- - '#'
+  - 通过传递 2 个 ndarray 创建折线图
+- - '#'
+  - 通过传递 2 个 ndarray 创建带有标题、xlabel 和 ylabel 的折线图
+- - '#'
+  - 通过传递 2 个 ndarray 创建带有标题、xlabel、ylabel 和 marker 的折线图
+- - '#'
+  - 通过传递 2 个 ndarray 创建带有标题、xlabel、ylabel、marker 和 linestyle 的折线图
+- - '#'
+  - 通过传递 2 个 ndarray 创建带有标题、xlabel、ylabel、marker、linestyle 和 color 的折线图
+- - '#'
+  - 检查默认颜色的代码
+- - '#'
+  - 通过传递 2 个 ndarray 创建带有默认颜色的折线图
+- - '#'
+  - Matplotlib 绘图基础与自定义
+- - '##'
+  - 默认颜色折线图
+- - '##'
+  - 颜色、标记和线型的快捷设置
+- - '###'
+  - mlc 形式
+- - '#'
+  - mlc form
+- - '###'
+  - clm 形式
+- - '#'
+  - clm form
+- - '###'
+  - 未指定时的默认颜色
+- - '#'
+  - mlc form
+- - '##'
+  - 透明度属性
+- - '#'
+  - mlc form with alpha property
+- - '##'
+  - 线宽和标记大小属性
+- - '#'
+  - mlc form with lw and ms
+- - '##'
+  - 标记面颜色属性
+- - '#'
+  - mfc property
+- - '##'
+  - 自定义图形大小
+- - '#'
+  - Getting the default figure size
+- - '##'
+  - 在同一图中绘制多条线
+- - '#'
+  - 在同一图中绘制多条线
+- - '#'
+  - 'myplt.plot(x_axis,y_axis1,''o:r'',x_axis,y_axis2,''o:g'',x_axis,y_axis3,''o:b'')
+    # 使用单个 plot() 函数绘制 3 条线'
+- - '##'
+  - 通过传递单个 ndarray 创建折线图
+- - '##'
+  - 向图表添加网格线
+- - '#'
+  - 创建一个包含子图的图形
+- - '#'
+  - 显示网格线可见性的案例-1
+- - '#'
+  - 显示网格线可见性的案例-2
+- - '#'
+  - 显示网格线可见性的案例-3
+- - '#'
+  - 显示网格线可见性的案例-4
+- - '#'
+  - 调整子图之间的间距
+- - '##'
+  - 主要和次要网格线显示
+- - '##'
+  - 图例显示到绘图
+- - '#'
+  - Create a figure with subplots
+- - '#'
+  - Create a list of handles and labels
+- - '#'
+  - Add a legend with handles and labels
+- - '#'
+  - Matplotlib 绑定与高级绘图
+- - '##'
+  - 图例与坐标轴限制
+- - '###'
+  - 添加图例
+- - '###'
+  - 使用 xlim 和 ylim 函数
+- - '#'
+  - setting the new limit values
+- - '##'
+  - 对数缩放与线性缩放
+- - '##'
+  - 面向对象编程方法
+- - '#'
+  - figure object creation ------------------------------
+- - '#'
+  - print(help(myplt.figure))
+- - '#'
+  - axis object creation ---------------------------
+- - '#'
+  - graph plotting ---------------------------
+- - '#'
+  - axes properties setting ---------------------------
+- - '##'
+  - 结论
+- - '#'
+  - 第 6 章 使用 Matplotlib 通过多种可视化图表绘制数据
+- - '##'
+  - 通过标签增强条形图可视化
+- - '###'
+  - 使用 `text()` 函数
+- - '#'
+  - print(help(myplt.text))
+- - '###'
+  - 使用 `annotate()` 函数
+- - '##'
+  - 水平条形图
+- - '#'
+  - 堆叠条形图
+- - '#'
+  - Plot the runs
+- - '#'
+  - Plot the wickets on top of runs
+- - '##'
+  - 其他条形图
+- - '#'
+  - Matplotlib 中的图表类型
+- - '##'
+  - 分组条形图
+- - '##'
+  - 饼图
+- - '#'
+  - print(help(myplt.pie))
+- - '#'
+  - addition of labels to the wedges
+- - '#'
+  - '* autopct function: For labelling widgets with numeric percentage and specifying
+    its value'
+- - '#'
+  - 'using formatted string: autopct = ''%.2f'': considering 2 digits after decimal
+    point'
+- - '#'
+  - with addition of % symbol using wild character for formatted string so using autopct
+    = '%.2f%%'
+- - '#'
+  - '* explode: For highlighting a particular category we will be using explode argument.'
+- - '#'
+  - '* shadow = shadow effect can be added to the pie chart using shadow effect by
+    setting value to True.'
+- - '#'
+  - '* colors = colors can be specifed for the wedges using list or array with color
+    name or hex code.'
+- - '#'
+  - if colors number is < wedges number , then the colors will be reused.
+- - '#'
+  - '* startangle: wedge will start from 0 from x-axis and will move in counter clockwise
+    direction'
+- - '#'
+  - a number will be specified from which wedge will start. Here, we are specifying
+    value with 90
+- - '#'
+  - '* wedgeprops= pie chart wedges can be customized using wedgeprops and'
+- - '#'
+  - keys in the form of key-value pairs can be edgecolor, linestyle or linewidth
+- - '#'
+  - pie chart creation
+- - '#'
+  - addition of legend
+- - '##'
+  - 直方图
+- - '#'
+  - Data
+- - '#'
+  - 'Two lists are created: mymarks_ranges contains the ranges of marks, and'
+- - '#'
+  - mynum_students contains the number of students falling within each range.
+- - '#'
+  - Calculate the midpoints of each range for the x-axis labels
+- - '#'
+  - The midpoints of each mark range are calculated and stored in the mymidpoints
+    list.
+- - '#'
+  - Create a histogram
+- - '#'
+  - 'The hist() function is called to create the histogram. It takes several arguments:'
+- - '#'
+  - '- mymidpoints: the values to be plotted on the x-axis.'
+- - '#'
+  - '- bins: the range of values for each bin/bar in the histogram.'
+- - '#'
+  - '- weights: the weights or frequencies of each value.'
+- - '#'
+  - '- edgecolor: the color of the edges of the bars in the histogram.'
+- - '#'
+  - '- color: the color of the bars in the histogram.'
+- - '#'
+  - Set axis labels and title
+- - '#'
+  - The xlabel(), ylabel(), and title() functions are used to set the
+- - '#'
+  - labels and title of the plot.
+- - '#'
+  - Set x-axis labels
+- - '#'
+  - The xticks() function is used to set the x-axis labels to the values in mymarks_ranges.
+- - '#'
+  - Display the histogram
+- - '##'
+  - 散点图
+- - '#'
+  - Xaxis and Yaxis data
+- - '#'
+  - for each markers displaying different color
+- - '#'
+  - if huge number of colors required, cmap maps colors to numbers
+- - '#'
+  - for change of size of each marker
+- - '#'
+  - Addition of labels using annotate function
+- - '#'
+  - scatter function
+- - '#'
+  - creating a list of Patch objects representing each marker
+- - '#'
+  - and use it as an argument in the legend() function.
+- - '#'
+  - Displaying the legend
+- - '##'
+  - matplotlib 中的子图
+- - '#'
+  - Matplotlib 子图
+- - '#'
+  - print(help(myplt.subplot))
+- - '#'
+  - print(help(myplt.subplots))
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 7 章：探索 Python 数据科学中的 Pandas 序列
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - Pandas series
+- - '###'
+  - Pandas series 构造函数
+- - '###'
+  - 通过传递列表创建 pandas series
+- - '#'
+  - creating a Pandas Series from a list
+- - '###'
+  - 通过传递字典创建 pandas series
+- - '#'
+  - creating a Pandas Series from a dictionary
+- - '###'
+  - 通过传递 numpy 数组创建 pandas series
+- - '#'
+  - creating a Pandas Series from a numpy array
+- - '###'
+  - 从标量值创建 pandas series
+- - '#'
+  - creating a Pandas Series from a scalar value
+- - '##'
+  - 使用 RangeIndex 创建 pandas 系列
+- - '#'
+  - 创建一个 Pandas 系列
+- - '##'
+  - 使用 dtype 和 name 创建 pandas 系列
+- - '#'
+  - 创建一个 Pandas 系列
+- - '#'
+  - 为系列分配名称
+- - '#'
+  - 为索引分配名称
+- - '##'
+  - 使用 copy 参数探索 pandas 系列
+- - '##'
+  - 使用 head 和 tail 方法访问系列值
+- - '#'
+  - head 方法
+- - '#'
+  - tail 方法
+- - '##'
+  - 访问 pandas 系列中的元素
+- - '#'
+  - 创建一个 Pandas 系列
+- - '#'
+  - 使用索引标签访问元素
+- - '#'
+  - 使用整数位置访问元素
+- - '##'
+  - Pandas 系列切片
+- - '#'
+  - 创建一个 Pandas 系列
+- - '#'
+  - 使用索引标签对 Pandas 系列进行切片
+- - '#'
+  - 使用整数位置对 Pandas 系列进行切片
+- - '##'
+  - 使用 loc 和 iloc 索引器提取值
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - 使用 iloc---------------------------------------
+- - '#'
+  - print(help(mypd_series.iloc))
+- - '#'
+  - 使用 loc---------------------------------------
+- - '#'
+  - print(help(mypd_series.loc))
+- - '#'
+  - 获取与标签 's' 关联的值
+- - '#'
+  - 获取与标签 's' 和 'u' 关联的值
+- - '#'
+  - 获取从标签 's' 到 'u' 的值
+- - '##'
+  - 使用布尔值进行基于条件的选择（掩码）
+- - '#'
+  - 创建一个 Pandas Series
+- - '##'
+  - Pandas 系列过滤
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - 使用布尔索引过滤 Pandas Series
+- - '##'
+  - 在选择元素时使用可调用对象
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - values
+- - '#'
+  - 索引
+- - '#'
+  - 数据类型
+- - '#'
+  - 大小
+- - '#'
+  - 形状
+- - '#'
+  - 维度
+- - '#'
+  - 名称
+- - '#'
+  - 是否唯一
+- - '#'
+  - 是否单调
+- - '#'
+  - 是否包含空值
+- - '##'
+  - apply 方法在 Pandas Series 上的使用
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - 将函数应用于 Pandas Series 的每个元素
+- - '##'
+  - Pandas Series 的聚合
+- - '#'
+  - 创建一个 Pandas Series
+- - '#'
+  - 计算 Series 的最小值
+- - '#'
+  - 计算 Series 的最大值
+- - '#'
+  - 计算 Series 的总和
+- - '#'
+  - 计算 Series 的平均值
+- - '#'
+  - 计算 Series 的中位数
+- - '#'
+  - print(help(mypd.read_csv))
+- - '#'
+  - 这里我们将得到一个 dataframe 对象
+- - '#'
+  - 转换为 series 对象
+- - '#'
+  - 读取 CSV 文件并选择 'Employee Name' 和 'Salary' 两列
+- - '#'
+  - 将 'Salary' 列中的 'NA' 值替换为 '12345'
+- - '#'
+  - 将 DataFrame 转换为以 'Employee Name' 为索引的 Series 对象
+- - '#'
+  - 显示生成的 Series 对象
+- - '#'
+  - 与标量值的算术运算
+- - '#'
+  - 两个 series 对象之间的算术运算
+- - '##'
+  - Series 对象转换
+- - '###'
+  - 部分转换
+- - '#'
+  - 不使用 update 方法转换 Series 对象
+- - '#'
+  - 我们可以使用普通索引或 loc/iloc 索引器来更新特定元素
+- - '#'
+  - 观察：我们可以看到，为了更新 'n' 个元素，我们使用了 'n' 行代码
+- - '#'
+  - 使用 update 方法转换 Series 对象
+- - '###'
+  - 全局转换
+- - '#'
+  - 使用字典
+- - '#'
+  - 使用 lambda 函数
+- - '#'
+  - 使用 na_action 参数
+- - '##'
+  - 迭代 Series 的元素
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '#'
+  - 第 8 章：在 Python 中探索用于数据科学的 Pandas DataFrame
+- - '#'
+  - creating a DataFrame from a list of dictionaries
+- - '#'
+  - creating a DataFrame from a dictionary of series objects
+- - '#'
+  - column names
+- - '#'
+  - dataframe creation using ndarray
+- - '#'
+  - axes
+- - '#'
+  - 数据处理与操作
+- - '##'
+  - 随机抽样
+- - '##'
+  - 删除包含空值的数据框行
+- - '##'
+  - 数据框的算术运算符
+- - '##'
+  - 向数据框添加新列
+- - '#'
+  - 如果指定的列已存在，则旧值将被新值替换
+- - '#'
+  - 现在尝试向 DataFrame 对象添加 City 列，但该列下的所有行
+- - '#'
+  - 值都将为 Durg
+- - '#'
+  - 现在将添加 Country 列，为每一行提供不同的国家。这里有 3 行数据
+- - '#'
+  - 所以，我们将提供 3 个不同的国家
+- - '#'
+  - 请注意，如果我们这里只提供 2 个国家名称而不是 3 个，那么我们将
+- - '#'
+  - 遇到 ValueError
+- - '#'
+  - print(help(mydf.insert))
+- - '#'
+  - ValueError
+- - '##'
+  - 在数据框中使用 fillna() 方法
+- - '#'
+  - print(help(mydf.fillna))
+- - '#'
+  - 但是用 0 替换缺失值没有意义
+- - '#'
+  - 建议在缺失位置提供有意义的值
+- - '#'
+  - 根据列的数据类型，我们可以为不同的列提供不同的填充值
+- - '#'
+  - 现在，我们将用 20000 替换 salary 列的每个缺失值
+- - '#'
+  - 用 'Dummy' 值填充 Employee Name
+- - '##'
+  - 数据类型转换与内存优化
+- - '#'
+  - Column Non-Null Count Dtype
+- - '#'
+  - Column Non-Null Count Dtype
+- - '##'
+  - 数据框的值排序
+- - '#'
+  - print(help(mydf.sort_values))
+- - '#'
+  - sorting values based on reverse of alphabetical order of City column
+- - '#'
+  - By default NaN came at last position. But suppose we want to place NAs at first,
+    we will be using na_position = 'first'
+- - '##'
+  - 按多列排序数据框
+- - '##'
+  - 基于索引排序数据框
+- - '#'
+  - print(help(mydf.sort_index))
+- - '#'
+  - sorting based on ascending order of Employee Name
+- - '#'
+  - sorting based on descending order of index
+- - '##'
+  - 使用 `rank()` 方法对值进行排序
+- - '##'
+  - 从数据框中筛选数据
+- - '#'
+  - 如果城市是 Durg 则显示 True，否则显示 False
+- - '#'
+  - 选择所有返回 True 的行
+- - '#'
+  - 我们甚至可以使用 > , >= , < , <= 运算符
+- - '#'
+  - 使用 & 和 | 运算符基于多个条件筛选数据
+- - '#'
+  - 选择城市为 Durg 且薪资>=120000
+- - '#'
+  - 选择城市为 Durg 且薪资>=120000 的员工姓名
+- - '##'
+  - 数据框中的包含检查
+- - '#'
+  - 选择 AQI > 105 的城市名称
+- - '#'
+  - 选择居住在 AQI > 105 城市的员工姓名
+- - '##'
+  - '`between()` 方法'
+- - '#'
+  - print(help(mydf['City'].between))
+- - '#'
+  - select range of values between 100000 and 160000 without using between method
+- - '#'
+  - select range of values between 100000 and 150000 using between method
+- - '#'
+  - select range of values between >=100000 and <150000 (150000 is exclusive) using
+    between method
+- - '#'
+  - select range of values between >100000 and <=150000 (100000 is exclusive) using
+    between method
+- - '#'
+  - select range of values between >100000 and <=150000 (both 100000 and 150000 are
+    exclusive) using between method
+- - '##'
+  - '`isnull` 和 `notnull` 方法的用法'
+- - '#'
+  - Applying on series object ---------------------------------------
+- - '#'
+  - Applying on dataframe object ---------------------------------------
+- - '##'
+  - '`duplicated` 方法的用法'
+- - '#'
+  - here duplicates will be True except for the first occurrence
+- - '#'
+  - here duplicates will be True except for the last occurrence
+- - '#'
+  - here all duplicates will be True
+- - '#'
+  - select all rows without Employee Name duplicates
+- - '#'
+  - and consider the Employee Name with only first occurrence if employees are having
+    same name
+- - '#'
+  - select all rows with Employee Name having unique values .i.e. where names are
+    not repeated
+- - '##'
+  - '`drop_duplicates` 方法在数据框中的用法'
+- - '#'
+  - print(help(mydf.drop_duplicates))
+- - '#'
+  - to delete records if Employee Name column is duplicated.
+- - '#'
+  - Except first occurrence of Employee Name, every row will be deleted for duplicate
+    Employee Name
+- - '#'
+  - Displaying list of unique values
+- - '#'
+  - Displaying no. of unique values excluding NaN
+- - '#'
+  - Displaying no. of unique values including NaN
+- - '#'
+  - 第 9 章 高级数据框筛选技术
+- - '##'
+  - 自定义索引
+- - '#'
+  - Approach-1
+- - '#'
+  - Approach-2
+- - '#'
+  - print(help(mydf1.set_index))
+- - '#'
+  - Employee Name column will be deleted
+- - '##'
+  - 使用 `loc[]` 索引器按索引标签选择行
+- - '#'
+  - row selection with the matched index label --> single row associated so series
+    object
+- - '#'
+  - now multiple rows associated with the index specified ---> we are getting dataframe
+    object
+- - '#'
+  - unmatched index ---> KeyError
+- - '#'
+  - The begin index label is optional and default value is first index label
+- - '#'
+  - The end index label is optional and default value is also end index label
+- - '#'
+  - selection all rows
+- - '#'
+  - KeyError since Nivesh is unavailable
+- - '##'
+  - 使用索引位置访问数据框的行
+- - '#'
+  - 'Syntax-1:'
+- - '#'
+  - You please uncomment it and then try the below code
+- - '#'
+  - 'Syntax-2:'
+- - '#'
+  - 'Syntax-3:'
+- - '#'
+  - changing the value of Nilesh myage to 45 from 43
+- - '#'
+  - changing Mintoo and Priyanka salary to 600000 and 30000
+- - '#'
+  - changing [Divya , Priyanka] age to [42,29] and country to [Russia , France]
+- - '#'
+  - replace every occurrence of 30000 to 77777 in myname column
+- - '#'
+  - new dataframe is not created and view of the existing dataframe is returned ,
+    thus improving memory utlization
+- - '#'
+  - replacing name having Saurabh row with mycountry as Italy from its salary as 60000
+    to 99999
+- - '##'
+  - 重命名数据框中的索引和列名
+- - '###'
+  - 重命名索引标签
+- - '##'
+  - 重命名索引标签
+- - '###'
+  - 使用 `mapper` 和 `axis` 参数
+- - '#'
+  - Usage of mapper and axis parameters ----------
+- - '#'
+  - axis=0 is default value. This will generate the same output for axis='rows' or
+    axis='index ---> plz try on your own
+- - '###'
+  - 使用 `index` 参数
+- - '#'
+  - Usage of index parameter ----------
+- - '##'
+  - 重命名列名
+- - '#'
+  - Usage of mapper and axis parameters ----------
+- - '#'
+  - Also if we write for axis='columns', same output will be generated ---> plz try
+    on your own
+- - '#'
+  - By using columns parameter
+- - '##'
+  - 从数据框中删除行和列
+- - '#'
+  - print(help(mypd_dataframe.drop))
+- - '#'
+  - to delete rows where index label is 'Saurabh' ---> all will generate the same
+    output. Uncomment it and then check
+- - '#'
+  - mypd_dataframe.drop(labels='Saurabh', inplace=True)
+- - '#'
+  - mypd_dataframe.drop(labels='Saurabh',axis=0, inplace=True)
+- - '#'
+  - mypd_dataframe.drop(labels='Saurabh',axis='index', inplace=True)
+- - '#'
+  - mypd_dataframe.drop(labels='Saurabh',axis='rows', inplace=True)
+- - '#'
+  - to delete rows where index label is either 'Mintoo' or 'Nilesh'
+- - '#'
+  - This will also generate the same output
+- - '#'
+  - mypd_dataframe.drop(labels=['Mintoo','Nilesh'], inplace=True)
+- - '#'
+  - print(help(mypd_dataframe.drop))
+- - '#'
+  - to delete column name = 'myage'
+- - '#'
+  - This will generate the same output
+- - '#'
+  - mypd_dataframe.drop(columns='myage', inplace=True)
+- - '#'
+  - 'By using pop method : we can delete only column at a time'
+- - '#'
+  - By using del keyword
+- - '##'
+  - 使用 `query` 方法过滤数据框
+- - '#'
+  - Pandas `query()` 方法详解
+- - '##'
+  - 不使用 `query` 方法
+- - '#'
+  - print(help(mypd_dataframe.query))
+- - '##'
+  - 使用 `query` 方法的 `in` 和 `not in` 运算符
+- - '#'
+  - to select all names where country is either 'India' or 'UK'
+- - '#'
+  - to select all names where country is neither 'India' nor 'UK'
+- - '##'
+  - 使用 `query` 处理列名中的空格
+- - '#'
+  - mypd_dataframe.query("My salary <45000", inplace=True) ----> Invalid
+- - '##'
+  - 在 pandas 数据框上使用 `apply()` 方法
+- - '#'
+  - print(help(mypd_dataframe.apply))
+- - '#'
+  - tripling the salary of each name using series apply method since we are selecting
+    a column
+- - '#'
+  - Now, tripling the salary of country with 'India' using dataframe apply method
+- - '#'
+  - Pandas DataFrame 操作示例
+- - '##'
+  - 数据排序与应用函数
+- - '###'
+  - 示例 1：排序与基本操作
+- - '###'
+  - 示例 2：使用 `apply()` 方法添加新列
+- - '#'
+  - print(help(mypd_dataframe.apply))
+- - '#'
+  - Now, tripling the salary of country with 'India' using dataframe apply method
+- - '###'
+  - '`apply()` 方法的使用要点'
+- - '##'
+  - 使用 `nlargest()` 和 `nsmallest()` 方法
+- - '#'
+  - print(help(mypd_dataframe.nlargest))
+- - '#'
+  - print(help(mypd_dataframe.nsmallest))
+- - '#'
+  - finding 4 highest salaried names information
+- - '#'
+  - finding 4 lowest salaried names information
+- - '##'
+  - 使用 `where()` 方法过滤 DataFrame
+- - '#'
+  - print(help(mypd_dataframe.where))
+- - '#'
+  - to return full dataframe we will be using where() method
+- - '#'
+  - print(help(mypd_dataframe.where))
+- - '#'
+  - if salary of the concerned person is more than 45000, we will replace it with
+    'Upper limit'
+- - '##'
+  - Pandas 中的文本数据处理
+- - '#'
+  - Converting all the names in upper case
+- - '#'
+  - Replacing '$' with 'Rs' in salary column
+- - '#'
+  - Replacing middle spaces with underscore symbol in myname
+- - '#'
+  - Converting mysalary column to float type and dividing by 10000 and adding 'K'
+    unit
+- - '##'
+  - 使用字符串方法筛选数据框行
+- - '#'
+  - to filter all row names which starts with letter 'S'
+- - '#'
+  - to filter all row names which ends with letter 'r'
+- - '#'
+  - to filter all row names which contains 'y' (lower case)
+- - '#'
+  - if we want case insensitive data use case parameter
+- - '#'
+  - expand=True --> To get dataframe object otherwise series object containing list
+    of strings get(0) --> 0th column value
+- - '#'
+  - get(1) --> 1st column value
+- - '#'
+  - shortcut
+- - '##'
+  - 修改 pandas 数据框中的数据
+- - '#'
+  - modifying the mycountry of the second row
+- - '#'
+  - Pandas DataFrame 操作与聚合
+- - '#'
+  - 向 DataFrame 添加新列
+- - '#'
+  - 从 DataFrame 中删除 Hobby 列
+- - '#'
+  - 按 myname 降序对 DataFrame 进行排序
+- - '##'
+  - Pandas DataFrame 中的数据聚合
+- - '#'
+  - 将 'myage' 列转换为数值数据类型
+- - '#'
+  - 获取 DataFrame 的平均年龄
+- - '#'
+  - 获取 DataFrame 的总行数
+- - '#'
+  - 按国家对 DataFrame 进行分组，并获取每个组的平均年龄
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 10 章 探索用于 Python 数据科学的 Polars 库
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - polars 相对于 pandas 的优势
+- - '##'
+  - pandas 和 polars 之间的区别
+- - '##'
+  - Polars 数据类型
+- - '###'
+  - 数值型组
+- - '###'
+  - 嵌套型组
+- - '###'
+  - 时间型组
+- - '###'
+  - 其他组
+- - '#'
+  - 使用 8 位有符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 16 位有符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 32 位有符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 64 位有符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 8 位无符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 16 位无符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 32 位无符号整数创建 Polars DataFrame
+- - '#'
+  - 使用 64 位无符号整数创建 Polars DataFrame
+- - '#'
+  - 显示 DataFrame
+- - '##'
+  - polars 中的数据结构
+- - '###'
+  - Series
+- - '#'
+  - 从整数列表创建 Series
+- - '#'
+  - 访问 Series 的值并执行操作
+- - '###'
+  - Dataframe
+- - '#'
+  - head：默认返回 dataframe 的前 5 行，可以通过插入除默认值 5 以外的数字来指定我们想要的行数
+- - '#'
+  - tail：默认返回 dataframe 的后 5 行，可以通过插入除默认值 5 以外的数字来指定我们想要的行数
+- - '#'
+  - sample：从 dataframe 中返回 'n' 个随机行
+- - '#'
+  - describe：返回 dataframe 的快速摘要统计信息
+- - '##'
+  - polars 中的上下文
+- - '##'
+  - 基本操作、选择与过滤概念
+- - '#'
+  - Using sql select type of operation for just selecting columns
+- - '#'
+  - Note if alias name is not written, then the change will happen in petal.length
+    itself
+- - '#'
+  - The is_in() function is called on the 'variety' column. The is_in() function checks
+    if the values
+- - '#'
+  - in the column are present in a given list. In this case, it checks if the 'variety'
+    column values
+- - '#'
+  - are in the list ['Setosa'].
+- - '#'
+  - Computation performing on the select context
+- - '#'
+  - This code will provide various statistical measures for the 'sepal.length' column
+    of a dataframe called 'mydf'.
+- - '#'
+  - It calculates the minimum, mean, median, maximum, and standard deviation of the
+    'sepal.length'
+- - '#'
+  - column and renames each calculated value accordingly.
+- - '#'
+  - The given code takes a sample of 100 rows from the "mysepal_length" dataset,
+- - '#'
+  - converts it to a pandas dataframe, and then creates a histogram with 10 bins.
+- - '##'
+  - GroupBy 概念
+- - '##'
+  - 表达式在 polars 中的重要性
+- - '##'
+  - 数据转换
+- - '##'
+  - 筛选与选择
+- - '##'
+  - 聚合
+- - '##'
+  - 连接与合并数据
+- - '##'
+  - 性能优化
+- - '#'
+  - Perform multiple expressions using mydf.select
+- - '#'
+  - Display the selected and filtered data
+- - '##'
+  - Polars 中惰性 API 的概念
+- - '#'
+  - Define a lazy computation plan
+- - '#'
+  - Execute the computation plan and get the result
+- - '#'
+  - Display the result
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 11 章 探索 Polars 中的表达式
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - polars 中表达式的概念
+- - '##'
+  - 基本运算符
+- - '#'
+  - numerical
+- - '#'
+  - logical
+- - '##'
+  - 列选择
+- - '#'
+  - M-1
+- - '#'
+  - M-2
+- - '##'
+  - 函数
+- - '#'
+  - The map_alias method is used in the provided code to modify the column names of
+    the DataFrame mydf during the select operation.
+- - '##'
+  - 类型转换
+- - '##'
+  - 字符串
+- - '#'
+  - The literal=True parameter ensures that the search is done as a literal string
+    instead of a regular expression.
+- - '##'
+  - 聚合
+- - '##'
+  - 缺失数据
+- - '##'
+  - 折叠
+- - '##'
+  - 列表与数组
+- - '#'
+  - Compute the rank of each batsman based on total number of runs
+- - '##'
+  - 在 Polars 中使用 NumPy
+- - '#'
+  - Element-wise functions
+- - '#'
+  - '# Vectorized function'
+- - '#'
+  - We can even perform aggregate functions like sim, min, max, mean, median
+- - '##'
+  - Pandas 与 Polars 的操作比较
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 12 章 探索 Python 数据科学中的 Seaborn 库
+- - '##'
+  - 简介
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - 需要了解的一些基本统计术语
+- - '###'
+  - 定量变量
+- - '###'
+  - 定性变量
+- - '##'
+  - Seaborn 内置数据集
+- - '##'
+  - Seaborn 中的绘图样式
+- - '#'
+  - print(help(mysns.load_dataset))
+- - '#'
+  - axes_style()返回一个包含当前 seaborn 绘图样式设置的 rc 参数字典。这里，seaborn 中的 rc 参数是通过调整 matplotlib
+    的运行时配置选项来控制绘图外观和样式的设置。
+- - '##'
+  - Seaborn 中的调色板概念
+- - '#'
+  - print(help(mysns.color_palette))
+- - '#'
+  - 这行代码调用 seaborn 中的 color_palette 函数，参数为 desat=0，
+- - '#'
+  - 以创建一个无饱和度的调色板。然后，palplot 函数显示调色板。
+- - '#'
+  - 这将水平绘制颜色数组。
+- - '###'
+  - 定性调色板
+- - '#'
+  - 此行将默认绘制 6 种颜色。
+- - '#'
+  - hls_palette() 中默认 n_colors=6
+- - '#'
+  - 生成一个在 HLS（色相、亮度、饱和度）色相空间中颜色均匀分布的调色板。
+- - '#'
+  - 参数 h、l 和 s 的值应在 0 到 1 之间。
+- - '#'
+  - husl_palette() 中默认 n_colors=6
+- - '#'
+  - 生成一个在 HUSL（色相、饱和度、亮度）色相空间中颜色均匀分布的调色板。
+- - '#'
+  - 参数 h、l 和 s 的值应在 0 到 1 之间。
+- - '##'
+  - 顺序调色板
+- - '##'
+  - 发散调色板
+- - '#'
+  - print(help(mysns.diverging_palette))
+- - '##'
+  - Seaborn 中的热力图
+- - '#'
+  - 使用 Seaborn 和 Matplotlib 创建热力图
+- - '##'
+  - 基础热力图
+- - '#'
+  - using pivot_table function for converting into a format useful for analysis
+- - '#'
+  - we will be having a heatmap that has transformed the numerical values in the mydiamonds
+- - '#'
+  - dataframe into different colors
+- - '#'
+  - print(help(mysns.heatmap))
+- - '#'
+  - heatmap will use dark colors to display low values ., that is, values below 61.5
+    are represented with dark colors
+- - '#'
+  - values from 63.5, 64 and 64.5 are represented with light colors
+- - '##'
+  - 自定义热力图外观
+- - '#'
+  - using pivot_table function for converting into a format useful for analysis
+- - '##'
+  - 使用中心点和自定义调色板
+- - '#'
+  - Use pivot_table function for converting into a format useful for analysis
+- - '#'
+  - Define a custom color palette ranging from dark blue to light blue
+- - '#'
+  - Plot the heatmap with the custom color palette
+- - '##'
+  - 显示对角线以上或以下的单元格
+- - '#'
+  - where mask is False .i.e. 0 values will be plotted for those cells
+- - '#'
+  - 只有掩码为 False（即 0）的单元格才会被绘制。
+- - '#'
+  - 仅选择所需的列
+- - '#'
+  - 为热力图创建数据透视表
+- - '#'
+  - 绘制热力图
+- - '##'
+  - Seaborn 中的箱线图
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 13 章 精通 Seaborn 绘图：KDE、线图、小提琴图和分面图
+- - '##'
+  - 引言
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - Seaborn 中的核密度估计图
+- - '##'
+  - '`distplot()` 函数'
+- - '##'
+  - Seaborn 中的小提琴图
+- - '#'
+  - Load the exercise dataset from seaborn
+- - '#'
+  - Create a violin plot
+- - '#'
+  - Calculate summary statistics
+- - '#'
+  - Calculate range excluding outliers
+- - '#'
+  - Add text annotations for summary statistics
+- - '#'
+  - print(help(myplt.text))
+- - '#'
+  - Set plot title
+- - '#'
+  - Add grid
+- - '#'
+  - Show the plot
+- - '##'
+  - Seaborn 中的折线图
+- - '#'
+  - Create a lineplot
+- - '#'
+  - Display the plot
+- - '##'
+  - Seaborn 中的散点图
+- - '#'
+  - set the style as whitegrid
+- - '#'
+  - Usage of seaborn's scatterplot function
+- - '#'
+  - Set plot labels and title
+- - '#'
+  - Display the plot
+- - '##'
+  - seaborn 中的联合图
+- - '#'
+  - Set plot labels and title
+- - '#'
+  - Display the plot
+- - '##'
+  - Seaborn 中的分面网格
+- - '#'
+  - print(help(mysns.FacetGrid))
+- - '#'
+  - 第 14 章 使用 ChatGPT 提示集成数据科学库
+- - '#'
+  - 目标
+- - '##'
+  - 用于探索数据科学库的 ChatGPT 提示词
+- - '#'
+  - Generate sample data representing a time series
+- - '#'
+  - Perform linear interpolation
+- - '#'
+  - Generate denser time points for plotting the interpolated curve
+- - '#'
+  - Plot original data points and interpolated curve
+- - '#'
+  - Sample data
+- - '#'
+  - Create a figure and axis object
+- - '#'
+  - Plot the line plot
+- - '#'
+  - Plot the bar plot
+- - '#'
+  - Set labels and title
+- - '#'
+  - Add legend
+- - '#'
+  - Show plot
+- - '#'
+  - Creating a DataFrame/Series
+- - '#'
+  - Pandas
+- - '#'
+  - Polars
+- - '#'
+  - Accessing data
+- - '#'
+  - Pandas DataFrame
+- - '#'
+  - Polars DataFrame
+- - '#'
+  - Pandas Series
+- - '#'
+  - Polars Series
+- - '#'
+  - Modifying data
+- - '#'
+  - Pandas
+- - '#'
+  - Polars
+- - '#'
+  - Display modified data
+- - '#'
+  - Arrays
+- - '#'
+  - Concatenate along row axis
+- - '#'
+  - Arrays
+- - '#'
+  - Reshape arr2 to match the dimensions of arr1
+- - '#'
+  - Concatenate along row axis
+- - '#'
+  - Sample DataFrame
+- - '#'
+  - Scatter plot
+- - '##'
+  - Matplotlib
+- - '##'
+  - Pandas
+- - '##'
+  - Polars
+- - '##'
+  - Seaborn
+- - '##'
+  - 新手通过 ChatGPT 查询 Python 代码时面临的挑战
+- - '##'
+  - 结论
+- - '##'
+  - 需要记住的要点
+- - '##'
+  - 问题
+- - '#'
+  - 第 15 章 探索用于机器学习的自动化 EDA 库
+- - '##'
+  - 介绍
+- - '#'
+  - 机器学习中的探索性数据分析（EDA）
+- - '##'
+  - 结构
+- - '##'
+  - 目标
+- - '##'
+  - 将 PyGWalker 可视化库与数据集结合使用
+- - '###'
+  - 安装方法
+- - '###'
+  - 代码和使用方法
+- - '###'
+  - 功能说明
+- - '##'
+  - 使用 `dataprep` 库处理数据集
+- - '###'
+  - 安装方法
+- - '###'
+  - 代码及使用方法
+- - '###'
+  - 功能说明
+- - '###'
+  - 交互
+- - '###'
+  - 相关性
+- - '##'
+  - 缺失值
+- - '##'
+  - 使用 autoviz 库处理数据集
+- - '###'
+  - 安装方法
+- - '###'
+  - 代码及使用方法
+- - '###'
+  - 功能说明
+- - '########################'
+  - 'C L A S I F Y I N G V A R I A B L E S ####################'
+- - '######################'
+  - 'AUTO VISUALIZATION Completed ########################'
+- - '##'
+  - '`pandas_visual_analysis` 库与数据集的使用'
+- - '###'
+  - 安装方法
+- - '###'
+  - 代码及使用方法
+- - '###'
+  - 功能说明
+- - '##'
+  - 结论
+- - '#'
+  - 第 16 章 使用 Python 数据科学库的案例研究
+- - '#'
+  - Get current timestamp
+- - '##'
+  - 泰坦尼克号数据集案例研究
+- - '#'
+  - determine the average age of the people who were on titanic
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 索引
+- - '##'
+  - A
+- - '##'
+  - B
+- - '##'
+  - 底部，更改
+- - '##'
+  - 颜色，更改
+- - '##'
+  - 左对齐
+- - '##'
+  - 右对齐
+- - '##'
+  - '`text()` 函数，使用'
+- - '##'
+  - 宽度，更改
+- - '##'
+  - '`barh()`'
+- - '##'
+  - 条形图
+- - '###'
+  - 条形图，步骤
+- - '##'
+  - '`belliman_ford`'
+- - '##'
+  - 广播
+- - '###'
+  - 广播，要点
+- - '###'
+  - 广播，规则
+- - '##'
+  - C
+- - '###'
+  - 可调用对象
+- - '###'
+  - '`cast()`'
+- - '###'
+  - ChatGPT 速查表，版本
+- - '###'
+  - ChatGPT 提示词
+- - '###'
+  - ChatGPT 提示词，挑战
+- - '###'
+  - ChatGPT 提示词错误，查询
+- - '###'
+  - ChatGPT 提示词库，查询
+- - '###'
+  - ChatGPT 提示词/Numpy，比较
+- - '###'
+  - 聚类条形图
+- - '###'
+  - '`collect()`'
+- - '###'
+  - '`concatenate()`'
+- - '###'
+  - '`ConvexHull`'
+- - '###'
+  - '`create_report()`'
+- - '##'
+  - D
+- - '###'
+  - 数据框，方面
+- - '###'
+  - '`dataprep`'
+- - '###'
+  - 数据科学，术语
+- - '###'
+  - 使用 autoviz 的数据集
+- - '###'
+  - 使用 dataprep 的数据集
+- - '###'
+  - '`delete()`'
+- - '###'
+  - '`diag()`'
+- - '###'
+  - '`distplot()`'
+- - '###'
+  - '`dot()`'
+- - '###'
+  - '`drop()`'
+- - '###'
+  - '`drop_duplicates()`'
+- - '###'
+  - '`dsplit()`'
+- - '###'
+  - '`dstack()`'
+- - '###'
+  - '`duplicated()`'
+- - '##'
+  - E
+- - '###'
+  - 电气故障分类，案例研究
+- - '###'
+  - 元素搜索
+- - '###'
+  - 元素搜索，方法
+- - '###'
+  - '`empty()`'
+- - '###'
+  - '`endswith()`'
+- - '##'
+  - F
+- - '###'
+  - '`FacetGrid`'
+- - '###'
+  - FacetGrid，概念
+- - '###'
+  - FacetGrid，关键特性
+- - '###'
+  - FacetGrid，关键点
+- - '###'
+  - FacetGrid，用例
+- - '###'
+  - '`flatten()`'
+- - '##'
+  - H
+- - '###'
+  - '`head()`'
+- - '###'
+  - '`hist()`'
+- - '###'
+  - 直方图
+- - '###'
+  - 水平条形图
+- - '###'
+  - '`hsplit()`'
+- - '###'
+  - '`hstack()`'
+- - '##'
+  - I
+- - '###'
+  - '`insert()`'
+- - '###'
+  - 插入元素
+- - '###'
+  - 插入元素，方法
+- - '###'
+  - 积分
+- - '###'
+  - 积分，类型
+- - '###'
+  - 插值
+- - '###'
+  - 插值，类型
+- - '###'
+  - '`iris.csv`'
+- - '###'
+  - '`isin()`'
+- - '###'
+  - '`isnull`'
+- - '##'
+  - J
+- - '###'
+  - 联合图
+- - '###'
+  - '`jointplot()`'
+- - '###'
+  - 联合图，关键点
+- - '###'
+  - 联合图，原因
+- - '###'
+  - Jupyter Notebook，组件
+- - '###'
+  - Jupyter Notebook，见解
+- - '###'
+  - Jupyter Notebook，键盘操作
+- - '###'
+  - Jupyter Notebook，状态
+- - '###'
+  - Jupyter Notebook，变量
+- - '##'
+  - K
+- - '###'
+  - '`kdeplot()`'
+- - '###'
+  - 核密度估计图
+- - '###'
+  - '`KDTree()`'
+- - '##'
+  - L
+- - '###'
+  - 折线图
+- - '###'
+  - 折线图数组，实现
+- - '###'
+  - 折线图图形尺寸，自定义
+- - '###'
+  - 折线图，形式
+- - '###'
+  - 折线图，图表
+- - '###'
+  - 折线图网格线，优化
+- - '###'
+  - 折线图次网格，可视化
+- - '###'
+  - 折线图属性，类型
+- - '###'
+  - 折线图，使用
+- - '###'
+  - '`linspace()`'
+- - '###'
+  - '`linspace()`，参数'
+- - '###'
+  - '`load_dataset()`'
+- - '###'
+  - '`loc[]`'
+- - '##'
+  - M
+- - '###'
+  - '`minimize()`'
+- - '###'
+  - '`mydf.isnull()`'
+- - '###'
+  - '`myfunc`'
+- - '###'
+  - '`myfunc_eqn`'
+- - '###'
+  - '`myplt.bar()`'
+- - '#'
+  - N
+- - '#'
+  - P
+- - '#'
+  - Q
+- - '##'
+  - R
+- - '##'
+  - S
+- - '##'
+  - T
+- - '##'
+  - U
+- - '##'
+  - V
+- - '##'
+  - W
+- - '##'
+  - X
