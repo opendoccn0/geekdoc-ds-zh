@@ -1,0 +1,1015 @@
+name: Modeling and managing data with python： A guide to Pydantic and SQLAlchemy
+name_cn: Python 数据建模与管理指南：Pydantic 和 SQLAlchemy
+slug: modeling-and-managing-data-with-python-a-guide-to-pydantic-a
+toc:
+- - '#'
+  - 使用 Python 进行数据建模与管理
+- - '##'
+  - Pydantic 与 SQLAlchemy 指南
+- - '#'
+  - 掌握使用 Pydantic 和 SQLAlchemy 进行数据管理
+- - '##'
+  - 数据管理的重要性
+- - '##'
+  - Pydantic 概述
+- - '##'
+  - SQLAlchemy 概述
+- - '##'
+  - Pydantic 与 SQLAlchemy 集成
+- - '##'
+  - 结论
+- - '#'
+  - Pydantic 简介
+- - '##'
+  - Pydantic：数据验证与序列化
+- - '##'
+  - Pydantic 模型
+- - '##'
+  - Pydantic 验证器
+- - '##'
+  - Pydantic 序列化器
+- - '##'
+  - 相关项目：Pydantic-Settings
+- - '##'
+  - 结论
+- - '#'
+  - Pydantic 数据模型
+- - '##'
+  - 简单数据模型
+- - '##'
+  - 模型继承
+- - '##'
+  - 初始化 Pydantic 模型
+- - '###'
+  - 从 Python 字典初始化
+- - '###'
+  - 从 JSON 数据初始化
+- - '###'
+  - 从对象实例初始化
+- - '###'
+  - 使用默认值
+- - '#'
+  - 使用默认值创建新实例
+- - '##'
+  - 类方法
+- - '##'
+  - 嵌套模型
+- - '##'
+  - 一个简单的验证器示例
+- - '##'
+  - 结论
+- - '#'
+  - Pydantic 验证器
+- - '##'
+  - 什么是 Pydantic 验证器？
+- - '##'
+  - Field 方法
+- - '##'
+  - Pydantic 验证方法
+- - '##'
+  - 定义验证器
+- - '###'
+  - 字段级验证器
+- - '###'
+  - 根验证器
+- - '###'
+  - 基于注解的验证器
+- - '###'
+  - 类方法验证器
+- - '##'
+  - 何时使用不同类型的验证器
+- - '##'
+  - 使用验证器转换数据
+- - '##'
+  - 内置验证器
+- - '##'
+  - 错误处理与格式化
+- - '##'
+  - 结论
+- - '#'
+  - 掌握 Pydantic 序列化器
+- - '##'
+  - 序列化器的目的
+- - '##'
+  - Pydantic 中的内置序列化器
+- - '##'
+  - Pydantic 内置序列化器的弱点
+- - '##'
+  - datetime 对象与人类可读性
+- - '##'
+  - 创建自定义序列化器
+- - '###'
+  - 示例 1：序列化自定义数据类型
+- - '###'
+  - 示例 2：Datetime 序列化器
+- - '###'
+  - 使用自定义 Datetime 序列化器
+- - '#'
+  - 使用自定义序列化器与 json.dumps
+- - '##'
+  - 结论
+- - '#'
+  - 在 Pydantic 中处理数据类型
+- - '##'
+  - Python 的基本类型与 Pydantic 模型
+- - '###'
+  - 处理字符串
+- - '###'
+  - 处理数字
+- - '###'
+  - 处理布尔值
+- - '##'
+  - Pydantic 中的自定义类型
+- - '###'
+  - 创建自定义类型
+- - '##'
+  - 使用 Field 应用约束
+- - '###'
+  - 正则表达式约束
+- - '###'
+  - 自定义验证函数
+- - '##'
+  - 结论
+- - '#'
+  - 使用 Pydantic 掌握复杂模型
+- - '##'
+  - 复杂模型的需求
+- - '##'
+  - 将 Pydantic 与 SQLAlchemy 集成
+- - '##'
+  - 当复杂模型并非理想选择时
+- - '##'
+  - 构建一个复杂模型
+- - '##'
+  - 简化复杂模型
+- - '##'
+  - 结论
+- - '#'
+  - 拥抱 Pydantic 与 SQLAlchemy
+- - '##'
+  - Pydantic 的繁荣社区
+- - '##'
+  - 利用 Pydantic 的知名项目
+- - '##'
+  - 深入了解 FastAPI
+- - '##'
+  - 探索 SQLModel
+- - '##'
+  - 使用 Typer 简化命令行界面
+- - '##'
+  - 结论
+- - '#'
+  - 集成 Pydantic 和 SQLAlchemy
+- - '##'
+  - Pydantic 补充 SQLAlchemy
+- - '##'
+  - 集成 Pydantic 和 SQLAlchemy 的现有项目
+- - '###'
+  - 优点
+- - '###'
+  - 缺点
+- - '##'
+  - 聚焦 SQLModel
+- - '##'
+  - Pydantic 和 SQLAlchemy 模型结构
+- - '##'
+  - 结论
+- - '#'
+  - 集成 SQLAlchemy 与 Pydantic
+- - '##'
+  - 介绍 SQLAlchemy
+- - '##'
+  - SQLAlchemy 1.x 与 2.x 的区别
+- - '##'
+  - ORM 模型
+- - '##'
+  - 核心模型
+- - '##'
+  - 结论
+- - '#'
+  - 理解 SQLAlchemy 中的模式
+- - '##'
+  - SQLAlchemy 和 Pydantic 中的模式
+- - '##'
+  - 什么是 SQLAlchemy 中的模式？
+- - '##'
+  - 良好模式设计的好处
+- - '##'
+  - 良好设计模式的基本示例
+- - '#'
+  - Post 和 Tag 之间多对多关系的关联表
+- - '##'
+  - 模式设计示例
+- - '##'
+  - 结论
+- - '#'
+  - 理解 ORM：其优势、劣势以及在 SQLAlchemy 中的替代方案
+- - '##'
+  - 什么是 ORM？
+- - '#'
+  - 使用 ORM
+- - '#'
+  - 使用 ORM 查询
+- - '##'
+  - ORM 的优势
+- - '#'
+  - 使用 ORM
+- - '#'
+  - 使用延迟加载进行查询
+- - '##'
+  - ORM 的劣势
+- - '##'
+  - ORM 的潜在问题
+- - '#'
+  - A complex query that might be less efficient or readable with ORM
+- - '#'
+  - 'The equivalent SQL might be more straightforward:'
+- - '#'
+  - SELECT name, COUNT(id) as user_count
+- - '#'
+  - FROM users
+- - '#'
+  - GROUP BY name
+- - '#'
+  - HAVING COUNT(id) > 1
+- - '##'
+  - 何时使用 ORM（何时不使用）
+- - '##'
+  - SQLAlchemy 中 ORM 的替代方案
+- - '#'
+  - Inserting data
+- - '#'
+  - Querying data
+- - '#'
+  - ORM model
+- - '#'
+  - Using Core select with ORM model
+- - '##'
+  - 结论
+- - '#'
+  - SQLAlchemy 数据库连接：从字符串到会话
+- - '##'
+  - SQLAlchemy 如何建立数据库连接
+- - '##'
+  - SQLAlchemy 中的连接字符串结构
+- - '##'
+  - SQLAlchemy 支持的 SQL 驱动程序
+- - '#'
+  - 使用 psycopg2 驱动程序连接 PostgreSQL
+- - '#'
+  - 使用 PyMySQL 驱动程序连接 MySQL
+- - '##'
+  - 在 SQLAlchemy 中使用会话
+- - '#'
+  - 创建一个会话
+- - '#'
+  - 创建一个新用户
+- - '#'
+  - 此时，new_user 尚未写入数据库
+- - '#'
+  - 提交事务
+- - '#'
+  - 现在 new_user 已写入数据库
+- - '#'
+  - 创建一个新用户
+- - '#'
+  - 从会话中查询该用户
+- - '#'
+  - 刷新会话以查看 SQL
+- - '#'
+  - 提交事务
+- - '#'
+  - 现在该用户已写入数据库
+- - '##'
+  - 断开数据库连接
+- - '#'
+  - 使用上下文管理器自动关闭会话
+- - '#'
+  - 当你的应用程序关闭时
+- - '##'
+  - 使用 ORM 和 Core 的示例
+- - '#'
+  - 创建表
+- - '#'
+  - 使用会话
+- - '#'
+  - 当应用程序退出时释放 Engine
+- - '#'
+  - 创建表
+- - '#'
+  - 使用连接
+- - '#'
+  - 当应用程序退出时释放 Engine
+- - '##'
+  - 结论
+- - '#'
+  - 使用 Alembic 管理数据库模式演进
+- - '##'
+  - 数据库模式演进的挑战：一个假设案例
+- - '#'
+  - 数据库模式演进与 Alembic
+- - '##'
+  - Alembic 简介
+- - '##'
+  - 使用 Alembic 解决 TaskMaster 案例
+- - '##'
+  - 使用 Alembic 进行数据库迁移的最佳实践
+- - '##'
+  - 结论
+- - '#'
+  - 使用 SQLAlchemy 创建数据库条目
+- - '##'
+  - 简单示例：创建一个非复杂条目
+- - '#'
+  - SQLAlchemy 创建操作详解
+- - '##'
+  - 基础示例
+- - '#'
+  - Usage
+- - '##'
+  - 复杂示例：创建关联条目
+- - '#'
+  - Usage
+- - '##'
+  - 整合创建操作的最佳实践
+- - '#'
+  - Usage
+- - '##'
+  - 创建操作的函数式方法
+- - '#'
+  - 特定实体的偏函数
+- - '##'
+  - 用法
+- - '##'
+  - 面向对象的创建操作方法
+- - '###'
+  - 用法
+- - '#'
+  - 掌握 SQLAlchemy 的读操作：CRUD 中的 ‘R’
+- - '##'
+  - 简单读取操作：检索单个条目
+- - '##'
+  - 复杂读取操作：检索相关数据
+- - '##'
+  - 读取操作的最佳实践
+- - '###'
+  - 1. 使用仓储模式
+- - '#'
+  - 掌握 SQLAlchemy 的更新操作
+- - '##'
+  - 简单更新：基础
+- - '#'
+  - Usage
+- - '##'
+  - 复杂更新：处理关联字段和表
+- - '#'
+  - SQLAlchemy ORM 模型与更新操作
+- - '##'
+  - 模型定义
+- - '##'
+  - 更新函数示例
+- - '#'
+  - Usage
+- - '##'
+  - 更新流程解析
+- - '##'
+  - 集成更新操作的最佳实践
+- - '#'
+  - Usage in a FastAPI endpoint
+- - '##'
+  - 更新操作的函数式方法
+- - '#'
+  - Usage
+- - '##'
+  - 更新操作的面向对象解决方案
+- - '#'
+  - 使用方法
+- - '##'
+  - 结论
+- - '#'
+  - 掌握 SQLAlchemy 的删除操作
+- - '##'
+  - 简单删除：基础知识
+- - '#'
+  - 使用方法
+- - '##'
+  - 复杂删除：处理关联字段和表
+- - '#'
+  - 使用方法
+- - '##'
+  - 集成删除操作的最佳实践
+- - '#'
+  - 掌握 SQLAlchemy 中的 CRUD 操作：全面指南
+- - '##'
+  - 简单应用：CRUD 实战
+- - '#'
+  - Usage
+- - '##'
+  - 删除操作的函数式方法
+- - '#'
+  - Usage
+- - '##'
+  - 删除操作的面向对象解决方案
+- - '#'
+  - Usage
+- - '##'
+  - 结论
+- - '##'
+  - 复杂示例：涉及关联表的 CRUD
+- - '#'
+  - 用法
+- - '##'
+  - 集成 CRUD 操作的最佳实践
+- - '#'
+  - 用法
+- - '##'
+  - CRUD 操作的函数式方法
+- - '#'
+  - 用法
+- - '##'
+  - 面向对象的 CRUD 操作解决方案
+- - '#'
+  - Usage
+- - '##'
+  - 结论
+- - '#'
+  - 结论：掌握 SQLAlchemy - 健壮数据库管理的基础
+- - '##'
+  - 回顾我们的 SQLAlchemy 之旅
+- - '##'
+  - 展望未来：将 SQLAlchemy 与 Pydantic 集成
+- - '#'
+  - 充分利用 Pydantic 和 SQLAlchemy 的合力
+- - '##'
+  - Pydantic 与 SQLAlchemy 的协同效应
+- - '##'
+  - 本部分预期内容
+- - '#'
+  - Pydantic 如何补充 SQLAlchemy
+- - '##'
+  - 数据验证
+- - '###'
+  - 示例：用户注册
+- - '#'
+  - SQLAlchemy model
+- - '#'
+  - Pydantic model
+- - '#'
+  - Function to create a user
+- - '#'
+  - Usage
+- - '##'
+  - 数据序列化
+- - '###'
+  - 示例：用户资料 API
+- - '#'
+  - Usage
+- - '##'
+  - 这些示例如何简化使用每个库
+- - '#'
+  - SQLAlchemy 如何补充 Pydantic
+- - '##'
+  - 动态数据生成
+- - '###'
+  - 示例：包含动态数据的用户资料
+- - '#'
+  - Usage
+- - '##'
+  - 复杂查询和过滤
+- - '###'
+  - 示例：过滤后的用户列表
+- - '#'
+  - Usage
+- - '##'
+  - 这些示例如何简化各自库的使用
+- - '#'
+  - 集成 Pydantic 和 SQLAlchemy：挑战与解决方案
+- - '##'
+  - 集成 Pydantic 和 SQLAlchemy 的挑战
+- - '##'
+  - 介绍 SQLModel：Pydantic 与 SQLAlchemy 之间的桥梁
+- - '##'
+  - 一个简单示例：使用 SQLModel
+- - '#'
+  - 创建引擎
+- - '#'
+  - 创建表
+- - '#'
+  - 创建一个类似于知名英雄但并非同一人的英雄
+- - '#'
+  - 保存到数据库
+- - '##'
+  - 一个复杂示例：关系与查询
+- - '#'
+  - 创建引擎
+- - '#'
+  - 创建表
+- - '#'
+  - 创建一个团队和英雄
+- - '#'
+  - 保存到数据库
+- - '#'
+  - 查询数据库
+- - '##'
+  - 额外抽象层带来的挑战
+- - '##'
+  - 结论
+- - '#'
+  - 融会贯通：SQLAlchemy 与 Pydantic 的和谐共处
+- - '##'
+  - 我们旅程的回顾
+- - '###'
+  - Pydantic 如何增强 SQLAlchemy
+- - '###'
+  - SQLAlchemy 如何赋能 Pydantic
+- - '###'
+  - 简化集成的项目
+- - '##'
+  - 集成的力量
+- - '##'
+  - 展望未来：构建健壮的数据系统
+- - '##'
+  - 结论
+- - '#'
+  - 解决模型定义冲突：SQLAlchemy、Pydantic 和 SQLModel 的统一方法
+- - '##'
+  - SQLAlchemy 的模型定义方法
+- - '#'
+  - 'file: models.py (SQLAlchemy approach)'
+- - '##'
+  - Pydantic 的模型定义方法
+- - '#'
+  - 'file: models.py (Pydantic approach)'
+- - '##'
+  - 推荐方法之间的冲突
+- - '##'
+  - 模型定义的统一结构
+- - '###'
+  - 核心基础模块 (`core/base.py`)
+- - '#'
+  - 'file: core/base.py'
+- - '###'
+  - 用户领域模块 (`core/user/`)
+- - '#'
+  - 'file: core/user/orm.py'
+- - '#'
+  - 'file: core/user/schema.py'
+- - '##'
+  - 所提结构的优势
+- - '##'
+  - 潜在的弱点和缓解措施
+- - '##'
+  - 结论
+- - '#'
+  - 用 Pydantic 增强 SQLAlchemy：用于健壮数据管理的强大组合
+- - '##'
+  - 回顾 SQLAlchemy 模式并介绍 Pydantic
+- - '##'
+  - 将 Pydantic 与 SQLAlchemy 集成
+- - '#'
+  - SQLAlchemy models
+- - '#'
+  - Pydantic models
+- - '##'
+  - 使用 SQLModel：两全其美
+- - '#'
+  - Create models for API input/output
+- - '##'
+  - 在子模块中组织模式定义
+- - '##'
+  - 结论
+- - '#'
+  - 在复杂项目中管理演进的模式
+- - '##'
+  - 重新审视 Alembic 进行数据库模式迁移
+- - '#'
+  - 利用 Pydantic 的输入验证实现安全的 SQLAlchemy 集成
+- - '##'
+  - 被低估的输入验证能力
+- - '##'
+  - 管理不断演进的模式定义
+- - '###'
+  - 管理不断演进的模式定义所面临的挑战
+- - '###'
+  - 管理模式变更：技术与非技术层面
+- - '####'
+  - 技术层面
+- - '#'
+  - Example usage
+- - '#'
+  - Register schemas
+- - '#'
+  - Use schemas
+- - '####'
+  - 非技术层面
+- - '###'
+  - 模式版本控制方法
+- - '##'
+  - 结论
+- - '##'
+  - Alembic 迁移示例
+- - '#'
+  - revision identifiers, used by Alembic.
+- - '##'
+  - 未经检查的用户输入之风险
+- - '###'
+  - SQL 注入
+- - '#'
+  - 易受 SQL 注入攻击
+- - '###'
+  - 远程代码执行
+- - '#'
+  - 易受 RCE 攻击
+- - '##'
+  - 追踪用户输入的最佳实践
+- - '##'
+  - 创建用于输入验证的 Pydantic 模型
+- - '#'
+  - 使用示例
+- - '##'
+  - Pydantic 验证器类型及其用例
+- - '###'
+  - 1. 字段验证器
+- - '###'
+  - 2. 根验证器
+- - '###'
+  - 3. 预根验证器
+- - '###'
+  - 4. 类验证器
+- - '###'
+  - 5. 始终验证器
+- - '###'
+  - 6. 带注解字段的验证器
+- - '#'
+  - Pydantic v1.9+ 中的 Annotated 字段验证
+- - '##'
+  - 使用 Annotated 进行字段验证
+- - '##'
+  - 使用 Annotated 的好处
+- - '##'
+  - 创建可重用的 Annotated 类型
+- - '##'
+  - 将 Annotated 字段与传统验证器结合使用
+- - '##'
+  - 在单个验证器中设置多个属性
+- - '##'
+  - 结论
+- - '#'
+  - 掌握 Pydantic 和 SQLAlchemy 的模型序列化
+- - '##'
+  - 模型序列化的必要性
+- - '##'
+  - 内置序列化格式
+- - '###'
+  - SQLAlchemy 序列化
+- - '#'
+  - 'Output: {''_sa_instance_state'': <...>, ''id'': 1, ''name'': ''John Doe'', ''email'':
+    ''john@example.com''}'
+- - '#'
+  - 'Output: {''id'': 1, ''name'': ''John Doe'', ''email'': ''john@example.com''}'
+- - '###'
+  - Pydantic 序列化
+- - '#'
+  - 'Output: {''id'': 1, ''name'': ''John Doe'', ''email'': ''john@example.com''}'
+- - '#'
+  - 'Output: ''{"id": 1, "name": "John Doe", "email": "john@example.com"}'''
+- - '##'
+  - 何时内置序列化已足够
+- - '##'
+  - 内置序列化的局限性
+- - '##'
+  - 增强的序列化方法
+- - '###'
+  - 1. 自定义序列化方法
+- - '###'
+  - 2. 序列化混入类
+- - '###'
+  - 3. 用于 SQLAlchemy 的 Pydantic 模型
+- - '#'
+  - 用法
+- - '##'
+  - Pydantic 序列化特性
+- - '###'
+  - 1. 字段重命名
+- - '#'
+  - 'Output: {''id'': 1, ''name'': ''John Doe'', ''email'': ''john@example.com''}'
+- - '###'
+  - 2. 字段排除
+- - '#'
+  - 'Output: {''id'': 1, ''name'': ''John Doe'', ''email'': ''john@example.com''}'
+- - '###'
+  - 3. 自定义编码器
+- - '#'
+  - 'Output: ''{"timestamp": "2023-08-10T12:34:56.789012", "message": "Test log"}'''
+- - '###'
+  - 4. 计算字段
+- - '#'
+  - 'Output: {''width'': 5.0, ''height'': 3.0, ''area'': 15.0}'
+- - '###'
+  - 5. 条件字段包含
+- - '##'
+  - 结论
+- - '#'
+  - 文档：有效数据管理的基石
+- - '##'
+  - 文档在数据管理中的重要性
+- - '##'
+  - 记录数据管理的关键方面
+- - '###'
+  - 1. 设计可扩展的数据架构
+- - '###'
+  - 2. 模式管理
+- - '###'
+  - 3. 处理数据迁移
+- - '###'
+  - 4. 输入验证
+- - '###'
+  - 5. 序列化
+- - '##'
+  - 记录数据的示例模板
+- - '#'
+  - 数据模型：[模型名称]
+- - '##'
+  - 描述
+- - '##'
+  - 字段
+- - '##'
+  - 关系
+- - '##'
+  - 索引
+- - '##'
+  - 序列化
+- - '##'
+  - 验证
+- - '##'
+  - 迁移历史
+- - '##'
+  - 备注
+- - '##'
+  - 数据讨论中的关键利益相关者
+- - '##'
+  - 介绍数据治理
+- - '##'
+  - 结论
+- - '#'
+  - 数据治理：建立有效的数据管理框架
+- - '##'
+  - 建立数据所有权和管理职责
+- - '###'
+  - 数据所有权
+- - '###'
+  - 数据管理职责
+- - '##'
+  - 定义数据质量标准
+- - '#'
+  - Usage
+- - '##'
+  - 实施数据访问控制
+- - '#'
+  - Usage
+- - '##'
+  - 确保法规遵从性
+- - '#'
+  - Usage
+- - '##'
+  - 创建数据生命周期管理策略
+- - '#'
+  - 在 RESTful API 中使用 SQLAlchemy 和 Pydantic 创建条目
+- - '##'
+  - 简单示例：创建非复杂条目
+- - '#'
+  - core/user/models.py
+- - '#'
+  - core/user/schemas.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 复杂示例：创建关联条目
+- - '#'
+  - core/order/models.py
+- - '#'
+  - core/order/schemas.py
+- - '#'
+  - api/v1/endpoints/order.py
+- - '##'
+  - 创建操作的最佳实践
+- - '#'
+  - services/user.py
+- - '##'
+  - 制定数据治理指标和关键绩效指标
+- - '#'
+  - Usage
+- - '##'
+  - 结论
+- - '##'
+  - 附录：数据生命周期管理示例
+- - '#'
+  - Usage
+- - '#'
+  - 在 RESTful API 中使用 SQLAlchemy 和 Pydantic 实现 CRUD 操作
+- - '##'
+  - 创建操作
+- - '###'
+  - 函数式方法
+- - '#'
+  - 使用示例
+- - '###'
+  - 使用 FastAPI 和 SQLModel
+- - '##'
+  - 面向对象方法
+- - '###'
+  - 使用 Pydantic 和 SQLAlchemy
+- - '#'
+  - 使用示例
+- - '###'
+  - 使用 FastAPI 和 SQLModel
+- - '##'
+  - 在 RESTful API 中使用 SQLAlchemy 和 Pydantic 读取条目
+- - '###'
+  - 简单示例：读取非复杂条目
+- - '#'
+  - core/user/models.py
+- - '#'
+  - core/user/schemas.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '###'
+  - 复杂示例：读取相关条目
+- - '#'
+  - core/order/models.py
+- - '#'
+  - core/order/schemas.py
+- - '#'
+  - api/v1/endpoints/order.py
+- - '##'
+  - 读取操作的最佳实践
+- - '#'
+  - services/user.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的函数式方法
+- - '#'
+  - 使用示例
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的面向对象方法
+- - '#'
+  - 使用示例
+- - '#'
+  - 在 RESTful API 中使用 SQLAlchemy 和 Pydantic 更新条目
+- - '##'
+  - 简单示例：更新非复杂条目
+- - '#'
+  - core/user/models.py
+- - '#'
+  - core/user/schemas.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 复杂示例：更新关联条目
+- - '#'
+  - core/order/models.py
+- - '#'
+  - 更新操作示例与最佳实践
+- - '##'
+  - 复杂更新示例
+- - '#'
+  - core/order/schemas.py
+- - '#'
+  - api/v1/endpoints/order.py
+- - '##'
+  - 更新操作的最佳实践
+- - '#'
+  - services/user.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的函数式方法
+- - '#'
+  - 用法
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的面向对象方法
+- - '#'
+  - 用法
+- - '#'
+  - 在 RESTful API 中使用 SQLAlchemy 和 Pydantic 删除条目
+- - '##'
+  - 简单示例：删除非复杂条目
+- - '#'
+  - core/user/models.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 复杂示例：删除关联条目
+- - '#'
+  - core/order/models.py
+- - '#'
+  - api/v1/endpoints/order.py
+- - '##'
+  - 删除操作的最佳实践
+- - '#'
+  - services/user.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的函数式方法
+- - '#'
+  - Usage
+- - '##'
+  - 使用 Pydantic 和 SQLAlchemy 的面向对象方法
+- - '#'
+  - 用法
+- - '#'
+  - 掌握使用 SQLAlchemy 和 Pydantic 在 RESTful API 中进行 CRUD 操作
+- - '##'
+  - 项目结构回顾
+- - '##'
+  - 简单示例：用户的所有 CRUD 操作
+- - '#'
+  - core/user/models.py
+- - '#'
+  - core/user/schemas.py
+- - '#'
+  - api/v1/endpoints/user.py
+- - '##'
+  - 复杂示例：涉及关联实体的 CRUD 操作
+- - '#'
+  - core/order/models.py
+- - '#'
+  - core/order/schemas.py
+- - '#'
+  - api/v1/endpoints/order.py
+- - '#'
+  - 使用 SQLAlchemy 和 Pydantic 优化数据库查询
+- - '##'
+  - 关联实体的 CRUD 操作
+- - '##'
+  - CRUD 操作的最佳实践
+- - '##'
+  - 函数式方法示例
+- - '#'
+  - Usage
+- - '##'
+  - 面向对象方法示例
+- - '#'
+  - Usage
+- - '##'
+  - 结论
+- - '##'
+  - 常见的数据库查询性能问题
+- - '##'
+  - SQLAlchemy 特定的性能挑战
+- - '#'
+  - 使用示例
+- - '##'
+  - SQL 查询优化技术
+- - '#'
+  - 使用示例
+- - '##'
+  - 利用 Pydantic 进行查询优化
+- - '#'
+  - 使用示例
+- - '##'
+  - 超越基础优化
+- - '##'
+  - 数据库特定的优化
+- - '##'
+  - 总结
+- - '#'
+  - 为 Pydantic 和 SQLAlchemy 应用构建健壮的测试套件
+- - '##'
+  - 测试类型简介
+- - '##'
+  - 使用 unittest 和 pytest 实现测试
+- - '###'
+  - 使用 unittest 进行单元测试
+- - '###'
+  - 使用 pytest 进行单元测试
+- - '##'
+  - 测试 CRUD 操作
+- - '###'
+  - 使用 unittest 进行 CRUD 测试
+- - '###'
+  - 使用 pytest 进行 CRUD 测试
+- - '#'
+  - 在 FastAPI 应用中测试 CRUD 操作
+- - '#'
+  - FastAPI app setup
+- - '#'
+  - Database setup
+- - '#'
+  - Test client setup
+- - '##'
+  - 何时使用每种测试类型
+- - '##'
+  - 用于运行测试套件的 Makefile
+- - '##'
+  - 用于提交前测试的 Git Hook
+- - '#'
+  - Run the test suite
+- - '#'
+  - Check the exit status
+- - '##'
+  - 结论
+- - '#'
+  - 结语：掌握 Pydantic 和 SQLAlchemy 以构建健壮的数据系统
