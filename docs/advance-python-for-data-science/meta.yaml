@@ -1,0 +1,1091 @@
+groups:
+- md: '## 文档标题
+
+
+    这是正文段落内容...
+
+
+    - 列表项1
+
+    - 列表项2
+
+    - 列表项3
+
+
+    | 列1 | 列2 |
+
+    | --- | --- |
+
+    | 内容 | 内容 |
+
+
+    ## 示例文档标题
+
+
+    这是一个示例段落，展示了文档编辑助手的功能。
+
+
+    1. 列表项一
+
+    2. 列表项二
+
+    3. 列表项三
+
+
+    | 列1 | 列2 | 列3 |
+
+    | --- | --- | --- |
+
+    | 数据1 | 数据2 | 数据3 |
+
+    | 数据4 | 数据5 | 数据6 |
+
+
+    > 这是一段引用文本
+
+
+    ```python
+
+    print(''Hello, World!'')
+
+    ```
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_42_0.png)
+
+
+    ## 侧边导航栏
+
+
+    - HOME
+
+    - ABOUT US
+
+    - NEWS
+
+    - PRODUCTS
+
+    - CONTACT
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_48_0.png)
+
+
+    ### WELCOME TO NATURE
+
+
+    Nature is a weekly peer-reviewed scientific journal and a comprehensive resource
+    for research in the natural sciences, including biology, chemistry, physics, and
+    more.
+
+
+    Nature publishes original research papers, reviews, and commentary on scientific
+    topics. It is one of the world''s most prestigious and influential scientific
+    journals.
+
+
+    ### Products
+
+
+    | Product A | Product B | Product C |
+
+    | --- | --- | --- |'
+  mdcn: '## 文档标题
+
+
+    这是正文段落内容...
+
+
+    - 列表项1
+
+    - 列表项2
+
+    - 列表项3
+
+
+    | 列1 | 列2 |
+
+    | --- | --- |
+
+    | 内容 | 内容 |
+
+
+    ## 示例文档标题
+
+
+    这是一个示例段落，展示了文档编辑助手的功能。
+
+
+    1. 列表项一
+
+    2. 列表项二
+
+    3. 列表项三
+
+
+    | 列1 | 列2 | 列3 |
+
+    | --- | --- | --- |
+
+    | 数据1 | 数据2 | 数据3 |
+
+    | 数据4 | 数据5 | 数据6 |
+
+
+    > 这是一段引用文本
+
+
+    ```python
+
+    print(''Hello, World!'')
+
+    ```
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_42_0.png)
+
+
+    ## 侧边导航栏
+
+
+    - 首页
+
+    - 关于我们
+
+    - 新闻
+
+    - 产品
+
+    - 联系我们
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_48_0.png)
+
+
+    ### 欢迎来到《自然》
+
+
+    《自然》是一份每周出版的同行评审科学期刊，也是自然科学（包括生物学、化学、物理学等）研究的综合资源。
+
+
+    《自然》发表原创研究论文、综述以及关于科学主题的评论。它是全球最具声望和影响力的科学期刊之一。
+
+
+    ### 产品
+
+
+    | 产品A | 产品B | 产品C |
+
+    | --- | --- | --- |'
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    <!-- no content -->'
+  - '[PAGE 1]
+
+
+    <!-- no content -->'
+  - '[PAGE 2]
+
+
+    <!-- no content -->'
+  - '[PAGE 3]
+
+
+    <!-- no content -->'
+  - '[PAGE 4]
+
+
+    <!-- no content -->'
+  - '[PAGE 5]
+
+
+    <!-- no content -->'
+  - '[PAGE 6]
+
+
+    <!-- no content -->'
+  - '[PAGE 7]
+
+
+    <!-- no content -->'
+  - '[PAGE 8]
+
+
+    <!-- no content -->'
+  - '[PAGE 9]
+
+
+    <!-- no content -->'
+  - '[PAGE 10]
+
+
+    <!-- no content -->'
+  - '[PAGE 11]
+
+
+    <!-- no content -->'
+  - '[PAGE 12]
+
+
+    错误：未检测到图片。请上传需要提取内容的图片。'
+  - '[PAGE 13]
+
+
+    <!-- no content -->'
+  - '[PAGE 14]
+
+
+    <!-- no content -->'
+  - '[PAGE 15]
+
+
+    <!-- no content -->'
+  - '[PAGE 16]
+
+
+    <!-- no content -->'
+  - '[PAGE 17]
+
+
+    <!-- no content -->'
+  - '[PAGE 18]
+
+
+    <!-- no content -->'
+  - '[PAGE 19]
+
+
+    <!-- no content -->'
+  - '[PAGE 20]
+
+
+    <!-- no content -->'
+  - '[PAGE 21]
+
+
+    未检测到图片。请上传需要处理的图片文件。'
+  - '[PAGE 22]
+
+
+    <!-- no content -->'
+  - '[PAGE 23]
+
+
+    未检测到图片。请上传包含文档内容的图片以便提取信息。'
+  - '[PAGE 24]
+
+
+    <!-- no content -->'
+  - '[PAGE 25]
+
+
+    # # 文档标题
+
+
+    这是正文段落内容...
+
+
+    +   - 列表项1
+
+    - 列表项2
+
+    - 列表项3
+
+
+    | 列1 | 列2 |
+
+    |------|------|
+
+    | 内容 | 内容 |'
+  - '[PAGE 26]
+
+
+    **错误：未检测到图片**
+
+
+    请上传需要提取内容的图片，我会按照您指定的JSON格式输出提取的内容。'
+  - '[PAGE 27]
+
+
+    <!-- no content -->'
+  - '[PAGE 28]
+
+
+    请提供您需要解析的图片，我将从中提取标题、段落、列表、表格、插图、引用、代码块等结构化信息，并以指定的 JSON 格式输出。'
+  - '[PAGE 29]
+
+
+    <!-- no content -->'
+  - '[PAGE 30]
+
+
+    <!-- no content -->'
+  - '[PAGE 31]
+
+
+    <!-- no content -->'
+  - '[PAGE 32]
+
+
+    <!-- no content -->'
+  - '[PAGE 33]
+
+
+    <!-- no content -->'
+  - '[PAGE 34]
+
+
+    <!-- no content -->'
+  - '[PAGE 35]
+
+
+    <!-- no content -->'
+  - '[PAGE 36]
+
+
+    <!-- no content -->'
+  - '[PAGE 37]
+
+
+    <!-- no content -->'
+  - '[PAGE 38]
+
+
+    未检测到图片。请上传需要提取内容的图片文件。'
+  - '[PAGE 39]
+
+
+    <!-- no content -->'
+  - '[PAGE 40]
+
+
+    <!-- no content -->'
+  - '[PAGE 41]
+
+
+    <!-- no content -->'
+  - '[PAGE 42]
+
+
+    # # 示例文档标题
+
+
+    这是一个示例段落，展示了文档编辑助手的功能。
+
+
+    +   1. 列表项一
+
+    2. 列表项二
+
+    3. 列表项三
+
+
+    | 列1 | 列2 | 列3 |
+
+    | --- | --- | --- |
+
+    | 数据1 | 数据2 | 数据3 |
+
+    | 数据4 | 数据5 | 数据6 |
+
+
+    > > 这是一段引用文本
+
+
+    ```
+
+    python
+
+    print(''Hello, World!'')
+
+    ```
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_42_0.png)'
+  - '[PAGE 43]
+
+
+    <!-- no content -->'
+  - '[PAGE 44]
+
+
+    <!-- no content -->'
+  - '[PAGE 45]
+
+
+    **未检测到图片**
+
+
+    请提供需要分析的文档图片。您可以：
+
+    1. 直接上传图片文件
+
+    2. 将图片粘贴到对话中
+
+    3. 提供图片的URL'
+  - '[PAGE 46]
+
+
+    <!-- no content -->'
+  - '[PAGE 47]
+
+
+    <!-- no content -->'
+  - '[PAGE 48]
+
+
+    # # 侧边导航栏
+
+
+    +   - HOME
+
+    - ABOUT US
+
+    - NEWS
+
+    - PRODUCTS
+
+    - CONTACT
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_48_0.png)
+
+
+    # ## WELCOME TO NATURE
+
+
+    Nature is a weekly peer-reviewed scientific journal and a comprehensive resource
+    for research in the natural sciences, including biology, chemistry, physics, and
+    more.
+
+
+    Nature publishes original research papers, reviews, and commentary on scientific
+    topics. It is one of the world''s most prestigious and influential scientific
+    journals.
+
+
+    # ## Products
+
+
+    | Product A | Product B | Product C |'
+  - '[PAGE 49]
+
+
+    <!-- no content -->'
+  - '[PAGE 50]
+
+
+    <!-- no content -->'
+  - '[PAGE 51]
+
+
+    <!-- no content -->'
+  - '[PAGE 52]
+
+
+    <!-- no content -->'
+  - '[PAGE 53]
+
+
+    <!-- no content -->'
+  - '[PAGE 54]
+
+
+    <!-- no content -->'
+  - '[PAGE 55]
+
+
+    未检测到图片。请上传图片后重试。'
+  - '[PAGE 56]
+
+
+    <!-- no content -->'
+  - '[PAGE 57]
+
+
+    <!-- no content -->'
+  - '[PAGE 58]
+
+
+    <!-- no content -->'
+  - '[PAGE 59]
+
+
+    <!-- no content -->'
+  - '[PAGE 60]
+
+
+    <!-- no content -->'
+  - '[PAGE 61]
+
+
+    No image provided'
+  - '[PAGE 62]
+
+
+    <!-- no content -->'
+  - '[PAGE 63]
+
+
+    <!-- no content -->'
+  - '[PAGE 64]
+
+
+    <!-- no content -->'
+  - '[PAGE 65]
+
+
+    <!-- no content -->'
+  - '[PAGE 66]
+
+
+    <!-- no content -->'
+  - '[PAGE 67]
+
+
+    未检测到图片。请提供需要解析的图片文件。'
+  - '[PAGE 68]
+
+
+    请提供需要分析的文档图片，我才能提取其中的标题、段落、列表、表格等内容。'
+  - '[PAGE 69]
+
+
+    <!-- no content -->'
+  - '[PAGE 70]
+
+
+    <!-- no content -->'
+  - '[PAGE 71]
+
+
+    <!-- no content -->'
+  - '[PAGE 72]
+
+
+    未检测到图片。请上传包含文档内容的图片以便提取信息。'
+  - '[PAGE 73]
+
+
+    错误：未检测到图片。请上传包含文档内容的图片文件。'
+  - '[PAGE 74]
+
+
+    <!-- no content -->'
+  - '[PAGE 75]
+
+
+    未检测到图片。请上传包含文档内容的图片以便提取信息。'
+  - '[PAGE 76]
+
+
+    <!-- no content -->'
+  - '[PAGE 77]
+
+
+    <!-- no content -->'
+  - '[PAGE 78]
+
+
+    未检测到图片。请提供需要分析的文档图片。'
+  - '[PAGE 79]
+
+
+    <!-- no content -->'
+  - '[PAGE 80]
+
+
+    <!-- no content -->'
+  - '[PAGE 81]
+
+
+    <!-- no content -->'
+  - '[PAGE 82]
+
+
+    <!-- no content -->'
+  - '[PAGE 83]
+
+
+    未检测到图片，请上传需要提取内容的图片。'
+  - '[PAGE 84]
+
+
+    <!-- no content -->'
+  - '[PAGE 85]
+
+
+    请提供需要处理的图片，我将从中提取标题、段落、列表、表格、插图、引用、代码块等元素，并按照指定的JSON格式输出。'
+  - '[PAGE 86]
+
+
+    <!-- no content -->'
+  - '[PAGE 87]
+
+
+    <!-- no content -->'
+  - '[PAGE 88]
+
+
+    <!-- no content -->'
+pages:
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 5
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 6
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 7
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 8
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 9
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 10
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 11
+- img_proc: true
+  md: 错误：未检测到图片。请上传需要提取内容的图片。
+  merge: -1
+  pgno: 12
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 13
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 14
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 15
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 16
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 17
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 18
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 19
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 20
+- img_proc: true
+  md: 未检测到图片。请上传需要处理的图片文件。
+  merge: -1
+  pgno: 21
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 22
+- img_proc: true
+  md: 未检测到图片。请上传包含文档内容的图片以便提取信息。
+  merge: -1
+  pgno: 23
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 24
+- img_proc: true
+  md: '# # 文档标题
+
+
+    这是正文段落内容...
+
+
+    +   - 列表项1
+
+    - 列表项2
+
+    - 列表项3
+
+
+    | 列1 | 列2 |
+
+    |------|------|
+
+    | 内容 | 内容 |'
+  merge: -1
+  pgno: 25
+- img_proc: true
+  md: '**错误：未检测到图片**
+
+
+    请上传需要提取内容的图片，我会按照您指定的JSON格式输出提取的内容。'
+  merge: -1
+  pgno: 26
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 27
+- img_proc: true
+  md: 请提供您需要解析的图片，我将从中提取标题、段落、列表、表格、插图、引用、代码块等结构化信息，并以指定的 JSON 格式输出。
+  merge: -1
+  pgno: 28
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 29
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 30
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 31
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 32
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 33
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 34
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 35
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 36
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 37
+- img_proc: true
+  md: 未检测到图片。请上传需要提取内容的图片文件。
+  merge: -1
+  pgno: 38
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 39
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 40
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 41
+- img_proc: true
+  md: '# # 示例文档标题
+
+
+    这是一个示例段落，展示了文档编辑助手的功能。
+
+
+    +   1. 列表项一
+
+    2. 列表项二
+
+    3. 列表项三
+
+
+    | 列1 | 列2 | 列3 |
+
+    | --- | --- | --- |
+
+    | 数据1 | 数据2 | 数据3 |
+
+    | 数据4 | 数据5 | 数据6 |
+
+
+    > > 这是一段引用文本
+
+
+    ```
+
+    python
+
+    print(''Hello, World!'')
+
+    ```
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_42_0.png)'
+  merge: -1
+  pgno: 42
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 43
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 44
+- img_proc: true
+  md: '**未检测到图片**
+
+
+    请提供需要分析的文档图片。您可以：
+
+    1. 直接上传图片文件
+
+    2. 将图片粘贴到对话中
+
+    3. 提供图片的URL'
+  merge: -1
+  pgno: 45
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 46
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 47
+- img_proc: true
+  md: '# # 侧边导航栏
+
+
+    +   - HOME
+
+    - ABOUT US
+
+    - NEWS
+
+    - PRODUCTS
+
+    - CONTACT
+
+
+    ![](img/44f457bfdcc60b3ed211c48738e0e56a_48_0.png)
+
+
+    # ## WELCOME TO NATURE
+
+
+    Nature is a weekly peer-reviewed scientific journal and a comprehensive resource
+    for research in the natural sciences, including biology, chemistry, physics, and
+    more.
+
+
+    Nature publishes original research papers, reviews, and commentary on scientific
+    topics. It is one of the world''s most prestigious and influential scientific
+    journals.
+
+
+    # ## Products
+
+
+    | Product A | Product B | Product C |'
+  merge: -1
+  pgno: 48
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 49
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 50
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 51
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 52
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 53
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 54
+- img_proc: true
+  md: 未检测到图片。请上传图片后重试。
+  merge: -1
+  pgno: 55
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 56
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 57
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 58
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 59
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 60
+- img_proc: true
+  md: No image provided
+  merge: -1
+  pgno: 61
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 62
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 63
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 64
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 65
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 66
+- img_proc: true
+  md: 未检测到图片。请提供需要解析的图片文件。
+  merge: -1
+  pgno: 67
+- img_proc: true
+  md: 请提供需要分析的文档图片，我才能提取其中的标题、段落、列表、表格等内容。
+  merge: -1
+  pgno: 68
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 69
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 70
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 71
+- img_proc: true
+  md: 未检测到图片。请上传包含文档内容的图片以便提取信息。
+  merge: -1
+  pgno: 72
+- img_proc: true
+  md: 错误：未检测到图片。请上传包含文档内容的图片文件。
+  merge: -1
+  pgno: 73
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 74
+- img_proc: true
+  md: 未检测到图片。请上传包含文档内容的图片以便提取信息。
+  merge: -1
+  pgno: 75
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 76
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 77
+- img_proc: true
+  md: 未检测到图片。请提供需要分析的文档图片。
+  merge: -1
+  pgno: 78
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 79
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 80
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 81
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 82
+- img_proc: true
+  md: 未检测到图片，请上传需要提取内容的图片。
+  merge: -1
+  pgno: 83
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 84
+- img_proc: true
+  md: 请提供需要处理的图片，我将从中提取标题、段落、列表、表格、插图、引用、代码块等元素，并按照指定的JSON格式输出。
+  merge: -1
+  pgno: 85
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 86
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 87
+- img_proc: true
+  md: <!-- no content -->
+  merge: -1
+  pgno: 88
+toc:
+- - '#'
+  - 文档标题
+- - '#'
+  - 示例文档标题
