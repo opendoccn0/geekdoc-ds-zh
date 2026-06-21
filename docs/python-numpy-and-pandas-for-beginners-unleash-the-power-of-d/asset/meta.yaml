@@ -1,0 +1,1483 @@
+name: Python Numpy and Pandas for Beginners： Unleash the Power of Data Science With
+  Easy-to-follow Tutorials
+name_cn: Python Numpy 和 Pandas 初学者指南：通过易懂教程释放数据科学的力量
+slug: python-numpy-and-pandas-for-beginners-unleash-the-power-of-d
+toc:
+- - '#'
+  - 面向初学者的 PYTHON NUMPY 与 PANDAS
+- - '##'
+  - 目录
+- - '##'
+  - PYTHON PANDAS
+- - '#'
+  - 面向初学者的 PYTHON NUMPY
+- - '##'
+  - 书籍简介
+- - '#'
+  - 第 1 章：Python NumPy 简介
+- - '##'
+  - 步骤 1：安装 Python
+- - '#'
+  - 第二章：安装 NumPy 并设置你的环境
+- - '##'
+  - 前方的路线图
+- - '##'
+  - 步骤 1：安装 Python
+- - '##'
+  - 步骤 2：安装 NumPy
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 打印数组
+- - '##'
+  - 步骤 3：验证安装
+- - '#'
+  - 创建一个 NumPy 数组
+- - '##'
+  - 步骤 4：创建你的第一个 NumPy 数组
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 打印数组
+- - '#'
+  - Creating a NumPy array
+- - '#'
+  - Finding the length of the array
+- - '#'
+  - Calculating the sum of the array
+- - '#'
+  - Calculating the mean of the array
+- - '#'
+  - Printing the results
+- - '#'
+  - Creating an array of zeros
+- - '#'
+  - Creating an array of ones
+- - '#'
+  - Creating an array of random values
+- - '#'
+  - Printing the arrays
+- - '#'
+  - Creating a NumPy array
+- - '#'
+  - Printing the array
+- - '#'
+  - Finding the length of the array
+- - '#'
+  - Calculating the sum of the array
+- - '#'
+  - Calculating the mean of the array
+- - '#'
+  - Printing the results
+- - '#'
+  - 第三章：理解 NumPy 数组
+- - '#'
+  - Creating an integer array
+- - '#'
+  - Creating a float array
+- - '#'
+  - Creating a boolean array
+- - '#'
+  - Creating a complex number array
+- - '#'
+  - NumPy 数组基础
+- - '#'
+  - 创建一个二维数组
+- - '#'
+  - 打印二维数组
+- - '##'
+  - 向量化操作
+- - '###'
+  - 逐元素操作
+- - '#'
+  - 创建两个数组
+- - '#'
+  - 逐元素加法
+- - '#'
+  - 逐元素乘法
+- - '###'
+  - 聚合函数
+- - '#'
+  - 创建一个数组
+- - '#'
+  - 计算总和
+- - '#'
+  - 计算平均值
+- - '#'
+  - 查找最大值
+- - '#'
+  - 查找最小值
+- - '##'
+  - 速度与效率
+- - '#'
+  - 创建一个大数组
+- - '#'
+  - 测量计算总和所花费的时间
+- - '##'
+  - 结论
+- - '#'
+  - 第四章：数组操作与处理
+- - '##'
+  - NumPy 数组上的操作
+- - '###'
+  - 1. 算术操作
+- - '#'
+  - 创建两个 NumPy 数组
+- - '#'
+  - 逐元素加法
+- - '#'
+  - 逐元素减法
+- - '#'
+  - 逐元素乘法
+- - '#'
+  - 逐元素除法
+- - '##'
+  - 2. 聚合函数
+- - '#'
+  - 创建一个数组
+- - '#'
+  - 计算总和
+- - '#'
+  - 计算平均值
+- - '#'
+  - 找出最大值
+- - '#'
+  - 找出最小值
+- - '#'
+  - 计算标准差
+- - '##'
+  - 3. 广播
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 将标量添加到数组
+- - '##'
+  - 操作 NumPy 数组
+- - '###'
+  - 1. 重塑数组
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 将数组重塑为 2x3 矩阵
+- - '###'
+  - 2. 连接数组
+- - '#'
+  - 创建两个 NumPy 数组
+- - '#'
+  - 水平连接数组
+- - '###'
+  - 3. 分割数组
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 将数组分割成三个子数组
+- - '###'
+  - 4. 索引和切片
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 访问第一个元素
+- - '#'
+  - 访问最后一个元素
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 从索引 1 切片到索引 3（不包括 3）
+- - '#'
+  - 创建一个 NumPy 数组
+- - '#'
+  - 创建一个布尔掩码，用于识别大于 30 的值
+- - '#'
+  - 应用掩码来选择元素
+- - '##'
+  - 结论
+- - '#'
+  - 第 5 章：NumPy 中的索引和切片
+- - '##'
+  - 基础：理解 NumPy 数组
+- - '#'
+  - Creating a one-dimensional NumPy array
+- - '#'
+  - Creating a two-dimensional NumPy array
+- - '##'
+  - 使用基本索引访问元素
+- - '#'
+  - Creating a one-dimensional NumPy array
+- - '#'
+  - Accessing elements using indices
+- - '#'
+  - Creating a two-dimensional NumPy array
+- - '#'
+  - Accessing elements using indices
+- - '##'
+  - 使用切片提取子数组
+- - '###'
+  - 基本切片
+- - '#'
+  - Creating a one-dimensional NumPy array
+- - '#'
+  - Slicing a subarray
+- - '#'
+  - Creating a two-dimensional NumPy array
+- - '#'
+  - Slicing a subarray
+- - '###'
+  - 高级切片
+- - '####'
+  - 1. 带步长的切片
+- - '#'
+  - Creating a one-dimensional NumPy array
+- - '#'
+  - Slicing with a step size of 2
+- - '####'
+  - 2. 使用负索引切片
+- - '#'
+  - Creating a one-dimensional NumPy array
+- - '#'
+  - Slicing with negative indices
+- - '####'
+  - 3. 使用省略号（`...`）切片
+- - '#'
+  - Creating a three-dimensional NumPy array
+- - '#'
+  - Slicing with ellipsis
+- - '###'
+  - 布尔索引
+- - '#'
+  - NumPy 索引与切片
+- - '##'
+  - 布尔索引
+- - '###'
+  - 一维数组中的布尔索引
+- - '#'
+  - 创建一个一维 NumPy 数组
+- - '#'
+  - 创建一个布尔掩码，用于识别大于 30 的元素
+- - '#'
+  - 应用掩码选择元素
+- - '###'
+  - 二维数组中的布尔索引
+- - '#'
+  - 创建一个二维 NumPy 数组
+- - '#'
+  - 创建一个布尔掩码，用于识别行和大于 10 的行
+- - '#'
+  - 应用掩码选择行
+- - '##'
+  - 花式索引
+- - '###'
+  - 一维数组中的花式索引
+- - '#'
+  - 创建一个一维 NumPy 数组
+- - '#'
+  - 创建一个索引数组
+- - '#'
+  - 使用花式索引选择元素
+- - '###'
+  - 多维数组中的花式索引
+- - '#'
+  - 创建一个二维 NumPy 数组
+- - '#'
+  - 创建行和列的索引数组
+- - '#'
+  - 使用花式索引选择元素
+- - '##'
+  - 结论
+- - '#'
+  - 第 6 章：NumPy 中的广播
+- - '##'
+  - 维度不匹配的挑战
+- - '#'
+  - 一年的销售数据
+- - '#'
+  - 每个月的销售税率
+- - '##'
+  - 广播的引入
+- - '##'
+  - 广播的工作原理
+- - '###'
+  - 示例 1：与标量进行广播
+- - '#'
+  - 创建一个一维数组
+- - '#'
+  - 将数组乘以标量
+- - '##'
+  - 示例 2：一维数组的广播
+- - '#'
+  - 创建一个二维数组
+- - '#'
+  - 创建一个一维数组
+- - '#'
+  - 将一维数组加到二维数组
+- - '##'
+  - 示例 3：二维数组的广播
+- - '#'
+  - 创建一个二维数组
+- - '#'
+  - 创建一个一维数组
+- - '#'
+  - 将二维数组乘以一维数组
+- - '##'
+  - 示例 4：维度差异较大的广播
+- - '#'
+  - 创建一个三维数组
+- - '#'
+  - 创建一个一维数组
+- - '#'
+  - 将三维数组乘以一维数组
+- - '##'
+  - 常见的广播用例
+- - '##'
+  - 广播与效率
+- - '##'
+  - 结论
+- - '#'
+  - 第 7 章：用于统计分析的 NumPy 函数
+- - '##'
+  - 理解统计学的作用
+- - '##'
+  - NumPy 的统计函数
+- - '###'
+  - 1. 描述性统计
+- - '#'
+  - NumPy 统计功能
+- - '##'
+  - 基础统计量
+- - '##'
+  - 随机数生成
+- - '##'
+  - 相关性与协方差
+- - '##'
+  - 统计检验
+- - '##'
+  - 直方图与分箱
+- - '##'
+  - 统计分布
+- - '##'
+  - 数据重塑与转换
+- - '##'
+  - 汇总统计量
+- - '##'
+  - 统计分析工作流
+- - '##'
+  - 结论
+- - '#'
+  - 第 8 章：处理多维数组
+- - '#'
+  - 多维数组
+- - '##'
+  - 创建多维数组
+- - '#'
+  - 从嵌套列表创建一个二维数组
+- - '#'
+  - 创建一个 3x3 的零数组
+- - '#'
+  - 创建一个 2x2 的全 1 数组
+- - '#'
+  - 创建一个 4x4 的未初始化数组（值可能不同）
+- - '#'
+  - 创建一个值从 0 到 9 的一维数组
+- - '#'
+  - 创建一个包含 5 个在 0 和 1 之间均匀分布值的一维数组
+- - '#'
+  - 创建一个 2x3 的随机值数组，值在 0 和 1 之间
+- - '##'
+  - 数组形状和维度
+- - '##'
+  - 访问和切片多维数组
+- - '#'
+  - 访问第 1 行、第 2 列的元素（基于 0 的索引）
+- - '#'
+  - 提取第二行
+- - '#'
+  - 提取前两列
+- - '#'
+  - 选择大于 3 的元素
+- - '##'
+  - 数组操作和广播
+- - '#'
+  - 对所有元素应用数学函数（例如，平方根）
+- - '#'
+  - 矩阵乘法
+- - '##'
+  - 聚合和归约
+- - '#'
+  - 计算所有元素的总和
+- - '#'
+  - 计算所有元素的乘积
+- - '#'
+  - 沿每列计算总和（axis=0）
+- - '#'
+  - 沿每行计算平均值（axis=1）
+- - '##'
+  - 高级技术
+- - '#'
+  - 第 9 章：使用 Matplotlib 进行数据可视化
+- - '##'
+  - 数据可视化的重要性
+- - '##'
+  - Matplotlib 简介
+- - '##'
+  - 安装 Matplotlib
+- - '##'
+  - 使用 Matplotlib 创建基本图表
+- - '###'
+  - 1. 折线图
+- - '#'
+  - Sample data
+- - '#'
+  - Create a line plot
+- - '#'
+  - Add labels to the axes and a title
+- - '#'
+  - Show the plot
+- - '###'
+  - 2. 散点图
+- - '#'
+  - Sample data
+- - '#'
+  - Create a scatter plot
+- - '#'
+  - Add labels to the axes and a title
+- - '#'
+  - Show the plot
+- - '###'
+  - 3. 柱状图
+- - '#'
+  - Sample data
+- - '#'
+  - Create a bar plot
+- - '#'
+  - Add labels to the axes and a title
+- - '#'
+  - Show the plot
+- - '###'
+  - 4. 直方图
+- - '#'
+  - Sample data
+- - '#'
+  - Create a histogram
+- - '#'
+  - Add labels to the axes and a title
+- - '#'
+  - Show the plot
+- - '##'
+  - 自定义图表
+- - '#'
+  - Sample data
+- - '#'
+  - Create a line plot with customizations
+- - '#'
+  - Adding a legend
+- - '#'
+  - Show the plot
+- - '##'
+  - 子图
+- - '#'
+  - Generate sample data
+- - '#'
+  - Create subplots
+- - '#'
+  - Plot on the first subplot
+- - '#'
+  - Plot on the second subplot
+- - '#'
+  - Adjust layout
+- - '#'
+  - Show the subplots
+- - '##'
+  - 保存图形
+- - '#'
+  - Sample data
+- - '#'
+  - Create a line plot
+- - '#'
+  - Save the plot as a PNG file
+- - '#'
+  - Save the plot as a PDF file
+- - '##'
+  - 高级可视化技术
+- - '##'
+  - 结论
+- - '##'
+  - 附录：NumPy 数组操作
+- - '###'
+  - 数组堆叠
+- - '#'
+  - Vertical stacking
+- - '#'
+  - Horizontal stacking
+- - '###'
+  - 连接
+- - '#'
+  - Concatenate along axis 0 (rows)
+- - '###'
+  - 高级索引
+- - '#'
+  - Integer array indexing
+- - '#'
+  - Boolean indexing
+- - '##'
+  - 1. 三维绘图
+- - '#'
+  - Generate 3D data
+- - '#'
+  - Create a 3D surface plot
+- - '#'
+  - Add labels and a title
+- - '#'
+  - Show the plot
+- - '##'
+  - 2. 地理映射
+- - '#'
+  - Load a shapefile containing geographic data
+- - '#'
+  - Create a map
+- - '#'
+  - Show the map
+- - '##'
+  - 3. 热力图
+- - '#'
+  - Generate sample data for a heatmap
+- - '#'
+  - Create a heatmap
+- - '#'
+  - Add labels and a title
+- - '#'
+  - Show the heatmap
+- - '##'
+  - 使用小部件实现交互性
+- - '#'
+  - Sample data
+- - '#'
+  - Define an interactive function
+- - '##'
+  - 结论
+- - '#'
+  - 第 10 章：数据分析与转换
+- - '##'
+  - 数据分析的重要性
+- - '##'
+  - 数据分析过程
+- - '##'
+  - 数据转换
+- - '###'
+  - 1. 数据清理
+- - '###'
+  - 2. 数据归一化
+- - '###'
+  - 3. 编码分类数据
+- - '###'
+  - 4. 特征工程
+- - '###'
+  - 5. 聚合与分组
+- - '###'
+  - 6. 数据缩减
+- - '##'
+  - 数据分析工具
+- - '###'
+  - 1. Python
+- - '###'
+  - 2. R
+- - '###'
+  - 3. SQL
+- - '###'
+  - 4. Jupyter Notebooks
+- - '###'
+  - 5. Excel
+- - '###'
+  - 6. 商业智能（BI）工具
+- - '##'
+  - 案例研究：客户流失分析
+- - '###'
+  - 1. 数据清洗
+- - '###'
+  - 2. 数据探索
+- - '###'
+  - 3. 特征工程
+- - '###'
+  - 4. 数据转换
+- - '###'
+  - 5. 模型构建
+- - '###'
+  - 6. 模型评估
+- - '###'
+  - 7. 洞察生成
+- - '###'
+  - 8. 决策制定
+- - '##'
+  - 结论
+- - '#'
+  - 第 11 章：NumPy 与 Pandas 集成
+- - '##'
+  - NumPy：数据处理的基础
+- - '##'
+  - Pandas：用于数据分析的数据结构
+- - '##'
+  - NumPy 与 Pandas 集成
+- - '###'
+  - 1. NumPy 数组作为基础
+- - '#'
+  - Creating a Pandas Series from a NumPy array
+- - '#'
+  - Using NumPy operations with Pandas Series
+- - '###'
+  - 2. 高效的逐元素操作
+- - '#'
+  - Creating a Pandas DataFrame
+- - '#'
+  - Using NumPy's element-wise operation on a DataFrame
+- - '###'
+  - 3. 可互操作的数据类型
+- - '#'
+  - Creating a NumPy array
+- - '#'
+  - Converting NumPy array to a Pandas Series
+- - '#'
+  - Converting Pandas Series back to a NumPy array
+- - '###'
+  - 4. 索引对齐
+- - '#'
+  - NumPy 与 Pandas 的集成
+- - '##'
+  - 在函数中结合 NumPy 和 Pandas
+- - '#'
+  - Using the custom function with NumPy array
+- - '#'
+  - Using the custom function with Pandas Series
+- - '##'
+  - NumPy-Pandas 集成的优势
+- - '###'
+  - 1. 数据转换效率
+- - '###'
+  - 2. 无缝数据交换
+- - '###'
+  - 3. 与其他库的互操作性
+- - '###'
+  - 4. 索引对齐
+- - '###'
+  - 5. 通用的函数和库
+- - '##'
+  - NumPy-Pandas 集成的用例
+- - '###'
+  - 1. 数据清洗和预处理
+- - '###'
+  - 2. 特征工程
+- - '###'
+  - 3. 机器学习
+- - '###'
+  - 4. 数据集成
+- - '##'
+  - 结论
+- - '#'
+  - 第 12 章：使用 NumPy 进行线性代数
+- - '##'
+  - 向量和矩阵
+- - '##'
+  - 使用 NumPy 进行向量操作
+- - '###'
+  - 1. 向量加法和减法
+- - '#'
+  - Vector addition
+- - '#'
+  - Vector subtraction
+- - '###'
+  - 2. 点积
+- - '#'
+  - Dot product
+- - '###'
+  - 3. 标量乘法
+- - '#'
+  - Scalar multiplication
+- - '##'
+  - 使用 NumPy 进行矩阵操作
+- - '###'
+  - 1. 矩阵乘法
+- - '#'
+  - Matrix multiplication
+- - '###'
+  - 2. 转置
+- - '#'
+  - Transpose of A
+- - '###'
+  - 3. 行列式
+- - '#'
+  - Determinant of A
+- - '###'
+  - 4. 逆矩阵
+- - '#'
+  - A 的逆矩阵
+- - '##'
+  - 5. 特征值与特征向量
+- - '#'
+  - A 的特征值和特征向量
+- - '##'
+  - 线性代数在数据科学中的应用
+- - '###'
+  - 1. 主成分分析（PCA）
+- - '###'
+  - 2. 奇异值分解（SVD）
+- - '###'
+  - 3. 线性回归
+- - '###'
+  - 4. 优化
+- - '###'
+  - 5. 数据变换
+- - '###'
+  - 6. 机器学习模型
+- - '##'
+  - 用于线性代数的 NumPy
+- - '##'
+  - 求解线性系统
+- - '#'
+  - 求解线性系统 Ax = b
+- - '##'
+  - 结论
+- - '#'
+  - 第 13 章：使用 NumPy 进行机器学习
+- - '##'
+  - NumPy 在机器学习中的作用
+- - '##'
+  - 使用 NumPy 进行数据预处理
+- - '###'
+  - 1. 数据清洗
+- - '#'
+  - 检测 NumPy 数组中的缺失值
+- - '#'
+  - 用指定值（例如均值）替换缺失值
+- - '###'
+  - 2. 数据转换
+- - '#'
+  - 将特征缩放为零均值和单位方差
+- - '###'
+  - 3. 特征工程
+- - '#'
+  - 通过对现有特征求平方来创建新特征
+- - '###'
+  - 4. 数据划分
+- - '#'
+  - 将数据划分为训练集和测试集
+- - '##'
+  - 使用 NumPy 构建模型
+- - '###'
+  - 1. 模型表示
+- - '#'
+  - 用 NumPy 数组表示的模型参数
+- - '###'
+  - 2. 模型训练
+- - '#'
+  - NumPy 在机器学习中的应用
+- - '##'
+  - 前向传播与反向传播
+- - '#'
+  - Forward pass (computing predictions)
+- - '#'
+  - Backward pass (computing gradients and updating parameters)
+- - '##'
+  - 模型评估
+- - '#'
+  - Calculating mean squared error
+- - '##'
+  - 使用 NumPy 实现线性回归
+- - '#'
+  - Generate synthetic data for linear regression
+- - '#'
+  - Linear regression using NumPy
+- - '##'
+  - 使用 NumPy 进行监督学习
+- - '#'
+  - Load a dataset
+- - '#'
+  - Split data into features (X) and labels (y)
+- - '#'
+  - Train-test split
+- - '##'
+  - 使用 NumPy 进行无监督学习
+- - '###'
+  - K-Means 聚类
+- - '#'
+  - Generate synthetic data for clustering
+- - '#'
+  - K-means clustering using scikit-learn (which uses NumPy)
+- - '###'
+  - 主成分分析（PCA）
+- - '#'
+  - Generate synthetic data for PCA
+- - '#'
+  - PCA using scikit-learn (which uses NumPy)
+- - '##'
+  - 使用 NumPy 进行深度学习
+- - '###'
+  - 数据预处理
+- - '#'
+  - Scaling and normalization of image data
+- - '###'
+  - 自定义层和操作
+- - '#'
+  - 'Custom layer example: Gaussian Noise Layer'
+- - '##'
+  - 结论
+- - '#'
+  - 第 14 章：使用 NumPy 进行时间序列分析
+- - '##'
+  - 理解时间序列数据
+- - '##'
+  - 使用 NumPy 加载和预处理时间序列数据
+- - '###'
+  - 加载时间序列数据
+- - '#'
+  - Load time series data from a CSV file
+- - '###'
+  - 处理缺失值
+- - '#'
+  - Detect missing values in a time series
+- - '#'
+  - Replace missing values with the mean of non-missing values
+- - '###'
+  - 重采样时间序列数据
+- - '#'
+  - 将时间序列数据重采样到较低频率（例如，按月）
+- - '##'
+  - 使用 NumPy 进行探索性数据分析（EDA）
+- - '###'
+  - 1. 汇总统计
+- - '#'
+  - 计算时间序列的均值和标准差
+- - '###'
+  - 2. 可视化时间序列数据
+- - '#'
+  - 使用 Matplotlib 可视化时间序列数据
+- - '##'
+  - 使用 NumPy 进行时间序列分解
+- - '###'
+  - 1. 趋势和季节性提取
+- - '#'
+  - 平滑时间序列以提取趋势成分
+- - '#'
+  - 计算季节性成分（减去趋势）
+- - '###'
+  - 2. 分解图
+- - '#'
+  - 创建分解图
+- - '##'
+  - 使用 NumPy 进行时间序列预测
+- - '###'
+  - 1. 自回归模型（AR）
+- - '#'
+  - 实现一个 AR(1)模型
+- - '###'
+  - 2. 移动平均模型（MA）
+- - '#'
+  - 实现一个 MA(1)模型
+- - '###'
+  - 3. 模型评估
+- - '#'
+  - 计算平均绝对误差（MAE）
+- - '#'
+  - 计算均方误差（MSE）
+- - '#'
+  - 计算均方根误差（RMSE）
+- - '##'
+  - 使用 NumPy 进行时间序列季节性分解（STL）
+- - '#'
+  - 执行 STL 分解
+- - '#'
+  - 绘制分解后的成分
+- - '##'
+  - 结论
+- - '#'
+  - 第 15 章：高级主题与资源
+- - '###'
+  - 1. 深入理解广播
+- - '###'
+  - 2. NumPy 的高级索引
+- - '###'
+  - 3. 性能优化
+- - '##'
+  - 4. 内存管理
+- - '##'
+  - 5. 与其他库的互操作性
+- - '##'
+  - 6. 并行与分布式计算
+- - '##'
+  - 7. 使用 CuPy 进行 GPU 加速
+- - '##'
+  - 8. NumPy 的未来发展
+- - '##'
+  - 高级学习资源
+- - '###'
+  - 1. NumPy 官方文档
+- - '###'
+  - 2. NumPy 教程和书籍
+- - '###'
+  - 3. 在线课程
+- - '###'
+  - 4. 论坛和社区
+- - '###'
+  - 5. 高级 Python 库
+- - '###'
+  - 6. 开源项目
+- - '###'
+  - 7. 会议和研讨会
+- - '###'
+  - 8. 实践项目
+- - '##'
+  - 结论
+- - '#'
+  - 面向初学者的 PYTHON PANDAS：数据分析与可视化分步指南
+- - '##'
+  - Python Pandas 简介
+- - '###'
+  - 为什么选择 Python Pandas？
+- - '#'
+  - 第 1 章：Python Pandas 简介
+- - '###'
+  - 什么是 Python Pandas？
+- - '###'
+  - Pandas 入门
+- - '###'
+  - 安装 Python 和 Pandas
+- - '#'
+  - 创建你的第一个 Pandas DataFrame
+- - '##'
+  - 代码解析
+- - '##'
+  - 操作你的数据
+- - '##'
+  - 总结
+- - '#'
+  - 第二章：Pandas 入门
+- - '##'
+  - Pandas 核心概念
+- - '##'
+  - 数据结构：Series 和 DataFrame
+- - '##'
+  - DataFrame 基础
+- - '##'
+  - 索引和选择数据
+- - '#'
+  - 使用方括号
+- - '#'
+  - 使用点表示法（适用于列名不含空格或特殊字符的情况）
+- - '#'
+  - 选择 'City' 和 'Avg Temperature (F)'
+- - '#'
+  - 布尔索引
+- - '##'
+  - DataFrame 的基本操作
+- - '###'
+  - 描述性统计
+- - '###'
+  - 数据排序
+- - '###'
+  - 添加和删除列
+- - '###'
+  - 重命名列
+- - '#'
+  - 第三章：理解 Pandas 中的数据结构
+- - '#'
+  - 使用方括号
+- - '#'
+  - 使用点表示法
+- - '#'
+  - 第四章：使用 Pandas 进行数据操作
+- - '##'
+  - 导入数据
+- - '#'
+  - Read data from CSV file
+- - '#'
+  - Display the first few rows
+- - '##'
+  - 筛选数据
+- - '#'
+  - Display the filtered data
+- - '##'
+  - 排序数据
+- - '#'
+  - Display the sorted data
+- - '##'
+  - 分组与聚合数据
+- - '#'
+  - Display the sales by region
+- - '##'
+  - 数据清洗
+- - '#'
+  - Display the cleaned data
+- - '##'
+  - 数据转换
+- - '#'
+  - Display the transformed data
+- - '##'
+  - 合并与连接数据
+- - '#'
+  - Assuming you have a 'customers_df' DataFrame
+- - '#'
+  - Display the merged data
+- - '##'
+  - 字符串操作
+- - '#'
+  - Display the updated data
+- - '##'
+  - 处理日期和时间
+- - '#'
+  - Display the data with the updated 'Order Date' format
+- - '##'
+  - 数据透视
+- - '#'
+  - Display the pivoted data
+- - '##'
+  - 总结
+- - '#'
+  - 第 5 章：数据清洗与预处理
+- - '##'
+  - 数据清洗的重要性
+- - '##'
+  - 识别缺失值
+- - '#'
+  - Read data from a CSV file
+- - '#'
+  - Check for missing values
+- - '#'
+  - Display the count of missing values
+- - '##'
+  - 处理缺失值
+- - '#'
+  - 识别重复项
+- - '#'
+  - 移除重复项
+- - '#'
+  - 执行独热编码
+- - '#'
+  - 第 6 章：使用 Pandas 进行数据可视化
+- - '#'
+  - 创建一个示例 DataFrame
+- - '#'
+  - 创建折线图
+- - '#'
+  - 数据可视化与探索性数据分析
+- - '##'
+  - 数据可视化
+- - '###'
+  - 条形图
+- - '#'
+  - Create a sample DataFrame
+- - '#'
+  - Create a bar chart
+- - '###'
+  - 直方图
+- - '#'
+  - Create a sample DataFrame
+- - '#'
+  - Create a histogram
+- - '###'
+  - 散点图
+- - '#'
+  - Create a sample DataFrame
+- - '#'
+  - Create a scatter plot
+- - '###'
+  - 箱线图
+- - '#'
+  - Create a sample DataFrame
+- - '#'
+  - Create a box plot
+- - '###'
+  - 自定义可视化
+- - '#'
+  - Create a bar chart with customizations
+- - '###'
+  - Seaborn：增强数据可视化
+- - '#'
+  - Create a heatmap using Seaborn
+- - '###'
+  - 总结
+- - '##'
+  - 第 7 章：探索性数据分析（EDA）
+- - '###'
+  - 什么是探索性数据分析（EDA）？
+- - '###'
+  - 加载和总结数据
+- - '#'
+  - Load data into a DataFrame
+- - '#'
+  - Get a summary of the dataset
+- - '###'
+  - 描述性统计
+- - '#'
+  - Calculate descriptive statistics for 'Age'
+- - '###'
+  - EDA 中的数据可视化
+- - '#'
+  - 第 8 章：数据分组与聚合
+- - '##'
+  - 理解分组与聚合
+- - '##'
+  - 数据分组
+- - '#'
+  - 创建一个示例销售 DataFrame
+- - '#'
+  - 按'Product Category'对数据进行分组
+- - '##'
+  - 数据聚合
+- - '#'
+  - 计算每个类别内的总销售额
+- - '##'
+  - 数据过滤
+- - '#'
+  - 过滤'Electronics'组内的数据
+- - '##'
+  - 多重分组标准
+- - '#'
+  - 创建一个包含'Month'列的示例销售 DataFrame
+- - '#'
+  - 按'Product Category'和'Month'对数据进行分组
+- - '##'
+  - 使用多个函数进行聚合
+- - '##'
+  - 处理缺失值
+- - '#'
+  - 计算每列中的缺失值
+- - '##'
+  - 检测异常值
+- - '#'
+  - 为'Income'创建箱线图
+- - '##'
+  - 探索关系
+- - '#'
+  - 为'Age'与'Income'创建散点图
+- - '##'
+  - 分类数据探索
+- - '#'
+  - 为'Gender'创建计数图
+- - '##'
+  - 高级技术
+- - '#'
+  - 执行时间序列分解
+- - '##'
+  - 记录洞察
+- - '##'
+  - 总结
+- - '#'
+  - Calculate total and average sales within each category
+- - '##'
+  - 重命名聚合列
+- - '#'
+  - Rename aggregated columns
+- - '##'
+  - 重置索引
+- - '#'
+  - Reset index to make the DataFrame more structured
+- - '##'
+  - 按时间段分组
+- - '#'
+  - Create a sample time series DataFrame
+- - '#'
+  - Group data by week
+- - '##'
+  - 自定义聚合函数
+- - '#'
+  - Define a custom MAD function
+- - '#'
+  - Calculate MAD within each category
+- - '##'
+  - 在实际场景中进行分组和聚合
+- - '##'
+  - 总结
+- - '#'
+  - 第 9 章：合并与连接数据
+- - '##'
+  - 理解合并与连接
+- - '##'
+  - Pandas 的 `merge()` 函数
+- - '#'
+  - Create a sample customer DataFrame
+- - '#'
+  - Create a sample purchase history DataFrame
+- - '#'
+  - Merge the DataFrames on 'CustomerID'
+- - '##'
+  - 连接类型
+- - '#'
+  - Create two DataFrames
+- - '#'
+  - Inner join
+- - '#'
+  - Left join
+- - '#'
+  - Right join
+- - '#'
+  - Outer join
+- - '##'
+  - 处理重复键
+- - '#'
+  - 第十章：使用 Pandas 进行时间序列分析
+- - '##'
+  - 理解时间序列数据
+- - '##'
+  - 加载时间序列数据
+- - '#'
+  - 从 CSV 文件加载时间序列数据
+- - '#'
+  - 确保 'Date' 列被解析为 datetime 类型
+- - '##'
+  - 时间序列数据索引
+- - '#'
+  - 将 'Date' 列设置为索引
+- - '##'
+  - 可视化时间序列数据
+- - '#'
+  - 创建股票价格的折线图
+- - '##'
+  - 重采样和频率转换
+- - '#'
+  - 将每日数据重采样为月度频率
+- - '##'
+  - 基于时间的切片
+- - '#'
+  - 切片特定年份的数据
+- - '#'
+  - 切片 2022 年 1 月的数据
+- - '#'
+  - 切片特定日期范围的数据
+- - '##'
+  - 处理缺失数据
+- - '##'
+  - 合并和连接 DataFrame
+- - '###'
+  - 基于单个键合并
+- - '#'
+  - 创建两个具有重复键的 DataFrame
+- - '#'
+  - 使用复合键进行合并
+- - '###'
+  - 基于不同键合并
+- - '#'
+  - 创建两个具有不同键列名的 DataFrame
+- - '#'
+  - 基于不同的键列进行合并
+- - '###'
+  - 连接 DataFrame
+- - '#'
+  - 创建两个 DataFrame
+- - '#'
+  - 沿行连接
+- - '###'
+  - 合并和连接现实世界数据
+- - '##'
+  - 总结
+- - '#'
+  - 使用前一个值填充缺失值（前向填充）
+- - '#'
+  - 使用线性插值法填充缺失值
+- - '##'
+  - 时间序列分析技术
+- - '###'
+  - 示例：简单移动平均（SMA）
+- - '#'
+  - 计算 30 日简单移动平均（SMA）
+- - '#'
+  - 绘制原始数据和 SMA
+- - '###'
+  - 示例：时间序列分解
+- - '#'
+  - 分解时间序列
+- - '#'
+  - 绘制分解后的组成部分
+- - '###'
+  - 预测时间序列数据
+- - '#'
+  - 拟合 ARIMA 模型
+- - '#'
+  - 预测未来值
+- - '#'
+  - 绘制原始数据和预测值
+- - '###'
+  - 总结
+- - '#'
+  - 第 11 章：高级数据可视化
+- - '##'
+  - 为什么高级数据可视化很重要
+- - '##'
+  - 热力图
+- - '#'
+  - 创建相关矩阵
+- - '#'
+  - 创建热力图
+- - '##'
+  - 平行坐标图
+- - '#'
+  - 创建平行坐标图
+- - '##'
+  - 等值区域图
+- - '#'
+  - 加载美国各州的 shapefile
+- - '#'
+  - 将 shapefile 与人口数据合并
+- - '#'
+  - 创建等值区域图
+- - '##'
+  - 桑基图
+- - '#'
+  - 创建桑基图
+- - '##'
+  - 词云
+- - '#'
+  - 从客户评论生成词云
+- - '#'
+  - 显示词云
+- - '##'
+  - 交互式仪表板
+- - '#'
+  - 创建 Dash Web 应用
+- - '#'
+  - 定义仪表板的布局
+- - '#'
+  - 定义回调以更新折线图
+- - '#'
+  - 运行应用
+- - '##'
+  - 总结
+- - '#'
+  - 第 12 章：案例研究 - 分析现实世界数据
+- - '##'
+  - 数据集：客户流失分析
+- - '##'
+  - 步骤 1：数据获取
+- - '#'
+  - 加载客户流失数据集
+- - '#'
+  - 显示数据集的前几行
+- - '##'
+  - 步骤 2：数据清洗和预处理
+- - '#'
+  - 检查缺失值
+- - '#'
+  - 删除重复项
+- - '#'
+  - 转换数据类型
+- - '#'
+  - 用中位数填充缺失值
+- - '##'
+  - 步骤 3：探索性数据分析（EDA）
+- - '#'
+  - 第 13 章：使用 Pandas 导出数据
+- - '##'
+  - 为什么要导出数据？
+- - '##'
+  - 方法 1：导出为 CSV
+- - '#'
+  - 创建一个示例 DataFrame
+- - '#'
+  - 导出为 CSV 文件
+- - '##'
+  - 方法 2：导出为 Excel
+- - '#'
+  - 导出为 Excel 文件
+- - '##'
+  - 方法 3：导出为 JSON
+- - '#'
+  - 可视化月度费用的分布
+- - '#'
+  - 探索流失率
+- - '##'
+  - 步骤 4：数据分析
+- - '#'
+  - 流失 vs. 合同类型
+- - '#'
+  - 流失 vs. 互联网服务
+- - '#'
+  - 流失 vs. 客户任期
+- - '##'
+  - 步骤 5：数据可视化
+- - '#'
+  - 计算相关矩阵
+- - '#'
+  - 创建热力图
+- - '##'
+  - 步骤 6：模型构建与评估
+- - '#'
+  - 定义特征和目标变量
+- - '#'
+  - 将数据分为训练集和测试集
+- - '#'
+  - 初始化并训练逻辑回归模型
+- - '#'
+  - 在测试数据上进行预测
+- - '#'
+  - 评估模型
+- - '##'
+  - 步骤 7：可操作的见解和建议
+- - '##'
+  - 结论
+- - '#'
+  - 导出为 JSON 文件
+- - '##'
+  - 方法 4：导出到 SQL 数据库
+- - '#'
+  - 创建 SQLite 数据库连接
+- - '#'
+  - 导出到 SQL 表
+- - '##'
+  - 方法 5：导出到 Parquet
+- - '#'
+  - 导出为 Parquet 文件
+- - '##'
+  - 方法 6：导出到 HTML
+- - '#'
+  - 导出为 HTML 文件
+- - '##'
+  - 方法 7：导出到剪贴板
+- - '#'
+  - 将 DataFrame 复制到剪贴板
+- - '##'
+  - 使用特定配置导出数据
+- - '#'
+  - 将特定列导出到 CSV 文件
+- - '#'
+  - 使用自定义分隔符和编码导出
+- - '#'
+  - 将特定数据类型导出到 CSV
+- - '#'
+  - 在处理缺失值时导出
+- - '##'
+  - 结论
+- - '#'
+  - 第 14 章：使用 Pandas 进行有效数据分析的最佳实践和技巧
+- - '##'
+  - 1. 从明确的目标开始
+- - '##'
+  - 2. 彻底清理和准备数据
+- - '##'
+  - 3. 使用描述性变量名
+- - '##'
+  - 4. 掌握数据索引和选择
+- - '#'
+  - 选择'CustomerAge'大于 30 的行
+- - '##'
+  - 5. 避免逐行迭代
+- - '#'
+  - 计算每位客户的总购买金额
+- - '##'
+  - 6. 深思熟虑地处理缺失数据
+- - '#'
+  - 用平均年龄填充缺失的'Age'值
+- - '##'
+  - 7. 保持代码模块化和注释
+- - '##'
+  - 8. 有效可视化你的数据
+- - '##'
+  - 9. 注意数据类型
+- - '##'
+  - 10. 记录你的工作流程
+- - '##'
+  - 11. 拥抱版本控制
+- - '##'
+  - 12. 探索 Pandas 文档和资源
+- - '##'
+  - 13. 测试你的代码
+- - '##'
+  - 14. 寻求反馈并协作
+- - '##'
+  - 15. 保持好奇心并持续学习
+- - '##'
+  - 结论
