@@ -1,0 +1,57 @@
+name: Scaling Python with Dask- From Data Science to Machine Learning (Early Release,
+  Raw and Unedited)
+name_cn: ' Dask Python 扩展：从数据科学到机器学习'
+slug: scaling-python-with-dask--from-data-science-to-machine-learn
+toc:
+- - '#'
+  - 使用 Dask 扩展 Python
+- - '##'
+  - 早期版本修订历史
+- - '#'
+  - 第 1 章 Dask 是什么？
+- - '##'
+  - 为什么需要 Dask？
+- - '##'
+  - Dask 在生态系统中的定位是什么？
+- - '###'
+  - 大数据
+- - '###'
+  - 数据科学
+- - '###'
+  - 并行到分布式 Python
+- - '####'
+  - Dask 社区库
+- - '#####'
+  - 加速 Python
+- - '####'
+  - SQL 引擎
+- - '####'
+  - 工作流调度
+- - '##'
+  - Dask 不是什么
+- - '##'
+  - 结论
+- - '#'
+  - 第 2 章 Dask 入门
+- - '##'
+  - 本地安装 Dask
+- - '##'
+  - Hello Worlds
+- - '###'
+  - 任务 Hello World
+- - '###'
+  - 睡眠任务
+- - '###'
+  - 嵌套任务
+- - '##'
+  - 分布式集合
+- - '###'
+  - Dask 数组
+- - '###'
+  - Dask Bag 和词频统计
+- - '##'
+  - 放大器：Dask DataFrame（Pandas / 人们希望大数据成为的样子）
+- - '##'
+  - 结论
+- - '#'
+  - 关于作者

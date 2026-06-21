@@ -1,0 +1,1047 @@
+- fmt: " ![](Images/cover.png)\n\n![](Images/cover.png)\n\n# Scaling Python with Dask\n\
+    \nby Holden Karau\n\nCopyright © 2023 Holden Karau. All rights reserved.\n\nPrinted\
+    \ in the United States of America.\n\nPublished by O'Reilly Media, Inc., 1005\
+    \ Gravenstein Highway North, Sebastopol, CA 95472.\n\nO'Reilly books may be purchased\
+    \ for educational, business, or sales promotional use. Online editions are also\
+    \ available for most titles ([http://oreilly.com](http://oreilly.com)). For more\
+    \ information, contact our corporate/institutional sales department: 800-998-9938\
+    \ or `corporate@oreilly.com`.\n\n- Acquisitions Editor: Rebecca Novack\n- Development\
+    \ Editor: Virginia Wilson\n- Production Editor: Gregory Hyman\n- Interior Designer:\
+    \ David Futato\n- Cover Designer: Karen Montgomery\n- Illustrator: Kate Dullea\n\
+    - July 2023: First Edition\n\n## Revision History for the Early Release\n\n- 2022-03-09:\
+    \ First Release\n\nSee [http://oreilly.com/catalog/errata.csp?isbn=9781098119874](http://oreilly.com/catalog/errata.csp?isbn=9781098119874)\
+    \ for release details.\n\nThe O'Reilly logo is a registered trademark of O'Reilly\
+    \ Media, Inc. *Scaling Python with Dask*, the cover image, and related trade dress\
+    \ are trademarks of O'Reilly Media, Inc.\n\nThe views expressed in this work are\
+    \ those of the author and do not represent the publisher's views. While the publisher\
+    \ and the author have used good faith efforts to ensure that the information and\
+    \ instructions contained in this work are accurate, the publisher and the author\
+    \ disclaim all responsibility for errors or omissions, including without limitation\
+    \ responsibility for damages resulting from the use of or reliance on this work.\
+    \ Use of the information and instructions contained in this work is at your own\
+    \ risk. If any code samples or other technology this work contains or describes\
+    \ is subject to open source licenses or the intellectual property rights of others,\
+    \ it is your responsibility to ensure that your use thereof complies with such\
+    \ licenses and/or rights.\n\n978-1-098-11987-4\n\n# Chapter 1. What Is Dask?\n\
+    \nDask is a framework for parallelized computing with Python that scales from\
+    \ multiple cores on one machine to data centers with thousands of machines. It\
+    \ has both low-level task APIs and higher-level data-focused APIs. The low-level\
+    \ task APIs power Dask's integration with a wide variety of Python libraries.\
+    \ Having public APIs has allowed an ecosystem of tools to grow around Dask for\
+    \ various use cases.\n\nContinuum Analytics, now known as Anaconda Inc, started\
+    \ the open-source DARPA funded [BLAZE project](https://blaze.readthedocs.io/en/latest/index.html),\
+    \ which has evolved into Dask. Continuum has participated in developing many essential\
+    \ libraries and even conferences in the Python data analytics space. Dask remains\
+    \ an open-source project, with much of its development now being supported by\
+    \ [Coiled](https://coiled.io/).\n\nDask is unique in the distributed computing\
+    \ ecosystem, by integrating popular data science, parallel, and scientific computing\
+    \ libraries. Dask's integration of different libraries allows developers to re-use\
+    \ much of their existing knowledge at scale. You can also frequently re-use some\
+    \ of your code with minimal changes.\n\n## Why Do You Need Dask?\n\nDask simplifies\
+    \ scaling analytics and ML code written in Python, allowing you to handle larger\
+    \ and more complex data and problems. While the term \"big data\" is perhaps less\
+    \ in vogue now than a few years ago, the data size of the problems has not gotten\
+    \ smaller, and the complexity of the computation and models have not gotten simpler.\
+    \ Dask allows you to primarily use the existing interfaces that you are used to\
+    \ (such as `pandas` and `multiprocessing`) while going beyond the scale of a single\
+    \ core or even a single machine.\n\n> **Note**\n> \n> On the other hand, if all\
+    \ your data fits in memory on a laptop, and you can finish your analysis before\
+    \ you've had a chance to brew a cup of your favorite warm beverage, you probably\
+    \ don't need Dask yet.\n\n## Where Does Dask Fit in the Ecosystem?\n\nDask provides\
+    \ scalability to multiple, traditionally distinct tools. It is most often used\
+    \ to scale Python data libraries like `pandas` and `NumPy`. Dask extends existing\
+    \ tools for scaling, such as `multiprocessing`, allowing them to exceed their\
+    \ current limits of single machines to multi-machine.\n\nMuch of Dask's power\
+    \ comes from the tools and libraries built on top of it, which fit into their\
+    \ parts of the data processing ecosystem (such as BlazingSQL). Your background\
+    \ and interest will naturally shape how you first view Dask, so in the following\
+    \ subsections, I'll briefly discuss how you can use Dask for different types of\
+    \ problems, as well as how it compares to some existing tools.\n\n### Big Data\n\
+    \nDask has better Python library integrations and lower overhead hep for tasks\
+    \ than many alternatives. Existing big data tools, like PySpark, have more data\
+    \ sources and optimizers (like predicate push-down) but higher overhead per task.\
+    \ Dask's lower overhead is mainly because the rest of the Python big data ecosystem\
+    \ is built primarily on top of the Java Virtual Machine (`JVM`). These tools have\
+    \ advanced features like query optimizers, but with the cost of copying data between\
+    \ the `JVM` and Python.\n\nUnlike many other traditional big data tools, Spark,\
+    \ Hadoop, etc., Dask considers local mode a first-class citizen. The traditional\
+    \ big data ecosystem focuses on using the local mode for testing, but Dask focuses\
+    \ on good performance when running on a single node.\n\nAnother significant cultural\
+    \ difference comes from packaging, with many projects in \"big data\" putting\
+    \ everything together (e.g., Spark SQL, Spark Kubernetes, etc., are released together).\
+    \ Dask takes a more modular approach, with its components following their own\
+    \ development and release cadence. Dask's approach can iterate faster, at the\
+    \ cost of occasional incompatibilities between libraries.\n\n### Data Science\n\
+    \nOne of the most popular Python libraries in the data science ecosystem is `pandas`.\
+    \ Apache Spark is one of the most popular tools for distributed data science.\
+    \ It has support for both Python and `JVM` languages. Spark's first attempt at\
+    \ DataFrames more closely resembled SQL than what you may think of as DataFrames.\
+    \ While Spark has started to integrate pandas support with the [Koalas project](https://koalas.readthedocs.io/en/latest/),\
+    \ in my opinion, Dask's support of data science library APIs is one of the best.^[1](#ch01.xhtml_idm45388143209440)\
+    \ In addition to the `pandas` APIs, Dask supports scaling `NumPy`, `scikit-learn`,\
+    \ and other data science tools.\n\n> **Note**\n> \n> Dask can be extended to support\
+    \ data types besides `NumPy` and `pandas`, and this is how GPU support is implemented\
+    \ with `cuDF`.\n\n### Parallel to Distributed Python\n\nParallel Python encompasses\
+    \ a wide variety of tools ranging from `multiprocessing` to Celery.^[2](#ch01.xhtml_idm45388142735664)\
+    \ Dask gives you the ability to specify an arbitrary graph of dependencies and\
+    \ execute them in parallel. Under the hood, this execution can be backed either\
+    \ by a single machine (with threads or processes) or distributed across multiple\
+    \ workers.\n\n> **Note**\n> \n> Many big data tools have similar low-level task\
+    \ APIs, but they are internal and not exposed for our use or protected against\
+    \ failures.\n\n#### Dask Community Libraries\n\nDask's true power comes from the\
+    \ ecosystem built around it. Different libraries are built on top of Dask, giving\
+    \ you the ability to use multiple tools in the same framework. These community\
+    \ libraries are so powerful, in part, because of the combination of low-level\
+    \ and high-level APIs that are available for more than just first-party development.\n\
+    \n##### Accelerated Python\n\nYou can accelerate Python in a few different ways,\
+    \ ranging from code generation (such as `Numba`) to libraries for special hardware\
+    \ such as NVidia's `CUDA` (and wrappers like `cuDF`), AMD's ROCm, and Intel's\
+    \ `MKL` libraries."
+  raw: '
+
+
+    ![](Images/cover.png)
+
+
+    ![](Images/cover.png)
+
+
+    # Scaling Python with Dask
+
+
+    by Holden Karau
+
+
+    Copyright © 2023 Holden Karau. All rights reserved.
+
+
+    Printed in the United States of America.
+
+
+    Published by O’Reilly Media, Inc., 1005 Gravenstein Highway North, Sebastopol,
+    CA 95472.
+
+
+    O’Reilly books may be purchased for educational, business, or sales promotional
+    use. Online editions are also available for most titles ([http://oreilly.com](http://oreilly.com)).
+    For more information, contact our corporate/institutional sales department: 800-998-9938
+    or *corporate@oreilly.com*.
+
+
+    *   Acquisitions Editor: Rebecca Novack
+
+
+    *   Development Editor: Virginia Wilson
+
+
+    *   Production Editor: Gregory Hyman
+
+
+    *   Interior Designer: David Futato
+
+
+    *   Cover Designer: Karen Montgomery
+
+
+    *   Illustrator: Kate Dullea
+
+
+    *   July 2023: First Edition
+
+
+    # Revision History for the Early Release
+
+
+    *   2022-03-09: First Release
+
+
+    See [http://oreilly.com/catalog/errata.csp?isbn=9781098119874](http://oreilly.com/catalog/errata.csp?isbn=9781098119874)
+    for release details.
+
+
+    The O’Reilly logo is a registered trademark of O’Reilly Media, Inc. *Scaling Python
+    with Dask*, the cover image, and related trade dress are trademarks of O’Reilly
+    Media, Inc.
+
+
+    The views expressed in this work are those of the author and do not represent
+    the publisher’s views. While the publisher and the author have used good faith
+    efforts to ensure that the information and instructions contained in this work
+    are accurate, the publisher and the author disclaim all responsibility for errors
+    or omissions, including without limitation responsibility for damages resulting
+    from the use of or reliance on this work. Use of the information and instructions
+    contained in this work is at your own risk. If any code samples or other technology
+    this work contains or describes is subject to open source licenses or the intellectual
+    property rights of others, it is your responsibility to ensure that your use thereof
+    complies with such licenses and/or rights.
+
+
+    978-1-098-11987-4
+
+
+    # Chapter 1\. What Is Dask?
+
+
+    Dask is a framework for parallelized computing with Python that scales from multiple
+    cores on one machine to data centers with thousands of machines. It has both low-level
+    task APIs and higher-level data-focused APIs. The low-level task APIs power Dask’s
+    integration with a wide variety of Python libraries. Having public APIs has allowed
+    an ecosystem of tools to grow around Dask for various use cases.
+
+
+    Continuum Analytics, now known as Anaconda Inc, started the open-source DARPA
+    funded [BLAZE project](https://blaze.readthedocs.io/en/latest/index.html), which
+    has evolved into Dask. Continuum has participated in developing many essential
+    libraries and even conferences in the Python data analytics space. Dask remains
+    an open-source project, with much of its development now being supported by [Coiled](https://coiled.io/).
+
+
+    Dask is unique in the distributed computing ecosystem, by integrating popular
+    data science, parallel, and scientific computing libraries. Dask’s integration
+    of different libraries allows developers to re-use much of their existing knowledge
+    at scale. You can also frequently re-use some of your code with minimal changes.
+
+
+    # Why Do You Need Dask?
+
+
+    Dask simplifies scaling analytics and ML code written in Python, allowing you
+    to handle larger and more complex data and problems. While the term “big data”
+    is perhaps less in vogue now than a few years ago, the data size of the problems
+    has not gotten smaller, and the complexity of the computation and models have
+    not gotten simpler. Dask allows you to primarily use the existing interfaces that
+    you are used to (such as pandas and multiprocessing) while going beyond the scale
+    of a single core or even a single machine.
+
+
+    ###### Note
+
+
+    On the other hand, if all your data fits in memory on a laptop, and you can finish
+    your analysis before you’ve had a chance to brew a cup of your favorite warm beverage,
+    you probably don’t need Dask yet.
+
+
+    # Where Does Dask Fit in the Ecosystem?
+
+
+    Dask provides scalability to multiple, traditionally distinct tools. It is most
+    often used to scale Python data libraries like pandas and NumPy. Dask extends
+    existing tools for scaling, such as multiprocessing, allowing them to exceed their
+    current limits of single machines to multi-machine.
+
+
+    Much of Dask’s power comes from the tools and libraries built on top of it, which
+    fit into their parts of the data processing ecosystem (such as BlazingSQL). Your
+    background and interest will naturally shape how you first view Dask, so in the
+    following subsections, I’ll briefly discuss how you can use Dask for different
+    types of problems, as well as how it compares to some existing tools.
+
+
+    ## Big Data
+
+
+    Dask has better Python library integrations and lower overhead for tasks than
+    many alternatives. Existing big data tools, like PySpark, have more data sources
+    and optimizers (like predicate push-down) but higher overhead per task. Dask’s
+    lower overhead is mainly because the rest of the Python big data ecosystem is
+    built primarily on top of the Java Virtual Machine (JVM). These tools have advanced
+    features like query optimizers, but with the cost of copying data between the
+    JVM and Python.
+
+
+    Unlike many other traditional big data tools, Spark, Hadoop, etc., Dask considers
+    local mode a first-class citizen. The traditional big data ecosystem focuses on
+    using the local mode for testing, but Dask focuses on good performance when running
+    on a single node.
+
+
+    Another significant cultural difference comes from packaging, with many projects
+    in “big data” putting everything together (e.g., Spark SQL, Spark Kubernetes,
+    etc., are released together). Dask takes a more modular approach, with its components
+    following their own development and release cadence. Dask’s approach can iterate
+    faster, at the cost of occasional incompatibilities between libraries.
+
+
+    ## Data Science
+
+
+    One of the most popular Python libraries in the data science ecosystem is `pandas`.
+    Apache Spark is one of the most popular tools for distributed data science. It
+    has support for both Python and JVM languages. Spark’s first attempt at DataFrames
+    more closely resembled SQL than what you may think of as DataFrames. While Spark
+    has started to integrate pandas support with the [Koalas project](https://koalas.readthedocs.io/en/latest/),
+    in my opinion, Dask’s support of data science library APIs is one of the best.^([1](#ch01.xhtml_idm45388143209440))
+    In addition to the pandas’ APIs, Dask supports scaling NumPy, scikit-learn, and
+    other data science tools.
+
+
+    ###### Note
+
+
+    Dask can be extended to support data types besides NumPy and pandas, and this
+    is how GPU support is implemented with cuDF.
+
+
+    ## Parallel to Distributed Python
+
+
+    Parallel Python encompasses a wide variety of tools ranging from multiprocessing
+    to Celery.^([2](#ch01.xhtml_idm45388142735664)) Dask gives you the ability to
+    specify an arbitrary graph of dependencies and execute them in parallel. Under
+    the hood, this execution can be backed either by a single machine (with threads
+    or processes) or distributed across multiple workers.
+
+
+    ###### Note
+
+
+    Many big data tools have similar low-level task APIs, but they are internal and
+    not exposed for our use or protected against failures.
+
+
+    ## Dask Community Libraries
+
+
+    Dask’s true power comes from the ecosystem built around it. Different libraries
+    are built on top of Dask, giving you the ability to use multiple tools in the
+    same framework. These community libraries are so powerful, in part, because of
+    the combination of low-level and high-level APIs that are available for more than
+    just first-party development.
+
+
+    ### Accelerated Python
+
+
+    You can accelerate Python in a few different ways, ranging from code generation
+    (such as `Numba`) to libraries for special hardware such as NVidia’s `CUDA` (and
+    wrappers like `cuDF`), AMD’s ROCm, and Intel’s `MKL` libraries.'
+  trans: " \n ![](img/cover.png)\n\n![](img/cover.png)\n\n# 使用 Dask 扩展 Python\n\n\
+    作者：Holden Karau\n\n版权所有 © 2023 Holden Karau。保留所有权利。\n\n在美国印刷出版。\n\n由 O'Reilly\
+    \ Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。\n\n\
+    O'Reilly 图书可用于教育、商业或销售推广用途。大多数图书还提供在线版本（[`oreilly.com`](http://oreilly.com)）。更多信息，请联系我们的企业/机构销售部门：800-998-9938\
+    \ 或 `corporate@oreilly.com`。\n\n- 策划编辑：Rebecca Novack\n- 开发编辑：Virginia Wilson\n\
+    - 制作编辑：Gregory Hyman\n- 内页设计：David Futato\n- 封面设计：Karen Montgomery\n- 插图：Kate\
+    \ Dullea\n- 2023 年 7 月：第一版\n\n## 早期版本修订历史\n\n- 2022-03-09：首次发布\n\n详情请参见 [`oreilly.com/catalog/errata.csp?isbn=9781098119874`](http://oreilly.com/catalog/errata.csp?isbn=9781098119874)。\n\
+    \nO'Reilly 标志是 O'Reilly Media, Inc. 的注册商标。*Scaling Python with Dask*、封面图片以及相关商业外观均为\
+    \ O'Reilly Media, Inc. 的商标。\n\n本作品中表达的观点仅代表作者个人观点，不代表出版商的观点。尽管出版商和作者已本着善意努力确保本作品中包含的信息和说明准确无误，但出版商和作者对任何错误或遗漏不承担任何责任，包括但不限于因使用或依赖本作品而造成的损害。使用本作品中包含的信息和说明的风险由您自行承担。如果本作品包含或描述的任何代码示例或其他技术受开源许可证或他人的知识产权约束，您有责任确保您的使用符合此类许可证和/或权利。\n\
+    \n978-1-098-11987-4\n\n# 第 1 章 Dask 是什么？\n\nDask 是一个用于 Python 并行计算计算的框架，可从单台机器上的多核扩展到拥有数千台机器的数据中心。它既有底层任务\
+    \ API，也有更高级别的面向数据的 API。底层任务 API 为 Dask 与各种 Python 库的集成提供了动力。拥有公开 API 使得围绕 Dask\
+    \ 的各种用例工具生态系统得以发展。\n\nContinuum Analytics，现称为 Anaconda Inc，发起了开源的 DARPA 资助的 [BLAZE\
+    \ 项目](https://blaze.readthedocs.io/en/latest/index.html)，该项目已演变为 Dask。Continuum\
+    \ 参与开发了许多 Python 数据分析领域的基本库，甚至会议。Dask 仍然是一个开源项目，其大部分开发现在由 [Coiled](https://coiled.io/)\
+    \ 支持。\n\nDask 在分布式计算生态系统中是独一无二的，因为它集成了流行的数据科学、并行和科学计算库。Dask 对不同库的集成使开发人员能够在规模上重用他们现有的大部分知识。您还可以经常重用部分代码，只需进行最少的更改。\n\
+    \n## 为什么需要 Dask？\n\nDask 简化了用 Python 编写的分析和机器学习代码的扩展，使您能够处理更大、更复杂的数据和问题。虽然\"大数据\"\
+    这个词现在可能不如几年前那么流行，但问题的数据规模并没有变小，计算和模型的复杂性也没有变得更简单。Dask 允许您主要使用您已经习惯的现有接口（例如 `pandas`\
+    \ 和 `multiprocessing`），同时超越单核甚至单台机器的规模。\n\n> **注意**\n> \n> 另一方面，如果您的所有数据都能装入笔记本电脑的内存中，并且您可以在有机会冲泡一杯您最喜欢的热饮之前完成分析，那么您可能还不需要\
+    \ Dask。\n\n## Dask 在生态系统中的定位是什么？\n\nDask 为多个传统上独立的工具提供了可扩展性。它最常用于扩展 Python 数据库，如\
+    \ `pandas` 和 `NumPy`。Dask 扩展了现有的扩展工具，如 `multiprocessing`，使它们能够超越当前单台机器的限制，扩展到多台机器。\n\
+    \nDask 的大部分威力来自于构建在其之上的工具和库，它们融入数据处理生态系统的各个部分（如 BlazingSQL）。您的背景和兴趣自然会塑造您最初如何看待\
+    \ Dask，因此在下面的子节中，我将简要讨论如何将 Dask 用于不同类型的问题，以及它与一些现有工具的比较。\n\n### 大数据\n\n与许多替代方案相比，Dask\
+    \ 具有更好的 Python 库集成和更低的任务开销。现有的大数据工具，如 PySpark，有更多的数据源和优化器（如谓词下推），但每个任务的开销更高。Dask\
+    \ 的低开销主要是因为 Python 大数据生态系统的其余部分主要构建在 Java 虚拟机（`JVM`）之上。这些工具具有查询优化器等高级功能，但代价是在\
+    \ `JVM` 和 Python 之间复制数据。\n\n与许多其他传统大数据工具（如 Spark、Hadoop 等）不同，Dask 将本地模式视为一等公民。传统大数据生态系统侧重于将本地模式用于测试，但\
+    \ Dask 侧重于在单节点上运行时具有良好的性能。\n\n另一个重要的文化差异来自打包方式，许多\"大数据\"项目将所有内容打包在一起（例如，Spark\
+    \ SQL、Spark Kubernetes 等一起发布）。Dask 采取更模块化的方法，其组件遵循各自的开发和发布节奏。Dask 的方法可以更快地迭代，但代价是库之间偶尔会出现不兼容。\n\
+    \n### 数据科学\n\n数据科学生态系统中最流行的 Python 库之一是 `pandas`。Apache Spark 是分布式数据科学中最流行的工具之一。它支持\
+    \ Python 和 `JVM` 语言。Spark 首次尝试的 DataFrame 更接近 SQL，而不是您可能认为的 DataFrame。虽然 Spark\
+    \ 已经开始通过 [Koalas 项目](https://koalas.readthedocs.io/en/latest/) 集成 pandas 支持，但在我看来，Dask\
+    \ 对数据科学库 API 的支持是最好的之一。^1 除了 `pandas` API 之外，Dask 还支持扩展 `NumPy`、`scikit-learn`\
+    \ 和其他数据科学工具。\n\n> **注意**\n> \n> Dask 可以扩展以支持 `NumPy` 和 `pandas` 之外的数据类型，GPU 支持就是通过\
+    \ `cuDF` 实现的。\n\n### 并行到分布式 Python\n\n并行 Python 涵盖了从 `multiprocessing` 到 Celery\
+    \ 的各种工具。^2 Dask 使您能够指定任意的依赖关系图并并行执行它们。在底层，这种执行可以由单台机器（使用线程或进程）支持，也可以分布在多个工作节点上。\n\
+    \n> **注意**\n> \n> 许多大数据工具都有类似的底层任务 API，但它们是内部的，不供我们使用，也没有针对故障进行保护。\n\n#### Dask\
+    \ 社区库\n\nDask 的真正威力来自于围绕它构建的生态系统。不同的库构建在 Dask 之上，使您能够在同一框架中使用多种工具。这些社区库之所以如此强大，部分原因是由于低级和高级\
+    \ API 的结合，这些 API 不仅可用于第一方开发。\n\n##### 加速 Python\n\n您可以通过几种不同的方式加速 Python，从代码生成（如\
+    \ `Numba`）到用于特殊硬件的库，如 NVidia 的 `CUDA`（以及 `cuDF` 等包装器）、AMD 的 ROCm 和 Intel 的 `MKL`\
+    \ 库。\n"
+- fmt: ' Dask itself is not a library for accelerated Python, but you can use it in
+    conjunction with accelerated Python tools. For ease of use, some community projects
+    integrate acceleration tools with Dask, such as `cuDF` and `dask-cuda`. When using
+    accelerated Python tools with Dask, you''ll need to be careful to structure your
+    code to avoid serialization errors (see [Link to Come]).
+
+
+    ### SQL engine
+
+
+    Dask itself does not have a SQL engine; however, both [dask-sql](https://dask-sql.readthedocs.io/en/latest/)
+    and [BlazingSQL](https://github.com/BlazingDB/blazingsql) use Dask to provide
+    a distributed SQL engine. `dask-sql` uses the popular Apache Calcite project,
+    which powers many other SQL engines. `BlazingSQL` extends Dask DataFrames to DataFrames
+    supporting GPU operations. `cuDF` DataFrames have a slightly different representation.
+    Apache Arrow makes it straightforward to convert a Dask DataFrame to `cuDF` and
+    vice versa.
+
+
+    > **Tip**
+
+    >
+
+    > `dask-sql` can read data from parts of the Hadoop ecosystem that Dask cannot
+    read from (e.g., Hive).
+
+
+    ### Workflow scheduling
+
+
+    As mentioned above, you can specify arbitrary graphs in Dask, and if you choose,
+    you could write your workflows using Dask itself. You can call system commands
+    and parse their results, but just because you can do something doesn''t mean it
+    will be fun or simple.
+
+
+    The household name for workflow scheduling in the big data ecosystem is Apache
+    Airflow. While Airflow has a wonderful collection of operators, making it easy
+    to express complex task types easily, it is notoriously difficult to scale. Dask
+    can be used to run [Airflow tasks](https://airflow.apache.org/docs/apache-airflow/1.10.1/howto/executor/use-dask.html).
+    Alternatively, it can be used as a backend for other task scheduling systems like
+    [Prefect](https://github.com/prefecthq/prefect). Prefect aims to bring Airflow
+    like functionality to Dask with a large pre-defined task library. Since `prefect`
+    used Dask as an execution backend from the start, it has a tighter integration
+    and lower overhead than Airflow on Dask.
+
+
+    > **Note**
+
+    >
+
+    > Few tools cover all of the same areas, with the most similar tool being Ray.
+    Dask and Ray both expose Python APIs, with underlying extensions when needed.
+    There is a [GitHub issue](https://github.com/ray-project/ray/issues/642) where
+    the creators of both systems compare their similarities and differences. From
+    a systems perspective, the biggest differences between Ray and Dask are handling
+    state, fault tolerance, and centralized vs de-centralized scheduling. Ray implements
+    more of its logic in C++, which can have performance benefits but is also more
+    difficult to read. From a user point of view, Dask has more of a data science
+    focus, and Ray emphasizes distributed state and actor support. Dask can use Ray
+    as a backend for scheduling.
+
+
+    ## What Dask Is Not
+
+
+    While Dask is many things, it is not a magic wand you wave over your code to make
+    it faster. There are places where Dask has largely compatible drop-in APIs, but
+    misusing them can result in slower execution. Dask is not a code re-writing or
+    JIT tool, instead, Dask allows you to scale these tools to run on clusters. Dask
+    focuses on Python and may not be the right tool for scaling languages not tightly
+    integrated with Python (such as Go). Dask does not have built-in catalog support
+    (e.g., Hive or Iceberg), so reading and writing data from tables stored with them
+    can pose a challenge.
+
+
+    ## Conclusion
+
+
+    Dask is one of the possible options for scaling your analytical Python code. It
+    covers various deployment options (from multiple cores on a single computer to
+    data centers). Dask takes a modular approach, compared to many other tools in
+    similar spaces, which means that taking the time to understand the ecosystem and
+    libraries around it is essential. The right choice to scale your software depends
+    on your code, the ecosystem, data consumers, and sources for your project. I hope
+    I''ve convinced you that it''s worth the time to play with Dask a bit, which you
+    do in the next chapter.
+
+
+    ---
+
+
+    # Chapter 2. Getting Started with Dask
+
+
+    I''m so happy that you''ve decided to explore whether Dask is the system for you
+    by trying it out. In this chapter, we will focus on getting started with Dask
+    in its local mode. Using this, we''ll explore a few more straightforward parallel
+    computing tasks (including everyone''s favorite, wordcount :p).
+
+
+    ## Installing Dask Locally
+
+
+    Installing Dask locally is reasonably straightforward. If you want to start running
+    on multiple machines, it''s often easier when you start with a conda environment
+    (or `virtualenv`). This lets you figure out what packages you depend on by running
+    `pip freeze` to make sure they''re on all of the workers when it''s time to scale.
+
+
+    While you can just `pip install -U dask`, I ⚠️  原文此处有脚注标记，但用户要求保留核心内容，此处保留正文 prefer
+    using a conda environment since it''s easier to match the version of Python to
+    that on my cluster, which allows me to connect my local machine to the cluster
+    directly. If you don''t have conda on your machine, [Miniforge](https://github.com/conda-forge/miniforge/releases)
+    is a good quick way to get conda installed across multiple platforms. Installing
+    Dask into a new conda environment is shown in Example 2-1.
+
+
+    **Example 2-1.**
+
+
+    ```
+
+    conda create -n dask python=3.8.6  mamba -y
+
+    conda activate dask
+
+    mamba install --yes python==3.8.6 cytoolz dask==2021.7.0 numpy pandas==1.3.0 beautifulsoup4
+    requests
+
+    ```
+
+
+    > **Note**
+
+    >
+
+    > You don''t have to install Dask locally, although you probably will want to.
+    There is a [binderhub example with dask](https://mybinder.org/v2/gh/dask/dask-examples/main?urlpath=lab)
+    as well as distributed options including [from the creators of Dask](https://cloud.coiled.io/)
+    that you can use to run Dask, as well as other providers like [Saturncloud](https://saturncloud.io/).
+    That being said I recommend having Dask installed locally even if you end up using
+    these services.
+
+
+    ## Hello Worlds
+
+
+    Now that you have Dask installed locally, it''s time to try the versions of "Hello
+    World" available through its various APIs. There are many different options for
+    starting Dask. For now, you should use `LocalCluster` as shown in Example 2-2.
+
+
+    **Example 2-2.**
+
+
+    ```python
+
+    import dask
+
+    from dask.distributed import Client
+
+    client = Client() # Here we could specify a cluster, defaults to local mode
+
+    ```
+
+
+    ### Task Hello World'
+  raw: 'Dask itself is not a library for accelerated Python, but you can use it in
+    conjunction with accelerated Python tools. For ease of use, some community projects
+    integrate acceleration tools with Dask, such as `cuDF` and `dask-cuda`. When using
+    accelerated Python tools with Dask, you’ll need to be careful to structure your
+    code to avoid serialization errors (see [Link to Come]).
+
+
+    ### SQL engine
+
+
+    Dask itself does not have a SQL engine; however, both [dask-sql](https://dask-sql.readthedocs.io/en/latest/)
+    and [BlazingSQL](https://github.com/BlazingDB/blazingsql) use Dask to provide
+    a distributed SQL engine. Dask-sql uses the popular Apache Calcite project, which
+    powers many other SQL engines. BlazingSQL extends Dask DataFrames to DataFrames
+    supporting GPU operations. cuDF DataFrames have a slightly different representation.
+    Apache Arrow makes it straightforward to convert a Dask DataFrame to cuDF and
+    vice versa.
+
+
+    ###### Tip
+
+
+    Dask-sql can read data from parts of the Hadoop ecosystem that Dask cannot read
+    from (e.g., Hive).
+
+
+    ### Workflow scheduling
+
+
+    As mentioned above, you can specify arbitrary graphs in Dask, and if you choose,
+    you could write your workflows using Dask itself. You can call system commands
+    and parse their results, but just because you can do something doesn’t mean it
+    will be fun or simple.
+
+
+    The household name^([3](#ch01.xhtml_idm45388143225264)) for workflow scheduling
+    in the big data ecosystem is Apache Airflow. While Airflow has a wonderful collection
+    of operators, making it easy to express complex task types easily, it is notoriously
+    difficult to scale ^([4](#ch01.xhtml_idm45388143224320)). Dask can be used to
+    run [Airflow tasks](https://airflow.apache.org/docs/apache-airflow/1.10.1/howto/executor/use-dask.html).
+    Alternatively, it can be used as a backend for other task scheduling systems like
+    [Prefect](https://github.com/prefecthq/prefect). Prefect aims to bring Airflow
+    like functionality to Dask with a large pre-defined task library. Since prefect
+    used Dask as an execution backend from the start, it has a tighter integration
+    and lower overhead than Airflow on Dask.
+
+
+    ###### Note
+
+
+    Few tools cover all of the same areas, with the most similar tool being Ray. Dask
+    and Ray both expose Python APIs, with underlying extensions when needed. There
+    is a [GitHub issue](https://github.com/ray-project/ray/issues/642) where the creators
+    of both systems compare their similarities and differences. From a systems perspective,
+    the biggest differences between Ray and Dask are handling state, fault tolerance,
+    and centralized vs de-centralized scheduling. Ray implements more of its logic
+    in C++, which can have performance benefits but is also more difficult to read.
+    From a user point of view, Dask has more of a data science focus, and Ray emphasizes
+    distributed state and actor support. Dask can use Ray as a backend for scheduling.^([5](#ch01.xhtml_idm45388143218000))
+
+
+    # What Dask Is Not
+
+
+    While Dask is many things, it is not a magic wand you wave over your code to make
+    it faster. There are places where Dask has largely compatible drop-in APIs, but
+    misusing them can result in slower execution. Dask is not a code re-writing or
+    JIT tool, instead, Dask allows you to scale these tools to run on clusters. Dask
+    focuses on Python and may not be the right tool for scaling languages not tightly
+    integrated with Python (such as Go). Dask does not have built-in catalog support
+    (e.g., Hive or Iceberg), so reading and writing data from tables stored with them
+    can pose a challenge.
+
+
+    # Conclusion
+
+
+    Dask is one of the possible options for scaling your analytical Python code. It
+    covers various deployment options (from multiple cores on a single computer to
+    data centers). Dask takes a modular approach, compared to many other tools in
+    similar spaces, which means that taking the time to understand the ecosystem and
+    libraries around it is essential. The right choice to scale your software depends
+    on your code, the ecosystem, data consumers, and sources for your project. I hope
+    I’ve convinced you that it’s worth the time to play with Dask a bit, which you
+    do in the next chapter.
+
+
+    ^([1](#ch01.xhtml_idm45388143209440-marker)) Of course opinions vary, e.g., [*https://tomaspeluritis.medium.com/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c*](https://tomaspeluritis.medium.com/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c)
+    versus [*https://databricks.com/blog/2021/04/07/benchmark-koalas-pyspark-and-dask.html*](https://databricks.com/blog/2021/04/07/benchmark-koalas-pyspark-and-dask.html)
+    versus [*https://coiled.io/blog/dask-as-a-spark-replacement/*](https://coiled.io/blog/dask-as-a-spark-replacement/).
+
+
+    ^([2](#ch01.xhtml_idm45388142735664-marker)) Celery is an asynchronous task queue
+    which also splits up and distributes work but is at a lower level than Dask and
+    does not have the same high-level conveniences as Dask.
+
+
+    ^([3](#ch01.xhtml_idm45388143225264-marker)) Assuming a fairly nerdy household.
+
+
+    ^([4](#ch01.xhtml_idm45388143224320-marker)) With one thousand tasks per hour
+    taking substantial tuning and manual consideration; see [*https://medium.com/@keozchan/scaling-airflow-to-1000-tasks-hour-aac3207b26ec*](https://medium.com/@keozchan/scaling-airflow-to-1000-tasks-hour-aac3207b26ec)
+
+
+    ^([5](#ch01.xhtml_idm45388143218000-marker)) Or flipping the perspective, Ray
+    is capable of using Dask to provide data science functionality.
+
+
+    # Chapter 2\. Getting Started with Dask
+
+
+    I’m so happy that you’ve decided to explore whether Dask is the system for you
+    by trying it out. In this chapter, we will focus on getting started with Dask
+    in its local mode. Using this, we’ll explore a few more straightforward parallel
+    computing tasks (including everyone’s favorite, wordcount :p).
+
+
+    # Installing Dask Locally
+
+
+    Installing Dask locally is reasonably straightforward. If you want to start running
+    on multiple machines, it’s often easier when you start with a conda environment
+    (or virtualenv). This lets you figure out what packages you depend on by running
+    `pip freeze` to make sure they’re on all of the workers when it’s time to scale.
+
+
+    While you can just `pip install -U dask`, I prefer using a conda environment since
+    it’s easier to match the version of Python to that on my cluster, which allows
+    me to connect my local machine to the cluster directly.^([1](#ch02.xhtml_idm45388143451136))
+    If you don’t have conda on your machine, [Miniforge](https://github.com/conda-forge/miniforge/releases)
+    is a good quick way to get conda installed across multiple platforms. Installing
+    Dask into a new conda environment is shown in [Example 2-1](#ch02.xhtml_install_conda_env_with_dask).
+
+
+    ##### Example 2-1\.
+
+
+    ```
+
+    conda create -n dask python=3.8.6  mamba -y
+
+    conda activate dask
+
+    mamba install --yes python==3.8.6 cytoolz dask==2021.7.0 numpy pandas==1.3.0 beautifulsoup4
+    requests
+
+    ```
+
+
+    ###### Note
+
+
+    You don’t have to install Dask locally, although you probably will want to. There
+    is a [binderhub example with dask](https://mybinder.org/v2/gh/dask/dask-examples/main?urlpath=lab)
+    as well as distributed options including [from the creators of Dask](https://cloud.coiled.io/)
+    that you can use to run Dask, as well as other providers like [Saturncloud](https://saturncloud.io/).
+    That being said I recommend having Dask installed locally even if you end up using
+    these services.
+
+
+    # Hello Worlds
+
+
+    Now that you have Dask installed locally, it’s time to try the versions of “Hello
+    World” available through its various APIs. There are many different options for
+    starting Dask. For now, you should use LocalCluster as shown in [Example 2-2](#ch02.xhtml_make_dask_client).
+
+
+    ##### Example 2-2\.
+
+
+    ```
+
+    import dask
+
+    from dask.distributed import Client
+
+    client = Client() # Here we could specify a cluster, defaults to local mode
+
+    ```
+
+
+    ## Task Hello World'
+  trans: " \n Dask 本身并非用于 Python 加速的库，但你可以将其与 Python 加速工具结合使用。为了便于使用，一些社区项目将加速工具与\
+    \ Dask 集成，例如 `cuDF` 和 `dask-cuda`。在使用加速 Python 工具与 Dask 配合时，你需要注意代码的结构，以避免序列化错误（参见\
+    \ [Link to Come]）。\n\n### SQL 引擎\n\nDask 本身没有 SQL 引擎；不过，[dask-sql](https://dask-sql.readthedocs.io/en/latest/)\
+    \ 和 [BlazingSQL](https://github.com/BlazingDB/blazingsql) 都使用 Dask 来提供分布式 SQL\
+    \ 引擎。`dask-sql` 使用了广受欢迎的 Apache Calcite 项目，该项目为许多其他 SQL 引擎提供支持。`BlazingSQL` 将\
+    \ Dask DataFrame 扩展为支持 GPU 操作的 DataFrame。`cuDF` DataFrame 具有稍有不同的表示形式。Apache Arrow\
+    \ 使得 Dask DataFrame 与 `cuDF` 之间的转换变得简单直接。\n\n> **提示**\n>\n> `dask-sql` 可以从 Hadoop\
+    \ 生态系统的某些部分读取数据，而 Dask 无法直接读取这些数据（例如，Hive）。\n\n### 工作流调度\n\n如上所述，你可以在 Dask 中指定任意图，如果你愿意，也可以使用\
+    \ Dask 本身来编写工作流。你可以调用系统命令并解析其结果，但仅仅因为你能做某事，并不意味着它会变得有趣或简单。\n\n大数据生态系统中工作流调度的家喻户晓的名字是\
+    \ Apache Airflow。虽然 Airflow 拥有出色的算子集合，使得表达复杂任务类型变得容易，但它以难以扩展而臭名昭著。Dask 可以用于运行\
+    \ [Airflow 任务](https://airflow.apache.org/docs/apache-airflow/1.10.1/howto/executor/use-dask.html)。或者，它可以作为其他任务调度系统（如\
+    \ [Prefect](https://github.com/prefecthq/prefect)）的后端。Prefect 旨在为 Dask 带来类似 Airflow\
+    \ 的功能，并拥有庞大的预定义任务库。由于 ` Dask 作为执行后端，因此与 Airflow on Dask 相比，它具有更紧密的集成和更低的开销。\n\n\
+    > **注意**\n>\n> 很少有工具涵盖所有相同的领域，其中最相似的工具是 Ray。Dask 和 Ray 都提供 Python API，并在需要时提供底层扩展。有一个\
+    \ [thorny issue](https://github.com/ray-project/ray/issues/642)，两个系统的创建者在其中比较了它们的异同。从系统角度来看，Ray\
+    \ 和 Dask 之间最大的区别在于状态处理、容错能力以及集中式与分散式调度。Ray 用 C++ 实现了更多的逻辑，这可以带来性能优势，但也更难阅读。从用户角度来看，Dask\
+    \ 更侧重于数据科学，而 Ray 强调分布式状态和 actor 支持。Dask 可以使用 Ray 作为调度后端。\n\n## Dask 不是什麼\n\n虽然\
+    \ Dask 功能众多，但它不是一根魔杖，挥一挥就能让你的代码变快。在某些地方，Dask 提供了基本兼容的即插即用 API，但误用它们可能导致执行速度更慢。Dask\
+    \ 不是代码重写或 JIT 工具，相反，Dask 允许你将这些工具扩展到集群上运行。Dask 专注于 Python，对于扩展与 Python 集成不紧密的语言（如\
+    \ Go）可能不是合适的工具。Dask 没有内置的目录支持（例如，Hive 或 Iceberg），因此从存储在其中的表读取和写入数据可能会带来挑战。\n\n\
+    ## 结论\n\nDask 是扩展分析型 Python 代码的选项之一。它涵盖了各种部署选项（从单台计算机上的多个核心到数据中心）。与许多类似领域的其他工具相比，Dask\
+    \ 采用模块化方法，这意味着花时间了解其周围的生态系统和库至关重要。扩展软件的正确选择取决于你的代码、生态系统、数据消费者以及项目的数据源。我希望我已经说服你值得花点时间尝试一下\
+    \ Dask，这将在下一章中进行。\n\n---\n\n# 第 2 章 Dask 入门\n\n我很高兴你决定通过尝试来探索 Dask 是否适合你。在本章中，我们将重点介绍如何在本地模式下开始使用\
+    \ Dask。利用这一点，我们将探索一些更直接的并行计算任务（包括大家最喜欢的 wordcount :p）。\n\n## 本地安装 Dask\n\n本地安装\
+    \ Dask 相当简单。如果你想开始在多台机器上运行，通常从 conda 环境（或 `virtualenv`）开始会更容易。这让你可以通过运行 `pip freeze`\
+    \ 来找出你依赖的软件包，以便在扩展时确保它们都在所有工作节点上。\n\n虽然你可以直接 `pip install -U dask`，但我 ⚠️  原文此处有脚注标记，但用户要求保留核心内容，此处保留正文\
+    \ 更喜欢使用 conda 环境，因为这样可以更容易地将 Python 版本与集群上的版本匹配，从而允许我直接将本地机器连接到集群。如果你的机器上没有 conda，[Miniforge](https://github.com/conda-forge/miniforge/releases)\
+    \ 是在多个平台上快速安装 conda 的好方法。示例 2-1 展示了如何在新的 conda 环境中安装 Dask。\n\n**示例 2-1.**\n\n\
+    ```\nconda create -n dask python=3.8.6  mamba -y\nconda activate dask\nmamba install\
+    \ --yes python==3.8.6 cytoolz dask==2021.7.0 numpy pandas==1.3.0 beautifulsoup4\
+    \ requests\n```\n\n> **注意**\n>\n> 你不必在本地安装 Dask，尽管你可能会想要这样做。有一个 [binderhub 示例\
+    \ with dask](https://mybinder.org/v2/gh/dask/dask-examples/main?urlpath=lab)，以及分布式选项，包括\
+    \ [来自 Dask 的创建者](https://cloud.coiled.io/)，你可以用来运行 Dask，还有其他提供商如 [Saturncloud](https://saturncloud.io/)。也就是说，即使你最终使用这些服务，我也建议在本地安装\
+    \ Dask。\n\n## Hello Worlds\n\n现在你已经本地安装了 Dask，是时候尝试通过各种 API 提供的 \"Hello World\"\
+    \ 版本了。启动 Dask 有许多不同的选项。目前，你应该使用 `LocalCluster`，如示例 2-2 所示。\n\n**示例 2-2.**\n\n\
+    ```python\nimport dask\nfrom dask.distributed import Client\nclient = Client()\
+    \ # 这里我们可以指定集群，默认为本地模式\n```\n\n### 任务 Hello World\n"
+- fmt: " One of the core building blocks of Dask is `dask.delayed`, which allows you\
+    \ to run functions in parallel and optionally distributed. When you wrap a function\
+    \ with `dask.delayed` and call it with `dask.submit`, you get back a \"delayed\"\
+    \ object representing the desired computation. Dask is lazy, so it does not begin\
+    \ computing the delayed function until needed. You can turn the Delayed into a\
+    \ future, which represents the task and it's value with `dask.submit`. You can\
+    \ use `dask.compute` to get the value of this (or multiple) delayed objects or\
+    \ futures.\n\n### Sleepy task\n\nWhile artificial, an easy way to see the difference\
+    \ is by writing an intentionally slow function, like `slow_task` which calls sleep.\
+    \ Then you can compare the performance of Dask by mapping the function over a\
+    \ few elements with and without `dask.delayed` as shown below:\n\n```\nimport\
+    \ timeit\n\ndef slow_task(x):\n    import time\n    time.sleep(2) # Do something\
+    \ sciency/business\n    return x\n\n升things = range(10)\n\nvery_slow_result =\
+    \ map(slow_task, things)\nslowish_result = map(dask.delayed(slow_task), things)\n\
+    \nslow_time = timeit.timeit(lambda: list(very_slow_result), number=1)\nfast_time\
+    \ = timeit.timeit(lambda: list(dask.compute(*slowish_result)), number=1)\nprint(\"\
+    In sequence {}, in parallel {}\".format(slow_time, fast_time))\n```\n\nWhen I\
+    \ run the above example, I get `In sequence 20.01662155520171, in parallel 6.259156636893749`,\
+    \ which shows that Dask can run some of the tasks in parallel, but not all of\
+    \ them.^([2](#ch02.xhtml_idm45388135688704))\n\n### Nested tasks\n\nOne of the\
+    \ neat things about `dask.delayed` is that you can launch tasks inside of other\
+    \ tasks.^([3](#ch02.xhtml_idm45388135525552)) A straightforward real-world example\
+    \ of this is with a web crawler, where, when you visit a webpage, you want to\
+    \ fetch all of the links from that page.\n\n```\n@dask.delayed\ndef crawl(url,\
+    \ depth=0, maxdepth=1, maxlinks=4):\n    links = []\n    link_futures = []\n \
+    \   try:\n        import requests\n        from bs4 import BeautifulSoup\n   \
+    \     f = requests.get(url)\n        links += [(url, f.text)]\n        if (depth\
+    \ > maxdepth):\n            return links # base case\n        soup = BeautifulSoup(f.text,\
+    \ 'html.parser')\n        c = 0\n        for link in soup.find_all('a'):\n   \
+    \         if \"href\" in link:\n                c = c + 1\n                link_futures\
+    \ += crawl(link[\"href\"], depth=(depth+1), maxdepth=maxdepth)\n             \
+    \   # Don't branch too much were still in local mode and the web is big\n    \
+    \            if c > maxlinks:\n                    break\n        for r in dask.compute(link_futures):\n\
+    \            links += r\n        return links\n    except requests.exceptions.InvalidSchema:\n\
+    \        return [] # Skip non-web links\n\ndask.compute(crawl(\"http://holdenkarau.com/\"\
+    ))\n```\n\n## Distributed Collections\n\nIn addition to the low-level task APIs,\
+    \ Dask also has distributed collections. These collections enable you to work\
+    \ with data that would be too large to fit on a single machine and naturally distribute\
+    \ work on it. Dask has both an unordered collection called \"bag\", and an ordered\
+    \ collection called \"array.\" Dask array aims to implement some of the `ndarray`\
+    \ interface, whereas bag focuses more on functional programming (e.g., things\
+    \ like `map` and `filter`). You can load Dask collections from files, take local\
+    \ collections and distribute them, or take the results of `dask.delayed` tasks\
+    \ and turn them into a collection.\n\n### Dask Arrays\n\nDask Arrays allow you\
+    \ to go beyond what can fit in memory, or even on disk, of a single computer.\
+    \ Many of the standard numpy operations are supported out of the box, including\
+    \ aggregates like average and standard deviation. The `from_array` function in\
+    \ Dask Array converts a local array-like collection into a distributed collection,\
+    \ [???](#ch02.xhtml_ex_dask_array) shows how to create a distributed array from\
+    \ a local one and then compute the average.\n\n```\nimport dask.array as da\n\
+    distributed_array = da.from_array(list(range(0, 1000)))\navg = dask.compute(da.average(distributed_array))\n\
+    ```\n\nAs with all distributed collections, what is expensive on a Dask Array\
+    \ is not the same as what is expensive on a local array. In the next chapter you'll\
+    \ learn a bit more about how Dask Arrays are implemented, and hopefully gain a\
+    \ better intuition around their performance.\n\nCreating a distributed collection\
+    \ from a local collection has the limit that the initial collection has to be\
+    \ able to fit on a single computer. You might ask yourself \"why bother?\", and\
+    \ there are still several benefits. Some of these are parallel operations, another\
+    \ is joining with a smaller collection with a larger collection, and a small collection\
+    \ that becomes big, like crawling the web. I'll cover loading larger collections\
+    \ into Dask in later chapters.\n\n### D JCask Bag and a word count\n\nDask Bag\
+    \ implements more of the functional programming interfaces than Dask Array. The\
+    \ \"hello world\" of big data is wordcount, which is easier to implement with\
+    \ functional programming interfaces. Since you've already made a crawler function,\
+    \ you can turn its output into a Dask bag using the `from_delayed` function in\
+    \ [???](#ch02.xhtml_make_bag_of_crawler).\n\n```\nimport dask.bag as db\ngithubs\
+    \ = [\"https://github.com/scalingpythonml/scalingpythonml\", \"https://github.com/dask/distributed\"\
+    ]\ninitial_bag = db.from_delayed(map(crawl, githubs))\n```\n\nNow that you have\
+    \ a Dask bag collection, you can build everyone's favorite \"word count\" example\
+    \ on top of it. The first step is turning your bag of text into a bag of words,\
+    \ which you do by using `map` [???](#ch02.xhtml_make_a_bag_of_words). Once you\
+    \ have the bag of words, you can either use Dask's built-in `frequency` method\
+    \ [???](#ch02.xhtml_wc_freq) or write your own `frequency` method using functional\
+    \ transformations [???](#ch02.xhtml_wc_func).\n\n```\nwords_bag = initial_bag.map(lambda\
+    \ url_contents: url_contents[1].split(\" \")).flatten()\n```\n\n```\ndask.compute(words_bag.frequencies())\n\
+    ```\n\n```\ndef make_word_tuple(w):\n    return (w, 1)\n\ndef get_word(word_count):\n\
+    \    return word_count[0]\n\ndef sum_word_counts(wc1, wc2):\n    return (wc1[0],\
+    \ wc1[1] + wc2[1])\n\nword_count = words_bag.map(make_word_tuple).foldby(get_word,\
+    \ sum_word_counts)\n```\n\nOn Dask bags, `foldby`, `frequency`, and many other\
+    \ reductions return a single partition bag, meaning the data after reduction needs\
+    \ to fit in a single computer. Dask DataFrames handle reductions differently and\
+    \ don't have that same restriction.\n\n## Amplifier: Dask DataFrame (Pandas /\
+    \ What People Wish Big Data Was)\n\nPandas is one of the most popular Python data\
+    \ libraries and Dask has a DataFrame library that implements much of the pandas\
+    \ API. Thanks to Python's duck-typing, you can often use Dask's distributed DataFrame\
+    \ library in place of pandas. Not all of the API will work exactly the same, and\
+    \ some parts are not implemented, so be sure you have good test coverage.\n\n\
+    **Warning**\n\nYour intuition around what's slow and fast with pandas does not\
+    \ carry over. We will explore this more in the [Link to Come].\n\nTo illustrate\
+    \ how you can use Dask DataFrame, we'll re-work the wordcount example from the\
+    \ previous section to use Dask's DataFrame. As with Dask's other collections,\
+    \ you can create Dask Dataframes from local collections, futures, or distributed\
+    \ files. Since you already made a crawler function, you can turn its output into\
+    \ a Dask bag using the `from_delayed` function in [???](#ch02.xhtml_make_bag_of_crawler)\
+    \ as we did before. Instead of using `map`, and `foldby`, you can use pandas APIs\
+    \ like `explode` and `value_counts` as shown in [???](#ch02.xhtml_wc_dataframe)."
+  raw: "One of the core building blocks of Dask is `dask.delayed`, which allows you\
+    \ to run functions in parallel and optionally distributed. When you wrap a function\
+    \ with `dask.delayed` and call it with dask.submit, you get back a “delayed” object\
+    \ representing the desired computation. Dask is lazy, so it does not begin computing\
+    \ the delayed function until needed. You can turn the Delayed into a future, which\
+    \ represents the task and it’s value with `dask.submit`. You can use `dask.compute`\
+    \ to get the value of this (or multiple) delayed objects or futures.\n\n### Sleepy\
+    \ task\n\nWhile artificial, an easy way to see the difference is by writing an\
+    \ intentionally slow function, like `slow_task` which calls sleep. Then you can\
+    \ compare the performance of Dask by mapping the function over a few elements\
+    \ with and without `dask.delayed` as shown below:\n\n```\nimport timeit\n\ndef\
+    \ slow_task(x):\n    import time\n    time.sleep(2) # Do something sciency/business\n\
+    \    return x\n\nthings = range(10)\n\nvery_slow_result = map(slow_task, things)\n\
+    slowish_result = map(dask.delayed(slow_task), things)\n\nslow_time = timeit.timeit(lambda:\
+    \ list(very_slow_result), number=1)\nfast_time = timeit.timeit(lambda: list(dask.compute(*slowish_result)),\
+    \ number=1)\nprint(\"In sequence {}, in parallel {}\".format(slow_time, fast_time))\n\
+    ```\n\nWhen I run the above example, I get `In sequence 20.01662155520171, in\
+    \ parallel 6.259156636893749`, which shows that Dask can run some of the tasks\
+    \ in parallel, but not all of them.^([2](#ch02.xhtml_idm45388135688704))\n\n###\
+    \ Nested tasks\n\nOne of the neat things about `dask.delayed` is that you can\
+    \ launch tasks inside of other tasks.^([3](#ch02.xhtml_idm45388135525552)) A straightforward\
+    \ real-world example of this is with a web crawler, where, when you visit a webpage,\
+    \ you want to fetch all of the links from that page.\n\n```\n@dask.delayed\ndef\
+    \ crawl(url, depth=0, maxdepth=1, maxlinks=4):\n    links = []\n    link_futures\
+    \ = []\n    try:\n        import requests\n        from bs4 import BeautifulSoup\n\
+    \        f = requests.get(url)\n        links += [(url, f.text)]\n        if (depth\
+    \ > maxdepth):\n            return links # base case\n        soup = BeautifulSoup(f.text,\
+    \ 'html.parser')\n        c = 0\n        for link in soup.find_all('a'):\n   \
+    \         if \"href\" in link:\n                c = c + 1\n                link_futures\
+    \ += crawl(link[\"href\"], depth=(depth+1), maxdepth=maxdepth)\n             \
+    \   # Don't branch too much were still in local mode and the web is big\n    \
+    \            if c > maxlinks:\n                    break\n        for r in dask.compute(link_futures):\n\
+    \            links += r\n        return links\n    except requests.exceptions.InvalidSchema:\n\
+    \        return [] # Skip non-web links\n\ndask.compute(crawl(\"http://holdenkarau.com/\"\
+    ))\n```\n\n## Distributed Collections\n\nIn addition to the low-level task APIs,\
+    \ Dask also has distributed collections. These collections enable you to work\
+    \ with data that would be too large to fit on a single machine and naturally distribute\
+    \ work on it. Dask has both an unordered collection called “bag”, and an ordered\
+    \ collection called “array.” Dask array aims to implement some of the ndarray\
+    \ interface, whereas bag focuses more on functional programming (e.g., things\
+    \ like `map` and `filter`). You can load Dask collections from files, take local\
+    \ collections and distribute them, or take the results of dask.delayed tasks and\
+    \ turn them into a collection.\n\n### Dask Arrays\n\nDask Arrays allow you to\
+    \ go beyond what can fit in memory, or even on disk, of a single computer. Many\
+    \ of the standard numpy operations are supported out of the box, including aggregates\
+    \ like average and standard deviation. The `from_array` function in Dask Array\
+    \ converts a local array-like collection into a distributed collection, [???](#ch02.xhtml_ex_dask_array)\
+    \ shows how to create a distributed array from a local one and then compute the\
+    \ average.\n\n```\nimport dask.array as da\ndistributed_array = da.from_array(list(range(0,\
+    \ 1000)))\navg = dask.compute(da.average(distributed_array))\n```\n\nAs with all\
+    \ distributed collections, what is expensive on a Dask Array is not the same as\
+    \ what is expensive on a local array. In the next chapter you’ll learn a bit more\
+    \ about how Dask Arrays are implemented, and hopefully gain a better intuition\
+    \ around their performance.\n\nCreating a distributed collection from a local\
+    \ collection has the limit that the initial collection has to be able to fit on\
+    \ a single computer. You might ask yourself “why bother?”, and there are still\
+    \ several benefits. Some of these are parallel operations, another is joining\
+    \ with a smaller collection with a larger collection, and a small collection that\
+    \ becomes big, like crawling the web. I’ll cover loading larger collections into\
+    \ Dask in later chapters.\n\n### Dask Bag and a word count\n\nDask Bag implements\
+    \ more of the functional programming interfaces than Dask Array. The “hello world”\
+    \ of big data is wordcount, which is easier to implement with functional programming\
+    \ interfaces. Since you’ve already made a crawler function, you can turn its output\
+    \ into a Dask bag using the `from_delayed` function in [???](#ch02.xhtml_make_bag_of_crawler).\n\
+    \n```\nimport dask.bag as db\ngithubs = [\"https://github.com/scalingpythonml/scalingpythonml\"\
+    , \"https://github.com/dask/distributed\"]\ninitial_bag = db.from_delayed(map(crawl,\
+    \ githubs))\n```\n\nNow that you have a Dask bag collection, you can build everyone’s\
+    \ favorite “word count” example on top of it. The first step is turning your bag\
+    \ of text into a bag of words, which you do by using `map` [???](#ch02.xhtml_make_a_bag_of_words).\
+    \ Once you have the bag of words, you can either use Dask’s built-in `frequency`\
+    \ method [???](#ch02.xhtml_wc_freq) or write your own `frequency` method using\
+    \ functional transformations [???](#ch02.xhtml_wc_func).\n\n```\nwords_bag = initial_bag.map(lambda\
+    \ url_contents: url_contents[1].split(\" \")).flatten()\n```\n\n```\ndask.compute(words_bag.frequencies())\n\
+    ```\n\n```\ndef make_word_tuple(w):\n    return (w, 1)\n\ndef get_word(word_count):\n\
+    \    return word_count[0]\n\ndef sum_word_counts(wc1, wc2):\n    return (wc1[0],\
+    \ wc1[1] + wc2[1])\n\nword_count = words_bag.map(make_word_tuple).foldby(get_word,\
+    \ sum_word_counts)\n```\n\nOn Dask bags, `foldby`, `frequency`, and many other\
+    \ reductions return a single partition bag, meaning the data after reduction needs\
+    \ to fit in a single computer. Dask DataFrames handle reductions differently and\
+    \ don’t have that same restriction.\n\n## Dask DataFrame (Pandas / What People\
+    \ Wish Big Data Was)\n\nPandas is one of the most popular Python data libraries\
+    \ and Dask has a DataFrame library that implements much of the pandas API. Thanks\
+    \ to Python’s duck-typing, you can often use Dask’s distributed DataFrame library\
+    \ in place of pandas. Not all of the API will work exactly the same, and some\
+    \ parts are not implemented, so be sure you have good test coverage.\n\n######\
+    \ Warning\n\nYour intuition around what’s slow and fast with pandas does not carry\
+    \ over. We will explore this more in the [Link to Come].\n\nTo illustrate how\
+    \ you can use Dask DataFrame, we’ll re-work the wordcount example from the previous\
+    \ section to use Dask’s DataFrame. As with Dask’s other collections, you can create\
+    \ Dask Dataframes from local collections, futures, or distributed files. Since\
+    \ you already made a crawler function, you can turn its output into a Dask bag\
+    \ using the `from_delayed` function in [???](#ch02.xhtml_make_bag_of_crawler)\
+    \ as we did before. Instead of using `map`, and `foldby`, you can use pandas APIs\
+    \ like `explode` and `value_counts` as shown in [???](#ch02.xhtml_wc_dataframe)."
+  trans: " \nDask 的核心构建块之一是 `dask.delayed`，它允许你以并行且可选分布式的方式运行函数。当你用 `dask.delayed`\
+    \ 包装一个函数并用 `dask.submit` 调用它时，你会得到一个\"延迟\"对象，代表期望 computation。Dask 是惰性求值的，因此它不会开始计算延迟函数，直到需要时才会执行。你可以将\
+    \ Delayed 转换为 future，它代表任务及其值，通过 `dask.submit` 实现。你可以使用 `dask.compute` 来获取这个（或多个）延迟对象或\
+    \ futures 的值。\n\n### 睡眠任务\n\n虽然这是人为设计的例子，但一个简单的方法是编写一个故意放慢的函数，比如调用 sleep 的 `slow_task`。然后你可以通过将函数映射到几个元素上，比较使用和不使用\
+    \ `dask.delayed` 时 Dask 的性能，如下所示：\n\n```\nimport timeit\n\ndef slow_task(x):\n\
+    \    import time\n    time.sleep(2) # Do something sciency/business\n    return\
+    \ x\n\nthings = range(10)\n\nvery_slow_result = map(slow_task, things)\nslowish_result\
+    \ = map(dask.delayed(slow_task), things)\n\nslow_time = timeit.timeit(lambda:\
+    \ list(very_slow_result), number=1)\nfast_time = timeit.timeit(lambda: list(dask.compute(*slowish_result)),\
+    \ number=1)\nprint(\"In sequence {}, in parallel {}\".format(slow_time, fast_time))\n\
+    ```\n\n当我运行上面的例子时，我得到 `In sequence 20.01662155520171, in parallel 6.259156636893749`，这表明\
+    \ Dask 可以并行运行一些任务，但不是所有任务。^(2)\n\n### 嵌套任务\n\n`dask.delayed` 的一个巧妙之处是，你可以在其他任务内部启动任务。^(3)\
+    \ 一个直观的真实世界例子是网络爬虫，当你访问一个网页时，你想获取该页面上的所有链接。\n\n```\n@dask.delayed\ndef crawl(url,\
+    \ depth=0, maxdepth=1, maxlinks=4):\n    links = []\n    link_futures = []\n \
+    \   try:\n        import requests\n        from bs4 import BeautifulSoup\n   \
+    \     f = requests.get(url)\n        links += [(url, f.text)]\n        if (depth\
+    \ > maxdepth):\n            return links # base case\n        soup = BeautifulSoup(f.text,\
+    \ 'html.parser')\n        c = 0\n        for link in soup.find_all('a'):\n   \
+    \         if \"href\" in link:\n                c = c + 1\n                link_futures\
+    \ += crawl(link[\"href\"], depth=(depth+1), maxdepth=maxdepth)\n             \
+    \   # Don't branch too much were still in local mode and the web is big\n    \
+    \            if c > maxlinks:\n                    break\n        for r in dask.compute(link_futures):\n\
+    \            links += r\n        return links\n    except requests.exceptions.InvalidSchema:\n\
+    \        return [] # Skip non-web links\n\ndask.compute(crawl(\"http://holdenkarau.com/\"\
+    ))\n```\n\n## 分布式集合\n\n除了底层任务 API 之外，Dask 还有分布式集合。这些集合使你能够处理太大而无法放入单台机器的数据，并自然地在其上进行分布式工作。Dask\
+    \ 有一个无序集合称为\"bag\"，以及一个有序集合称为\"array\"。Dask array 旨在实现部分 `ndarray` 接口，而 bag 更侧重于函数式编程（例如，`map`\
+    \ 和 `filter` 之类的操作）。你可以从文件加载 Dask 集合，获取本地集合并将其分布式化，或者获取 `dask.delayed` 任务的结果并将其转换为集合。\n\
+    \n### Dask 数组\n\nDask 数组允许你超越单台计算机的内存甚至磁盘容量。许多标准的 numpy 操作开箱即用，包括平均值和标准差等聚合操作。Dask\
+    \ Array 中的 `from_array` 函数将本地类数组集合转换为分布式集合，??? 展示了如何从本地数组创建分布式数组，然后计算平均值。\n\n\
+    ```\nimport dask.array as da\ndistributed_array = da.from_array(list(range(0,\
+    \ 1000)))\navg = dask.compute(da.average(distributed_array))\n```\n\n与所有分布式集合一样，Dask\
+    \ 数组中昂贵的操作与本地数组中昂贵的操作不同。在下一章中，你将了解更多关于 Dask 数组的实现方式，并有望更好地理解它们的性能。\n\n从本地集合创建分布式集合有一个限制，即初始集合必须能够放入单台计算机。你可能会问自己\"\
+    何必呢？\"，但仍然有几个好处。其中一些是并行操作，另一个是与较小的集合与较大的集合进行连接，以及从小变大的集合，比如爬取网页。我将在后面的章节中介绍如何将更大的集合加载到\
+    \ Dask 中。\n\n### Dask Bag 和词频统计\n\nDask Bag 实现的函数式编程接口比 Dask Array 更多。大数据的\"hello\
+    \ world\"是词频统计，这更容易用函数式编程接口实现。既然你已经创建了爬虫函数，你可以使用 ??? 中的 `from_delayed` 函数将其输出转换为\
+    \ Dask bag。\n\n```\nimport dask.bag as db\ngithubs = [\"https://github.com/scalingpythonml/scalingpythonml\"\
+    , \"https://github.com/dask/distributed\"]\ninitial_bag = db.from_delayed(map(crawl,\
+    \ githubs))\n```\n\n现在你有了 Dask bag 集合，你可以在其上构建大家最喜欢的\"词频统计\"示例。第一步是将你的文本 bag 转换为单词\
+    \ bag，你可以通过使用 `map` ??? 来实现。一旦你有了单词 bag，你可以使用 Dask 内置的 `frequency` 方法 ???，或者使用函数式转换编写自己的\
+    \ `frequency` 方法 ???。\n\n```\nwords_bag = initial_bag.map(lambda url_contents:\
+    \ url_contents[1].split(\" \")).flatten()\n```\n\n```\ndask.compute(words_bag.frequencies())\n\
+    ```\n\n```\ndef make_word_tuple(w):\n    return (w, 1)\n\ndef get_word(word_count):\n\
+    \    return word_count[0]\n\ndef sum_word_counts(wc1, wc2):\n    return (wc1[0],\
+    \ wc1[1] + wc2[1])\n\nword_count = words_bag.map(make_word_tuple).foldby(get_word,\
+    \ sum_word_counts)\n```\n\n在 Dask bag 上，`foldby`、`frequency` 和许多其他归约操作返回单个分区的\
+    \ bag，意味着归约后的数据需要放入单台计算机。Dask DataFrame 以不同的方式处理归约，没有同样的限制。\n\n## 放大器：Dask DataFrame（Pandas\
+    \ / 人们希望大数据成为的样子）\n\nPandas 是最流行的 Python 数据库之一，Dask 有一个 DataFrame 库，实现了大部分 pandas\
+    \ API。得益于 Python 的鸭子类型，你通常可以用 Dask 的分布式 DataFrame 库替代 pandas。并非所有 API 都能完全同样工作，有些部分尚未实现，因此请确保你有良好的测试覆盖率。\n\
+    \n**警告**\n\n你对 pandas 中什么慢什么快的直觉并不能直接套用。我们将在 [Link to Come] 中进一步探讨这一点。\n\n为了说明如何使用\
+    \ Dask DataFrame，我们将重新处理上一节中的词频统计示例，以使用 Dask 的 DataFrame。与 Dask 的其他集合一样，你可以从本地集合、futures\
+    \ 或分布式文件创建 Dask DataFrame。既然你已经创建了爬虫函数，你可以像之前一样，使用 ??? 中的 `from_delayed` 函数将其输出转换为\
+    \ Dask bag。你可以使用 pandas API 如 `explode` 和 `value_counts`，而不是使用 `map` 和 `foldby`，如\
+    \ ??? 所示。\n"
+- fmt: " ```\nimport dask.dataframe as dd\n\n@dask.delayed\ndef crawl_to_df(url, depth=0,\
+    \ maxdepth=1, maxlinks=4):\n    import pandas as pd\n    crawled = crawl(url,\
+    \ depth=depth, maxdepth=maxdepth, maxlinks=maxlinks)\n    return pd.DataFrame(crawled.compute(),\
+    \ columns=[\"url\", \"text\"]).set_index(\"url\")\n\ndelayed_dfs = map(crawl_to_df,\
+    \ githubs)\ninitial_df = dd.from_delayed(delayed_dfs)\nwc_df = initial_df.text.str.split().explode().value_counts()\n\
+    \ndask.compute(wc_df)\n```\n\n# Conclusion\n\nNow that you've got Dask working\
+    \ on your local machine, if you want, you can jump on over to [Link to Come] and\
+    \ look at the different deployment mechanisms. For the most part, you can run\
+    \ the examples in local mode, albeit sometimes a little slower or smaller scale.\
+    \ However, the next chapter will look at the core concepts of Dask, and one of\
+    \ them will be easier to experiment with on a cluster.\n\n^([1](#ch02.xhtml_idm45388143451136-marker))\
+    \ There are downsides to deploying your Dask application in this way, as discussed\
+    \ in [Link to Come], but it can be an excellent debugging technique.\n\n^([2](#ch02.xhtml_idm45388135688704-marker))\
+    \ When I run this on a cluster I get worse performance as there is overhead to\
+    \ distributing a task to a remote computer compared to the small delay.\n\n^([3](#ch02.xhtml_idm45388135525552-marker))\
+    \ If you are coming from Apache Spark, this is very different as only the driver/head\
+    \ node can launch tasks.\n\n# About the Author\n\n`Holden Karau` is a queer transgender\
+    \ Canadian, Apache Spark committer, Apache Software Foundation member, and an\
+    \ active open source contributor. As a software engineer, she's worked on a variety\
+    \ of distributed computing, search, and classification problems at Apple, Google,\
+    \ IBM, Alpine, Databricks, Foursquare, and Amazon. She graduated from the University\
+    \ of Waterloo with a bachelor of mathematics in computer science. Outside of software,\
+    \ she enjoys playing with fire, welding, riding scooters, eating poutine, and\
+    \ dancing."
+  raw: "```\nimport dask.dataframe as dd\n\n@dask.delayed\ndef crawl_to_df(url, depth=0,\
+    \ maxdepth=1, maxlinks=4):\n    import pandas as pd\n    crawled = crawl(url,\
+    \ depth=depth, maxdepth=maxdepth, maxlinks=maxlinks)\n    return pd.DataFrame(crawled.compute(),\
+    \ columns=[\"url\", \"text\"]).set_index(\"url\")\n\ndelayed_dfs = map(crawl_to_df,\
+    \ githubs)\ninitial_df = dd.from_delayed(delayed_dfs)\nwc_df = initial_df.text.str.split().explode().value_counts()\n\
+    \ndask.compute(wc_df)\n```\n\n# Conclusion\n\nNow that you’ve got Dask working\
+    \ on your local machine, if you want, you can jump on over to [Link to Come] and\
+    \ look at the different deployment mechanisms. For the most part, you can run\
+    \ the examples in local mode, albeit sometimes a little slower or smaller scale.\
+    \ However, the next chapter will look at the core concepts of Dask, and one of\
+    \ them will be easier to experiment with on a cluster.\n\n^([1](#ch02.xhtml_idm45388143451136-marker))\
+    \ There are downsides to deploying your Dask application in this way, as discussed\
+    \ in [Link to Come], but it can be an excellent debugging technique.\n\n^([2](#ch02.xhtml_idm45388135688704-marker))\
+    \ When I run this on a cluster I get worse performance as there is overhead to\
+    \ distributing a task to a remote computer compared to the small delay.\n\n^([3](#ch02.xhtml_idm45388135525552-marker))\
+    \ If you are coming from Apache Spark, this is very different as only the driver/head\
+    \ node can launch tasks.\n\n# About the Author\n\n**Holden Karau** is a queer\
+    \ transgender Canadian, Apache Spark committer, Apache Software Foundation member,\
+    \ and an active open source contributor. As a software engineer, she’s worked\
+    \ on a variety of distributed computing, search, and classification problems at\
+    \ Apple, Google, IBM, Alpine, Databricks, Foursquare, and Amazon. She graduated\
+    \ from the University of Waterloo with a bachelor of mathematics in computer science.\
+    \ Outside of software, she enjoys playing with fire, welding, riding scooters,\
+    \ eating poutine, and dancing."
+  trans: " \n ```\nimport dask.dataframe as dd\n\n@dask.delayed\ndef crawl_to_df(url,\
+    \ depth=0, maxdepth=1, maxlinks=4):\n    import pandas as pd\n    crawled = crawl(url,\
+    \ depth=depth, maxdepth=maxdepth, maxlinks=maxlinks)\n    return pd.DataFrame(crawled.compute(),\
+    \ columns=[\"url\", \"text\"]).set_index(\"url\")\n\ndelayed_dfs = map(crawl_to_df,\
+    \ githubs)\ninitial_df = dd.from_delayed(delayed_dfs)\nwc_df = initial_df.text.str.split().explode().value_counts()\n\
+    \ndask.compute(wc_df)\n```\n\n# 结论\n\n既然你已经在本地机器上运行起了 Dask，如果你愿意，可以跳转到[链接待补充]，了解不同的部署机制。大多数情况下，你可以在本地模式下运行这些示例，尽管有时会稍慢一些或规模小一些。不过，下一章将探讨\
+    \ Dask 的核心概念，其中一些概念在集群上更容易进行实验。\n\n^(1) 以这种方式部署 Dask 应用程序存在一些缺点，详见[链接待补充]，但这可以作为一种出色的调试技术。\n\
+    \n^(2) 当我在集群上运行此操作时，性能反而更差，因为与较小的延迟相比，将任务分发到远程计算机会产生额外开销。\n\n^(3) 如果你来自 Apache\
+    \ Spark 背景，这一点会非常不同，因为只有驱动节点/头节点才能启动任务。\n\n# 关于作者\n\n`Holden Karau` 是一位酷儿跨性别加拿大人，Apache\
+    \ Spark 提交者，Apache 软件基金会成员，以及活跃的开源贡献者。作为一名软件工程师，她曾在 Apple、Google、IBM、Alpine、Databricks、Foursquare\
+    \ 和 Amazon 从事各种分布式计算、搜索和分类问题。她毕业于滑铁卢大学，获得计算机科学数学学士学位。在软件之外，她喜欢玩火、焊接、骑滑板车、吃肉汁奶酪薯条（poutine）和跳舞。\n"
