@@ -1,0 +1,641 @@
+![](assets/cover.png)
+
+![](assets/cover.png)
+
+# Scaling Python with Dask
+
+by Holden Karau and Mika Kimmins
+
+Copyright © 2023 Holden Karau and Mika Kimmins. All rights reserved.
+
+Printed in the United States of America.
+
+Published by O’Reilly Media, Inc., 1005 Gravenstein Highway North, Sebastopol, CA 95472.
+
+O’Reilly books may be purchased for educational, business, or sales promotional use. Online editions are also available for most titles ([http://oreilly.com](http://oreilly.com)). For more information, contact our corporate/institutional sales department: 800-998-9938 or *corporate@oreilly.com*.
+
+*   Acquisitions Editor: Nicole Butterfield
+*   Development Editor: Virginia Wilson
+*   Production Editor: Gregory Hyman
+*   Interior Designer: David Futato
+*   Cover Designer: Karen Montgomery
+*   Illustrator: Kate Dullea
+
+*   July 2023: First Edition
+
+# Revision History for the Early Release
+
+*   2022-03-09: First Release
+*   2022-08-XX: Second Release
+
+See [http://oreilly.com/catalog/errata.csp?isbn=9781098119874](http://oreilly.com/catalog/errata.csp?isbn=9781098119874) for release details.
+
+The O’Reilly logo is a registered trademark of O’Reilly Media, Inc. *Scaling Python with Dask*, the cover image, and related trade dress are trademarks of O’Reilly Media, Inc.
+
+The views expressed in this work are those of the authors and do not represent the publisher’s views. While the publisher and the authors have used good faith efforts to ensure that the information and instructions contained in this work are accurate, the publisher and the authors disclaim all responsibility for errors or omissions, including without limitation responsibility for damages resulting from the use of or reliance on this work. Use of the information and instructions contained in this work is at your own risk. If any code samples or other technology this work contains or describes is subject to open source licenses or the intellectual property rights of others, it is your responsibility to ensure that your use thereof complies with such licenses and/or rights.
+
+978-1-098-11987-4
+
+# Chapter 1\. What Is Dask?
+
+Dask is a framework for parallelized computing with Python that scales from multiple cores on one machine to data centers with thousands of machines. It has both low-level task APIs and higher-level data-focused APIs. The low-level task APIs power Dask’s integration with a wide variety of Python libraries. Having public APIs has allowed an ecosystem of tools to grow around Dask for various use cases.
+
+Continuum Analytics, now known as Anaconda Inc, started the open-source DARPA funded [BLAZE project](https://blaze.readthedocs.io/en/latest/index.xhtml), which has evolved into Dask. Continuum has participated in developing many essential libraries and even conferences in the Python data analytics space. Dask remains an open-source project, with much of its development now being supported by [Coiled](https://coiled.io/).
+
+Dask is unique in the distributed computing ecosystem, by integrating popular data science, parallel, and scientific computing libraries. Dask’s integration of different libraries allows developers to re-use much of their existing knowledge at scale. You can also frequently re-use some of your code with minimal changes.
+
+# Why Do You Need Dask?
+
+Dask simplifies scaling analytics and ML code written in Python, allowing you to handle larger and more complex data and problems. While the term “big data” is perhaps less in vogue now than a few years ago, the data size of the problems has not gotten smaller, and the complexity of the computation and models have not gotten simpler. Dask allows you to primarily use the existing interfaces that you are used to (such as pandas and multiprocessing) while going beyond the scale of a single core or even a single machine.
+
+###### Note
+
+On the other hand, if all your data fits in memory on a laptop, and you can finish your analysis before you’ve had a chance to brew a cup of your favorite warm beverage, you probably don’t need Dask yet.
+
+# Where Does Dask Fit in the Ecosystem?
+
+Dask provides scalability to multiple, traditionally distinct tools. It is most often used to scale Python data libraries like pandas and NumPy. Dask extends existing tools for scaling, such as multiprocessing, allowing them to exceed their current limits of single machines to multi-machine.
+
+Much of Dask’s power comes from the tools and libraries built on top of it, which fit into their parts of the data processing ecosystem (such as BlazingSQL). Your background and interest will naturally shape how you first view Dask, so in the following subsections, I’ll briefly discuss how you can use Dask for different types of problems, as well as how it compares to some existing tools.
+
+## Big Data
+
+Dask has better Python library integrations and lower overhead for tasks than many alternatives. Existing big data tools, like PySpark, have more data sources and optimizers (like predicate push-down) but higher overhead per task. Dask’s lower overhead is mainly because the rest of the Python big data ecosystem is built primarily on top of the Java Virtual Machine (JVM). These tools have advanced features like query optimizers, but with the cost of copying data between the JVM and Python.
+
+Unlike many other traditional big data tools, Spark, Hadoop, etc., Dask considers local mode a first-class citizen. The traditional big data ecosystem focuses on using the local mode for testing, but Dask focuses on good performance when running on a single node.
+
+Another significant cultural difference comes from packaging, with many projects in “big data” putting everything together (e.g., Spark SQL, Spark Kubernetes, etc., are released together). Dask takes a more modular approach, with its components following their own development and release cadence. Dask’s approach can iterate faster, at the cost of occasional incompatibilities between libraries.
+
+## Data Science
+
+One of the most popular Python libraries in the data science ecosystem is `pandas`. Apache Spark is one of the most popular tools for distributed data science. It has support for both Python and JVM languages. Spark’s first attempt at DataFrames more closely resembled SQL than what you may think of as DataFrames. While Spark has started to integrate pandas support with the [Koalas project](https://koalas.readthedocs.io/en/latest/), in my opinion, Dask’s support of data science library APIs is one of the best.^([1](#ch01.xhtml_idm46397156774416)) In addition to the pandas’ APIs, Dask supports scaling NumPy, scikit-learn, and other data science tools.
+
+###### Note
+
+Dask can be extended to support data types besides NumPy and pandas, and this is how GPU support is implemented with cuDF.
+
+## Parallel to Distributed Python
+
+Parallel Python encompasses a wide variety of tools ranging from multiprocessing to Celery.^([2](#ch01.xhtml_idm46397156537680)) Dask gives you the ability to specify an arbitrary graph of dependencies and execute them in parallel. Under the hood, this execution can be backed either by a single machine (with threads or processes) or distributed across multiple workers.
+
+###### Note
+
+Many big data tools have similar low-level task APIs, but they are internal and not exposed for our use or protected against failures.
+
+## Dask Community Libraries
+
+Dask’s true power comes from the ecosystem built around it. Different libraries are built on top of Dask, giving you the ability to use multiple tools in the same framework. These community libraries are so powerful, in part, because of the combination of low-level and high-level APIs that are available for more than just first-party development.
+
+### Accelerated Python
+
+You can accelerate Python in a few different ways, ranging from code generation (such as `Numba`) to libraries for special hardware such as NVidia’s `CUDA` (and wrappers like `cuDF`), AMD’s ROCm, and Intel’s `MKL` libraries.
+
+Dask itself is not a library for accelerated Python, but you can use it in conjunction with accelerated Python tools. For ease of use, some community projects integrate acceleration tools with Dask, such as `cuDF` and `dask-cuda`. When using accelerated Python tools with Dask, you’ll need to be careful to structure your code to avoid serialization errors (see [Link to Come]).
+
+### SQL engine
+
+Dask itself does not have a SQL engine; however, both [dask-sql](https://dask-sql.readthedocs.io/en/latest/) and [BlazingSQL](https://github.com/BlazingDB/blazingsql) use Dask to provide a distributed SQL engine. Dask-sql uses the popular Apache Calcite project, which powers many other SQL engines. BlazingSQL extends Dask DataFrames to DataFrames supporting GPU operations. cuDF DataFrames have a slightly different representation. Apache Arrow makes it straightforward to convert a Dask DataFrame to cuDF and vice versa.
+
+###### Tip
+
+Dask-sql can read data from parts of the Hadoop ecosystem that Dask cannot read from (e.g., Hive).
+
+### Workflow scheduling
+
+As mentioned above, you can specify arbitrary graphs in Dask, and if you choose, you could write your workflows using Dask itself. You can call system commands and parse their results, but just because you can do something doesn’t mean it will be fun or simple.
+
+The household name^([3](#ch01.xhtml_idm46397156533648)) for workflow scheduling in the big data ecosystem is Apache Airflow. While Airflow has a wonderful collection of operators, making it easy to express complex task types easily, it is notoriously difficult to scale ^([4](#ch01.xhtml_idm46397156532928)). Dask can be used to run [Airflow tasks](https://airflow.apache.org/docs/apache-airflow/1.10.1/howto/executor/use-dask.xhtml). Alternatively, it can be used as a backend for other task scheduling systems like [Prefect](https://github.com/prefecthq/prefect). Prefect aims to bring Airflow like functionality to Dask with a large pre-defined task library. Since prefect used Dask as an execution backend from the start, it has a tighter integration and lower overhead than Airflow on Dask.
+
+###### Note
+
+Few tools cover all of the same areas, with the most similar tool being Ray. Dask and Ray both expose Python APIs, with underlying extensions when needed. There is a [GitHub issue](https://github.com/ray-project/ray/issues/642) where the creators of both systems compare their similarities and differences. From a systems perspective, the biggest differences between Ray and Dask are handling state, fault tolerance, and centralized vs de-centralized scheduling. Ray implements more of its logic in C++, which can have performance benefits but is also more difficult to read. From a user point of view, Dask has more of a data science focus, and Ray emphasizes distributed state and actor support. Dask can use Ray as a backend for scheduling.^([5](#ch01.xhtml_idm46397156620256))
+
+# What Dask Is Not
+
+While Dask is many things, it is not a magic wand you wave over your code to make it faster. There are places where Dask has largely compatible drop-in APIs, but misusing them can result in slower execution. Dask is not a code re-writing or JIT tool, instead, Dask allows you to scale these tools to run on clusters. Dask focuses on Python and may not be the right tool for scaling languages not tightly integrated with Python (such as Go). Dask does not have built-in catalog support (e.g., Hive or Iceberg), so reading and writing data from tables stored with them can pose a challenge.
+
+# Conclusion
+
+Dask is one of the possible options for scaling your analytical Python code. It covers various deployment options (from multiple cores on a single computer to data centers). Dask takes a modular approach, compared to many other tools in similar spaces, which means that taking the time to understand the ecosystem and libraries around it is essential. The right choice to scale your software depends on your code, the ecosystem, data consumers, and sources for your project. I hope I’ve convinced you that it’s worth the time to play with Dask a bit, which you do in the next chapter.
+
+^([1](#ch01.xhtml_idm46397156774416-marker)) Of course opinions vary, e.g., [*https://tomaspeluritis.medium.com/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c*](https://tomaspeluritis.medium.com/war-of-data-frames-i-r-a-p-read-aggregate-and-print-cd37b8f8849c) versus [*https://databricks.com/blog/2021/04/07/benchmark-koalas-pyspark-and-dask.xhtml*](https://databricks.com/blog/2021/04/07/benchmark-koalas-pyspark-and-dask.xhtml) versus [*https://coiled.io/blog/dask-as-a-spark-replacement/*](https://coiled.io/blog/dask-as-a-spark-replacement/).
+
+^([2](#ch01.xhtml_idm46397156537680-marker)) Celery is an asynchronous task queue which also splits up and distributes work but is at a lower level than Dask and does not have the same high-level conveniences as Dask.
+
+^([3](#ch01.xhtml_idm46397156533648-marker)) Assuming a fairly nerdy household.
+
+^([4](#ch01.xhtml_idm46397156532928-marker)) With one thousand tasks per hour taking substantial tuning and manual consideration; see [*https://medium.com/@keozchan/scaling-airflow-to-1000-tasks-hour-aac3207b26ec*](https://medium.com/@keozchan/scaling-airflow-to-1000-tasks-hour-aac3207b26ec)
+
+^([5](#ch01.xhtml_idm46397156620256-marker)) Or flipping the perspective, Ray is capable of using Dask to provide data science functionality.
+
+# Chapter 2\. Getting Started with Dask
+
+I’m so happy that you’ve decided to explore whether Dask is the system for you by trying it out. In this chapter, we will focus on getting started with Dask in its local mode. Using this, we’ll explore a few more straightforward parallel computing tasks (including everyone’s favorite, wordcount :p).
+
+# Installing Dask Locally
+
+Installing Dask locally is reasonably straightforward. If you want to start running on multiple machines, it’s often easier when you start with a conda environment (or virtualenv). This lets you figure out what packages you depend on by running `pip freeze` to make sure they’re on all of the workers when it’s time to scale.
+
+While you can just `pip install -U dask`, I prefer using a conda environment since it’s easier to match the version of Python to that on my cluster, which allows me to connect my local machine to the cluster directly.^([1](#ch02.xhtml_idm46397156718720)) If you don’t have conda on your machine, [Miniforge](https://github.com/conda-forge/miniforge/releases) is a good quick way to get conda installed across multiple platforms. Installing Dask into a new conda environment is shown in [Example 2-1](#ch02.xhtml_install_conda_env_with_dask).
+
+##### Example 2-1\. Installing Dask into a new conda environment
+
+```
+conda create -n dask python=3.8.6  mamba -y
+conda activate dask
+mamba install --yes python==3.8.6 cytoolz dask==2021.7.0 numpy pandas==1.3.0 beautifulsoup4 requests
+```
+
+###### Note
+
+You don’t have to install Dask locally, although you probably will want to. There is a [binderhub example with dask](https://mybinder.org/v2/gh/dask/dask-examples/main?urlpath=lab) as well as distributed options including [from the creators of Dask](https://cloud.coiled.io/) that you can use to run Dask, as well as other providers like [Saturncloud](https://saturncloud.io/). That being said I recommend having Dask installed locally even if you end up using these services.
+
+# Hello Worlds
+
+Now that you have Dask installed locally, it’s time to try the versions of “Hello World” available through its various APIs. There are many different options for starting Dask. For now, you should use LocalCluster as shown in [Example 2-2](#ch02.xhtml_make_dask_client).
+
+##### Example 2-2\. Using LocalCluster to start Dask
+
+```
+import dask
+from dask.distributed import Client
+client = Client() # Here we could specify a cluster, defaults to local mode
+```
+
+## Task Hello World
+
+One of the core building blocks of Dask is `dask.delayed`, which allows you to run functions in parallel and optionally distributed. When you wrap a function with `dask.delayed` and call it with dask.submit, you get back a “delayed” object representing the desired computation. Dask is lazy, so it does not begin computing the delayed function until needed. You can turn the Delayed into a future, which represents the task and it’s value with `dask.submit`. You can use `dask.compute` to get the value of this (or multiple) delayed objects or futures.
+
+### Sleepy task
+
+While artificial, an easy way to see the difference is by writing an intentionally slow function, like `slow_task` which calls sleep. Then you can compare the performance of Dask by mapping the function over a few elements with and without `dask.delayed` as shown below:
+
+```
+import timeit
+
+def slow_task(x):
+    import time
+    time.sleep(2) # Do something sciency/business
+    return x
+
+things = range(10)
+
+very_slow_result = map(slow_task, things)
+slowish_result = map(dask.delayed(slow_task), things)
+
+slow_time = timeit.timeit(lambda: list(very_slow_result), number=1)
+fast_time = timeit.timeit(lambda: list(dask.compute(*slowish_result)), number=1)
+print("In sequence {}, in parallel {}".format(slow_time, fast_time))
+```
+
+When I run the above example, I get `In sequence 20.01662155520171, in parallel 6.259156636893749`, which shows that Dask can run some of the tasks in parallel, but not all of them.^([2](#ch02.xhtml_idm46397148920912))
+
+### Nested tasks
+
+One of the neat things about `dask.delayed` is that you can launch tasks inside of other tasks.^([3](#ch02.xhtml_idm46397148694608)) A straightforward real-world example of this is with a web crawler, where, when you visit a webpage, you want to fetch all of the links from that page.
+
+```
+@dask.delayed
+def crawl(url, depth=0, maxdepth=1, maxlinks=4):
+    links = []
+    link_futures = []
+    try:
+        import requests
+        from bs4 import BeautifulSoup
+        f = requests.get(url)
+        links += [(url, f.text)]
+        if (depth > maxdepth):
+            return links # base case
+        soup = BeautifulSoup(f.text, 'html.parser')
+        c = 0
+        for link in soup.find_all('a'):
+            if "href" in link:
+                c = c + 1
+                link_futures += crawl(link["href"], depth=(depth+1), maxdepth=maxdepth)
+                # Don't branch too much were still in local mode and the web is big
+                if c > maxlinks:
+                    break
+        for r in dask.compute(link_futures):
+            links += r
+        return links
+    except requests.exceptions.InvalidSchema:
+        return [] # Skip non-web links
+
+dask.compute(crawl("http://holdenkarau.com/"))
+```
+
+## Distributed Collections
+
+In addition to the low-level task APIs, Dask also has distributed collections. These collections enable you to work with data that would be too large to fit on a single machine and naturally distribute work on it. Dask has both an unordered collection called “bag”, and an ordered collection called “array.” Dask array aims to implement some of the ndarray interface, whereas bag focuses more on functional programming (e.g., things like `map` and `filter`). You can load Dask collections from files, take local collections and distribute them, or take the results of dask.delayed tasks and turn them into a collection.
+
+### Dask Arrays
+
+Dask Arrays allow you to go beyond what can fit in memory, or even on disk, of a single computer. Many of the standard numpy operations are supported out of the box, including aggregates like average and standard deviation. The `from_array` function in Dask Array converts a local array-like collection into a distributed collection. [Example 2-3](#ch02.xhtml_ex_dask_array) shows how to create a distributed array from a local one and then compute the average.
+
+##### Example 2-3\. Creating a distributed array and computing the average
+
+```
+import dask.array as da
+distributed_array = da.from_array(list(range(0, 1000)))
+avg = dask.compute(da.average(distributed_array))
+```
+
+As with all distributed collections, what is expensive on a Dask Array is not the same as what is expensive on a local array. In the next chapter you’ll learn a bit more about how Dask Arrays are implemented, and hopefully gain a better intuition around their performance.
+
+Creating a distributed collection from a local collection has the limit that the initial collection has to be able to fit on a single computer. You might ask yourself “why bother?”, and there are still several benefits. Some of these are parallel operations, another is joining with a smaller collection with a larger collection, and a small collection that becomes big, like crawling the web. I’ll cover loading larger collections into Dask in later chapters.
+
+### Dask Bag and a word count
+
+Dask Bag implements more of the functional programming interfaces than Dask Array. The “hello world” of big data is wordcount, which is easier to implement with functional programming interfaces. Since you’ve already made a crawler function, you can turn its output into a Dask bag using the `from_delayed` function in [Example 2-4](#ch02.xhtml_make_bag_of_crawler).
+
+##### Example 2-4\. Turning the crawler function’s output into a Dask bag
+
+```
+import dask.bag as db
+githubs = ["https://github.com/scalingpythonml/scalingpythonml", "https://github.com/dask/distributed"]
+initial_bag = db.from_delayed(map(crawl, githubs))
+```
+
+Now that you have a Dask bag collection, you can build everyone’s favorite “word count” example on top of it. The first step is turning your bag of text into a bag of words, which you do by using `map` ([Example 2-5](#ch02.xhtml_make_a_bag_of_words)). Once you have the bag of words, you can either use Dask’s built-in `frequency` method ([Example 2-6](#ch02.xhtml_wc_freq)) or write your own `frequency` method using functional transformations ([Example 2-7](#ch02.xhtml_wc_func)).
+
+##### Example 2-5\. Turning a bag of text into a bag of words
+
+```
+words_bag = initial_bag.map(lambda url_contents: url_contents[1].split(" ")).flatten()
+```
+
+##### Example 2-6\. Dask’s built-in `frequency` method
+
+```
+dask.compute(words_bag.frequencies())
+```
+
+##### Example 2-7\. Using functional transformations to write a custom `frequency` method
+
+```
+def make_word_tuple(w):
+    return (w, 1)
+
+def get_word(word_count):
+    return word_count[0]
+
+def sum_word_counts(wc1, wc2):
+    return (wc1[0], wc1[1] + wc2[1])
+
+word_count = words_bag.map(make_word_tuple).foldby(get_word, sum_word_counts)
+```
+
+On Dask bags, `foldby`, `frequency`, and many other reductions return a single partition bag, meaning the data after reduction needs to fit in a single computer. Dask DataFrames handle reductions differently and don’t have that same restriction.
+
+## Dask DataFrame (Pandas / What People Wish Big Data Was)
+
+Pandas is one of the most popular Python data libraries and Dask has a DataFrame library that implements much of the pandas API. Thanks to Python’s duck-typing, you can often use Dask’s distributed DataFrame library in place of pandas. Not all of the API will work exactly the same, and some parts are not implemented, so be sure you have good test coverage.
+
+###### Warning
+
+Your intuition around what’s slow and fast with pandas does not carry over. We will explore this more in the [Link to Come].
+
+To illustrate how you can use Dask DataFrame, we’ll re-work the wordcount example from the previous section to use Dask’s DataFrame. As with Dask’s other collections, you can create Dask Dataframes from local collections, futures, or distributed files. Since you already made a crawler function, you can turn its output into a Dask bag using the `from_delayed` function from [Example 2-4](#ch02.xhtml_make_bag_of_crawler), as we did before. Instead of using `map`, and `foldby`, you can use pandas APIs like `explode` and `value_counts` as shown in [Example 2-8](#ch02.xhtml_wc_dataframe).
+
+##### Example 2-8\. DataFrame wordcount
+
+```
+import dask.dataframe as dd
+
+@dask.delayed
+def crawl_to_df(url, depth=0, maxdepth=1, maxlinks=4):
+    import pandas as pd
+    crawled = crawl(url, depth=depth, maxdepth=maxdepth, maxlinks=maxlinks)
+    return pd.DataFrame(crawled.compute(), columns=["url", "text"]).set_index("url")
+
+delayed_dfs = map(crawl_to_df, githubs)
+initial_df = dd.from_delayed(delayed_dfs)
+wc_df = initial_df.text.str.split().explode().value_counts()
+
+dask.compute(wc_df)
+```
+
+# Conclusion
+
+Now that you’ve got Dask working on your local machine, if you want, you can jump on over to [Link to Come] and look at the different deployment mechanisms. For the most part, you can run the examples in local mode, albeit sometimes a little slower or smaller scale. However, the next chapter will look at the core concepts of Dask, and one of them will be easier to experiment with on a cluster.
+
+^([1](#ch02.xhtml_idm46397156718720-marker)) There are downsides to deploying your Dask application in this way, as discussed in [Link to Come], but it can be an excellent debugging technique.
+
+^([2](#ch02.xhtml_idm46397148920912-marker)) When I run this on a cluster I get worse performance as there is overhead to distributing a task to a remote computer compared to the small delay.
+
+^([3](#ch02.xhtml_idm46397148694608-marker)) If you are coming from Apache Spark, this is very different as only the driver/head node can launch tasks.
+
+# Chapter 3\. Understanding enough of how Dask works
+
+Now that you’ve run your first few tasks with Dask, it’s time to learn a little bit about what’s happening behind the scenes. Depending on if you are using Dask locally or in a distributed fashion the behavior can be a little different. While Dask does a good job of abstracting away many of the details of running on multiple threads or servers, having a solid grasp of how Dask is working will help you better decide both how and when to use it.
+
+# Execution Backends
+
+Dask has many different execution backends, however, I find it easiest to think about them in two groups, local and distributed. With local backends, you are limited in scale to what a single computer can handle. Local backends also have advantages like avoiding network overhead, simpler library management, and dollar cost^([1](#ch03.xhtml_idm46397147969120)).
+
+## Local Backends
+
+Dask’s three local backends are single-process, multithreaded, and multi-process. The single-process backend has no parallelism and is mostly useful for validating that a problem is caused by concurrency. Multi-threaded and multi-process backends are ideal for problems where the data is small, or the cost of copying it would be higher than computation time.
+
+###### Tip
+
+If you don’t configure a specific local backend, Dask will pick the backend based on the library you are working with.
+
+The local multithreaded scheduler is able to avoid having to serialize data and inter-process-communication costs. The multithreaded backend is suited for tasks where the majority of the computation is happening in native code, outside of Python. This is the case for many numeric libraries, such as pandas and numpy. If that is the case for you, you can configure Dask to use multithreading in the config:
+
+##### Example 3-1\. Dask Use Multithreading
+
+```
+dask.config.set(scheduler='threads')
+```
+
+The local multi-process backend has some additional overhead over multi-threaded, although it can be decreased on Unix & Unix-like systems^([2](#ch03.xhtml_idm46397147958992)). The multi-process backend is able to avoid Python’s global interpreter lock by launching separate processes. Launching a new process is more expensive than a new thread, and Dask needs to serialize data that moves between processes.^([3](#ch03.xhtml_idm46397147958368))
+
+##### Example 3-2\. Dask Use Multiprocess
+
+```
+dask.config.set(scheduler='processes')
+```
+
+If you are running on a Unix system you can use the “forkserver” which will reduce the overhead of starting each Python interpreter^([4](#ch03.xhtml_idm46397147940704)). Using the forkserver will not reduce the communication overhead.
+
+##### Example 3-3\. Dask Use Multiprocess Forkserver
+
+```
+dask.config.set({"multiprocessing.context": "forkserver", "scheduler": "processes"})
+```
+
+Dask’s local backends are designed for performance rather than testing that your code will work on a distributed scheduler. To test that your code will run remotely, you should use Dask’s Distributed scheduler with a “LocalCluster” instead.
+
+## Distributed (Dask Client)
+
+Dask has one distributed scheduler backend, that talks to many different types of clusters, including a “LocalCluster”. Each type of cluster is supported in its own library, and the DaskClient takes and will schedule a scheduler and workers.
+
+The Dask Client is your entry point into the Dask distributed scheduler. In [Link to Come] will be using Dask with a Kubernetes cluster, and if you have another type of cluster or want details please see [Link to Come].
+
+### Libraries & Dependencies
+
+Part of why Dask is so powerful is the Python ecosystem that it is in. While Dask will pickle and send our code to the workers, this doesn’t include the libraries we use.^([5](#ch03.xhtml_idm46397147874784)) To be able to take advantage of that ecosystem you need to be able to use additional libraries. During the exploration phase it is common to install packages at run-time as you discover that you need them.
+
+The `PipInstall` worker plugin takes a list of packages and installs them at run-time on all of the workers. Looking back at the scraping example, to install bs4 you would call `distributed.diagnostics.plugin.PipInstall(["bs4"])`. Any new workers which are launched by Dask then need to wait for the package to be installed. The `PipInstall` plugin is ideal for quick prototyping when you are discovering which packages you need. You can think of `PipInstall` as the replacement for `!pip install` in a notebook over having a virtualenv.
+
+To avoid the slowness of having to install packages each time a new worker is launched you should try and pre-install your libraries. Each cluster manager (e.g. YARN, Kubernetes, Coiled, Saturn, etc.) has its own ways for managing dependencies. This can be both run-time or setup-time where the packages are pre-installed. The specifics for the different cluster managers are covered in [Link to Come].
+
+With, for example, Kubernetes, the default startup script checks for the presence of some key environment variables (`EXTRA_APT_PACKAGES`, `EXTRA_CONDA_PACKAGES`, and `EXTRA_PIP_PACKAGES`), which, in conjunction with customized worker specs can be used to add dependencies at runtime. Some of them, like Coiled & Kubernetes allow for adding dependencies when building an image for our workers. Others, like YARN, use pre-allocated conda/virtual environment packing.
+
+###### Warning
+
+It is very important to have the same version of Python and libraries installed on all of the workers and your client. Different versions of libraries can lead to outright failures or subtler data correctness issues.
+
+# Dask’s Diagnostics User Interface
+
+One of your first stops in understanding what your program is doing should be Dask’s Diagnostics UI. The UI allows you to see what Dask is executing, number of worker threads/processes/computers, memory utilization information, and much more. If you are running Dask locally, you will likely find the UI at `http://localhost:8787`.
+
+If you’re using the Dask client to connect to a cluster the UI will be running on the scheduler node. You can get the link to the dashboard from `client.dashboard_link`.
+
+###### Tip
+
+For remote notebook users, the hostname of the scheduler node may not be reachable directly from your computer. One option is to use the jupyter proxy, for example I go to `https://jupyter.pigscanfly.ca/user/holdenk/proxy/dask-jovyan-4c81d51e-3.jhub:8787/status` to access the endpoint `dask-jovyan-4c81d51e-3.jhub:8787/status`.
+
+The Dask UI during the running of the examples of this chapter is shown in [Figure 3-1](#ch03.xhtml_fig_dask_ui).
+
+![DaskUI](assets/DaskUI.png)
+
+###### Figure 3-1\. The Dask UI
+
+The UI allows you to see what Dask is doing, what’s being stored on the workers, and explore the execution graph. I’ll revisit the execution graph more in the [“Visualize”](#ch03.xhtml_graph_visualize).
+
+# Serialization and Pickling
+
+Distributed and parallel systems depend on serialization, sometimes called pickling in Python, to share data and functions/code between processes. Dask uses a mixture of serialization techniques to match the use case, and provides hooks to extend by class when the defaults don’t meet your needs.
+
+Cloudpickle serializes the functions and the generic Python types in Dask. Most Python code doesn’t depend on serializing functions, but cluster computing often does. Cloudpickle is a project designed for cluster computing and is able to serialize & de-serialize more functions than Python’s built-in pickle.
+
+###### Warning
+
+Dask has its own ability to extend serialization, but the registry methods are not automatically sent to the workers, and it’s not always used.^([6](#ch03.xhtml_idm46397147833248))
+
+Dask has built-in special handling for numpy arrays, sparse, and cupy. These serializations tend to be more space-efficient than the default serializers. When you make a class that contains one of these types and does not require any special initialization, you should call `register_generic(YourClass)` from `dask.distributed.protocol` to take advantage of Dask’s special handling.
+
+If you have a class that is not serializable, like in [Example 3-4](#ch03.xhtml_fail_to_ser), you can wrap it to add serialization functions to it as shown in [Example 3-5](#ch03.xhtml_custom_ser_with_pickle).
+
+##### Example 3-4\. Dask Fails to Serialize
+
+```
+class ConnectionClass:
+    def __init__(self, host, port):
+        import socket
+        self.socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        self.socket.connect((host, port))
+
+@dask.delayed
+def bad_fun(x):
+    return ConnectionClass("www.scalingpythonml.com", 80)
+
+# Fails to serialize
+if False:
+    dask.compute(bad_fun(1))
+```
+
+##### Example 3-5\. Custom Serialization
+
+```
+class SerConnectionClass:
+    def __init__(self, conn):
+        import socket
+        self.conn = conn
+
+    def __getstate__(self):
+        state_dict = {"host": self.conn.socket.getpeername()[0], "port": self.conn.socket.getpeername()[1]}
+        return state_dict
+
+    def __setsate__(self, state):
+        self.conn = ConnectionClass(state["host"], state["port"])
+```
+
+If you control the original class, you can also directly add the getstate / setstate methods instead of wrapping it as above.
+
+###### Note
+
+Dask automatically attempts to compress serialized data which generally improves performance. You can disable this by setting `distributed.comm.compression` to None.
+
+# Partitioning / Chunking Collections
+
+Partitioning gives you the ability to control the number of tasks used to process your data. If you have billions of rows, using one task for each row would spend more time scheduling the tasks than the work itself.
+
+Dask uses slightly different terminology for partitioning in each of its collections. Understanding partitioning is key to being able to make the most efficient use of Dask. In Dask Partitioning impacts how data is located on your cluster, and the right partitioning for your problem can make order of magnitude level improvements. Partitioning has a few different aspects, like size of each partition, number of partitions, as well as optional properties like partition key, and sorted v.s. unsorted.
+
+The number and size of partitions are closely related and impact the maximum parallelism. Partitions that are too small, or too many partitions, means that Dask will spend more time scheduling the tasks than running them. A general “sweet spot” for partition size is around 100mb~1Gb, but if your computation per element is very expensive smaller partition sizes can perform better.
+
+Ideally your partitions should be similar in size to avoid stragglers. When you’ve got partitions of different sizes it is called “skewed.” There are many different sources of skew, ranging from input file sizes to key skew^([7](#ch03.xhtml_idm46397147663088)). In addition to equal size you also want to make sure that you have enough partitions to take advantage of all the CPU cores in your cluster. On the flipside, having too many partitions causes an excessive number of tasks or excessive network traffic. When your data gets too skewed, you will need to re-partition the data.
+
+###### Tip
+
+The Dask UI is a great place to see if you might have stragglers.
+
+Dask Array’s partitions are called “chunks” representing the number of elements. Dask does not always know the size of each chunk, although it always knows the number of chunks, but when you apply a filter or load data Dask is unaware of the size of each chunk. Indexing or slicing a Dask array requires that Dask knows the size of each chunk so Dask can find the chunk(s) with the desired elements. Depending on how your Dask array was created, Dask may or may not know the size of each chunk. I’ll talk about this more in the Dask collection chapter. If you want to index into an array where Dask does not know the chunk sizes you will need to first call `compute_chunk_sizes()` on the array.When creating a Dask array from a local collection, you can specify the target chunk size as shown in [Example 3-6](#ch03.xhtml_custom_array_chunk_size).
+
+##### Example 3-6\. Custom Array Chunk Size
+
+```
+distributed_array = da.from_array(list(range(0, 10000)), chunks=10)
+```
+
+Partitions/chunking doesn’t have to be static, and the `rechunk` function allows you to change the chunk size of a Dask array.
+
+Dask Bag’s partitions are called partitions. Unlike with Dask Arrays, since Dask Bag’s do not support indexing, Dask does not track the number of elements in each partition. When you use scatter, Dask will try to distribute the data as well as possible, but subsequent iterations can change the number of elements inside of each partition. Similar to Dask Arrays, when creating from a local collection you can specify the number of partitions of a bag, except the parameter is called `npartitions` instead of `chunks`.
+
+You can change the number of partitions in a Bag by calling `repartition` with either `npartitions` (for a fixed number of partitions) or `partition_size` for a target size of each partition. Specifying `partition_size` is more expensive since Dask needs to do some extra computation to determine what the matching number of partitions would be.
+
+You can think of data as keyed when there is an index, or the data can be looked up by a value – like in a hashtable. While Bag implements “keyed” operations like groupBy where values with the same key are combined, it’s partitioning does not have any idea of key and instead keyed operations always operate on all partitions.
+
+Dataframes have the most options for partitioning. Dataframes can have partitions of different sizes, as well as known or unknown partitioning. With unknown partitioning, the data is distributed but Dask is unable to determine which partition holds a particular key. Unknown partitioning happens often as any operation which could change the value of a key results in unknown partitioning. The `known_divisions` property on a Dataframe allows you to see if Dask knows the partitioning, and the `index` property shows the splits used and the column.
+
+If a Dataframe has the right partitioning, operations like groupBy which would normally involve a lot of inter-node communication can be executed with less communication. Accessing rows by id requires that the DataFrame is partitioned on that key. If you want to change the column that your DataFrame is partitioned on you can call `set_index` to change the index. Setting index, like all of the repartitioning operations, involves copying the data between workers, known as a shuffle.
+
+###### Tip
+
+The “right” partitioner for a dataset depends on not only the data but also your operations.
+
+## Shuffles
+
+Shuffling refers to transferring data between different workers to repartition the data. Shuffling can be the result of an explicit operation, like calling repartition, or implicit like grouping data together by key or performing an aggregation. Shuffles tend to be relatively expensive, so it’s useful to minimize how often they are needed and also reduce the amount of data they move.
+
+The most straightforward case to understand shuffles are those when you explicitly ask Dask to repartition your data. In those cases you generally see many-to-many worker communication with the majority of the data needing to be moved over the network. This is naturally more expensive than situations where data is able to be processed locally as the network is much slower than RAM.
+
+Another important way that shuffles happen is implicitly through a reduction/aggregation. In these cases, if parts of the reduction or aggregation can be applied prior to moving the data around, Dask is able to transfer less data over the network, making for a faster shuffle.
+
+###### Tip
+
+Sometimes you’ll see things referred to as “map-side” and “reduce-side”, this just really means before and after the shuffle.
+
+We’ll explore more about how to minimize the impact of shuffles in the next two chapters where we introduce aggregations.
+
+## Partitions During Load
+
+So far you’ve seen how to control partitions when creating from a local collection as well as how-to change the partitioning of an existing distributed collection. Partitioning during the creation of a collection from delayed tasks is generally speaking 1:1, with each delayed task being its own partition. When loading data from files partitioning becomes a bit more complicated, like file layout and compression. Generally speaking, it is good practice to look at the partitioning of data you have loaded by calling `npartitions` for bags, `chunks` for arrays, or `index` for dataframes.
+
+# Tasks, Graphs, and Lazy Evaluation
+
+Tasks are the building blocks that dask uses to implement dask.delayed, futures, and operations on dask’s collections. Each task represents a small piece of computation that Dask can not break down any further. Tasks are often fine-grained, and when computing a result Dask will try and combine multiple tasks together into a single execution.
+
+## Lazy Evaluation
+
+Most of Dask is lazily evaluated, with the exception of Dask futures. Lazy evaluation shifts the responsibility for combining computations together from you to the scheduler. This means that Dask will, when it makes sense, combine multiple function calls. Not only that, but sometimes if just parts of a structure are needed, Dask is able to optimize by evaluating only the relevant parts (like `head` or `tail` calls). Implementing lazy evaluation requires Dask to construct a task graph. This task graph is also re-used for fault-tolerance.
+
+Unlike the rest of Dask, futures are eagerly evaluated, which limits the optimizations available when chaining them together as the scheduler has a less complete view of the world when it starts executing the first future. Futures still create task graphs, and you can verify this by visualizing them in the next section.
+
+## Visualize
+
+Visualizing the task graph is an excellent tool for you to use while learning about task graphs and debugging in the future. The visualize function is defined both in the dask library as well as on all Dask objects. Instead of calling `.visualize` separately on multiple objects, you should call `dask.visualize` with the list of objects you are planning to compute to see how Dask combines the task graph.
+
+You should try this out now by visualizing everyone’s favourite wordcount example from the previous chapter. When you call `dask.visualize` on `words_bag.frequencies()` you should get a result that looks something like [Figure 3-2](#ch03.xhtml_vis_ex).
+
+![wordcount visualized](assets/wordcount-visualized.png)
+
+###### Figure 3-2\. Visualized wordcount task graph
+
+###### Tip
+
+The Dask UI also shows visualized representations of the task graph, without needing to modify your code.
+
+## Intermediate Task Results
+
+Intermediate task results are generally removed as soon as the dependent task has started to execute. This can be less than optimal when we need to perform multiple computations on the same piece of data. One solution to this is combining all of our execution together into one call to `dask.compute`, so that Dask is able to keep the data around as needed. This breaks down in both the interactive case where we don’t know in advance what our computation is going to be and iterative cases. In those cases, some form of caching or persistence can be beneficial. You will learn about how to apply caching later in this chapter.
+
+## Task Sizing
+
+Dask uses a centralized scheduler, which is a common technique for many systems. It does mean however that while the general task scheduling overhead is 1ms, as the number of tasks in a system increases the scheduler can become a bottleneck, and the overhead can grow. Counter-intuitively this means as our system grows we may benefit from larger coarser-grained tasks.
+
+## Too large Task Graphs
+
+Sometimes the task graph itself can become too much for Dask to handle. This can show up as an out-of-memory exception on the client or scheduler or more commonly jobs that slow down with iterations. Most frequently this occurs with recursive algorithms. One common example of a situation where the graph can become too expensive to keep is distributed alternating least squares.
+
+The first step when encountering a situation with a too-large task graph is to see if you can reduce the parallelism by using larger chunks of work or switching the algorithm. For example, if we think of fibonacci numbers computed with recursion, a better option would be using a dynamic programming or memoized solution instead of trying to distribute the computation task with Dask.
+
+If you have an iterative algorithm, and there isn’t a better way to accomplish what you want, you can help Dask out by periodically writing out the intermediate work and reloading it.^([8](#ch03.xhtml_idm46397147516096)) By doing this Dask does not have to keep track of all of the steps involved in creating the data, but instead just needs to remember where the data is. The next two chapters will look at how to write and load data efficiently for these and other purposes.
+
+###### Tip
+
+In Spark the equivalent idea is expressed as “checkpointing.”
+
+## Combining Computation
+
+To take the most advantage of Dask’s graph optimization, it’s important to submit your work in larger batches. First off, when you’re blocking on the result with `dask.compute`, small batches can limit the parallelism. If you have a shared parent, say two results on the same data, submitting the computations together allows Dask to share the computation of the underlying data. You can verify if Dask is able to share a common node by calling visualize on your list of tasks, e.g. if you take example [Link to Come] and visualize both the tasks together you’ll see the shared node in [Link to Come].
+
+Sometimes you can’t submit the computation together, but you still know that you want to re-use some data. In those cases you should explore persistence.
+
+## Persist, Caching & Memoization
+
+Persistence allows you to keep specified Dask collections in memory on the cluster. To persist a collection for future re-use just call `dask.persist` on the collection. If you choose persistence, you will be responsible for telling Dask when you are done with a distributed collection. Unlike Spark, Dask does not have an east `unpersist` equivalent, instead, you need to release the underlying futures for each partition as shown in [Example 3-7](#ch03.xhtml_manual_persist).
+
+##### Example 3-7\. Manual persistence and memory management with Dask
+
+```
+df.persist
+# You do a bunch of things on DF
+
+# I'm done!
+from distributed.client import futures_of
+list(map(lambda x: x.release(), futures_of(df)))
+```
+
+###### Warning
+
+A common mistake is to persist and cache things that are not used more than once, or are inexpensive to compute.
+
+Dask’s local mode has a best-effort caching system based on cachey. Since this only works in local mode I won’t go into the details, but if you are running in local mode you can take a look at [the local cache documentation](https://docs.dask.org/en/stable/caching.xhtml).
+
+###### Warning
+
+Dask does not raise an error when you attempt to use Dask caching in a distributed fashion, it just won’t work. So when migrating code from local to distributed make sure to check for usage of Dask’s local caching.
+
+# Fault Tolerance
+
+Dask’s task graph is used to provide it’s fault tolerance, as in Spark. Fault Tolerance becomes increasingly important the more computers you use. When you are using Dask on a single computer the concept of fault tolerance is less important since if your one computer fails there is nothing to recover. However, when you have 100s of machines, the odds of any one of those machines failing goes up. There are many different kinds of failures in a distributed system, but thankfully many of them can be handled in the same way.
+
+Dask automatically retries tasks where the scheduler loses connection to the worker. This retry is accomplished by using the same graph of computation Dask uses for lazy evaluation.
+
+###### Warning
+
+The dask client is **not** fault-tolerant to network issues connecting to the scheduler. One mitigation technique you can use is running your client in the same network as the scheduler.
+
+Machine failure is a fact of life with distributed systems. When a worker fails, Dask will treat it in the same way as a network failure, retrying any necessary tasks. However, Dask can not recover from failures of the scheduler of your client code.^([9](#ch03.xhtml_idm46397147478240)) This makes it important that when you are running in a shared environment it is important to run your client and scheduler nodes at a high priority to avoid pre-emption.
+
+Dask automatically retries software failures that exit or crash the worker. Much like machine failure, from Dask’s point of view a worker exiting and a network failure look the same.
+
+IOErrors and OSErrors exceptions are the only two classes of exceptions Dask will retry. If your worker process raises one of these errors, they are pickled and transferred over to the scheduler. Dask’s scheduler then retries the task. If your code encounters an IOError which should not be retried (e.g. say a webpage which doesn’t exist), you’ll need to wrap it in another exception to keep Dask from retrying it.
+
+Since Dask retries failed computation, it’s important to be careful with side-effects or changing values. For example, if you have a Dask Bag of transactions and were to update a database as part of a `map`, Dask might re-execute some of the operations on that bag multiple times resulting in the update to the database happening more than once. If we think of a withdrawal from an ATM, we can see how this would result in some unhappy customers, and incorrect data. Instead if you need to mutate small bits of data you can bring it back to a local collection.
+
+If your program encounters any other exceptions, Dask will return the exception to your main thread.^([10](#ch03.xhtml_idm46397147475200))
+
+# Conclusion
+
+After this chapter you should have a good grasp of how Dask is able to scale your Python code. You should now understand the basics of partitioning, why this matters, task sizing, and Dask approach to fault tolerance. This will hopefully set you up well for deciding when to apply Dask and the next few chapters where we do a deeper dive on Dask’s collection libraries. In the next chapter we’ll focus on Dask’s DataFrames as they are the most full-featured of Dask’s distributed collections.
+
+^([1](#ch03.xhtml_idm46397147969120-marker)) Unless you work for a cloud provider and computers are close enough to free. If you do work for a cloud provider please send me cloud credits.
+
+^([2](#ch03.xhtml_idm46397147958992-marker)) Including OSX & Linux
+
+^([3](#ch03.xhtml_idm46397147958368-marker)) This also involves having to store a second copy of any object that is in the driver thread and then used in a worker. Since Dask shards it’s collections this doesn’t generally blow up as quickly as with “normal” multiprocessing.
+
+^([4](#ch03.xhtml_idm46397147940704-marker)) [*https://docs.python.org/3/library/multiprocessing.xhtml#contexts-and-start-methods*](https://docs.python.org/3/library/multiprocessing.xhtml#contexts-and-start-methods)
+
+^([5](#ch03.xhtml_idm46397147874784-marker)) Automatically picking up and shipping the libraries would be very hard and also slow, although it can be done under certain circumstances.
+
+^([6](#ch03.xhtml_idm46397147833248-marker)) See dask-distributed github issues 5561 and 2953
+
+^([7](#ch03.xhtml_idm46397147663088-marker)) When keyed
+
+^([8](#ch03.xhtml_idm46397147516096-marker)) You could also collect and scatter if the dataset is small enough.
+
+^([9](#ch03.xhtml_idm46397147478240-marker)) This is common for most systems like this. Spark does have limited ability to recover from head node failure, but has many restrictions and is not frequently used.
+
+^([10](#ch03.xhtml_idm46397147475200-marker)) For those migrating from Spark, this retry behaviour is different. Spark will retry most exceptions, whereas Dask will only retry errors resulting in a worker exiting, or IOError or OSError.
+
+# About the Authors
+
+**Holden Karau** is a queer transgender Canadian, Apache Spark committer, Apache Software Foundation member, and an active open source contributor. As a software engineer, she’s worked on a variety of distributed computing, search, and classification problems at Apple, Google, IBM, Alpine, Databricks, Foursquare, and Amazon. She graduated from the University of Waterloo with a bachelor of mathematics in computer science. Outside of software, she enjoys playing with fire, welding, riding scooters, eating poutine, and dancing.
+
+**Mika Kimmins** is a data engineer, distributed systems researcher, and ML consultant. She worked on a variety of NLP, language modeling, reinforcement learning, and ML pipelining at scale as a Siri Data Engineer at Apple, an academic, and in not-for-profit engineering capacities. She is currently earning an MS in Engineering Science and an MBA from Harvard, and holds a BS in Computer Science and Mathematics from the University of Toronto. As a Korean-Canadian-American trans woman, Mika is active in data-driven advocacy for queer healthcare access, advises undergraduate Computer Science students, and attempts to keep her volunteer EMT courses current. Her hobbies include figure skating, aerial arts, and sewing.
