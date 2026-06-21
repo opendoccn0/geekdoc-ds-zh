@@ -1,0 +1,1939 @@
+- fmt: '![](Image00000.jpg)'
+  raw: '
+
+
+    ![](Image00000.jpg)'
+  trans: '
+
+    ![](img/Image00000.jpg)
+
+    '
+- fmt: '# Recent Technology Developments and Machine Learning
+
+
+    Recent technology developments have facilitated machine learning on laptops. Most
+    publications on this subject concentrate on teaching technology by using trivial
+    examples to help readers understand the technological concepts resulting in technical
+    proficiency but a lack of understanding how to (or being overwhelmed by the complexity
+    when starting to) apply machine learning to real world problems. This book will
+    deal with both the technology and the practical application of machine learning
+    technology by explaining, via case studies presented in the appendices, how machine
+    learning can be implemented to demonstrate artificial intelligence and draw inference
+    from practical, real world problems.
+
+
+    Malcolm Gloyer, Chartered Member of the Chartered Institute for Securities and
+    Investments explains some solutions to the challenges of laptop financial modelling.
+    As a Certified Practicing Project Manager (CPPM MAIPM), Malcolm has more than
+    30 years’ experience working on projects in the UK and Australia, specialising
+    in data strategy, market and credit risk, derivatives, commodities and artificial
+    intelligence. [www.linkedin.com/in/malcolm-gloyer-b0812515/](http://www.linkedin.com/in/malcolm-gloyer-b0812515/)
+
+
+    ## Contents
+
+
+    - [Chapter 1 – An introduction to Practical Machine Learning in Python](#text00003.html_aF7)
+
+    - [Chapter 2 – Customer Attrition using a non-linear tree based predictive model
+    in Python](#text00004.html_aF8)
+
+    - [Chapter 3 - Applying Classification Neural Networks using Python](#text00012.html_aF9)
+
+    - [Chapter 4 - Applying Regression Neural Networks using Python](#text00015.html_aFA)
+
+    - [Chapter 5 - Introducing Investment Return Neural Networks in Python](#text00016.html_aFB)
+
+    - [Chapter 6 – Calculating Correlations using Spreadsheets](#text00017.html_aFC)
+
+    - [Chapter 7 – Using a Regression Neural Network to analyse returns](#text00018.html_aFD)
+
+    - [Appendix 1 – Predicting Customer Churn using Artificial Intelligence Classification
+    Neural Networks](#text00019.html_aFE)
+
+    - [Appendix 2 - Demonstrating independence of alternative asset returns using
+    Artificial Intelligence Regression Neural Networks](#text00023.html_aFF)
+
+    - [Glossary](#text00027.html_aFG)
+
+
+    ## Chapter 1 – An introduction to Practical Machine Learning in Python
+
+
+    An acceleration in the pace of recent technology developments like `Python` have
+    facilitated machine learning on laptops at a time when there has been exponential
+    growth in the use of machine learning to provide solutions to challenges within
+    retail, marketing and finance. Most publications on this subject concentrate on
+    teaching technology by using trivial examples to help readers understand the technological
+    concepts resulting in technical proficiency but a lack of understanding how to
+    (or being overwhelmed by the complexity when starting to) apply machine learning
+    to real world problems. This book will deal with both the technology for machine
+    learning and the practical application of this technology by explaining, via case
+    studies presented in the appendices, how machine learning models can be implemented
+    to demonstrate and draw inference from practical, real world problems.
+
+
+    Using `Python`’s `pandas` and `scikit-learn` libraries case studies of customer
+    attrition then the independence of luxury assets and financial indices are presented.
+    These `Python` libraries provide developers with the building blocks to manipulate
+    data and code artificial intelligence machine learning using neural networks.
+    Customer attrition is analysed initially using a non-linear tree based predictive
+    model which can find non-linear relationships in the data. Readers are encouraged
+    to experiment with sample data to understand how machine learning algorithms work
+    and establish rules to model increasingly complex datasets. Commercial customer
+    attrition data is then downloaded and analysed using a multi-layer perceptron
+    (`MLP`) classification neural network case study. Readers are encouraged to download
+    this data set and experiment with neural network methods and classes. The independence
+    of luxury assets and financial indices case study using a multi-layer perceptron
+    (`MLP`) regression neural network concludes this book.
+
+
+    ## Chapter 2 – Customer Attrition using a non-linear tree based predictive model
+    in Python
+
+
+    Decision Trees and Neural Networks are subcategories of Machine Learning models.
+    To illustrate how Machine Learning models can be achieved in `Python` a hypothetical
+    data set was constructed to represent Customer Attrition / Churn. Three data variables
+    – `Age`, `Gender` and `Earnings` – were gathered as customer features likely to
+    predict customer churn:
+
+
+    ![](Image00002.jpg)
+
+
+    This dataset can be analysed as a decision tree (the most straightforward Machine
+    Learning model) by installing Jupyter enabled Anaconda and manipulating the data
+    using the `pandas` library in `Python` before modelling using the `DecisionTreeClassifier`
+    in the `scikit-learn` (`sklearn`) library in `Python`:
+
+
+    ![](Image00003.jpg)
+
+
+    To understand how the decision tree model makes predictions, the data was split
+    into a training and test set to measure the accuracy of the predictions from the
+    model:
+
+
+    ![](Image00004.jpg)
+
+
+    Incorporating model persistence and loading (meaning that a trained model can
+    be saved to file), saving the model to file `attrition.joblib` this code becomes:
+
+
+    ![](Image00005.jpg)
+
+
+    Now we can access our model from the saved file as follows:
+
+
+    ![](Image00006.jpg)
+
+
+    To understand how the decision tree creates rules based on data patterns, the
+    decision tree can be visualised in the following steps:
+
+
+    ![](Image00007.jpg)
+
+
+    This code creates the following Dot Graph Description language file:
+
+
+    ![](Image00008.jpg)
+
+
+    Previewing `Attrition.dot` file in Visual Studio:
+
+
+    ![](Image00009.jpg)
+
+
+    This demonstrates that the rule `Age <=27` is used to predict whether the customer
+    will churn or stay. Please review the data shown at the start of this chapter
+    to confirm that this is correct and that neither gender nor income features or
+    variables need to be used to classify “Churn” or “Stay” customers in this simple
+    example. The decision tree becomes more complex as more data is added. The decision
+    tree also becomes more complex as more features are added.
+
+
+    By providing the following more complex data set:
+
+
+    ![](Image00010.jpg)
+
+
+    To understand how the decision tree creates rules to take account of these data
+    changes based on data patterns, the decision tree can be visualised by creating
+    file `Attrition2.dot`
+
+
+    ![](Image00011.jpg)
+
+
+    Previewing `Attrition2.dot` file in Visual Studio:
+
+
+    ![](Image00012.jpg)
+
+
+    This demonstrates that the rules `Earnings <= 27` followed by `Age <= 27` are
+    used to predict whether the customer will churn or stay. If the customer earns
+    less than or equal to 27 or if the customer is aged less than or equal to 27 then
+    the customer is predicted to ‘Churn’. Please review the data shown on the previous
+    page to confirm that this is correct.
+
+
+    By modifying the data further:
+
+
+    ![](Image00013.jpg)
+
+
+    To understand how the decision tree creates rules to take account of these data
+    changes based on data patterns, the decision tree can be visualised by creating
+    file `Attrition3.dot`
+
+
+    ![](Image00014.jpg)
+
+
+    Previewing `Attrition3.dot` file in Visual Studio:
+
+
+    ![](Image00015.jpg)
+
+
+    This demonstrates that the rule `Gender<=0.5` is used to predict whether the customer
+    will churn or stay. Please review the data shown at the start of this chapter
+    to confirm that this is correct and that neither age nor income features or variables
+    need to be used to classify “Churn” or “Stay” customers.
+
+
+    In the proceeding chapters an alternative machine learning model to a decision
+    tree - a neural network – is introduced. Analysing the same data using a neural
+    network, the code would change as follows:
+
+
+    ![](Image00016.jpg)
+
+
+    ## Chapter 3 - Applying Classification Neural Networks using Python
+
+
+    Credit card churn data was downloaded from `Kaggle.com`:
+
+
+    ![](Image00017.jpg)
+
+
+    The downloaded `csv` file looks as follows:
+
+
+    ![](Image00018.jpg)
+
+
+    Coding strings to integers this results in the following source data:
+
+
+    ![](Image00019.jpg)
+
+
+    Applying a classification neural network (similar to the model used at the end
+    of the last chapter):
+
+
+    ![](Image00020.jpg)
+
+
+    Once the model has been fitted to the training data `clf.coefs_` contains the
+    weight matrices that constitute the model parameters and probability estimates
+    using the Cross-Entropy loss function can be made by running the `predict_proba`
+    method. Readers are encouraged to download the `Kaggle.com` data set and experiment
+    with the above code and additionally referenced methods. Methodology is provided
+    in Appendix 1 – Predicting Customer Churn using Artificial Intelligence Classification
+    Neural Networks. Test data can be used to `R 2` score the accuracy of the model’s
+    predictive power:
+
+
+    ![](Image00021.jpg)
+
+
+    As the coincidence of `y_test` and predictions are close and the `R 2` score of
+    test data fitted to the model is high (0.829) we conclude that there is a strong
+    relationship between the test set of actual Customer Churn and predicted Customer
+    Churn using a classification non-linear learning algorithm neural network rejecting
+    the hypothesis that Customer Churn is independent of customer profile and financial
+    metrics.
+
+
+    ## Chapter 4 - Applying Regression Neural Networks using Python
+
+
+    ### Introduction
+
+
+    Following the publication of their pathbreaking paper introducing Backpropagation
+    in 1986 [[1]](#text00027.html_aFT) , Rumelhart, Hilton and Williams had to wait
+    until the market penetration of on-line retail, search and community reached near
+    saturation before Artificial Intelligence (AI) contribution to modern society
+    was fully recognised. Now AI appears to be everywhere from advertising to robotics.
+    AI is used in drug classification for pharmaceutical research, pattern recognition
+    for FX trading and electronic sensory development as well as Deep Mind research
+    where the AI software runs through hundreds of decisions until it learns to predict
+    an effective solution. AI supports developments in healthcare, life sciences,
+    cryptocurrency “mining” and self-driving cars using a kind of machine learning
+    called neural networks when a computer creates a network to recognise a pattern
+    using the learning data set and then makes a decision based on this network using
+    the test dataset. Planet Jammer is an app that creates recipes based on available
+    food ingredients and personal preference by searching a database of recipes to
+    find often-paired items. Using AI to find new combinations of flavours for cupcakes
+    and cocktails allowed Bristol-based media agency Tiny Giant to differentiate itself
+    from its piers.
+
+
+    So what are the challenges and opportunities as the Securities and Investments
+    industry transitions and adopts AI techniques and technologies?
+
+
+    ### Challenges and Opportunities
+
+
+    AI is no longer restricted to centres of methodological excellence with extensive
+    computing and data processing resources. The development of `Python` has enabled
+    Rumelhart, Hilton & Williams’ methodology for Backpropagation neural networks
+    to be abridged by focusing on regression (where continuous output variables better
+    suit investment research) rather than classification and gradient descent algorithms
+    that are suitable for constrained data sets using `scikit-learn` `Python` methods
+    in Jupyter. Using `Python` recent Backpropagation Neural Networks analysis concluded
+    that non-linear analysis is consistent with linear analysis in finding little
+    evidence of a relationship between alternative asset returns and traditional financial
+    asset returns [[2]](#text00027.html_aG9) using monthly changes from 2013 to 2020
+    in the Whiskystats [[3]](#text00027.html_aGA) Whisky Index (`WWI`), US Gross Domestic
+    Product (`GDP`) sourced from Statistica and the Dow Jones Industrial Average (`DJIA`)
+    sourced from the `WS J` :
+
+
+    ![](Image00022.jpg)
+
+
+    AI technological complexity can be circumvented by installing Jupyter enabled
+    Anaconda onto host servers or stand-alone laptops that can interface with API
+    enabled platforms via Extract, Transact and Load (`ETL`) solutions like Talend
+    or Infomatica. For small datasets solver `lbfgs` can converge faster and perform
+    better than alternative stochastic gradient descent optimizers making data processing
+    possible via spreadsheets like Microsoft Excel for data upload. Optimal data manipulation
+    using `pandas` methods in `Python` enables a combination of linear and non-linear
+    analysis to facilitate more confident data analysis across a wider range of data
+    sources improving decision making. Enabling data analysis on tools that users
+    are more familiar with also allows analysis to cover a wider range of data types
+    rather than focus on restricted areas of finance like FX increasing the risk of
+    self-fulfilling predictions due to AI’s deep but narrow market penetration.
+
+
+    ### Future Developments
+
+
+    Such simplification enables new development opportunities including developing
+    AI Neural Networks into valuation apps that allow investors in assets with a demonstrated
+    dependence on economic metrics to consider non-linear valuations of such assets
+    that are less dependent on historical timeseries than current linear models. Other
+    development candidates include the use of AI Neural Networks to enhance valuation
+    of alternative asset classes like luxury assets and complex derivatives like housebuilders
+    options on land for future development. Modern Portfolio Theory would be enhanced
+    by including a non-linear version of Markovitz’s Efficient Frontiers. Machine
+    leaning can be applied to the calculations of Value at Risk (`VaR`) and Potential
+    Future Exposure (`PFE`) to include Neural Networks in Market Risk and Credit Risk
+    thereby optimising Investments Banks’ use of Capital and potentially avoiding
+    future market disruption resulting from financial institutions’ risk assessment
+    depending solely on linear models. Linear Catastrophe (`Cat`) modelling by insurance
+    and re-insurance companies would also be enhanced by including non-linear Neural
+    Networks to determine more accurate risk management and pricing strategies while
+    better ensuring that individual companies are resilient enough to withstand major
+    disasters affecting their insured assets.
+
+
+    ## Chapter 5 - Introducing Investment Return Neural Networks in Python
+
+
+    ### Introduction
+
+
+    Alternative asset investment is gaining increasing popularity against a backdrop
+    of high volatility in the price of traditional financial market assets. As well
+    as lower volatility, alternative assets offer sustainable investment in physical
+    goods that often have a consumable value so their investment performance is perceived
+    to be independent of financial market assets. While physical auction schedules
+    have been impacted by disruption impacting most other markets, flexibility to
+    move on-line (with auctioneers sending luxury assets to their global customers)
+    along with satisfying the accompanying pent up demand adds further to the appeal
+    of alternative assets. While sterling remains weak, increasing the attractiveness
+    of sterling priced luxury assets to overseas buyers, buyers may have more time
+    to bid on-line for luxury assets. Studies have demonstrated the independence of
+    alternative assets classes for wine investment however these have demonstrated
+    that linear independence from financial markets apply to particular time periods
+    only [[4]](#text00027.html_aGF) .
+
+
+    ### Linear and Non-linear Analysis
+
+
+    One alternative asset that offers a wealth of data available for analysis is rare
+    whisky. Indices of rare whisky bottles from the various distilleries and regions
+    are available that combines data from whisky auction houses having grouped products
+    into similar asset classes. The annualised standard deviation of monthly changes
+    in the Whiskystats [[5]](#text00027.html_aGV) Whisky Index (`WWI`) from 2013 to
+    2020 is 0.10 compared to annualised standard deviations of 0.06 for US Gross Domestic
+    Product (`GDP`) sourced from Statistica and annualised standard deviation of 0.15
+    for the Dow Jones Industrial Average (`DJIA`) sourced from the `WSJ`. While monthly
+    changes in `GDP` and `DJIA` have a Pearson Correlation of 0.54 (quarterly changes
+    have a Pearson Correlation of 0.39), the Pearson Correlation of monthly change
+    in `WWI` and `GDP` is 0.04 (quarterly change have a Pearson Correlation of -0.13)
+    and Pearson Correlation of monthly changes in `WWI` and `DJIA` is 0.12 (quarterly
+    changes have a Pearson Correlation of -0.14). Using ranked monthly changes to
+    indices the Spearman Correlation of `WWI` and `GDP` is 0.16 (ranked quarterly
+    changes have a Spearman Correlation of 0.17) and Spearman Correlation of ranked
+    monthly changes in `WWI` and `DJIA` is 0.07 (ranked quarterly changes have a Spearman
+    Correlation of -0.15). This demonstrates little relationship using parametric
+    and non-parametric correlation between luxury asset returns and financial market
+    asset returns over this period. However, due to the cognitive aspects of luxury
+    asset purchase decisions, it is important not to draw inference about the independence
+    of alternative asset and financial asset returns without comparing indices using
+    a behavioural measure like Artificial Intelligence (AI) Neural Networks. Neural
+    Networks construct non-linear models by training on supplied data using a learning
+    algorithm and therefore have a looser relationship to sequences and timeseries.
+    AI Neural Networks are currently supporting developments in healthcare, life sciences,
+    robotics, self-driving cars and other fields. Recent Backpropagation [[6]](#text00027.html_aGW)
+    Neural Networks analysis concluded that non-linear analysis is consistent with
+    linear analysis in finding little evidence of a relationship between alternative
+    asset returns and traditional financial asset returns [[7]](#text00027.html_aGX)
+    .
+
+
+    ![](Image00023.jpg)
+
+
+    ### Further development
+
+
+    Using neural networks to demonstrate the independence of `WWI` returns may be
+    extended to auction related returns for other alternative investment classes like
+    cars, coins, art, wine, handbags, jewellery, coloured diamonds, watches and furniture.
+    Combining AI with blockchain to optimise fractional certification for alternative
+    asset classes provides an example of how two computing techniques that have recently
+    become available thanks to technology enhancements can be combined to solve practical
+    challenges in the wealth management sector arising from investors’ desire to increase
+    asset allocation to alternative investments.
+
+
+    ## Chapter 6 – Calculating Correlations using Spreadsheets
+
+
+    Calculating Pearson Correlation coefficients is trivia using `EXCEL` functions:
+
+
+    ![](Image00024.jpg)
+
+
+    The key is not to stop there but to proceed by including analysis of outliers
+    as well as ordinal data.'
+  raw: Recent technology developments have facilitated machine learning on laptops.
+    Most publications on this subject concentrate on teaching technology by using
+    trivial examples to help readers understand the technological concepts resulting
+    in technical proficiency but a lack of understanding how to (or being overwhelmed
+    by the complexity when starting to) apply machine learning to real world problems.
+    This book will deal with both the technology and the practical application of
+    machine learning technology by explaining, via case studies presented in the appendices,
+    how machine learning can be implemented to demonstrate artificial intelligence
+    and draw inference from practical, real world problems.Malcolm Gloyer, Chartered
+    Member of the Chartered Institute for Securities and Investments explains some
+    solutions to the challenges of laptop financial modelling. As a Certified Practicing
+    Project Manager (CPPM MAIPM), Malcolm has more than 30 years’ experience working
+    on projects in the UK and Australia, specialising in data strategy, market and
+    credit risk, derivatives, commodities and artificial intelligence.[www.linkedin.com/in/malcolm-gloyer-b0812515/](http://www.linkedin.com/in/malcolm-gloyer-b0812515/)Contents[Chapter
+    1 – An introduction to Practical Machine Learning in Python](#text00003.html_aF7)[Chapter
+    2 – Customer Attrition using a non-linear tree based predictive model in Python](#text00004.html_aF8)[Chapter
+    3 - Applying Classification Neural Networks using Python](#text00012.html_aF9)[Chapter
+    4 - Applying Regression Neural Networks using Python](#text00015.html_aFA)[Chapter
+    5 - Introducing Investment Return Neural Networks in Python](#text00016.html_aFB)[Chapter
+    6 – Calculating Correlations using Spreadsheets](#text00017.html_aFC)[Chapter
+    7 – Using a Regression Neural Network to analyse returns](#text00018.html_aFD)[Appendix
+    1 – Predicting Customer Churn using Artificial Intelligence Classification Neural
+    Networks](#text00019.html_aFE)[Appendix 2 - Demonstrating independence of alternative
+    asset returns using Artificial Intelligence Regression Neural Networks](#text00023.html_aFF)[Glossary](#text00027.html_aFG)Chapter
+    1 – An introduction to Practical Machine Learning in PythonAn acceleration in
+    the pace of recent technology developments like Python have facilitated machine
+    learning on laptops at a time when there has been exponential growth in the use
+    of machine learning to provide solutions to challenges within retail, marketing
+    and finance. Most publications on this subject concentrate on teaching technology
+    by using trivial examples to help readers understand the technological concepts
+    resulting in technical proficiency but a lack of understanding how to (or being
+    overwhelmed by the complexity when starting to) apply machine learning to real
+    world problems. This book will deal with both the technology for machine learning
+    and the practical application of this technology by explaining, via case studies
+    presented in the appendices, how machine learning models can be implemented to
+    demonstrate and draw inference from practical, real world problems.Using Python’s
+    pandas and scikit-learn libraries case studies of customer attrition then the
+    independence of luxury assets and financial indices are presented. These Python
+    libraries provide developers with the building blocks to manipulate data and code
+    artificial intelligence machine learning using neural networks. Customer attrition
+    is analysed initially using a non-linear tree based predictive model which can
+    find non-linear relationships in the data. Readers are encouraged to experiment
+    with sample data to understand how machine learning algorithms work and establish
+    rules to model increasingly complex datasets. Commercial customer attrition data
+    is then downloaded and analysed using a multi-layer perceptron (MLP) classification
+    neural network case study. Readers are encouraged to download this data set and
+    experiment with neural network methods and classes. The independence of luxury
+    assets and financial indices case study using a multi-layer perceptron (MLP) regression
+    neural network concludes this book.Chapter 2 – Customer Attrition using a non-linear
+    tree based predictive model in PythonDecision Trees and Neural Networks are subcategories
+    of Machine Learning models. To illustrate how Machine Learning models can be achieved
+    in Python a hypothetical data set was constructed to represent Customer Attrition
+    / Churn. Three data variables – Age, Gender and Earnings – were gathered as customer
+    features likely to predict customer churn:![](Image00002.jpg)This dataset can
+    be analysed as a decision tree (the most straightforward Machine Learning model)
+    by installing Jupyter enabled Anaconda and manipulating the data using the pandas
+    library in Python before modelling using the DecisionTreeClassifier in the scikit-learn
+    (sklearn) library in Python:![](Image00003.jpg)To understand how the decision
+    tree model makes predictions, the data was split into a training and test set
+    to measure the accuracy of the predictions from the model:![](Image00004.jpg)Incorporating
+    model persistence and loading (meaning that a trained model can be saved to file),
+    saving the model to file ‘attrition.joblib’ this code becomes:![](Image00005.jpg)Now
+    we can access our model from the saved file as follows:![](Image00006.jpg)To understand
+    how the decision tree creates rules based on data patterns, the decision tree
+    can be visualised in the following steps:![](Image00007.jpg)This code creates
+    the following Dot Graph Description language file:![](Image00008.jpg)Previewing
+    ‘Attrition.dot’ file in Visual Studio:![](Image00009.jpg)This demonstrates that
+    the rule ‘Age <=27’ is used to predict whether the customer will churn or stay.
+    Please review the data shown at the start of this chapter to confirm that this
+    is correct and that neither gender nor income features or variables need to be
+    used to classify “Churn” or “Stay” customers in this simple example. The decision
+    tree becomes more complex as more data is added. The decision tree also becomes
+    more complex as more features are added.By providing the following more complex
+    data set:![](Image00010.jpg)To understand how the decision tree creates rules
+    to take account of these data changes based on data patterns, the decision tree
+    can be visualised by creating file ‘Attrition2.dot’![](Image00011.jpg)Previewing
+    ‘Attrition2.dot’ file in Visual Studio:![](Image00012.jpg)This demonstrates that
+    the rules ‘Earnings <= 27’ followed by ‘Age <= 27’ are used to predict whether
+    the customer will churn or stay. If the customer earns less than or equal to 27
+    or if the customer is aged less than or equal to 27 then the customer is predicted
+    to ‘Churn’. Please review the data shown on the previous page to confirm that
+    this is correct.By modifying the data further:![](Image00013.jpg)To understand
+    how the decision tree creates rules to take account of these data changes based
+    on data patterns, the decision tree can be visualised by creating file ‘Attrition3.dot’![](Image00014.jpg)Previewing
+    ‘Attrition3.dot’ file in Visual Studio:![](Image00015.jpg)This demonstrates that
+    the rule ‘Gender<=0.5’ is used to predict whether the customer will churn or stay.
+    Please review the data shown at the start of this chapter to confirm that this
+    is correct and that neither age nor income features or variables need to be used
+    to classify “Churn” or “Stay” customers.In the proceeding chapters an alternative
+    machine learning model to a decision tree - a neural network – is introduced.
+    Analysing the same data using a neural network, the code would change as follows:![](Image00016.jpg)Chapter
+    3 - Applying Classification Neural Networks using PythonCredit card churn data
+    was downloaded from Kaggle.com:![](Image00017.jpg)The downloaded csv file looks
+    as follows:![](Image00018.jpg)Coding strings to integers this results in the following
+    source data:![](Image00019.jpg)Applying a classification neural network (similar
+    to the model used at the end of the last chapter):![](Image00020.jpg)Once the
+    model has been fitted to the training data clf.coefs_ contains the weight matrices
+    that constitute the model parameters and probability estimates using the Cross-Entropy
+    loss function can be made by running the predict_proba method. Readers are encouraged
+    to download the Kaggle.com data set and experiment with the above code and additionally
+    referenced methods. Methodology is provided in Appendix 1 – Predicting Customer
+    Churn using Artificial Intelligence Classification Neural Networks. Test data
+    can be used to R 2 score the accuracy of the model’s predictive power:![](Image00021.jpg)As
+    the coincidence of y_test and predictions are close and the R 2 score of test
+    data fitted to the model is high (0.829) we conclude that there is a strong relationship
+    between the test set of actual Customer Churn and predicted Customer Churn using
+    a classification non-linear learning algorithm neural network rejecting the hypothesis
+    that Customer Churn is independent of customer profile and financial metrics.Chapter
+    4 - Applying Regression Neural Networks using PythonIntroductionFollowing the
+    publication of their pathbreaking paper introducing Backpropagation in 1986 [[1]](#text00027.html_aFT)
+    , Rumelhart, Hilton and Williams had to wait until the market penetration of on-line
+    retail, search and community reached near saturation before Artificial Intelligence
+    (AI) contribution to modern society was fully recognised. Now AI appears to be
+    everywhere from advertising to robotics. AI is used in drug classification for
+    pharmaceutical research, pattern recognition for FX trading and electronic sensory
+    development as well as Deep Mind research where the AI software runs through hundreds
+    of decisions until it learns to predict an effective solution. AI supports developments
+    in healthcare, life sciences, cryptocurrency “mining” and self-driving cars using
+    a kind of machine learning called neural networks when a computer creates a network
+    to recognise a pattern using the learning data set and then makes a decision based
+    on this network using the test dataset. Planet Jammer is an app that creates recipes
+    based on available food ingredients and personal preference by searching a database
+    of recipes to find often-paired items. Using AI to find new combinations of flavours
+    for cupcakes and cocktails allowed Bristol-based media agency Tiny Giant to differentiate
+    itself from its piers.So what are the challenges and opportunities as the Securities
+    and Investments industry transitions and adopts AI techniques and technologies?Challenges
+    and OpportunitiesAI is no longer restricted to centres of methodological excellence
+    with extensive computing and data processing resources. The development of Python
+    has enabled Rumelhart, Hilton & Williams’ methodology for Backpropagation neural
+    networks to be abridged by focusing on regression (where continuous output variables
+    better suit investment research) rather than classification and gradient descent
+    algorithms that are suitable for constrained data sets using scikit-learn Python
+    methods in Jupyter. Using Python recent Backpropagation Neural Networks analysis
+    concluded that non-linear analysis is consistent with linear analysis in finding
+    little evidence of a relationship between alternative asset returns and traditional
+    financial asset returns [[2]](#text00027.html_aG9) using monthly changes from
+    2013 to 2020 in the Whiskystats [[3]](#text00027.html_aGA) Whisky Index (WWI),
+    US Gross Domestic Product (GDP) sourced from Statistica and the Dow Jones Industrial
+    Average (DJIA) sourced from the WS J :![](Image00022.jpg)AI technological complexity
+    can be circumvented by installing Jupyter enabled Anaconda onto host servers or
+    stand-alone laptops that can interface with API enabled platforms via Extract,
+    Transact and Load (ETL) solutions like Talend or Infomatica. For small datasets
+    solver ‘lbfgs’ can converge faster and perform better than alternative stochastic
+    gradient descent optimizers making data processing possible via spreadsheets like
+    Microsoft Excel for data upload. Optimal data manipulation using pandas methods
+    in Python enables a combination of linear and non-linear analysis to facilitate
+    more confident data analysis across a wider range of data sources improving decision
+    making. Enabling data analysis on tools that users are more familiar with also
+    allows analysis to cover a wider range of data types rather than focus on restricted
+    areas of finance like FX increasing the risk of self-fulfilling predictions due
+    to AI’s deep but narrow market penetration.Future DevelopmentsSuch simplification
+    enables new development opportunities including developing AI Neural Networks
+    into valuation apps that allow investors in assets with a demonstrated dependence
+    on economic metrics to consider non-linear valuations of such assets that are
+    less dependent on historical timeseries than current linear models. Other development
+    candidates include the use of AI Neural Networks to enhance valuation of alternative
+    asset classes like luxury assets and complex derivatives like housebuilders options
+    on land for future development. Modern Portfolio Theory would be enhanced by including
+    a non-linear version of Markovitz’s Efficient Frontiers. Machine leaning can be
+    applied to the calculations of Value at Risk (VaR) and Potential Future Exposure
+    (PFE) to include Neural Networks in Market Risk and Credit Risk thereby optimising
+    Investments Banks’ use of Capital and potentially avoiding future market disruption
+    resulting from financial institutions’ risk assessment depending solely on linear
+    models. Linear Catastrophe (Cat) modelling by insurance and re-insurance companies
+    would also be enhanced by including non-linear Neural Networks to determine more
+    accurate risk management and pricing strategies while better ensuring that individual
+    companies are resilient enough to withstand major disasters affecting their insured
+    assets.Chapter 5 - Introducing Investment Return Neural Networks in PythonIntroductionAlternative
+    asset investment is gaining increasing popularity against a backdrop of high volatility
+    in the price of traditional financial market assets. As well as lower volatility,
+    alternative assets offer sustainable investment in physical goods that often have
+    a consumable value so their investment performance is perceived to be independent
+    of financial market assets. While physical auction schedules have been impacted
+    by disruption impacting most other markets, flexibility to move on-line (with
+    auctioneers sending luxury assets to their global customers) along with satisfying
+    the accompanying pent up demand adds further to the appeal of alternative assets.
+    While sterling remains weak, increasing the attractiveness of sterling priced
+    luxury assets to overseas buyers, buyers may have more time to bid on-line for
+    luxury assets. Studies have demonstrated the independence of alternative assets
+    classes for wine investment however these have demonstrated that linear independence
+    from financial markets apply to particular time periods only [[4]](#text00027.html_aGF)
+    .Linear and Non-linear AnalysisOne alternative asset that offers a wealth of data
+    available for analysis is rare whisky. Indices of rare whisky bottles from the
+    various distilleries and regions are available that combines data from whisky
+    auction houses having grouped products into similar asset classes. The annualised
+    standard deviation of monthly changes in the Whiskystats [[5]](#text00027.html_aGV)
+    Whisky Index (WWI) from 2013 to 2020 is 0.10 compared to annualised standard deviations
+    of 0.06 for US Gross Domestic Product (GDP) sourced from Statistica and annualised
+    standard deviation of 0.15 for the Dow Jones Industrial Average (DJIA) sourced
+    from the WSJ. While monthly changes in GDP and DJIA have a Pearson Correlation
+    of 0.54 (quarterly changes have a Pearson Correlation of 0.39), the Pearson Correlation
+    of monthly change in WWI and GDP is 0.04 (quarterly change have a Pearson Correlation
+    of -0.13) and Pearson Correlation of monthly changes in WWI and DJIA is 0.12 (quarterly
+    changes have a Pearson Correlation of -0.14). Using ranked monthly changes to
+    indices the Spearman Correlation of WWI and GDP is 0.16 (ranked quarterly changes
+    have a Spearman Correlation of 0.17) and Spearman Correlation of ranked monthly
+    changes in WWI and DJIA is 0.07 (ranked quarterly changes have a Spearman Correlation
+    of -0.15). This demonstrates little relationship using parametric and non-parametric
+    correlation between luxury asset returns and financial market asset returns over
+    this period. However, due to the cognitive aspects of luxury asset purchase decisions,
+    it is important not to draw inference about the independence of alternative asset
+    and financial asset returns without comparing indices using a behavioural measure
+    like Artificial Intelligence (AI) Neural Networks. Neural Networks construct non-linear
+    models by training on supplied data using a learning algorithm and therefore have
+    a looser relationship to sequences and timeseries. AI Neural Networks are currently
+    supporting developments in healthcare, life sciences, robotics, self-driving cars
+    and other fields. Recent Backpropagation [[6]](#text00027.html_aGW) Neural Networks
+    analysis concluded that non-linear analysis is consistent with linear analysis
+    in finding little evidence of a relationship between alternative asset returns
+    and traditional financial asset returns [[7]](#text00027.html_aGX) .![](Image00023.jpg)Further
+    developmentUsing neural networks to demonstrate the independence of WWI returns
+    may be extended to auction related returns for other alternative investment classes
+    like cars, coins, art, wine, handbags, jewellery, coloured diamonds, watches and
+    furniture. Combining AI with blockchain to optimise fractional certification for
+    alternative asset classes provides an example of how two computing techniques
+    that have recently become available thanks to technology enhancements can be combined
+    to solve practical challenges in the wealth management sector arising from investors’
+    desire to increase asset allocation to alternative investments.Chapter 6 – Calculating
+    Correlations using SpreadsheetsCalculating Pearson Correlation coefficients is
+    trivia using EXCEL functions:![](Image00024.jpg)The key is not to stop there but
+    to proceed by including analysis of outliers as well as ordinal data.
+  trans: '
+
+    # 近期技术发展与机器学习
+
+
+    近期的技术发展使得在笔记本电脑上进行机器学习成为可能。大多数关于此主题的出版物都侧重于通过使用简单的示例来教授技术，以帮助读者理解技术概念，从而达到技术熟练但缺乏理解如何（或在开始时被复杂性所淹没）将机器学习应用于现实世界问题的程度。本书将通过附录中的案例研究，解释如何实施机器学习以展示人工智能并从实际的现实世界问题中推断，从而同时处理机器学习的技术和实际应用。
+
+
+    马尔科姆·格洛耶（Malcolm Gloyer），英国特许证券与投资协会（Chartered Institute for Securities and Investments）特许会员，解释了笔记本电脑金融建模挑战的一些解决方案。作为认证执业项目经理（CPPM
+    MAIPM），马尔科姆在英国和澳大利亚拥有超过 30 年的项目工作经验，专注于数据战略、市场和信用风险、衍生品、大宗商品和人工智能。[www.linkedin.com/in/malcolm-gloyer-b0812515/](http://www.linkedin.com/in/malcolm-gloyer-b0812515/)
+
+
+    ## 目录
+
+
+    - 第 1 章 – Python 实用机器学习简介
+
+    - 第 2 章 – 使用 Python 中的非线性树基预测模型进行客户流失分析
+
+    - 第 3 章 - 应用 Python 中的分类神经网络
+
+    - 第 4 章 - 应用 Python 中的回归神经网络
+
+    - 第 5 章 - 介绍 Python 中的投资回报神经网络
+
+    - 第 6 章 – 使用电子表格计算相关性
+
+    - 第 7 章 – 使用回归神经网络分析回报
+
+    - 附录 1 – 使用人工智能分类神经网络预测客户流失
+
+    - 附录 2 - 使用人工智能回归神经网络证明另类资产回报的独立性
+
+    - 术语表
+
+
+    ## 第 1 章 – Python 实用机器学习简介
+
+
+    近期技术发展步伐的加速，例如`Python`，使得在笔记本电脑上进行机器学习成为可能，而与此同时，机器学习在零售、营销和金融领域提供解决方案的应用呈指数级增长。大多数关于此主题的出版物都侧重于通过使用简单的示例来教授技术，以帮助读者理解技术概念，从而达到技术熟练但缺乏理解如何（或在开始时被复杂性所淹没）将机器学习应用于现实世界问题的程度。本书将通过附录中的案例研究，解释如何实施机器学习模型以展示和从实际的现实世界问题中推断，从而同时处理机器学习的技术和该技术的实际应用。
+
+
+    使用`Python`的`pandas`和`scikit-learn`库，本书介绍了客户流失以及奢侈品和金融指数独立性的案例研究。这些`Python`库为开发人员提供了操作数据和使用神经网络编写人工智能机器学习代码的构建模块。客户流失最初使用非线性树基预测模型进行分析，该模型可以发现数据中的非线性关系。鼓励读者使用样本数据进行实验，以了解机器学习算法的工作原理，并建立规则来建模日益复杂的数据集。然后，使用多层感知器（`MLP`）分类神经网络案例研究下载并分析商业客户流失数据。鼓励读者下载此数据集并尝试神经网络方法和类。使用多层感知器（`MLP`）回归神经网络的奢侈品和金融指数独立性案例研究结束了本书。
+
+
+    ## 第 2 章 – 使用 Python 中的非线性树基预测模型进行客户流失分析
+
+
+    决策树和神经网络是机器学习模型的子类别。为了说明如何在`Python`中实现机器学习模型，构建了一个假设的数据集来代表客户流失/客户流失。收集了三个数据变量——`年龄`、`性别`和`收入`——作为可能预测客户流失的客户特征：
+
+
+    ![](img/Image00002.jpg)
+
+
+    通过安装支持 Jupyter 的 Anaconda，并在`Python`中使用`pandas`库操作数据，然后使用`scikit-learn`（`sklearn`）库中的`DecisionTreeClassifier`进行建模，可以将此数据集作为决策树（最直接的机器学习模型）进行分析：
+
+
+    ![](img/Image00003.jpg)
+
+
+    为了理解决策树模型如何进行预测，数据被分为训练集和测试集，以衡量模型预测的准确性：
+
+
+    ![](img/Image00004.jpg)
+
+
+    结合模型持久化和加载（意味着训练好的模型可以保存到文件），将模型保存到文件`attrition.joblib`，此代码变为：
+
+
+    ![](img/Image00005.jpg)
+
+
+    现在我们可以从保存的文件中访问我们的模型，如下所示：
+
+
+    ![](img/Image00006.jpg)
+
+
+    为了理解决策树如何根据数据模式创建规则，可以通过以下步骤可视化决策树：
+
+
+    ![](img/Image00007.jpg)
+
+
+    此代码创建以下 Dot Graph Description 语言文件：
+
+
+    ![](img/Image00008.jpg)
+
+
+    在 Visual Studio 中预览`Attrition.dot`文件：
+
+
+    ![](img/Image00009.jpg)
+
+
+    这表明规则`年龄 <=27`用于预测客户是流失还是留下。请查看本章开头显示的数据以确认这是正确的，并且在此简单示例中，既不需要使用性别也不需要使用收入特征或变量来分类“流失”或“留下”客户。随着更多数据的添加，决策树变得更加复杂。随着更多特征的添加，决策树也变得更加复杂。
+
+
+    通过提供以下更复杂的数据集：
+
+
+    ![](img/Image00010.jpg)
+
+
+    为了理解决策树如何根据数据模式创建规则以考虑这些数据变化，可以通过创建文件`Attrition2.dot`来可视化决策树：
+
+
+    ![](img/Image00011.jpg)
+
+
+    在 Visual Studio 中预览`Attrition2.dot`文件：
+
+
+    ![](img/Image00012.jpg)
+
+
+    这表明规则`收入 <= 27`后跟`年龄 <= 27`用于预测客户是流失还是留下。如果客户收入小于或等于 27，或者客户年龄小于或等于 27，则预测客户“流失”。请查看上一页显示的数据以确认这是正确的。
+
+
+    通过进一步修改数据：
+
+
+    ![](img/Image00013.jpg)
+
+
+    为了理解决策树如何根据数据模式创建规则以考虑这些数据变化，可以通过创建文件`Attrition3.dot`来可视化决策树：
+
+
+    ![](img/Image00014.jpg)
+
+
+    在 Visual Studio 中预览`Attrition3.dot`文件：
+
+
+    ![](img/Image00015.jpg)
+
+
+    这表明规则`性别<=0.5`用于预测客户是流失还是留下。请查看本章开头显示的数据以确认这是正确的，并且既不需要使用年龄也不需要使用收入特征或变量来分类“流失”或“留下”客户。
+
+
+    在接下来的章节中，将介绍一种替代决策树的机器学习模型——神经网络。使用神经网络分析相同的数据，代码将更改如下：
+
+
+    ![](img/Image00016.jpg)
+
+
+    ## 第 3 章 - 应用 Python 中的分类神经网络
+
+
+    从`Kaggle.com`下载了信用卡流失数据：
+
+
+    ![](img/Image00017.jpg)
+
+
+    下载的`csv`文件如下所示：
+
+
+    ![](img/Image00018.jpg)
+
+
+    将字符串编码为整数，得到以下源数据：
+
+
+    ![](img/Image00019.jpg)
+
+
+    应用分类神经网络（类似于上一章末尾使用的模型）：
+
+
+    ![](img/Image00020.jpg)
+
+
+    一旦模型拟合到训练数据，`clf.coefs_`包含构成模型参数的权重矩阵，并且可以通过运行`predict_proba`方法使用交叉熵损失函数进行概率估计。鼓励读者下载`Kaggle.com`数据集并尝试上述代码以及额外引用的方法。方法论在附录
+    1 – 使用人工智能分类神经网络预测客户流失中提供。测试数据可用于`R 2`评分模型预测能力的准确性：
+
+
+    ![](img/Image00021.jpg)
+
+
+    由于`y_test`和预测的重合度很高，并且测试数据拟合到模型的`R 2`分数很高（0.829），我们得出结论，使用分类非线性学习算法神经网络，实际客户流失和预测客户流失的测试集之间存在强关系，拒绝了客户流失独立于客户资料和财务指标的假设。
+
+
+    ## 第 4 章 - 应用 Python 中的回归神经网络
+
+
+    ### 简介
+
+
+    在 1986 年发表介绍反向传播的开创性论文[[1]](#text00027.html_aFT)之后，鲁梅尔哈特（Rumelhart）、希尔顿（Hilton）和威廉姆斯（Williams）不得不等到在线零售、搜索和社区的市场渗透接近饱和，人工智能（AI）对现代社会的贡献才得到充分认可。现在，人工智能似乎无处不在，从广告到机器人技术。人工智能用于药物分类进行药物研究、外汇交易的模式识别以及电子感官开发，以及
+    Deep Mind 研究，其中人工智能软件运行数百个决策，直到它学会预测有效的解决方案。人工智能支持医疗保健、生命科学、加密货币“挖矿”和自动驾驶汽车的发展，使用一种称为神经网络的机器学习，计算机创建一个网络来识别模式，然后使用测试数据集基于此网络做出决策。Planet
+    Jammer 是一款应用程序，它通过搜索食谱数据库来查找经常搭配的物品，根据可用的食物成分和个人偏好创建食谱。使用人工智能为纸杯蛋糕和鸡尾酒寻找新的风味组合，使布里斯托尔的媒体机构
+    Tiny Giant 能够与同行区分开来。
+
+
+    那么，随着证券和投资行业转型并采用人工智能技术和技术，挑战和机遇是什么？
+
+
+    ### 挑战与机遇
+
+
+    人工智能不再局限于拥有广泛计算和数据处理资源的方法论卓越中心。`Python`的发展使得鲁梅尔哈特、希尔顿和威廉姆斯的反向传播神经网络方法得以简化，专注于回归（连续输出变量更适合投资研究）而不是分类，并使用`scikit-learn`
+    `Python`方法在 Jupyter 中使用适合受限数据集的梯度下降算法。使用`Python`，最近的反向传播神经网络分析得出结论，非线性分析与线性分析一致，发现几乎没有证据表明另类资产回报与传统金融资产回报之间存在关系[[2]](#text00027.html_aG9)，使用
+    2013 年至 2020 年 Whiskystats [[3]](#text00027.html_aGA)威士忌指数（`WWI`）、来自 Statistica
+    的美国国内生产总值（`GDP`）和来自`WSJ`的道琼斯工业平均指数（`DJIA`）的月度变化：
+
+
+    ![](img/Image00022.jpg)
+
+
+    通过将支持 Jupyter 的 Anaconda 安装到主机服务器或独立笔记本电脑上，可以规避人工智能的技术复杂性，这些笔记本电脑可以通过提取、转换和加载（`ETL`）解决方案（如
+    Talend 或 Infomatica）与支持 API 的平台进行接口。对于小型数据集，求解器`lbfgs`可以比替代的随机梯度下降优化器更快地收敛并表现更好，使得通过
+    Microsoft Excel 等电子表格进行数据上传成为可能。使用`Python`中的`pandas`方法进行最佳数据操作，可以结合线性和非线性分析，从而在更广泛的数据源中进行更自信的数据分析，改进决策。在用户更熟悉的工具上启用数据分析，也允许分析涵盖更广泛的数据类型，而不是专注于金融的受限领域（如外汇），从而降低由于人工智能深度但狭窄的市场渗透而导致的自我实现预测的风险。
+
+
+    ### 未来发展
+
+
+    这种简化带来了新的发展机会，包括将人工智能神经网络开发成估值应用程序，允许投资者考虑对经济指标有明显依赖性的资产的非线性估值，这些估值比当前的线性模型更少依赖于历史时间序列。其他开发候选者包括使用人工智能神经网络来增强另类资产类别的估值，如奢侈品和复杂衍生品，如房屋建筑商对未来开发用地的期权。现代投资组合理论将通过包含马科维茨（Markovitz）有效前沿的非线性版本得到增强。机器学习可以应用于风险价值（`VaR`）和潜在未来敞口（`PFE`）的计算，将神经网络纳入市场风险和信用风险，从而优化投资银行的资本使用，并可能避免未来因金融机构的风险评估完全依赖线性模型而导致的市场中断。保险和再保险公司的线性灾难（`Cat`）建模也将通过包含非线性神经网络来确定更准确的风险管理和定价策略，同时更好地确保单个公司具有足够的弹性来承受影响其投保资产的重大灾难。
+
+
+    ## 第 5 章 - 介绍 Python 中的投资回报神经网络
+
+
+    ### 简介
+
+
+    在传统金融市场资产价格高波动性的背景下，另类资产投资正日益普及。除了较低的波动性外，另类资产还提供了对实物商品的可持续投资，这些商品通常具有消耗价值，因此其投资表现被认为独立于金融市场资产。虽然实物拍卖日程受到冲击大多数其他市场的影响，但转向线上的灵活性（拍卖行将奢侈品发送给全球客户）以及满足随之而来的被压抑的需求，进一步增加了另类资产的吸引力。虽然英镑仍然疲软，增加了英镑计价的奢侈品对海外买家的吸引力，但买家可能有更多时间在线竞标奢侈品。研究已经证明了葡萄酒投资的另类资产类别的独立性，但这些研究表明，与金融市场的线性独立性仅适用于特定时间段[[4]](#text00027.html_aGF)。
+
+
+    ### 线性与非线性分析
+
+
+    一种提供丰富数据可供分析的另类资产是稀有威士忌。来自各个酿酒厂和地区的稀有威士忌瓶指数是可用的，这些指数结合了来自威士忌拍卖行的数据，将产品分组为类似的资产类别。Whiskystats
+    [[5]](#text00027.html_aGV)威士忌指数（`WWI`）从 2013 年到 2020 年月度变化的年化标准差为 0.10，而来自 Statistica
+    的美国国内生产总值（`GDP`）的年化标准差为 0.06，来自`WSJ`的道琼斯工业平均指数（`DJIA`）的年化标准差为 0.15。虽然`GDP`和`DJIA`的月度变化的皮尔逊相关系数为
+    0.54（季度变化的皮尔逊相关系数为 0.39），但`WWI`和`GDP`的月度变化的皮尔逊相关系数为 0.04（季度变化的皮尔逊相关系数为-0.13），`WWI`和`DJIA`的月度变化的皮尔逊相关系数为
+    0.12（季度变化的皮尔逊相关系数为-0.14）。使用指数的排名月度变化，`WWI`和`GDP`的斯皮尔曼相关系数为 0.16（排名季度变化的斯皮尔曼相关系数为
+    0.17），`WWI`和`DJIA`的排名月度变化的斯皮尔曼相关系数为 0.07（排名季度变化的斯皮尔曼相关系数为-0.15）。这表明在此期间，奢侈品回报和金融市场资产回报之间的参数和非参数相关性关系很小。然而，由于奢侈品购买决策的认知方面，重要的是不要在没有使用行为度量（如人工智能（AI）神经网络）比较指数的情况下，推断另类资产和金融资产回报的独立性。神经网络通过使用学习算法在提供的数据上训练来构建非线性模型，因此与序列和时间序列的关系更松散。人工智能神经网络目前支持医疗保健、生命科学、机器人技术、自动驾驶汽车和其他领域的发展。最近的反向传播[[6]](#text00027.html_aGW)神经网络分析得出结论，非线性分析与线性分析一致，发现几乎没有证据表明另类资产回报与传统金融资产回报之间存在关系[[7]](#text00027.html_aGX)。
+
+
+    ![](img/Image00023.jpg)
+
+
+    ### 进一步发展
+
+
+    使用神经网络证明`WWI`回报的独立性可以扩展到其他另类投资类别的拍卖相关回报，如汽车、硬币、艺术品、葡萄酒、手袋、珠宝、彩色钻石、手表和家具。将人工智能与区块链相结合，优化另类资产类别的分数认证，提供了一个例子，说明由于技术增强而最近可用的两种计算技术如何结合，以解决财富管理领域因投资者希望增加对另类投资的资产配置而产生的实际挑战。
+
+
+    ## 第 6 章 – 使用电子表格计算相关性
+
+
+    使用`EXCEL`函数计算皮尔逊相关系数是琐碎的：
+
+
+    ![](img/Image00024.jpg)
+
+
+    关键不是止步于此，而是继续包括异常值分析和顺序数据。
+
+    '
+- fmt: '1.  Pearson correlation using quarterly data to investigate whether monthly
+    trends persist in quarterly data
+
+
+    ![](Image00025.jpg)
+
+
+    2.  Use non-parametric Spearman monthly and quarterly correlation to investigate
+    whether parametric Pearson trends are identified using non-parametric analysis'
+  raw: '1.  Pearson correlation using quarterly data to investigate whether monthly
+    trends persist in quarterly data
+
+
+    ![](Image00025.jpg)
+
+
+    2.  Use non-parametric Spearman monthly and quarterly correlation to investigate
+    whether parametric Pearson trends are identified using non-parametric analysis'
+  trans: '
+
+    1.  使用季度数据进行皮尔逊相关性分析，以研究月度趋势是否在季度数据中持续存在
+
+
+    ![](img/Image00025.jpg)
+
+
+    2.  使用非参数斯皮尔曼月度和季度相关性分析，以研究参数化皮尔逊趋势是否通过非参数分析得以识别
+
+    '
+- fmt: '# Chapter 7 – Using a Regression Neural Network to analyse returns
+
+
+    WWI, US GDP and DJIA data was analysed in Python using a `MLPRegressor` network
+    imported from scikit-learn Neural Network models with Jupyter enabled Anaconda
+    [[8]](#text00027.html_aH0) . `MLPRegressor` implements a multi-layer perceptron
+    (MLP) that trains using backpropagation with no activation function in the output
+    layer, which can also be seen as using the identity function as activation function
+    [[9]](#text00027.html_aH1) . Therefore, it uses the square error as the loss function,
+    and the output is a set of continuous values.
+
+
+    ![](Image00030.jpg)
+
+
+    The coefficient `R 2` is defined as `(1 - u/v)`, where `u` is the residual sum
+    of squares and `v` is the total sum of squares. The best possible score is 1.0
+    and it can be negative (because the model can be arbitrarily worse). A constant
+    model that always predicts the expected value of `y`, disregarding the input features,
+    would get a `R 2` score of 0.0.
+
+
+    As the correlation between the above `y_test` and predictions values is low (-0.33)
+
+
+    ![](Image00031.jpg)
+
+
+    and the `R 2` score of `X_test` and `y_test` is low (0.1155)
+
+
+    ![](Image00032.jpg)
+
+
+    we conclude that there is little evidence of a relationship between the test set
+    of actual WWI monthly returns and predicted WWI monthly returns using either a
+    linear least squares measure or a non-linear learning algorithm neural network
+    confirming the hypothesis that luxury asset returns are independent of monthly
+    change in GDP and DJIA returns. This result was consistent over further test run
+    iterations including other economic metrics like Fed Fund rates.
+
+
+    # Appendix 1 – Predicting Customer Churn using Artificial Intelligence Classification
+    Neural Networks
+
+
+    Malcolm Gloyer BSc, Chartered MCSIFebruary 2021
+
+
+    ## Introduction
+
+
+    Predicting Customer Churn – traditionally the domain of financial services and
+    utility companies – is now increasingly the focus of technology companies engaged
+    in telecommunication, broadband, TV, gaming and media.
+
+
+    ## Methodology
+
+
+    Multi-layer Perceptron (MLP) has the capacity to learn non-linear models as a
+    supervised learning algorithm that learns a function `f(⋅ ) : Rm → R0` by training
+    on a dataset, where `m` is the number of dimensions for input and `o` is the number
+    of dimensions for output. Given a set of features `X= x1, x2, ..., xm` and a target
+    `y`, it can learn a non-linear function approximator for either classification
+    or regression. It is different from logistic regression, in that between the input
+    and the output layer, there can be one or more non-linear layers, called hidden
+    layers. Figure 1 shows a one hidden layer MLP with scalar output.
+
+
+    [![](Image00033.jpg)](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)
+
+
+    Figure 1 : One hidden layer MLP.
+
+
+    The leftmost layer, known as the input layer, consists of a set of neurons `{
+    xi | x1, x2, ..., xm }` representing the input features. Each neuron in the hidden
+    layer transforms the values from the previous layer with a weighted linear summation
+    `w1 x1 + w2 x2 + ... + wm xm`, followed by a non-linear activation function `g(⋅
+    ) : R → R` – such as the logistic sigmoid or hyperbolic tan function. The output
+    layer receives the values from the last hidden layer and transforms them into
+    output values.
+
+
+    Given a set of training examples `(x1 , y1 ),( x2 , y2 ),…,( xn , yn )` where
+    `xi ∈ Rn` and `yi ∈ {0,1}`, a one hidden layer one hidden neuron MLP learns the
+    function `f(x) = W2g (W1 T x + b1 ) + b2` where `W1 ∈ Rm` and `W2 , b1 , b2 ∈
+    R` are model parameters. `W1 , W2` represent the weights of the input layer and
+    hidden layer, respectively; and `b1 , b2` represent the bias added to the hidden
+    layer and the output layer, respectively. `g(⋅ ) : R → R` is the activation function,
+    set by default as the hyperbolic tan ie., `g(z) = (e z - e -z )/( e z + e -z )`
+
+
+    Class `MLPClassifier`, minimises the Cross-Entropy loss function, giving a vector
+    of probability estimates. Starting from initial random weights, multi-layer perceptron
+    (MLP) minimizes the loss function by repeatedly updating these weights. After
+    computing the loss, a backward pass propagates it from the output layer to the
+    previous layers, providing each weight parameter with an update value meant to
+    decrease the loss. In gradient descent, the gradient `∇ Lossw` of the loss with
+    respect to the weights is computed and deducted from `W`. More formally, this
+    is expressed as,
+
+
+    `W i+1 =W I − ϵ∇ Loss w i`
+
+
+    where `i` is the iteration step, and `ϵ` is the learning rate with a value larger
+    than 0\. The algorithm stops when it reaches a pre-set maximum number of iterations;
+    or when the improvement in loss is below a certain, small number. Further the
+    model supports multi-label classification in which a sample can belong to more
+    than one class. For each class, the raw output passes through the logistic function.
+    Values larger or equal to 0.5 are rounded to 1, otherwise 0\. For a predicted
+    output of a sample, the indices where the value is 1 represents the assigned classes
+    of that sample.
+
+
+    ## Deriving a Neural Network for the price behaviour of Customer Churn
+
+
+    MLP Neural Networks described in the Methodology section above can be trained
+    to capture the cognitive aspects of Customer Churn decisions using Backpropagation
+    [[10]](#text00027.html_aFU) .
+
+
+    MLP trains on two arrays: array `X` of size `(n_samples, n_features)`, which holds
+    the training samples represented as floating point feature vectors; and array
+    `y` of size `(n_samples,)`, which holds the target values (class labels) for the
+    training samples.
+
+
+    MLP can fit a non-linear model to the training data and train it using Backpropagation.
+    More precisely, MLP trains using some form of gradient descent and the gradients
+    are calculated using Backpropagation.
+
+
+    ## Customer Churn prediction using Classification Neural Networks
+
+
+    MLP Classifiers trains iteratively since at each time step the partial derivatives
+    of the loss function with respect to the model parameters are computed to update
+    the parameters. As well as the number of hidden layers, the optimiser and regularization
+    term need to be pre-determined.
+
+
+    As a gradient decent algorithm ‘lbfgs’ is an optimizer in the family of quasi-Newton
+    methods that optimizes the squared-loss. ‘lbfgs’ is a solver that approximates
+    the Hessian matrix which represents the second-order partial derivative of a function.
+    Further it approximates the inverse of the Hessian matrix to perform parameter
+    updates. For small datasets ‘lbfgs’ can converge faster and perform better than
+    alternative stochastic gradient descent optimizers. It can also have a regularization
+    (alpha) term added to the loss function that shrinks model parameters to prevent
+    overfitting by penalizing weights with large magnitudes.
+
+
+    ## Application
+
+
+    Monthly churn data was provided by a bank and downloaded from Kaggle.com. String
+    data was coded to map to integers resulting in the following source data:
+
+
+    ![](Image00034.jpg)
+
+
+    This data was analysed in Python using a `MLPClassifier` network imported from
+    scikit-learn Neural Network models [[11]](#text00027.html_aGS) . `MLPClassifier`
+    implements a multi-layer perceptron (MLP) that trains using backpropagation, minimising
+    the Cross-Entropy loss function, giving a vector of probability estimates. Starting
+    from initial random weights, multi-layer perceptron (MLP) minimizes the loss function
+    by repeatedly updating these weights. The algorithm stops when it reaches a pre-set
+    maximum number of iterations; or when the improvement in loss is below a certain,
+    small number.
+
+
+    ![](Image00035.jpg)
+
+
+    The coefficient `R 2` is defined as `(1 - u/v)`, where `u` is the residual sum
+    of squares and `v` is the total sum of squares. The best possible score is 1.0
+    and it can be negative (because the model can be arbitrarily worse). A constant
+    model that always predicts the expected value of `y`, disregarding the input features,
+    would get a `R 2` score of 0.0.
+
+
+    ![](Image00036.jpg)
+
+
+    As the coincidence of `y_test` and predictions are close and the `R 2` score of
+    test data fitted to the model is high (0.829) we conclude that there is a strong
+    relationship between the test set of actual Customer Churn and predicted Customer
+    Churn using a classification non-linear learning algorithm neural network rejecting
+    the hypothesis that Customer Churn is independent of customer profile and financial
+    metrics. This result was consistent over further test run iterations including
+    other customer profile metrics like customer scoring.
+
+
+    ## Further development'
+  raw: 'First rank the monthly return data:![](Image00026.jpg)Next calculate Spearman
+    correlation coefficient on the monthly return ranks:![](Image00027.jpg)Then rank
+    the quarterly return data:![](Image00028.jpg)Finally calculate Spearman correlation
+    coefficient on the quarterly return ranks:![](Image00029.jpg)Chapter 7 – Using
+    a Regression Neural Network to analyse returnsWWI, US GDP and DJIA data was analysed
+    in Python using a MLPRegressor network imported from scikit-learn Neural Network
+    models with Jupyter enabled Anaconda [[8]](#text00027.html_aH0) . MLPRegressor implements
+    a multi-layer perceptron (MLP) that trains using backpropagation with no activation
+    function in the output layer, which can also be seen as using the identity function
+    as activation function [[9]](#text00027.html_aH1) . Therefore, it uses the square
+    error as the loss function, and the output is a set of continuous values.![](Image00030.jpg)The
+    coefficient R 2 is defined as (1 - u/v), where u is the residual sum of squares
+    and v is the total sum of squares. The best possible score is 1.0 and it can be
+    negative (because the model can be arbitrarily worse). A constant model that always
+    predicts the expected value of y, disregarding the input features, would get a
+    R 2 score of 0.0.As the correlation between the above y_test and predictions values
+    is low (-0.33)![](Image00031.jpg)and the R 2 score of X_test and y_test is low
+    (0.1155)![](Image00032.jpg)we conclude that there is little evidence of a relationship
+    between the test set of actual WWI monthly returns and predicted WWI monthly returns
+    using either a linear least squares measure or a non-linear learning algorithm
+    neural network confirming the hypothesis that luxury asset returns are independent
+    of monthly change in GDP and DJIA returns. This result was consistent over further
+    test run iterations including other economic metrics like Fed Fund rates.Appendix
+    1 – Predicting Customer Churn using Artificial Intelligence Classification Neural
+    NetworksMalcolm Gloyer BSc, Chartered MCSIFebruary 2021IntroductionPredicting
+    Customer Churn – traditionally the domain of financial services and utility companies
+    – is now increasingly the focus of technology companies engaged in telecommunication,
+    broadband, TV, gaming and media.MethodologyMulti-layer Perceptron (MLP) has the
+    capacity to learn non-linear models as a supervised learning algorithm that learns
+    a function f(⋅ ) : Rm → R0  by training on a dataset, where m is the number of
+    dimensions for input and o is the number of dimensions for output. Given a set
+    of features X= x1, x2, ..., xm  and a target y, it can learn a non-linear function
+    approximator for either classification or regression. It is different from logistic
+    regression, in that between the input and the output layer, there can be one or
+    more non-linear layers, called hidden layers. Figure 1 shows a one hidden layer
+    MLP with scalar output.[![](Image00033.jpg)](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)Figure
+    1 : One hidden layer MLP.The leftmost layer, known as the input layer, consists
+    of a set of neurons { xi | x1, x2, ..., xm } representing the input features.
+    Each neuron in the hidden layer transforms the values from the previous layer
+    with a weighted linear summation w1 x1 + w2 x2 + ... + wm xm , followed by a non-linear
+    activation function g(⋅ ) : R → R – such as the logistic sigmoid or hyperbolic
+    tan function. The output layer receives the values from the last hidden layer
+    and transforms them into output values.Given a set of training examples (x1 ,
+    y1 ),( x2 , y2 ),…,( xn , yn ) where xi ∈ Rn  and yi   ∈ {0,1}, a one hidden layer
+    one hidden neuron MLP learns the function f(x) = W2g (W1 T x + b1 ) + b2  where W1
+    ∈ Rm  and W2 , b1 , b2 ∈ R are model parameters. W1 , W2  represent the weights
+    of the input layer and hidden layer, respectively; and b1 , b2  represent the
+    bias added to the hidden layer and the output layer, respectively. g(⋅ ) : R →
+    R is the activation function, set by default as the hyperbolic tan ie.,g(z) =
+    (e z - e -z )/( e z + e -z )Class MLPClassifier, minimises the Cross-Entropy loss
+    function, giving a vector of probability estimates. Starting from initial random
+    weights, multi-layer perceptron (MLP) minimizes the loss function by repeatedly
+    updating these weights. After computing the loss, a backward pass propagates it
+    from the output layer to the previous layers, providing each weight parameter
+    with an update value meant to decrease the loss. In gradient descent, the gradient ∇
+    Lossw  of the loss with respect to the weights is computed and deducted from W.
+    More formally, this is expressed as,W i+1 =W I − ϵ∇ Loss w  iwhere i is the iteration
+    step, and ϵ is the learning rate with a value larger than 0\. The algorithm stops
+    when it reaches a pre-set maximum number of iterations; or when the improvement
+    in loss is below a certain, small number. Further the model supports multi-label
+    classification in which a sample can belong to more than one class. For each class,
+    the raw output passes through the logistic function. Values larger or equal to
+    0.5 are rounded to 1, otherwise 0\. For a predicted output of a sample, the indices
+    where the value is 1 represents the assigned classes of that sample.Deriving a
+    Neural Network for the price behaviour of Customer ChurnMLP Neural Networks described
+    in the Methodology section above can be trained to capture the cognitive aspects
+    of Customer Churn decisions using Backpropagation [[10]](#text00027.html_aFU)
+    .MLP trains on two arrays: array X of size (n_samples, n_features), which holds
+    the training samples represented as floating point feature vectors; and array
+    y of size (n_samples,), which holds the target values (class labels) for the training
+    samples.MLP can fit a non-linear model to the training data and train it using
+    Backpropagation. More precisely, MLP trains using some form of gradient descent
+    and the gradients are calculated using Backpropagation. Customer Churn prediction
+    using Classification Neural NetworksMLP Classifiers trains iteratively since at
+    each time step the partial derivatives of the loss function with respect to the
+    model parameters are computed to update the parameters. As well as the number
+    of hidden layers, the optimiser and regularization term need to be pre-determined.As
+    a gradient decent algorithm ‘lbfgs’ is an optimizer in the family of quasi-Newton
+    methods that optimizes the squared-loss. ‘lbfgs’ is a solver that approximates
+    the Hessian matrix which represents the second-order partial derivative of a function.
+    Further it approximates the inverse of the Hessian matrix to perform parameter
+    updates.  For small datasets ‘lbfgs’ can converge faster and perform better than
+    alternative stochastic gradient descent optimizers. It can also have a regularization
+    (alpha) term added to the loss function that shrinks model parameters to prevent
+    overfitting by penalizing weights with large magnitudes.ApplicationMonthly churn
+    data was provided by a bank and downloaded from Kaggle.com. String data was coded
+    to map to integers resulting in the following source data:![](Image00034.jpg)This
+    data was analysed in Python using a MLPClassifier network imported from scikit-learn
+    Neural Network models [[11]](#text00027.html_aGS) . MLPClassifier implements a
+    multi-layer perceptron (MLP) that trains using backpropagation, minimising the
+    Cross-Entropy loss function, giving a vector of probability estimates. Starting
+    from initial random weights, multi-layer perceptron (MLP) minimizes the loss function
+    by repeatedly updating these weights. The algorithm stops when it reaches a pre-set
+    maximum number of iterations; or when the improvement in loss is below a certain,
+    small number.![](Image00035.jpg)The coefficient R 2 is defined as (1 - u/v), where
+    u is the residual sum of squares and v is the total sum of squares. The best possible
+    score is 1.0 and it can be negative (because the model can be arbitrarily worse).
+    A constant model that always predicts the expected value of y, disregarding the
+    input features, would get a R 2 score of 0.0.![](Image00036.jpg)As the coincidence
+    of y_test and predictions are close and the R 2 score of test data fitted to the
+    model is high (0.829) we conclude that there is a strong relationship between
+    the test set of actual Customer Churn and predicted Customer Churn using a classification
+    non-linear learning algorithm neural network rejecting the hypothesis that Customer
+    Churn is independent of customer profile and financial metrics. This result was
+    consistent over further test run iterations including other customer profile metrics
+    like customer scoring.Further development'
+  trans: '
+
+    # 第 7 章 – 使用回归神经网络分析回报率
+
+
+    在启用了 Jupyter 的 Anaconda 环境中，使用从 scikit-learn 神经网络模型导入的`MLPRegressor`网络，在 Python
+    中分析了第一次世界大战、美国 GDP 和道琼斯工业平均指数的数据[[8]](#text00027.html_aH0)。`MLPRegressor`实现了一个多层感知器（MLP），它使用反向传播进行训练，输出层没有激活函数，这也可以看作是使用恒等函数作为激活函数[[9]](#text00027.html_aH1)。因此，它使用平方误差作为损失函数，输出是一组连续值。
+
+
+    ![](img/Image00030.jpg)
+
+
+    系数`R 2`定义为`(1 - u/v)`，其中`u`是残差平方和，`v`是总平方和。最佳可能分数是 1.0，并且它可能是负数（因为模型可能任意差）。一个总是预测`y`的期望值而忽略输入特征的常数模型，其`R
+    2`分数将是 0.0。
+
+
+    由于上述`y_test`与预测值之间的相关性较低（-0.33）
+
+
+    ![](img/Image00031.jpg)
+
+
+    且`X_test`与`y_test`的`R 2`分数较低（0.1155）
+
+
+    ![](img/Image00032.jpg)
+
+
+    我们得出结论，无论是使用线性最小二乘度量还是非线性学习算法神经网络，实际的第一次世界大战月度回报率测试集与预测的第一次世界大战月度回报率之间几乎没有关系的证据，这证实了奢侈品资产回报率与
+    GDP 和道琼斯工业平均指数回报率的月度变化无关的假设。这一结果在包括美联储基金利率等其他经济指标在内的进一步测试运行迭代中保持一致。
+
+
+    # 附录 1 – 使用人工智能分类神经网络预测客户流失
+
+
+    Malcolm Gloyer BSc, Chartered MCSIFe 2021 年 2 月
+
+
+    ## 引言
+
+
+    预测客户流失——传统上是金融服务和公用事业公司的领域——现在正日益成为从事电信、宽带、电视、游戏和媒体的科技公司的关注焦点。
+
+
+    ## 方法论
+
+
+    多层感知器（MLP）作为一种监督学习算法，具有学习非线性模型的能力，它通过在数据集上训练来学习一个函数`f(⋅ ) : Rm → R0`，其中`m`是输入的维度数，`o`是输出的维度数。给定一组特征`X=
+    x1, x2, ..., xm`和一个目标`y`，它可以学习一个用于分类或回归的非线性函数逼近器。它与逻辑回归不同，因为在输入层和输出层之间，可以有一个或多个非线性层，称为隐藏层。图
+    1 显示了一个具有标量输出的单隐藏层 MLP。
+
+
+    ![](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)
+
+
+    图 1：单隐藏层 MLP。
+
+
+    最左边的层，称为输入层，由一组神经元`{ xi | x1, x2, ..., xm }`组成，代表输入特征。隐藏层中的每个神经元通过加权线性求和`w1 x1
+    + w2 x2 + ... + wm xm`转换来自前一层的值，然后通过非线性激活函数`g(⋅ ) : R → R`——例如逻辑 S 型函数或双曲正切函数。输出层接收来自最后一个隐藏层的值，并将其转换为输出值。
+
+
+    给定一组训练样本`(x1 , y1 ),( x2 , y2 ),…,( xn , yn )`，其中`xi ∈ Rn`且`yi ∈ {0,1}`，一个单隐藏层单隐藏神经元
+    MLP 学习函数`f(x) = W2g (W1 T x + b1 ) + b2`，其中`W1 ∈ Rm`且`W2 , b1 , b2 ∈ R`是模型参数。`W1
+    , W2`分别表示输入层和隐藏层的权重；`b1 , b2`分别表示添加到隐藏层和输出层的偏置。`g(⋅ ) : R → R`是激活函数，默认设置为双曲正切，即`g(z)
+    = (e z - e -z )/( e z + e -z )`
+
+
+    `MLPClassifier`类最小化交叉熵损失函数，给出一个概率估计向量。从初始随机权重开始，多层感知器（MLP）通过反复更新这些权重来最小化损失函数。计算损失后，反向传播将其从输出层传播到前面的层，为每个权重参数提供一个旨在减少损失的更新值。在梯度下降中，计算损失相对于权重的梯度`∇
+    Lossw`并从`W`中减去。更正式地，这表示为，
+
+
+    `W i+1 =W I − ϵ∇ Loss w i`
+
+
+    其中`i`是迭代步长，`ϵ`是学习率，其值大于 0。当达到预设的最大迭代次数时，算法停止；或者当损失的改善低于某个较小的数字时停止。此外，该模型支持多标签分类，其中一个样本可以属于多个类别。对于每个类别，原始输出通过逻辑函数。大于或等于
+    0.5 的值四舍五入为 1，否则为 0。对于样本的预测输出，值为 1 的索引表示该样本被分配的类别。
+
+
+    ## 推导用于客户流失价格行为的神经网络
+
+
+    上文方法论部分描述的 MLP 神经网络可以使用反向传播[[10]](#text00027.html_aFU)进行训练，以捕捉客户流失决策的认知方面。
+
+
+    MLP 在两个数组上进行训练：大小为`(n_samples, n_features)`的数组`X`，其中包含表示为浮点特征向量的训练样本；以及大小为`(n_samples,)`的数组`y`，其中包含训练样本的目标值（类别标签）。
+
+
+    MLP 可以将非线性模型拟合到训练数据，并使用反向传播进行训练。更准确地说，MLP 使用某种形式的梯度下降进行训练，梯度使用反向传播计算。
+
+
+    ## 使用分类神经网络进行客户流失预测
+
+
+    MLP 分类器进行迭代训练，因为在每个时间步，都会计算损失函数相对于模型参数的偏导数以更新参数。除了隐藏层数量外，优化器和正则化项也需要预先确定。
+
+
+    作为梯度下降算法，‘lbfgs’是拟牛顿方法族中的一个优化器，用于优化平方损失。‘lbfgs’是一个求解器，它近似表示函数二阶偏导数的海森矩阵。此外，它近似海森矩阵的逆以执行参数更新。对于小型数据集，‘lbfgs’可以比替代的随机梯度下降优化器收敛更快，性能更好。它还可以在损失函数中添加一个正则化（alpha）项，通过惩罚具有较大幅度的权重来收缩模型参数，以防止过拟合。
+
+
+    ## 应用
+
+
+    一家银行提供了月度流失数据，并从 Kaggle.com 下载。字符串数据被编码为整数，从而得到以下源数据：
+
+
+    ![](img/Image00034.jpg)
+
+
+    这些数据在 Python 中使用从 scikit-learn 神经网络模型导入的`MLPClassifier`网络进行分析[[11]](#text00027.html_aGS)。`MLPClassifier`实现了一个多层感知器（MLP），它使用反向传播进行训练，最小化交叉熵损失函数，给出一个概率估计向量。从初始随机权重开始，多层感知器（MLP）通过反复更新这些权重来最小化损失函数。当达到预设的最大迭代次数时，算法停止；或者当损失的改善低于某个较小的数字时停止。
+
+
+    ![](img/Image00035.jpg)
+
+
+    系数`R 2`定义为`(1 - u/v)`，其中`u`是残差平方和，`v`是总平方和。最佳可能分数是 1.0，并且它可能是负数（因为模型可能任意差）。一个总是预测`y`的期望值而忽略输入特征的常数模型，其`R
+    2`分数将是 0.0。
+
+
+    ![](img/Image00036.jpg)
+
+
+    由于`y_test`与预测值的吻合度很高，且测试数据拟合模型的`R 2`分数很高（0.829），我们得出结论，使用分类非线性学习算法神经网络，实际的客户流失测试集与预测的客户流失之间存在很强的关系，这拒绝了客户流失与客户资料和财务指标无关的假设。这一结果在包括客户评分等其他客户资料指标在内的进一步测试运行迭代中保持一致。
+
+
+    ## 进一步开发
+
+    '
+- fmt: '1.  Using neural networks to predict customer churn may be extended to returns
+    for other sectors like utilities, mobile phones, gaming and media.
+
+
+    2.  Test robustness by considering alternative machine learning models to neural
+    networks like decision trees.'
+  raw: '1.  Using neural networks to predict customer churn may be extended to returns
+    for other sectors like utilities, mobile phones, gaming and media.
+
+
+    2.  Test robustness by considering alternative machine learning models to neural
+    networks like decision trees.'
+  trans: '
+
+    1.  使用神经网络预测客户流失的方法，可以扩展应用于公用事业、移动电话、游戏和媒体等其他行业的客户流失预测。
+
+
+    2.  通过考虑决策树等替代神经网络的机器学习模型，来测试模型的鲁棒性。
+
+    '
+- fmt: '# Appendix 2 - Demonstrating independence of alternative asset returns using
+    Artificial Intelligence Regression Neural Networks
+
+
+    Malcolm Gloyer BSc, Chartered MCSI
+
+    September 2020
+
+
+    ## Introduction
+
+
+    Alternative asset investment is gaining increasing popularity against a backdrop
+    of high volatility in the price of traditional financial market assets.
+
+
+    One such alternative asset is rare whisky. Indices of rare whisky bottles from
+    the various distilleries and regions are available that combines data from whisky
+    auction houses having grouped products into similar asset classes. The annualised
+    standard deviation of monthly changes in the Whiskystats [[12]](#text00027.html_aGY)
+    Whisky Index (WWI) from 2013 to 2020 is 0.10 compared to annualised standard deviations
+    of 0.06 for US Gross Domestic Product (GDP) sourced from Statistica and 0.15 for
+    the Dow Jones Industrial Average (DJIA) sourced from the WSJ over the same period.
+    While monthly changes in GDP and DJIA have a Pearson Correlation of 0.54 (quarterly
+    changes have a Pearson Correlation of 0.39), the Pearson Correlation of monthly
+    change in WWI and GDP is 0.04 (quarterly change have a Pearson Correlation of
+    -0.13) and Pearson Correlation of monthly changes in WWI and DJIA is 0.12 (quarterly
+    changes have a Pearson Correlation of -0.14). Using ranked monthly changes to
+    indices the Spearman Correlation of WWI and GDP is 0.16 (ranked quarterly changes
+    have a Spearman Correlation of 0.17) and Spearman Correlation of ranked monthly
+    changes in WWI and DJIA is 0.07 (ranked quarterly changes have a Spearman Correlation
+    of -0.15). While this demonstrates little relationship between luxury asset returns
+    and financial market asset returns over these periods using parametric and non-parametric
+    correlation, it will be useful to compare indices using a non-linear behavioural
+    measure like Neural Networks that have a looser relationship to timeseries and
+    capture the cognitive aspects of luxury asset purchase decisions.
+
+
+    ## Methodology
+
+
+    Multi-layer Perceptron (MLP) has the capacity to learn non-linear models as a
+    supervised learning algorithm that learns a function `f(⋅ ) : Rm → R0` by training
+    on a dataset, where `m` is the number of dimensions for input and `o` is the number
+    of dimensions for output. Given a set of features `X= x1, x2, ..., xm` and a target
+    `y`, it can learn a non-linear function approximator for either classification
+    or regression. It is different from logistic regression, in that between the input
+    and the output layer, there can be one or more non-linear layers, called hidden
+    layers. Figure 1 shows a one hidden layer MLP with scalar output.
+
+
+    [![](Image00033.jpg)](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)
+
+
+    Figure 1 : One hidden layer MLP.
+
+
+    The leftmost layer, known as the input layer, consists of a set of neurons `{
+    xi | x1, x2, ..., xm }` representing the input features. Each neuron in the hidden
+    layer transforms the values from the previous layer with a weighted linear summation
+    `w1 x1 + w2 x2 + ... + wm xm`, followed by a non-linear activation function `g(⋅
+    ) : R → R` – such as the logistic sigmoid or hyperbolic tan function. The output
+    layer receives the values from the last hidden layer and transforms them into
+    output values.
+
+
+    Given a set of training examples `(x1 , y1 ),( x2 , y2 ),…,( xn , yn )` where
+    `xi ∈ Rn` and `yi ∈ {0,1}`, a one hidden layer one hidden neuron MLP learns the
+    function `f(x) = W2g (W1 T x + b1 ) + b2` where `W1 ∈ Rm` and `W2 , b1 , b2 ∈
+    R` are model parameters. `W1 , W2` represent the weights of the input layer and
+    hidden layer, respectively; and `b1 , b2` represent the bias added to the hidden
+    layer and the output layer, respectively. `g(⋅ ) : R → R` is the activation function,
+    set by default as the hyperbolic tan ie., `g(z) = (e z - e -z )/( e z + e -z )`.
+
+
+    For regression, MLP uses the Square Error loss function. Starting from initial
+    random weights, multi-layer perceptron (MLP) minimizes the loss function by repeatedly
+    updating these weights. After computing the loss, a backward pass propagates it
+    from the output layer to the previous layers, providing each weight parameter
+    with an update value meant to decrease the loss. In gradient descent, the gradient
+    `∇ Lossw` of the loss with respect to the weights is computed and deducted from
+    `W`. More formally, this is expressed as, `W i+1 =W I − ϵ∇ Loss w i` where `i`
+    is the iteration step, and `ϵ` is the learning rate with a value larger than 0.
+    The algorithm stops when it reaches a preset maximum number of iterations; or
+    when the improvement in loss is below a certain, small number.
+
+
+    ### Deriving a Neural Network for the price behaviour of Rare Whisky
+
+
+    MLP Neural Networks described in the Methodology section above can be trained
+    to capture the cognitive aspects of luxury asset purchase decisions using Backpropagation
+    [[13]](#text00027.html_aGH).
+
+
+    MLP trains on two arrays: array `X` of size `(n_samples, n_features)`, which holds
+    the training samples represented as floating point feature vectors; and array
+    `y` of size `(n_samples,)`, which holds the target values (class labels) for the
+    training samples.
+
+
+    MLP can fit a non-linear model to the training data and train it using Backpropagation.
+    More precisely, MLP trains using some form of gradient descent and the gradients
+    are calculated using Backpropagation.
+
+
+    ### Rare Whisky Index return prediction using Neural Networks
+
+
+    MLP Regressors trains iteratively since at each time step the partial derivatives
+    of the loss function with respect to the model parameters are computed to update
+    the parameters. As well as the number of hidden layers, the optimiser and regularization
+    term need to be pre-determined.
+
+
+    As a gradient decent algorithm `lbfgs` is an optimizer in the family of quasi-Newton
+    methods that optimizes the squared-loss. `lbfgs` is a solver that approximates
+    the Hessian matrix which represents the second-order partial derivative of a function.
+    Further it approximates the inverse of the Hessian matrix to perform parameter
+    updates. For small datasets `lbfgs` can converge faster and perform better than
+    alternative stochastic gradient descent optimizers. It can also have a regularization
+    (`alpha`) term added to the loss function that shrinks model parameters to prevent
+    overfitting by penalizing weights with large magnitudes.
+
+
+    ## Application
+
+
+    Changes in monthly WWI data were prepared along with monthly US GDP and monthly
+    Dow Jones Industrial Average.
+
+
+    ![](Image00037.jpg)
+
+
+    This data was analysed in Python using a `MLPRegressor` network imported from
+    scikit-learn Neural Network models [[14]](#text00027.html_aGZ). `MLPRegressor`
+    implements a multi-layer perceptron (MLP) that trains using backpropagation with
+    no activation function in the output layer, which can also be seen as using the
+    identity function as activation function. Therefore, it uses the square error
+    as the loss function, and the output is a set of continuous values.
+
+
+    ![](Image00030.jpg)
+
+
+    The coefficient `R 2` is defined as `(1 - u/v)`, where `u` is the residual sum
+    of squares and `v` is the total sum of squares. The best possible score is 1.0
+    and it can be negative (because the model can be arbitrarily worse). A constant
+    model that always predicts the expected value of `y`, disregarding the input features,
+    would get a `R 2` score of 0.0.
+
+
+    ![](Image00032.jpg)
+
+
+    As the correlation between the above `y_test` and predictions values is low (-0.33)
+    and the `R 2` score of `y_test` is low (0.1155) we conclude that there is little
+    relationship between the test set of actual WWI monthly returns and predicted
+    WWI monthly returns using either a linear least squares measure or a non-linear
+    learning algorithm neural network confirming the hypothesis that luxury asset
+    returns are independent of monthly change in GDP and DJIA returns. This result
+    was consistent over further test run iterations including other economic metrics
+    like Fed Fund rates.
+
+
+    ## Further development'
+  raw: 'Appendix 2 - Demonstrating independence of alternative asset returns using
+    Artificial Intelligence Regression Neural NetworksMalcolm Gloyer BSc, Chartered
+    MCSISeptember 2020IntroductionAlternative asset investment is gaining increasing
+    popularity against a backdrop of high volatility in the price of traditional financial
+    market assets.One such alternative asset is rare whisky. Indices of rare whisky
+    bottles from the various distilleries and regions are available that combines
+    data from whisky auction houses having grouped products into similar asset classes.
+    The annualised standard deviation of monthly changes in the Whiskystats [[12]](#text00027.html_aGY)
+    Whisky Index (WWI) from 2013 to 2020 is 0.10 compared to annualised standard deviations
+    of 0.06 for US Gross Domestic Product (GDP) sourced from Statistica and 0.15 for
+    the Dow Jones Industrial Average (DJIA) sourced from the WSJ over the same period.
+    While monthly changes in GDP and DJIA have a Pearson Correlation of 0.54 (quarterly
+    changes have a Pearson Correlation of 0.39), the Pearson Correlation of monthly
+    change in WWI and GDP is 0.04 (quarterly change have a Pearson Correlation of
+    -0.13) and Pearson Correlation of monthly changes in WWI and DJIA is 0.12 (quarterly
+    changes have a Pearson Correlation of -0.14). Using ranked monthly changes to
+    indices the Spearman Correlation of WWI and GDP is 0.16 (ranked quarterly changes
+    have a Spearman Correlation of 0.17) and Spearman Correlation of ranked monthly
+    changes in WWI and DJIA is 0.07 (ranked quarterly changes have a Spearman Correlation
+    of -0.15). While this demonstrates little relationship between luxury asset returns
+    and financial market asset returns over these periods using parametric and non-parametric
+    correlation, it will be useful to compare indices using a non-linear behavioural
+    measure like Neural Networks that have a looser relationship to timeseries and
+    capture the cognitive aspects of luxury asset purchase decisions.MethodologyMulti-layer
+    Perceptron (MLP) has the capacity to learn non-linear models as a supervised learning
+    algorithm that learns a function f(⋅ ) : Rm → R0  by training on a dataset, where m is
+    the number of dimensions for input and o is the number of dimensions for output.
+    Given a set of features X= x1, x2, ..., xm  and a target y, it can learn a non-linear
+    function approximator for either classification or regression. It is different
+    from logistic regression, in that between the input and the output layer, there
+    can be one or more non-linear layers, called hidden layers. Figure 1 shows a one
+    hidden layer MLP with scalar output.[![](Image00033.jpg)](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)Figure
+    1 : One hidden layer MLP.The leftmost layer, known as the input layer, consists
+    of a set of neurons { xi | x1, x2, ..., xm } representing the input features.
+    Each neuron in the hidden layer transforms the values from the previous layer
+    with a weighted linear summation w1 x1 + w2 x2 + ... + wm xm , followed by a non-linear
+    activation function g(⋅ ) : R → R – such as the logistic sigmoid or hyperbolic
+    tan function. The output layer receives the values from the last hidden layer
+    and transforms them into output values.Given a set of training examples (x1 ,
+    y1 ),( x2 , y2 ),…,( xn , yn ) where xi ∈ Rn  and yi   ∈ {0,1}, a one hidden layer
+    one hidden neuron MLP learns the function f(x) = W2g (W1 T x + b1 ) + b2  where W1
+    ∈ Rm  and W2 , b1 , b2 ∈ R are model parameters. W1 , W2  represent the weights
+    of the input layer and hidden layer, respectively; and b1 , b2  represent the
+    bias added to the hidden layer and the output layer, respectively. g(⋅ ) : R →
+    R is the activation function, set by default as the hyperbolic tan ie.,g(z) =
+    (e z - e -z )/( e z + e -z )For regression, MLP uses the Square Error loss function.
+    Starting from initial random weights, multi-layer perceptron (MLP) minimizes the
+    loss function by repeatedly updating these weights. After computing the loss,
+    a backward pass propagates it from the output layer to the previous layers, providing
+    each weight parameter with an update value meant to decrease the loss. In gradient
+    descent, the gradient ∇ Lossw  of the loss with respect to the weights is computed
+    and deducted from W. More formally, this is expressed as,W i+1 =W I − ϵ∇ Loss
+    w  iwhere i is the iteration step, and ϵ is the learning rate with a value larger
+    than 0\. The algorithm stops when it reaches a preset maximum number of iterations;
+    or when the improvement in loss is below a certain, small number.Deriving a Neural
+    Network for the price behaviour of Rare WhiskyMLP Neural Networks described in
+    the Methodology section above can be trained to capture the cognitive aspects
+    of luxury asset purchase decisions using Backpropagation [[13]](#text00027.html_aGH)
+    .MLP trains on two arrays: array X of size (n_samples, n_features), which holds
+    the training samples represented as floating point feature vectors; and array
+    y of size (n_samples,), which holds the target values (class labels) for the training
+    samples.MLP can fit a non-linear model to the training data and train it using
+    Backpropagation. More precisely, MLP trains using some form of gradient descent
+    and the gradients are calculated using Backpropagation. Rare Whisky Index return
+    prediction using Neural NetworksMLP Regressors trains iteratively since at each
+    time step the partial derivatives of the loss function with respect to the model
+    parameters are computed to update the parameters. As well as the number of hidden
+    layers, the optimiser and regularization term need to be pre-determined.As a gradient
+    decent algorithm ‘lbfgs’ is an optimizer in the family of quasi-Newton methods
+    that optimizes the squared-loss. ‘lbfgs’ is a solver that approximates the Hessian
+    matrix which represents the second-order partial derivative of a function. Further
+    it approximates the inverse of the Hessian matrix to perform parameter updates. 
+    For small datasets ‘lbfgs’ can converge faster and perform better than alternative
+    stochastic gradient descent optimizers. It can also have a regularization (alpha)
+    term added to the loss function that shrinks model parameters to prevent overfitting
+    by penalizing weights with large magnitudes .ApplicationChanges in monthly WWI
+    data were prepared along with monthly US GDP and monthly Dow Jones Industrial
+    Average.![](Image00037.jpg)This data was analysed in Python using a MLPRegressor
+    network imported from scikit-learn Neural Network models [[14]](#text00027.html_aGZ)
+    . MLPRegressor implements a multi-layer perceptron (MLP) that trains using backpropagation
+    with no activation function in the output layer, which can also be seen as using
+    the identity function as activation function. Therefore, it uses the square error
+    as the loss function, and the output is a set of continuous values.![](Image00030.jpg)The
+    coefficient R 2 is defined as (1 - u/v), where u is the residual sum of squares
+    and v is the total sum of squares. The best possible score is 1.0 and it can be
+    negative (because the model can be arbitrarily worse). A constant model that always
+    predicts the expected value of y, disregarding the input features, would get a
+    R 2 score of 0.0.![](Image00032.jpg)As the correlation between the above y_test
+    and predictions values is low (-0.33) and the R 2 score of y_test is low (0.1155)
+    we conclude that there is little relationship between the test set of actual WWI
+    monthly returns and predicted WWI monthly returns using either a linear least
+    squares measure or a non-linear learning algorithm neural network confirming the
+    hypothesis that luxury asset returns are independent of monthly change in GDP
+    and DJIA returns. This result was consistent over further test run iterations
+    including other economic metrics like Fed Fund rates.Further development'
+  trans: '
+
+    # 附录 2 - 使用人工智能回归神经网络证明另类资产收益的独立性
+
+
+    Malcolm Gloyer BSc, Chartered MCSI
+
+    2020 年 9 月
+
+
+    ## 引言
+
+
+    在传统金融市场资产价格高波动性的背景下，另类资产投资正日益受到欢迎。
+
+
+    其中一种另类资产是稀有威士忌。来自不同蒸馏厂和产区的稀有威士忌瓶装指数是可用的，这些指数结合了威士忌拍卖行的数据，将产品分组为类似的资产类别。2013 年至
+    2020 年间，Whiskystats [[12]](#text00027.html_aGY) 威士忌指数（WWI）月度变化的年化标准差为 0.10，而同期来自
+    Statistica 的美国国内生产总值（GDP）年化标准差为 0.06，来自 WSJ 的道琼斯工业平均指数（DJIA）年化标准差为 0.15。虽然 GDP
+    和 DJIA 的月度变化的皮尔逊相关系数为 0.54（季度变化的皮尔逊相关系数为 0.39），但 WWI 和 GDP 月度变化的皮尔逊相关系数为 0.04（季度变化的皮尔逊相关系数为-0.13），WWI
+    和 DJIA 月度变化的皮尔逊相关系数为 0.12（季度变化的皮尔逊相关系数为-0.14）。使用指数的排序月度变化，WWI 和 GDP 的斯皮尔曼相关系数为
+    0.16（排序季度变化的斯皮尔曼相关系数为 0.17），WWI 和 DJIA 排序月度变化的斯皮尔曼相关系数为 0.07（排序季度变化的斯皮尔曼相关系数为-0.15）。虽然这表明在这些时期内，使用参数和非参数相关性分析，奢侈品资产收益与金融市场资产收益之间关系甚微，但使用像神经网络这样的非线性行为度量来比较指数将是有用的，因为它们与时间序列的关系更松散，并能捕捉奢侈品资产购买决策的认知方面。
+
+
+    ## 方法论
+
+
+    多层感知器（MLP）作为一种监督学习算法，能够通过在数据集上训练来学习非线性模型，学习一个函数 `f(⋅ ) : Rm → R0`，其中 `m` 是输入维度数，`o`
+    是输出维度数。给定一组特征 `X= x1, x2, ..., xm` 和一个目标 `y`，它可以学习一个用于分类或回归的非线性函数逼近器。它与逻辑回归不同之处在于，在输入层和输出层之间，可以有一个或多个非线性层，称为隐藏层。图
+    1 显示了一个具有标量输出的单隐藏层 MLP。
+
+
+    ![](https://scikit-learn.org/stable/_images/multilayerperceptron_network.png)
+
+
+    图 1：单隐藏层 MLP。
+
+
+    最左边的层，称为输入层，由一组神经元 `{ xi | x1, x2, ..., xm }` 组成，代表输入特征。隐藏层中的每个神经元通过加权线性求和 `w1
+    x1 + w2 x2 + ... + wm xm` 转换来自前一层的值，然后通过一个非线性激活函数 `g(⋅ ) : R → R`（例如逻辑 S 型函数或双曲正切函数）。输出层接收来自最后一个隐藏层的值，并将其转换为输出值。
+
+
+    给定一组训练样本 `(x1 , y1 ),( x2 , y2 ),…,( xn , yn )`，其中 `xi ∈ Rn` 且 `yi ∈ {0,1}`，一个单隐藏层单隐藏神经元
+    MLP 学习函数 `f(x) = W2g (W1 T x + b1 ) + b2`，其中 `W1 ∈ Rm` 且 `W2 , b1 , b2 ∈ R` 是模型参数。`W1
+    , W2` 分别表示输入层和隐藏层的权重；`b1 , b2` 分别表示添加到隐藏层和输出层的偏置。`g(⋅ ) : R → R` 是激活函数，默认设置为双曲正切，即
+    `g(z) = (e z - e -z )/( e z + e -z )`。
+
+
+    对于回归，MLP 使用平方误差损失函数。从初始随机权重开始，多层感知器（MLP）通过反复更新这些权重来最小化损失函数。计算损失后，反向传播将其从输出层传播到前面的层，为每个权重参数提供一个旨在减少损失的更新值。在梯度下降中，计算损失相对于权重的梯度
+    `∇ Lossw` 并从 `W` 中减去。更正式地，这表示为 `W i+1 =W I − ϵ∇ Loss w i`，其中 `i` 是迭代步数，`ϵ` 是学习率，其值大于
+    0。当达到预设的最大迭代次数时，算法停止；或者当损失的改善低于某个很小的数值时停止。
+
+
+    ### 推导用于稀有威士忌价格行为的神经网络
+
+
+    上文方法论部分描述的 MLP 神经网络可以通过反向传播 [[13]](#text00027.html_aGH) 进行训练，以捕捉奢侈品资产购买决策的认知方面。
+
+
+    MLP 在两个数组上进行训练：数组 `X`，大小为 `(n_samples, n_features)`，保存表示为浮点特征向量的训练样本；数组 `y`，大小为
+    `(n_samples,)`，保存训练样本的目标值（类别标签）。
+
+
+    MLP 可以将非线性模型拟合到训练数据，并使用反向传播进行训练。更准确地说，MLP 使用某种形式的梯度下降进行训练，梯度使用反向传播计算。
+
+
+    ### 使用神经网络预测稀有威士忌指数收益
+
+
+    MLP 回归器是迭代训练的，因为在每个时间步，都会计算损失函数相对于模型参数的偏导数以更新参数。除了隐藏层数量外，优化器和正则化项也需要预先确定。
+
+
+    作为梯度下降算法，`lbfgs` 是拟牛顿方法族中的一个优化器，用于优化平方损失。`lbfgs` 是一个求解器，它近似表示函数二阶偏导数的海森矩阵。此外，它近似海森矩阵的逆以执行参数更新。对于小型数据集，`lbfgs`
+    可以比替代的随机梯度下降优化器收敛更快，性能更好。它还可以在损失函数中添加一个正则化（`alpha`）项，通过惩罚具有较大幅度的权重来收缩模型参数，以防止过拟合。
+
+
+    ## 应用
+
+
+    准备了 WWI 的月度变化数据，以及美国月度 GDP 和月度道琼斯工业平均指数。
+
+
+    ![](img/Image00037.jpg)
+
+
+    这些数据在 Python 中使用从 scikit-learn 神经网络模型 [[14]](#text00027.html_aGZ) 导入的 `MLPRegressor`
+    网络进行分析。`MLPRegressor` 实现了一个多层感知器（MLP），它使用反向传播进行训练，输出层没有激活函数，这也可以看作是使用恒等函数作为激活函数。因此，它使用平方误差作为损失函数，输出是一组连续值。
+
+
+    ![](img/Image00030.jpg)
+
+
+    系数 `R 2` 定义为 `(1 - u/v)`，其中 `u` 是残差平方和，`v` 是总平方和。最佳可能分数是 1.0，它也可以是负数（因为模型可能任意差）。一个总是预测
+    `y` 的期望值而忽略输入特征的常数模型，其 `R 2` 分数为 0.0。
+
+
+    ![](img/Image00032.jpg)
+
+
+    由于上述 `y_test` 和预测值之间的相关性较低（-0.33），且 `y_test` 的 `R 2` 分数较低（0.1155），我们得出结论：使用线性最小二乘度量或非线性学习算法神经网络，实际
+    WWI 月度收益的测试集与预测的 WWI 月度收益之间关系甚微，这证实了奢侈品资产收益独立于 GDP 和 DJIA 收益的月度变化的假设。这一结果在进一步的测试运行迭代中保持一致，包括其他经济指标，如联邦基金利率。
+
+
+    ## 进一步发展
+
+    '
+- fmt: '
+
+    1.  Using neural networks to demonstrate the independence of WWI returns may be
+    extended to returns for other alternative investment classes like cars, coins,
+    art, wine, handbags, jewellery, coloured diamonds, watches and furniture.
+
+
+    2.  Use neural networks to enhance valuation of alternative asset classes and
+    housebuilders options on land for future development.
+
+
+    3.  Combine AI with blockchain to optimise fractional certification for alternative
+    asset classes.
+
+
+    ## Glossary
+
+
+    - **AI** - Artificial intelligence namely Machine Learning from the application
+    of neural science
+
+    - **Backpropagation** - In machine learning, backpropagation is a widely used
+    algorithm for training feedforward neural networks
+
+    - **Blockchain** - Method of implementing a distributed ledger
+
+    - **DLT** - Distributed Ledger Technology decentralises ledger data across a network
+    of ‘nodes’
+
+    - **Distributed Ledger** - An alternative to central ledger where the ledger carried
+    in a microchip embedded in the product guaranteeing authenticity
+
+    - **Features** – variables included for analysis in machine learning
+
+    - **Loss function** - In mathematical optimisation and decision theory, a loss
+    function or cost function is a function that maps an event or values of one or
+    more variables onto a real number intuitively representing some "cost" associated
+    with the event. An optimisation problem seeks to minimize a loss function.
+
+    - **Least squares** - The method of least squares is a standard approach in regression
+    analysis to approximate the solution of overdetermined systems (sets of equations
+    in which there are more equations than unknowns) by minimizing the sum of the
+    squares of the residuals made in the results of every single equation.
+
+    - **Neural Network** – AI technique to replicate the neural nodes of the brain
+    using a mathematical technique
+
+    - **R 2** - the coefficient R 2 is defined as (1 - u/v), where u is the residual
+    sum of squares and v is the total sum of squares. The best possible score is 1.0
+    and it can be negative (because the model can be arbitrarily worse). A constant
+    model that always predicts the expected value of y, disregarding the input features,
+    would get a R 2 score of 0.0
+
+    - **Residual Sum of Squares** - In statistics, the residual sum of squares (RSS),
+    also known as the sum of squared residuals (SSR) or the sum of squared estimate
+    of errors (SSE), is the sum of the squares of residuals (deviations predicted
+    from actual empirical values of data). It is a measure of the discrepancy between
+    the data and an estimation model. A small RSS indicates a tight fit of the model
+    to the data. It is used as an optimality criterion in parameter selection and
+    model selection.
+
+    - **Total Sum of Squares** - In statistical data analysis the total sum of squares
+    (TSS or SST) is a quantity that appears as part of a standard way of presenting
+    results of such analyses. For a set of observations yᵢ,i≤n, it is defined as the
+    sum over all squared differences between the observations and their overall mean
+    y.: TSS=∑ᵢ₌₁ⁿ(yᵢ-y)²
+
+
+    * * *
+
+    '
+  raw: '1.  Using neural networks to demonstrate the independence of WWI returns may
+    be extended to returns for other alternative investment classes like cars, coins,
+    art, wine, handbags, jewellery, coloured diamonds, watches and furniture.
+
+
+    2.  Use neural networks to enhance valuation of alternative asset classes and
+    housebuilders options on land for future development.
+
+
+    3.  Combine AI with blockchain to optimise fractional certification for alternative
+    asset classes.
+
+
+    GlossaryAI - Artificial intelligence namely Machine Learning from the application
+    of neural scienceBackpropagation - In machine learning, backpropagation is a widely
+    used algorithm for training feedforward neural networksBlockchain - Method of
+    implementing a distributed ledgerDLT - Distributed Ledger Technology decentralises
+    ledger data across a network of ‘nodes’Distributed Ledger - An alternative to
+    central ledger where the ledger carried in a microchipembedded in the product
+    guaranteeing authenticityFeatures – variables included for analysis in machine
+    learningLoss function - In mathematical optimisation and decision theory, a loss
+    function or cost function is a function that maps an event or values of one or
+    more variables onto a real number intuitively representing some "cost" associated
+    with the event. An optimisation problem seeks to minimize a loss function.Least
+    squares - The method of least squares is a standard approach in regression analysis
+    to approximate the solution of overdetermined systems (sets of equations in which
+    there are more equations than unknowns) by minimizing the sum of the squares of
+    the residuals made in the results of every single equation.Neural Network – AI
+    technique to replicate the neural nodes of the brain using a mathematical techniqueR
+    2 - the coefficient R 2 is defined as (1 - u/v), where u is the residual sum of
+    squares and v is the total sum of squares. The best possible score is 1.0 and
+    it can be negative (because the model can be arbitrarily worse). A constant model
+    that always predicts the expected value of y, disregarding the input features,
+    would get a R 2 score of 0.0Residual Sum of Squares - In statistics, the residual
+    sum of squares (RSS), also known as the sum of squared residuals (SSR) or the
+    sum of squared estimate of errors (SSE), is the sum of the squares of residuals
+    (deviations predicted from actual empirical values of data). It is a measure of
+    the discrepancy between the data and an estimation model. A small RSS indicates
+    a tight fit of the model to the data. It is used as an optimality criterion in
+    parameter selection and model selection.Total Sum of Squares - In statistical
+    data analysis the total sum of squares (TSS or SST) is a quantity that appears
+    as part of a standard way of presenting results of such analyses. For a set of
+    observations yᵢ,i≤n, it is defined as the sum over all squared differences between
+    the observations and their overall mean y.: TSS=∑ᵢ₌₁ⁿ(yᵢ-y)²
+
+
+    * * *'
+  trans: '
+
+
+    1.  使用神经网络来证明一战回报的独立性，这一方法或可扩展至其他另类投资类别，如汽车、钱币、艺术品、葡萄酒、手袋、珠宝、彩色钻石、手表和家具的回报分析。
+
+
+    2.  利用神经网络提升另类资产类别的估值，并优化房地产开发商针对未来开发用地的期权定价。
+
+
+    3.  将人工智能与区块链技术相结合，以优化另类资产类别的份额化认证流程。
+
+
+    ## 术语表
+
+
+    - **AI** - 人工智能，即源自神经科学应用的机器学习。
+
+    - **反向传播** - 在机器学习中，反向传播是一种广泛用于训练前馈神经网络的算法。
+
+    - **区块链** - 实现分布式账本的一种方法。
+
+    - **DLT** - 分布式账本技术，将账本数据去中心化地分布在一个由“节点”组成的网络中。
+
+    - **分布式账本** - 一种替代中央账本的方案，其中账本信息存储在嵌入产品中的微芯片内，以保证其真实性。
+
+    - **特征** – 机器学习分析中包含的变量。
+
+    - **损失函数** - 在数学优化和决策理论中，损失函数或代价函数是一个将事件或一个或多个变量的值映射到实数的函数，直观地表示与该事件相关的某种“代价”。优化问题旨在最小化损失函数。
+
+    - **最小二乘法** - 最小二乘法是回归分析中的一种标准方法，通过最小化每个方程结果中产生的残差平方和，来近似求解超定系统（方程数多于未知数的方程组）。
+
+    - **神经网络** – 一种利用数学技术复制大脑神经节点的人工智能技术。
+
+    - **R²** - 系数 R² 定义为 (1 - u/v)，其中 u 是残差平方和，v 是总平方和。最佳可能得分为 1.0，它也可能是负数（因为模型可能任意差）。一个总是预测
+    y 的期望值而忽略输入特征的常数模型，其 R² 得分为 0.0。
+
+    - **残差平方和** - 在统计学中，残差平方和（RSS），也称为平方残差和（SSR）或平方估计误差和（SSE），是残差（预测值与数据实际经验值之间的偏差）的平方和。它是衡量数据与估计模型之间差异的一个指标。较小的
+    RSS 表示模型与数据拟合紧密。它被用作参数选择和模型选择中的最优性准则。
+
+    - **总平方和** - 在统计数据分析中，总平方和（TSS 或 SST）是此类分析结果标准呈现方式中的一个量。对于一组观测值 yᵢ, i≤n，它被定义为所有观测值与其总体均值
+    y 之差的平方和：TSS=∑ᵢ₌₁ⁿ(yᵢ-y)²
+
+
+    * * *
+
+
+    '
