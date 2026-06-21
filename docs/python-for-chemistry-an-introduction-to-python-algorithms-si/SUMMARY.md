@@ -1,0 +1,2 @@
++   [化学的 Python：化学算法、模拟与编程入门指南](README.md)
++   [Python 在化学中的应用](python-for-chemistry-an-introduction-to-python-algorithms-si_0.md)
