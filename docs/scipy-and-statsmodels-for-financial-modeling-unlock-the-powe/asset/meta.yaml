@@ -1,0 +1,3273 @@
+name: SciPy and StatsModels for Financial Modeling： Unlock the Power of Data-Driven
+  Decisions with Python
+name_cn: SciPy 和 StatsModels 金融建模：Python 数据驱动决策解锁指南
+slug: scipy-and-statsmodels-for-financial-modeling-unlock-the-powe
+toc:
+- - '#'
+  - 使用 SciPy 和 StatsModels 进行金融建模
+- - '##'
+  - 目录
+- - '##'
+  - 第 1 章：金融建模简介
+- - '###'
+  - 金融建模的关键作用
+- - '###'
+  - 金融模型的构建模块
+- - '###'
+  - 金融建模的实际应用
+- - '###'
+  - 金融建模的演变
+- - '###'
+  - 财务报表概述
+- - '####'
+  - 利润表
+- - '##'
+  - 财务报表与关键指标
+- - '###'
+  - 利润表
+- - '###'
+  - 资产负债表
+- - '###'
+  - 现金流量表
+- - '###'
+  - 财务报表间的相互关系
+- - '###'
+  - 实际应用示例
+- - '###'
+  - 关键财务指标与比率
+- - '####'
+  - 流动性比率
+- - '#####'
+  - 速动比率（酸性测试比率）
+- - '####'
+  - 盈利能力比率
+- - '####'
+  - 效率比率
+- - '####'
+  - 杠杆比率
+- - '####'
+  - 市场价值比率
+- - '###'
+  - 真实案例：分析苹果公司
+- - '##'
+  - 苹果公司财务数据分析
+- - '###'
+  - 苹果公司财务数据（示例数字）
+- - '###'
+  - 计算
+- - '##'
+  - 财务模型的类型
+- - '###'
+  - 现金流折现（DCF）模型
+- - '####'
+  - 假设
+- - '####'
+  - 计算预测现金流的现值
+- - '####'
+  - 计算终值的现值
+- - '####'
+  - 总现值（DCF 价值）
+- - '###'
+  - 可比公司分析（CCA）
+- - '####'
+  - 同行组数据（示例数字）
+- - '####'
+  - 计算平均倍数
+- - '####'
+  - 目标公司财务数据（示例数字）
+- - '####'
+  - 使用平均倍数进行估值
+- - '###'
+  - 先例交易分析（PTA）
+- - '####'
+  - 过往交易数据（示例数据）
+- - '####'
+  - 计算平均倍数
+- - '####'
+  - 目标公司财务数据（示例数据）
+- - '####'
+  - 使用平均倍数进行估值
+- - '##'
+  - 杠杆收购（LBO）模型
+- - '###'
+  - Python 示例
+- - '####'
+  - 假设
+- - '####'
+  - 预测财务数据（示例数据）
+- - '####'
+  - 计算权益回报
+- - '##'
+  - 敏感性分析与情景分析
+- - '###'
+  - Python 示例
+- - '####'
+  - 基准情景假设（示例数据）
+- - '####'
+  - 根据假设计算 DCF 值的函数
+- - '####'
+  - 敏感性分析
+- - '##'
+  - 基础金融建模技术
+- - '###'
+  - 线性回归分析
+- - '####'
+  - Python 示例
+- - '#####'
+  - 样本数据
+- - '#####'
+  - 定义因变量和自变量
+- - '#####'
+  - 为自变量添加常数项
+- - '#####'
+  - 拟合线性回归模型
+- - '#####'
+  - 显示模型摘要
+- - '###'
+  - 时间序列分析
+- - '####'
+  - Generate sample time series data
+- - '####'
+  - Create a DataFrame
+- - '####'
+  - Perform seasonal decomposition
+- - '####'
+  - Plot the decomposed components
+- - '##'
+  - 使用移动平均线进行预测
+- - '###'
+  - Generate sample time series data
+- - '###'
+  - Create a DataFrame
+- - '###'
+  - Calculate Simple Moving Average (SMA)
+- - '###'
+  - Plot the data and moving averages
+- - '##'
+  - 蒙特卡洛模拟
+- - '###'
+  - Number of simulation runs
+- - '###'
+  - 'Generate random variables (example: stock prices)'
+- - '###'
+  - Plot the simulation results
+- - '##'
+  - 情景分析
+- - '###'
+  - Define scenarios
+- - '###'
+  - Function to calculate future value based on growth rate
+- - '###'
+  - 'Initial value (example: revenue)'
+- - '###'
+  - Calculate future values under different scenarios
+- - '##'
+  - Python 在金融领域的入门
+- - '###'
+  - 为什么选择 Python 进行金融应用？
+- - '###'
+  - 设置您的 Python 环境
+- - '##'
+  - Python 金融应用
+- - '###'
+  - 安装与环境设置
+- - '####'
+  - 创建并激活虚拟环境
+- - '#####'
+  - 创建虚拟环境
+- - '#####'
+  - 激活虚拟环境
+- - '####'
+  - 安装核心库
+- - '#####'
+  - 安装用于数值计算的 NumPy
+- - '#####'
+  - 安装用于数据处理的 Pandas
+- - '#####'
+  - 安装用于数据可视化的 Matplotlib
+- - '#####'
+  - 安装用于科学计算的 SciPy
+- - '#####'
+  - 安装用于统计建模的 StatsModels
+- - '##'
+  - 金融应用的 Python 基础
+- - '###'
+  - 数据结构
+- - '####'
+  - 列表用于有序集合
+- - '####'
+  - 字典用于键值对
+- - '####'
+  - Pandas DataFrame 用于表格数据
+- - '###'
+  - 控制流
+- - '####'
+  - 条件语句
+- - '####'
+  - 循环用于重复任务
+- - '###'
+  - 函数
+- - '####'
+  - 定义一个计算列表平均值的函数
+- - '####'
+  - 使用该函数
+- - '##'
+  - 使用 Pandas 进行数据分析
+- - '###'
+  - 加载数据
+- - '####'
+  - 从 CSV 文件加载数据
+- - '####'
+  - 显示 DataFrame 的前几行
+- - '###'
+  - 数据处理
+- - '####'
+  - 根据条件筛选行
+- - '####'
+  - 聚合数据
+- - '####'
+  - 合并数据
+- - '###'
+  - 数据可视化
+- - '####'
+  - 绘制时间序列图
+- - '##'
+  - 使用 SciPy 和 StatsModels 进行统计分析
+- - '###'
+  - 描述性统计
+- - '###'
+  - 回归分析
+- - '####'
+  - 准备数据
+- - '####'
+  - 拟合模型
+- - '####'
+  - 显示摘要
+- - '##'
+  - 示例应用：分析历史股票数据
+- - '###'
+  - 加载数据
+- - '###'
+  - 计算移动平均线
+- - '####'
+  - 简单移动平均线 (SMA)
+- - '####'
+  - 指数移动平均线 (EMA)
+- - '###'
+  - 绘制数据
+- - '###'
+  - 进行回归分析
+- - '##'
+  - 安装与设置 SciPy 和 StatsModels
+- - '###'
+  - 为什么选择 SciPy 和 StatsModels？
+- - '###'
+  - 设置你的 Python 环境
+- - '##'
+  - 安装与环境配置
+- - '###'
+  - 安装 Anaconda
+- - '###'
+  - 创建虚拟环境
+- - '####'
+  - 创建虚拟环境
+- - '####'
+  - 激活虚拟环境
+- - '###'
+  - 安装核心库
+- - '####'
+  - 安装 SciPy 用于科学计算
+- - '####'
+  - 安装 StatsModels 用于统计建模
+- - '####'
+  - 如果尚未安装，安装其他核心库
+- - '###'
+  - 验证安装
+- - '##'
+  - 设置 Jupyter Notebooks
+- - '###'
+  - 安装 Jupyter Notebook
+- - '##'
+  - 基本配置与初步操作
+- - '###'
+  - SciPy 基础
+- - '####'
+  - 定义一个简单的二次函数
+- - '####'
+  - 使用 SciPy 找到函数的最小值
+- - '###'
+  - StatsModels 基础
+- - '####'
+  - 假设我们有一些金融数据
+- - '####'
+  - 向模型添加常数项（截距）
+- - '####'
+  - 拟合 OLS 模型
+- - '##'
+  - 金融数据分析的综合设置
+- - '###'
+  - 加载金融数据
+- - '####'
+  - 从 CSV 文件加载数据
+- - '####'
+  - 显示 DataFrame 的前几行
+- - '###'
+  - 数据操作
+- - '####'
+  - 计算每日收益率
+- - '####'
+  - 计算移动平均线
+- - '###'
+  - 统计分析
+- - '####'
+  - 准备数据
+- - '####'
+  - 拟合 OLS 模型
+- - '###'
+  - 可视化
+- - '####'
+  - 绘制收盘价和移动平均线
+- - '##'
+  - SciPy 数学函数概览
+- - '###'
+  - SciPy 数学函数简介
+- - '###'
+  - 优化
+- - '##'
+  - 积分
+- - '###'
+  - 示例：计算曲线下面积
+- - '##'
+  - 插值
+- - '###'
+  - 示例：构建收益率曲线
+- - '##'
+  - 线性代数
+- - '###'
+  - 示例：求解线性方程组
+- - '##'
+  - 特殊函数
+- - '###'
+  - 示例：使用伽马函数
+- - '##'
+  - 快速傅里叶变换（FFT）
+- - '###'
+  - 示例：分析频率分量
+- - '##'
+  - StatsModels 中统计函数概述
+- - '###'
+  - 描述性统计
+- - '##'
+  - 9.2 假设检验
+- - '##'
+  - 9.3 回归分析
+- - '##'
+  - 9.4 时间序列分析
+- - '##'
+  - 9.5 多元分析
+- - '##'
+  - 模型诊断与验证
+- - '##'
+  - 本书使用的先决条件和工具
+- - '###'
+  - 先决条件
+- - '####'
+  - 10.1.1 基本的金融知识
+- - '####'
+  - 10.1.2 Python 编程技能
+- - '####'
+  - 10.1.3 数学和统计学基础
+- - '###'
+  - 10.2 基本工具
+- - '####'
+  - 10.2.1 Python 和 Jupyter Notebooks
+- - '#####'
+  - Install Anaconda
+- - '#####'
+  - Run Jupyter Notebook
+- - '####'
+  - 10.2.2 SciPy 库
+- - '#####'
+  - Install SciPy
+- - '####'
+  - 10.2.3 StatsModels 库
+- - '#####'
+  - Install StatsModels
+- - '####'
+  - 10.2.4 NumPy 库
+- - '#####'
+  - Install NumPy
+- - '###'
+  - 10.2.5 Pandas 库
+- - '####'
+  - Install Pandas
+- - '###'
+  - 10.2.6 Matplotlib 和 Seaborn 库
+- - '####'
+  - Install Matplotlib and Seaborn
+- - '##'
+  - 10.3 设置你的环境
+- - '###'
+  - 10.3.1 创建虚拟环境
+- - '####'
+  - Create a virtual environment
+- - '####'
+  - Activate the virtual environment
+- - '#####'
+  - For Windows
+- - '#####'
+  - For Unix or MacOS
+- - '###'
+  - 10.3.2 安装所需的库
+- - '####'
+  - Create a requirements.txt file
+- - '####'
+  - Install libraries
+- - '###'
+  - 10.3.3 设置 Jupyter Notebook
+- - '####'
+  - Install Jupyter Notebook
+- - '####'
+  - Install ipykernel
+- - '####'
+  - Add the virtual environment as a Jupyter kernel
+- - '####'
+  - Run Jupyter Notebook
+- - '##'
+  - 10.4 数据源
+- - '###'
+  - 10.4.1 Yahoo Finance
+- - '####'
+  - Download historical data for a specific stock
+- - '###'
+  - 10.4.2 Quandl
+- - '####'
+  - Set your API key
+- - '####'
+  - Download data
+- - '###'
+  - 10.4.3 FRED（美联储经济数据）
+- - '####'
+  - Retrieve data from FRED
+- - '##'
+  - 10.5 确保数据完整性
+- - '###'
+  - 10.5.1 数据清洗
+- - '####'
+  - Drop rows with missing values
+- - '####'
+  - Fill missing values with a specified value (e.g., mean of the column)
+- - '####'
+  - Remove outliers
+- - '###'
+  - 10.5.2 数据转换
+- - '####'
+  - Normalize data
+- - '##'
+  - 第 2 章：金融中的统计基础
+- - '###'
+  - 均值
+- - '####'
+  - Sample financial data
+- - '####'
+  - Calculate mean
+- - '###'
+  - 中位数
+- - '####'
+  - Calculate median
+- - '###'
+  - 众数
+- - '####'
+  - Calculate mode
+- - '###'
+  - 0.12.2 离散度度量
+- - '####'
+  - 方差
+- - '#####'
+  - Calculate variance
+- - '####'
+  - 标准差
+- - '#####'
+  - Calculate standard deviation
+- - '####'
+  - 极差
+- - '#####'
+  - Calculate range
+- - '####'
+  - 四分位距（IQR）
+- - '#####'
+  - Calculate IQR
+- - '###'
+  - 数据分布
+- - '####'
+  - 偏度
+- - '#####'
+  - Calculate skewness
+- - '####'
+  - 峰度
+- - '#####'
+  - Calculate kurtosis
+- - '###'
+  - 可视化描述性统计
+- - '####'
+  - 直方图
+- - '#####'
+  - 箱线图
+- - '######'
+  - 绘制箱线图
+- - '#####'
+  - 散点图
+- - '######'
+  - 散点图的示例数据
+- - '######'
+  - 绘制散点图
+- - '##'
+  - 0.12.5 实际应用：股票数据的描述性统计
+- - '###'
+  - 下载历史股票数据
+- - '###'
+  - 计算描述性统计量
+- - '###'
+  - 绘制历史收盘价
+- - '##'
+  - 0.12.6 高级技术
+- - '###'
+  - 滚动统计
+- - '####'
+  - 计算滚动均值和标准差
+- - '####'
+  - 绘制滚动统计图
+- - '###'
+  - 概率分布及其应用
+- - '##'
+  - 理解概率分布
+- - '###'
+  - 正态分布
+- - '####'
+  - 生成一个均值为 0，标准差为 1 的正态分布
+- - '####'
+  - 绘制分布图
+- - '##'
+  - 正态分布的应用
+- - '###'
+  - 对数正态分布
+- - '####'
+  - 生成一个对数正态分布
+- - '####'
+  - 绘制分布图
+- - '##'
+  - 对数正态分布的应用
+- - '###'
+  - 离散分布与连续分布
+- - '##'
+  - 离散分布
+- - '###'
+  - 二项分布
+- - '####'
+  - 参数
+- - '####'
+  - 生成一个二项分布
+- - '####'
+  - 绘制分布图
+- - '###'
+  - 二项分布的应用
+- - '###'
+  - 泊松分布
+- - '####'
+  - 参数
+- - '####'
+  - 生成一个泊松分布
+- - '####'
+  - 绘制分布图
+- - '###'
+  - 泊松分布的应用
+- - '##'
+  - 连续分布
+- - '###'
+  - 指数分布
+- - '####'
+  - 概率分布的应用
+- - '##'
+  - 指数分布
+- - '###'
+  - Generate an exponential distribution
+- - '###'
+  - Plot the distribution
+- - '###'
+  - 指数分布的应用
+- - '##'
+  - 高级概率分布
+- - '###'
+  - 学生 t 分布
+- - '####'
+  - Generate a t-distribution
+- - '####'
+  - Plot the distribution
+- - '#####'
+  - 学生 t 分布的应用
+- - '###'
+  - Beta 分布
+- - '####'
+  - Parameters
+- - '####'
+  - Generate a beta distribution
+- - '####'
+  - Plot the distribution
+- - '#####'
+  - Beta 分布的应用
+- - '##'
+  - 实际应用：分析股票收益
+- - '###'
+  - Download historical stock data
+- - '###'
+  - Calculate daily returns
+- - '###'
+  - Fit a normal distribution to the returns
+- - '###'
+  - Plot the returns and the fitted normal distribution
+- - '##'
+  - 金融背景下的假设检验
+- - '###'
+  - 引言
+- - '###'
+  - 假设检验基础
+- - '####'
+  - 原假设与备择假设
+- - '####'
+  - 显著性水平与 P 值
+- - '###'
+  - 假设检验的类型
+- - '####'
+  - T 检验
+- - '#####'
+  - Sample data
+- - '#####'
+  - One-sample t-test
+- - '#####'
+  - Two-sample t-test
+- - '######'
+  - T 检验在金融中的应用
+- - '####'
+  - 卡方检验
+- - '#####'
+  - Contingency table
+- - '#####'
+  - Chi-square test
+- - '######'
+  - 卡方检验在金融中的应用
+- - '####'
+  - 方差分析（ANOVA）
+- - '#####'
+  - Sample data for three groups
+- - '#####'
+  - One-way ANOVA
+- - '######'
+  - ANOVA 在金融中的应用
+- - '####'
+  - 回归分析
+- - '#####'
+  - Sample data
+- - '#####'
+  - Adding a constant for the intercept
+- - '#####'
+  - Fitting the regression model
+- - '######'
+  - 回归分析在金融中的应用
+- - '###'
+  - 0.14.3.3 假设检验在金融中的实际应用
+- - '##'
+  - 示例 1：测试新交易算法的效果
+- - '###'
+  - Sample data
+- - '###'
+  - Paired t-test
+- - '##'
+  - 示例 2：测试市场有效性
+- - '###'
+  - Download historical stock data
+- - '###'
+  - Calculate daily returns
+- - '###'
+  - Perform the Augmented Dickey-Fuller test
+- - '##'
+  - 相关性与协方差
+- - '###'
+  - 协方差基础
+- - '####'
+  - 数学定义
+- - '####'
+  - Python 实现
+- - '#####'
+  - Sample data
+- - '#####'
+  - Calculating covariance
+- - '###'
+  - 相关性基础
+- - '####'
+  - 数学定义
+- - '####'
+  - Python 实现
+- - '#####'
+  - Calculating correlation
+- - '##'
+  - 0.15.4.3 在金融中的实际应用
+- - '###'
+  - 投资组合多元化
+- - '####'
+  - Sample data
+- - '####'
+  - Covariance matrix
+- - '####'
+  - Visualizing covariance matrix
+- - '###'
+  - 风险管理
+- - '####'
+  - Download historical data
+- - '####'
+  - Calculate daily returns
+- - '####'
+  - Calculate correlation
+- - '###'
+  - 经济分析
+- - '###'
+  - 高级主题：动态相关性
+- - '####'
+  - 动态条件相关（DCC）
+- - '#####'
+  - 动态相关性在金融中的应用
+- - '##'
+  - 时间序列分析基础
+- - '###'
+  - 理解时间序列数据
+- - '##'
+  - 时间序列数据的组成部分
+- - '##'
+  - 示例数据集
+- - '###'
+  - Sample time series data
+- - '###'
+  - Plotting the time series data
+- - '##'
+  - 时间序列分解
+- - '###'
+  - 加法模型和乘法模型
+- - '###'
+  - 分解的 Python 实现
+- - '####'
+  - Decomposing the time series
+- - '##'
+  - 移动平均和光滑技术
+- - '###'
+  - 简单移动平均
+- - '####'
+  - Calculating a simple moving average
+- - '####'
+  - Plotting the original data and SMA
+- - '###'
+  - 指数移动平均
+- - '####'
+  - Calculating an exponential moving average
+- - '####'
+  - Plotting the original data and EMA
+- - '##'
+  - 自回归模型
+- - '###'
+  - AR(p) 模型
+- - '###'
+  - AR 模型的 Python 实现
+- - '####'
+  - Fitting an AR model
+- - '####'
+  - Making predictions
+- - '##'
+  - 移动平均模型
+- - '###'
+  - MA(q) 模型
+- - '###'
+  - MA 模型的 Python 实现
+- - '####'
+  - Fitting an MA model
+- - '####'
+  - Making predictions
+- - '##'
+  - 自回归积分移动平均模型
+- - '###'
+  - ARIMA(p,d,q) 模型
+- - '###'
+  - ARIMA 模型的 Python 实现
+- - '####'
+  - Fitting an ARIMA model
+- - '####'
+  - Making predictions
+- - '##'
+  - 金融数据中的季节性调整
+- - '###'
+  - 季节性分解
+- - '####'
+  - Seasonal adjustment
+- - '####'
+  - Plotting seasonally adjusted data
+- - '##'
+  - 平稳性与单位根检验
+- - '###'
+  - 理解平稳性
+- - '###'
+  - 平稳性的类型
+- - '###'
+  - 示例：非平稳数据 vs. 平稳数据
+- - '####'
+  - Sample non-stationary time series data (e.g., monthly sales over several years)
+- - '####'
+  - Plotting the non-stationary time series
+- - '####'
+  - Differencing to achieve stationarity
+- - '####'
+  - Plotting the differenced (stationary) time series
+- - '###'
+  - 平稳性在时间序列分析中的重要性
+- - '###'
+  - 单位根及其意义
+- - '####'
+  - 随机游走与单位根
+- - '###'
+  - 单位根检验
+- - '####'
+  - 增广迪基-富勒（ADF）检验
+- - '#####'
+  - ADF 检验的 Python 实现
+- - '######'
+  - Performing the ADF test
+- - '######'
+  - Interpreting the p-value
+- - '####'
+  - 菲利普斯-佩龙（PP）检验
+- - '#####'
+  - PP 检验的 Python 实现
+- - '######'
+  - Performing the PP test
+- - '######'
+  - Interpreting the p-value
+- - '####'
+  - Kwiatkowski-Phillips-Schmidt-Shin（KPSS）检验
+- - '#####'
+  - KPSS 检验的 Python 实现
+- - '######'
+  - Performing the KPSS test
+- - '######'
+  - Interpreting the p-value
+- - '###'
+  - 实现平稳性
+- - '####'
+  - 示例：通过差分实现平稳性
+- - '#####'
+  - Differencing the non-stationary series
+- - '#####'
+  - Checking stationarity with the ADF test after differencing
+- - '##'
+  - 自相关与偏自相关
+- - '###'
+  - 自相关：理解时间依赖性
+- - '####'
+  - 实践应用：在 Python 中计算自相关
+- - '#####'
+  - 示例：生成合成时间序列数据
+- - '######'
+  - 创建 DataFrame
+- - '######'
+  - 绘制时间序列数据
+- - '######'
+  - 计算并绘制自相关
+- - '###'
+  - 偏自相关：隔离直接影响
+- - '####'
+  - 实践应用：在 Python 中计算偏自相关
+- - '#####'
+  - 计算并绘制偏自相关
+- - '###'
+  - 在金融模型中的应用
+- - '####'
+  - 确定 ARIMA 模型的阶数
+- - '####'
+  - 拟合 ARIMA 模型
+- - '####'
+  - 模型摘要
+- - '##'
+  - 波动率建模
+- - '###'
+  - 波动率的本质
+- - '###'
+  - 实践应用：在 Python 中计算历史波动率
+- - '##'
+  - 高级波动率模型与多元统计分析
+- - '###'
+  - 波动率建模
+- - '####'
+  - 高级波动率模型
+- - '#####'
+  - GARCH 模型：捕捉时变波动率
+- - '######'
+  - 实际应用：在 Python 中拟合 GARCH 模型
+- - '#######'
+  - Fit a GARCH(1,1) model to the returns
+- - '#######'
+  - Print the model summary
+- - '#######'
+  - Forecast future volatility
+- - '####'
+  - 在金融模型中的应用
+- - '###'
+  - 多元统计分析
+- - '####'
+  - 多元分析的重要性
+- - '####'
+  - 多元分析的关键技术
+- - '#####'
+  - 主成分分析（PCA）
+- - '######'
+  - 实际应用：使用金融数据进行 PCA
+- - '#######'
+  - 'Example: Generate synthetic stock returns data'
+- - '#######'
+  - Create a DataFrame
+- - '#######'
+  - Standardize the data
+- - '#######'
+  - Perform PCA
+- - '#######'
+  - Create a DataFrame for the principal components
+- - '#######'
+  - Plot the principal components
+- - '####'
+  - 因子分析
+- - '#####'
+  - 实践应用：基于金融数据的因子分析
+- - '#######'
+  - Perform Factor Analysis
+- - '#######'
+  - Create a DataFrame for the factors
+- - '#######'
+  - Plot the factors
+- - '####'
+  - 多元回归
+- - '#####'
+  - 实践应用：基于金融数据的多元回归
+- - '#######'
+  - 'Example: Generate synthetic macroeconomic indicators and stock returns data'
+- - '#######'
+  - Create DataFrames
+- - '#######'
+  - Add a constant to the macro data for the intercept
+- - '#######'
+  - Fit a multivariate regression model
+- - '#######'
+  - Print the summary of the model
+- - '###'
+  - 在金融建模中的应用
+- - '##'
+  - 使用金融数据集进行实践
+- - '###'
+  - 使用真实数据进行实践的重要性
+- - '###'
+  - 获取金融数据集
+- - '###'
+  - 数据提取与准备
+- - '####'
+  - 示例：下载历史股票价格
+- - '#####'
+  - Define the stock ticker and time period
+- - '#####'
+  - Download the stock price data
+- - '#####'
+  - Display the first few rows of the data
+- - '###'
+  - 探索性数据分析（EDA）
+- - '####'
+  - 示例：绘制股票价格图
+- - '#####'
+  - Plot the closing price over time
+- - '###'
+  - 数据清洗
+- - '##'
+  - 示例：处理缺失值
+- - '###'
+  - Check for missing values
+- - '###'
+  - Fill missing values with the previous day's closing price
+- - '##'
+  - 实际应用
+- - '###'
+  - 计算金融指标
+- - '####'
+  - 示例：计算每日收益率
+- - '#####'
+  - Calculate daily returns
+- - '#####'
+  - Plot the daily returns
+- - '###'
+  - 时间序列分析
+- - '####'
+  - 示例：计算移动平均线
+- - '#####'
+  - Calculate the 20-day moving average
+- - '#####'
+  - Plot the closing price and 20-day moving average
+- - '###'
+  - 回归分析
+- - '####'
+  - 示例：股票价格的线性回归
+- - '#####'
+  - Define the independent variable (e.g., trading volume) and dependent variable
+    (closing price)
+- - '#####'
+  - Add a constant to the independent variable for the intercept
+- - '#####'
+  - Fit the linear regression model
+- - '#####'
+  - Print the summary of the model
+- - '#####'
+  - Plot the regression line
+- - '##'
+  - 第 3 章：使用 SciPy 进行时间序列建模
+- - '###'
+  - 理解时间序列数据
+- - '####'
+  - 时间序列数据的关键特征：
+- - '###'
+  - 在金融建模中的重要性
+- - '###'
+  - 提取和可视化时间序列数据
+- - '####'
+  - 示例：提取历史股票价格
+- - '#####'
+  - Define the stock ticker and time period
+- - '#####'
+  - Download the stock price data
+- - '#####'
+  - Display the first few rows of the data
+- - '####'
+  - 示例：可视化股票价格
+- - '#####'
+  - Plot the closing price over time
+- - '###'
+  - 时间序列数据的组成部分
+- - '####'
+  - 示例：分解时间序列数据
+- - '#####'
+  - 时间序列分析
+- - '##'
+  - 时间序列数据的分解
+- - '###'
+  - 时间序列的组成部分
+- - '###'
+  - 分解的数学模型
+- - '###'
+  - 在 Python 中实现分解
+- - '####'
+  - 示例：分解股票价格数据
+- - '#####'
+  - 下载历史股票价格数据
+- - '#####'
+  - 分解时间序列数据
+- - '#####'
+  - 绘制分解后的成分
+- - '###'
+  - 分析分解后的成分
+- - '##'
+  - 处理非平稳数据
+- - '###'
+  - 示例：通过差分实现平稳性
+- - '####'
+  - 对数据进行差分以移除趋势并实现平稳性
+- - '####'
+  - 对差分后的数据进行分解
+- - '####'
+  - 绘制差分后数据的分解成分
+- - '##'
+  - 高级分解技术
+- - '###'
+  - 示例：STL 分解
+- - '####'
+  - 执行 STL 分解
+- - '####'
+  - 绘制分解后的成分
+- - '##'
+  - 处理缺失值和异常值
+- - '###'
+  - 示例：处理缺失值
+- - '####'
+  - 检查缺失值
+- - '####'
+  - 用前一天的收盘价填充缺失值
+- - '###'
+  - 示例：识别和移除异常值
+- - '####'
+  - 计算收盘价的 z 分数
+- - '####'
+  - 识别异常值（例如，z 分数 > 3）
+- - '####'
+  - 移除异常值
+- - '##'
+  - 时间序列数据的平稳性
+- - '###'
+  - 示例：检查平稳性
+- - '####'
+  - 执行 ADF 检验
+- - '####'
+  - 打印检验统计量和 p 值
+- - '##'
+  - 实际应用
+- - '##'
+  - 移动平均与平滑技术
+- - '###'
+  - 移动平均的概念
+- - '###'
+  - 简单移动平均
+- - '####'
+  - 示例：计算股票价格的 SMA
+- - '#####'
+  - Download historical stock price data
+- - '#####'
+  - Calculate 20-day SMA
+- - '#####'
+  - Plot the closing prices and SMA
+- - '###'
+  - 指数移动平均
+- - '####'
+  - 示例：计算股票价格的 EMA
+- - '#####'
+  - Calculate 20-day EMA
+- - '#####'
+  - Plot the closing prices and EMA
+- - '###'
+  - 加权移动平均
+- - '####'
+  - 示例：计算股票价格的 WMA
+- - '#####'
+  - Calculate 20-day WMA
+- - '#####'
+  - Plot the closing prices and WMA
+- - '###'
+  - 平滑技术
+- - '####'
+  - 示例：实现 LOESS 平滑
+- - '#####'
+  - Apply LOESS smoothing
+- - '#####'
+  - Plot the closing prices and LOESS smoothed data
+- - '###'
+  - 移动平均与平滑的实际应用
+- - '##'
+  - 移动平均与平滑技术
+- - '##'
+  - 指数平滑
+- - '###'
+  - 理解指数平滑
+- - '###'
+  - 指数平滑的类型
+- - '###'
+  - 单指数平滑（SES）
+- - '####'
+  - 示例：在 Python 中实现 SES
+- - '#####'
+  - 生成合成数据
+- - '#####'
+  - 创建 pandas 序列
+- - '#####'
+  - 应用单指数平滑
+- - '#####'
+  - 绘制原始数据和 SES 预测
+- - '###'
+  - 双指数平滑（DES）
+- - '####'
+  - 示例：在 Python 中实现 DES
+- - '#####'
+  - 生成带有趋势的合成数据
+- - '#####'
+  - 创建 pandas 序列
+- - '#####'
+  - 应用双指数平滑
+- - '#####'
+  - 绘制原始数据和 DES 预测
+- - '###'
+  - 三指数平滑（TES）或 Holt-Winters 方法
+- - '####'
+  - 示例：在 Python 中实现 TES
+- - '#####'
+  - 生成合成季节性数据
+- - '#####'
+  - 创建 pandas 序列
+- - '#####'
+  - 应用三指数平滑
+- - '#####'
+  - 绘制原始数据和 TES 预测
+- - '###'
+  - 指数平滑的实际应用
+- - '##'
+  - 自回归（AR）模型
+- - '###'
+  - AR 模型的理论基础
+- - '####'
+  - 在 Python 中实现 AR 模型
+- - '#####'
+  - 加载金融数据
+- - '#####'
+  - 显示前几行
+- - '#####'
+  - 绘制金融时间序列
+- - '#####'
+  - 将数据分为训练集和测试集
+- - '#####'
+  - 拟合 AR 模型
+- - '#####'
+  - 打印模型摘要
+- - '#####'
+  - 进行预测
+- - '#####'
+  - 绘制预测值与实际值的对比图
+- - '#####'
+  - 计算 MSE
+- - '####'
+  - 实际应用：预测股票价格
+- - '#####'
+  - 获取苹果公司的历史股票价格
+- - '#####'
+  - 显示前几行
+- - '#####'
+  - 分割数据
+- - '#####'
+  - 拟合 AR 模型
+- - '#####'
+  - 进行预测
+- - '#####'
+  - 计算 MSE
+- - '#####'
+  - 绘制预测图
+- - '####'
+  - 高级 AR 建模技术
+- - '#####'
+  - 寻找最优滞后阶数的函数
+- - '#####'
+  - 为苹果股票数据找到最优滞后阶数
+- - '#####'
+  - 使用最优滞后阶数拟合 AR 模型
+- - '#####'
+  - 进行预测
+- - '#####'
+  - 计算 MSE
+- - '#####'
+  - 绘制预测图
+- - '##'
+  - 移动平均（MA）模型
+- - '###'
+  - MA 模型的理论基础
+- - '####'
+  - 在 Python 中实现 MA 模型
+- - '#####'
+  - Load financial data
+- - '#####'
+  - Display the first few rows
+- - '#####'
+  - Plot the financial time series
+- - '#####'
+  - Split the data into training and testing sets
+- - '#####'
+  - Fit the MA model
+- - '#####'
+  - Print model summary
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Plot the predictions against actual values
+- - '#####'
+  - Calculate MSE
+- - '####'
+  - 实际应用：预测股票价格
+- - '#####'
+  - Fetch historical stock prices for Microsoft Corporation
+- - '#####'
+  - Display the first few rows
+- - '#####'
+  - Split the data
+- - '#####'
+  - Fit the MA model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Calculate MSE
+- - '#####'
+  - Plot the predictions
+- - '####'
+  - 高级 MA 建模技术
+- - '#####'
+  - Function to find the optimal order
+- - '#####'
+  - Find the optimal order for Microsoft stock data
+- - '#####'
+  - Fit the MA model with optimal order
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Calculate MSE
+- - '#####'
+  - Plot the predictions
+- - '##'
+  - 自回归积分滑动平均模型
+- - '###'
+  - ARIMA 模型的理论基础
+- - '####'
+  - 在 Python 中实现 ARIMA 模型
+- - '#####'
+  - Load financial data
+- - '#####'
+  - Display the first few rows
+- - '#####'
+  - Plot the financial time series
+- - '#####'
+  - Perform first differencing
+- - '#####'
+  - Plot the differenced series
+- - '#####'
+  - Fit the ARIMA model
+- - '#####'
+  - Print model summary
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Plot the predictions against actual values
+- - '#####'
+  - Calculate MSE
+- - '####'
+  - 实际应用：预测股票价格
+- - '#####'
+  - Fetch historical stock prices for Apple Inc.
+- - '#####'
+  - Display the first few rows
+- - '#####'
+  - Fit the ARIMA model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Calculate MSE
+- - '#####'
+  - Plot the predictions
+- - '####'
+  - 高级 ARIMA 建模技术
+- - '#####'
+  - Function to find the optimal order
+- - '#####'
+  - Find the optimal order for Apple stock data
+- - '#####'
+  - Fit the ARIMA model with optimal order
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Calculate MSE
+- - '#####'
+  - Plot the predictions
+- - '##'
+  - 金融数据中的季节性调整
+- - '###'
+  - 理解季节性
+- - '###'
+  - 检测金融数据中的季节性
+- - '####'
+  - 1. 目视检查
+- - '##'
+  - 金融时间序列分析与季节性调整
+- - '###'
+  - 1. 数据加载与可视化
+- - '####'
+  - Load financial data
+- - '####'
+  - Plot the financial time series
+- - '###'
+  - 2. 季节性分解
+- - '####'
+  - Decompose the time series
+- - '####'
+  - Plot the decomposition
+- - '###'
+  - 3. 季节性调整
+- - '####'
+  - 3.1 季节性差分
+- - '#####'
+  - Seasonal differencing
+- - '#####'
+  - Plot the seasonally differenced series
+- - '####'
+  - 3.2 使用 ARIMA 进行季节性调整
+- - '#####'
+  - Fit the SARIMA model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Plot the predictions against actual values
+- - '####'
+  - 3.3 指数平滑状态空间模型（ETS）
+- - '#####'
+  - Fit the Exponential Smoothing model
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Plot the predictions against actual values
+- - '###'
+  - 4. 实际应用：零售销售数据的季节性调整
+- - '####'
+  - 4.1 数据收集
+- - '#####'
+  - Fetch historical retail sales data
+- - '#####'
+  - Display the first few rows
+- - '####'
+  - 4.2 季节性分解与调整
+- - '#####'
+  - Decompose the time series
+- - '#####'
+  - Seasonal adjustment
+- - '#####'
+  - Plot the seasonally adjusted series
+- - '####'
+  - 4.3 使用调整后的数据进行预测
+- - '#####'
+  - Fit the ARIMA model on seasonally adjusted data
+- - '#####'
+  - Make predictions
+- - '#####'
+  - Plot the predictions against actual values
+- - '###'
+  - 5. 高级 ARIMA 建模
+- - '####'
+  - 5.1 ARIMA 模型回顾
+- - '####'
+  - 5.2 季节性 ARIMA（SARIMA）
+- - '##'
+  - 参数优化
+- - '###'
+  - 1. 网格搜索
+- - '####'
+  - Define the range of parameters
+- - '####'
+  - Generate all different combinations of parameters
+- - '####'
+  - Function to perform grid search
+- - '####'
+  - Perform grid search on the financial data
+- - '###'
+  - 2. 赤池信息准则（AIC）和贝叶斯信息准则（BIC）
+- - '####'
+  - Fit the model using the best parameters found from grid search
+- - '####'
+  - Print AIC and BIC values
+- - '##'
+  - 模型诊断与验证
+- - '###'
+  - 1. 残差分析
+- - '####'
+  - Plot the residuals
+- - '####'
+  - Perform Ljung-Box test
+- - '###'
+  - 2. 预测准确性
+- - '####'
+  - Split the data into training and testing sets
+- - '####'
+  - Fit the model on the training data
+- - '####'
+  - Make predictions
+- - '####'
+  - Plot the predictions against actual values
+- - '####'
+  - Calculate the Mean Absolute Percentage Error (MAPE)
+- - '##'
+  - 实际应用：外汇数据中的高级 ARIMA 建模
+- - '###'
+  - 1. 数据预处理
+- - '####'
+  - Fetch Forex data (e.g., USD/EUR exchange rates)
+- - '####'
+  - Differencing to ensure stationarity
+- - '####'
+  - Plot the differenced series
+- - '###'
+  - 2. 拟合 SARIMA 模型
+- - '####'
+  - Fit the SARIMA model
+- - '####'
+  - Make predictions
+- - '####'
+  - Plot the predictions against actual differenced values
+- - '##'
+  - 模型诊断与验证
+- - '###'
+  - 残差分析
+- - '##'
+  - 残差分析
+- - '###'
+  - Ljung-Box 检验
+- - '##'
+  - AIC 和 BIC 值
+- - '##'
+  - 交叉验证
+- - '###'
+  - 交叉验证分步指南
+- - '##'
+  - 预测准确性度量
+- - '###'
+  - 实现预测准确性度量
+- - '##'
+  - 实际应用：股票市场数据诊断
+- - '###'
+  - 步骤 1：获取和预处理数据
+- - '####'
+  - 获取标普 500 数据
+- - '####'
+  - 差分以确保平稳性
+- - '###'
+  - 步骤 2：拟合 SARIMA 模型
+- - '####'
+  - 拟合 SARIMA 模型
+- - '###'
+  - 步骤 3：残差分析
+- - '####'
+  - 绘制残差
+- - '####'
+  - 进行 Ljung-Box 检验
+- - '###'
+  - 步骤 4：预测准确性
+- - '####'
+  - 将数据分割为训练集和测试集
+- - '####'
+  - 在训练数据上拟合模型
+- - '####'
+  - 进行预测
+- - '####'
+  - 绘制预测值与实际值的对比图
+- - '####'
+  - 计算 MAPE
+- - '##'
+  - 总结
+- - '#'
+  - 第四章：使用 StatsModels 进行回归分析
+- - '##'
+  - 理解回归分析
+- - '##'
+  - 在金融建模中的重要性
+- - '##'
+  - 回归模型的类型
+- - '###'
+  - 1. 简单线性回归
+- - '####'
+  - 1. 简单线性回归
+- - '#####'
+  - Sample data
+- - '#####'
+  - Define independent and dependent variables
+- - '#####'
+  - Add a constant to the independent variable
+- - '#####'
+  - Fit the regression model
+- - '#####'
+  - Print out the statistics
+- - '###'
+  - 2. 多元线性回归
+- - '##'
+  - Python 代码示例：多元线性回归
+- - '####'
+  - Sample data
+- - '####'
+  - Define independent and dependent variables
+- - '####'
+  - Add a constant to the independent variables
+- - '####'
+  - Fit the regression model
+- - '####'
+  - Print out the statistics
+- - '###'
+  - 3. 多项式回归
+- - '##'
+  - Python 代码示例：多项式回归
+- - '####'
+  - Sample data
+- - '####'
+  - Transform the data to include polynomial terms
+- - '####'
+  - Fit the polynomial regression model
+- - '####'
+  - Print out the coefficients
+- - '##'
+  - 评估回归模型
+- - '###'
+  - 模型评估示例
+- - '####'
+  - Assuming 'predictions' and 'y' from previous examples
+- - '##'
+  - 实际应用：使用 GDP 增长率和利率预测股票价格
+- - '###'
+  - 步骤 1：获取和预处理数据
+- - '###'
+  - 步骤 2：定义变量并拟合模型
+- - '####'
+  - Sample data
+- - '####'
+  - Define independent and dependent variables
+- - '####'
+  - Add a constant to the independent variables
+- - '####'
+  - Fit the regression model
+- - '####'
+  - Print out the statistics
+- - '###'
+  - 步骤 3：评估模型性能
+- - '###'
+  - 步骤 4：可视化结果
+- - '##'
+  - 总结
+- - '#'
+  - 0.35.2 普通最小二乘（OLS）回归
+- - '##'
+  - OLS 的核心原理
+- - '##'
+  - 在金融模型中应用 OLS
+- - '#'
+  - 分步指南：在 Python 中实现 OLS
+- - '##'
+  - 步骤 1：导入必要的库
+- - '##'
+  - 第二步：加载与准备数据
+- - '###'
+  - 示例数据
+- - '##'
+  - 第三步：定义变量并拟合模型
+- - '###'
+  - 定义自变量和因变量
+- - '###'
+  - 为自变量添加常数项以包含截距
+- - '###'
+  - 拟合普通最小二乘回归模型
+- - '###'
+  - 打印模型摘要
+- - '##'
+  - 第四步：解读结果
+- - '##'
+  - 第五步：可视化拟合效果
+- - '###'
+  - 生成预测值
+- - '##'
+  - 评估普通最小二乘模型
+- - '###'
+  - 示例：评估模型性能
+- - '####'
+  - 计算相关指标
+- - '##'
+  - 实际应用：预测股票收益率
+- - '###'
+  - 第一步：加载与准备数据
+- - '####'
+  - 示例数据
+- - '####'
+  - 定义自变量和因变量
+- - '####'
+  - 为自变量添加常数项
+- - '####'
+  - 拟合普通最小二乘回归模型
+- - '####'
+  - 打印模型摘要
+- - '###'
+  - 第二步：解读与评估结果
+- - '###'
+  - 第三步：可视化结果
+- - '####'
+  - 生成预测值
+- - '##'
+  - 多元回归模型
+- - '###'
+  - 理解多元回归模型
+- - '###'
+  - 分步实施：实用指南
+- - '####'
+  - 第一步：理解数据
+- - '####'
+  - 第二步：数据准备与探索
+- - '#####'
+  - 加载数据集
+- - '#####'
+  - 显示前几行数据
+- - '#####'
+  - 可视化变量间的关系
+- - '####'
+  - 第三步：使用 StatsModels 构建多元回归模型
+- - '#####'
+  - 定义因变量和自变量
+- - '#####'
+  - 为自变量添加常数项
+- - '#####'
+  - 构建模型
+- - '#####'
+  - 显示模型摘要
+- - '####'
+  - 第四步：解读结果
+- - '###'
+  - 第 5 步：检查多重共线性
+- - '####'
+  - Calculate VIF for each independent variable
+- - '###'
+  - 第 6 步：模型诊断
+- - '###'
+  - 第 7 步：模型优化
+- - '###'
+  - 实际应用
+- - '##'
+  - 用于二元分类的逻辑回归
+- - '###'
+  - 理解逻辑回归
+- - '###'
+  - 分步实施：实用指南
+- - '####'
+  - 第 1 步：理解数据
+- - '####'
+  - 第 2 步：数据准备与探索
+- - '#####'
+  - Load the dataset
+- - '#####'
+  - Display the first few rows
+- - '#####'
+  - Visualize the relationships
+- - '####'
+  - 第 3 步：使用 StatsModels 构建逻辑回归模型
+- - '#####'
+  - Define the dependent and independent variables
+- - '#####'
+  - Add a constant to the independent variables
+- - '#####'
+  - Build the model
+- - '#####'
+  - Display the summary of the model
+- - '####'
+  - 第 4 步：解释结果
+- - '####'
+  - 第 5 步：模型诊断与验证
+- - '#####'
+  - Predict the default status
+- - '#####'
+  - Create the confusion matrix
+- - '#####'
+  - Compute ROC curve
+- - '#####'
+  - Plot ROC curve
+- - '#####'
+  - Calculate AUC
+- - '####'
+  - 第 6 步：处理多重共线性
+- - '#####'
+  - Calculate VIF for each independent variable
+- - '###'
+  - 实际应用
+- - '####'
+  - Predicting the probability of default for new applicants
+- - '##'
+  - 回归分析中的定量数据与定性数据
+- - '###'
+  - 理解定量数据
+- - '####'
+  - 示例：使用定量数据建模收入
+- - '#####'
+  - Sample data
+- - '#####'
+  - Define independent and dependent variables
+- - '#####'
+  - Create and fit the model
+- - '#####'
+  - Output model coefficients and intercept
+- - '###'
+  - 理解定性数据
+- - '####'
+  - 在回归中处理定性数据
+- - '#####'
+  - 独热编码
+- - '######'
+  - Sample data with qualitative variable
+- - '######'
+  - Apply one-hot encoding
+- - '#####'
+  - 虚拟变量
+- - '######'
+  - Create dummy variables
+- - '####'
+  - 示例：使用定性数据建模收入
+- - '#####'
+  - Define independent and dependent variables
+- - '#####'
+  - Create and fit the model
+- - '#####'
+  - Output model coefficients and intercept
+- - '###'
+  - 实际应用
+- - '####'
+  - 示例数据集
+- - '####'
+  - 对 'loan_type' 进行独热编码
+- - '####'
+  - 定义自变量和因变量
+- - '####'
+  - 创建并拟合逻辑回归模型
+- - '####'
+  - 显示模型摘要
+- - '##'
+  - 多重共线性与方差膨胀因子（VIF）
+- - '###'
+  - 理解多重共线性
+- - '###'
+  - 示例：检测多重共线性
+- - '####'
+  - 示例数据
+- - '###'
+  - 方差膨胀因子（VIF）
+- - '###'
+  - 计算 VIF
+- - '###'
+  - 示例：计算 VIF
+- - '####'
+  - 自变量
+- - '####'
+  - 标准化数据以提高 VIF 计算准确性
+- - '####'
+  - 计算 VIF
+- - '###'
+  - 解决多重共线性
+- - '###'
+  - 示例：应用正则化
+- - '####'
+  - 定义预测变量和响应变量
+- - '####'
+  - 应用岭回归
+- - '####'
+  - 输出系数
+- - '###'
+  - 实际应用
+- - '####'
+  - 示例数据集
+- - '####'
+  - 自变量
+- - '####'
+  - 计算 VIF
+- - '####'
+  - 应用岭回归
+- - '##'
+  - 虚拟变量与交互效应
+- - '###'
+  - 理解虚拟变量
+- - '##'
+  - 创建虚拟变量
+- - '###'
+  - 示例：创建虚拟变量
+- - '####'
+  - Sample data
+- - '####'
+  - Create dummy variables
+- - '###'
+  - 在回归模型中纳入虚拟变量
+- - '##'
+  - 示例：使用虚拟变量的回归
+- - '###'
+  - Define predictors and response variable
+- - '###'
+  - Fit the regression model
+- - '###'
+  - Display the regression results
+- - '##'
+  - 交互效应
+- - '##'
+  - 创建交互项
+- - '###'
+  - 示例：交互效应
+- - '####'
+  - Sample data
+- - '####'
+  - Create interaction term
+- - '##'
+  - 示例：使用交互效应的回归
+- - '###'
+  - Define predictors and response variable
+- - '###'
+  - Fit the regression model
+- - '###'
+  - Display the regression results
+- - '##'
+  - 在金融领域的实际应用
+- - '###'
+  - 示例：金融分析中的虚拟变量与交互效应
+- - '####'
+  - 示例数据集
+- - '####'
+  - 为地区创建虚拟变量
+- - '####'
+  - 创建交互项
+- - '####'
+  - 定义预测变量和响应变量
+- - '####'
+  - 拟合回归模型
+- - '####'
+  - 显示回归结果
+- - '##'
+  - 时间序列回归模型
+- - '###'
+  - 理解时间序列回归
+- - '###'
+  - 时间序列数据的关键组成部分
+- - '###'
+  - 构建时间序列回归模型
+- - '###'
+  - 示例：简单时间序列回归
+- - '####'
+  - 示例数据
+- - '####'
+  - 创建滞后变量
+- - '####'
+  - 定义预测变量和响应变量
+- - '####'
+  - 拟合回归模型
+- - '####'
+  - 显示回归结果
+- - '###'
+  - 整合季节性与趋势
+- - '####'
+  - 示例：添加季节性和趋势
+- - '#####'
+  - Sample data
+- - '#####'
+  - Create lagged variables
+- - '#####'
+  - Create seasonal dummy variables
+- - '#####'
+  - Define predictors and response variable
+- - '#####'
+  - Fit the regression model
+- - '#####'
+  - Display the regression results
+- - '##'
+  - 高级时间序列回归技术
+- - '###'
+  - 自回归分布滞后（ARDL）模型
+- - '####'
+  - 示例：ARDL 模型
+- - '#####'
+  - Sample data
+- - '#####'
+  - Fit the ARDL model
+- - '#####'
+  - Display the regression results
+- - '###'
+  - 在金融中的实际应用
+- - '##'
+  - 示例：金融分析中的时间序列回归
+- - '###'
+  - Sample dataset
+- - '###'
+  - Create lagged variables
+- - '###'
+  - Define predictors and response variable
+- - '###'
+  - Fit the regression model
+- - '###'
+  - Display the regression results
+- - '##'
+  - 模型选择标准
+- - '###'
+  - 模型选择的关键标准
+- - '###'
+  - 拟合优度统计量
+- - '####'
+  - 示例：R-squared 和 Adjusted R-squared
+- - '#####'
+  - Sample data
+- - '#####'
+  - Define predictors and response variable
+- - '#####'
+  - Fit the regression model
+- - '#####'
+  - Display the regression results
+- - '###'
+  - 信息准则
+- - '####'
+  - 示例：赤池信息准则 (AIC) 和贝叶斯信息准则 (BIC)
+- - '#####'
+  - Simulate data
+- - '#####'
+  - Fit multiple regression models
+- - '#####'
+  - Display AIC and BIC
+- - '###'
+  - 交叉验证
+- - '####'
+  - 示例：k 折交叉验证
+- - '#####'
+  - 评估回归模型性能
+- - '##'
+  - 回归模型评估的关键指标
+- - '###'
+  - R-squared 和 Adjusted R-squared
+- - '####'
+  - 示例：计算 R-squared 和 Adjusted R-squared
+- - '#####'
+  - Sample data
+- - '#####'
+  - Define predictors and response variable
+- - '#####'
+  - Fit the regression model
+- - '#####'
+  - Display R-squared and Adjusted R-squared
+- - '###'
+  - Mean Squared Error (MSE) 和 Root Mean Squared Error (RMSE)
+- - '####'
+  - 示例：计算 MSE 和 RMSE
+- - '#####'
+  - Calculate predictions
+- - '#####'
+  - Calculate MSE and RMSE
+- - '###'
+  - Mean Absolute Error (MAE)
+- - '####'
+  - 示例：计算 MAE
+- - '#####'
+  - Calculate MAE
+- - '###'
+  - Residual Analysis
+- - '####'
+  - 示例：残差图
+- - '#####'
+  - Plot residuals
+- - '###'
+  - F-statistic
+- - '####'
+  - 示例：显示 F-statistic
+- - '#####'
+  - Display F-statistic
+- - '###'
+  - P-values
+- - '####'
+  - 示例：显示 P-values
+- - '#####'
+  - Display p-values
+- - '###'
+  - Variance Inflation Factor (VIF)
+- - '####'
+  - 示例：计算 VIF
+- - '##'
+  - 模型选择
+- - '##'
+  - 交叉验证
+- - '###'
+  - 示例：样本外测试
+- - '####'
+  - Split the data
+- - '####'
+  - Fit the model on training data
+- - '####'
+  - Predict on testing data
+- - '####'
+  - Calculate Mean Squared Error
+- - '###'
+  - 示例：残差图
+- - '####'
+  - Fit the model
+- - '####'
+  - Plot residuals
+- - '##'
+  - 预测能力
+- - '##'
+  - 残差分析
+- - '##'
+  - 交叉验证示例
+- - '###'
+  - Sample dataset
+- - '###'
+  - Define the model
+- - '###'
+  - Perform k-Fold Cross-Validation
+- - '##'
+  - 计算 VIF
+- - '##'
+  - 第 5 章：使用 SciPy 进行投资组合优化
+- - '###'
+  - 投资组合理论的核心概念
+- - '###'
+  - 数学基础
+- - '###'
+  - 有效前沿
+- - '####'
+  - 预期回报和协方差矩阵
+- - '####'
+  - 绘制有效前沿
+- - '###'
+  - 资本资产定价模型（CAPM）
+- - '###'
+  - 实际意义
+- - '##'
+  - 2. 风险与回报计算
+- - '###'
+  - 定义回报
+- - '####'
+  - 衡量风险
+- - '####'
+  - 使用 Python 进行实际计算步骤
+- - '#####'
+  - Example historical returns of three assets (in percentages)
+- - '#####'
+  - Calculating average returns
+- - '#####'
+  - Calculating covariance matrix
+- - '#####'
+  - Portfolio weights
+- - '#####'
+  - Expected portfolio return
+- - '#####'
+  - Portfolio variance and standard deviation
+- - '###'
+  - 夏普比率
+- - '####'
+  - 使用 Python 进行示例计算
+- - '#####'
+  - Risk-free rate (e.g., 3% or 0.03)
+- - '#####'
+  - Calculating Sharpe ratio
+- - '###'
+  - 理解与解读结果
+- - '###'
+  - 有效前沿
+- - '##'
+  - 理解有效前沿
+- - '###'
+  - 定义与概念
+- - '###'
+  - 图形表示
+- - '###'
+  - 数学基础
+- - '####'
+  - 使用 Python 进行实际计算步骤
+- - '#####'
+  - 三种资产的历史收益率示例（以百分比表示）
+- - '#####'
+  - 计算平均收益率和协方差矩阵
+- - '#####'
+  - 投资组合中的资产数量
+- - '#####'
+  - 计算投资组合表现的函数
+- - '#####'
+  - 最小化投资组合方差的函数
+- - '#####'
+  - 设置约束条件和边界
+- - '#####'
+  - 目标收益率范围
+- - '#####'
+  - 存储结果
+- - '#####'
+  - 绘制有效前沿
+- - '##'
+  - 分析有效前沿
+- - '###'
+  - 关键见解
+- - '##'
+  - 实际应用
+- - '##'
+  - 4. 均值-方差优化
+- - '###'
+  - 均值-方差优化的理论基础
+- - '###'
+  - 使用 Python 进行实际实现
+- - '####'
+  - 三种资产的历史收益率示例（以百分比表示）
+- - '####'
+  - 计算平均收益率和协方差矩阵
+- - '####'
+  - 资产数量
+- - '####'
+  - 定义投资组合表现函数
+- - '####'
+  - 定义最小化投资组合方差的目标函数
+- - '####'
+  - 约束条件和边界
+- - '####'
+  - 目标收益率
+- - '####'
+  - 初始猜测（等权重分配）
+- - '####'
+  - 优化投资组合
+- - '####'
+  - 打印最优权重
+- - '####'
+  - 计算优化后的投资组合表现
+- - '####'
+  - 分析优化后的投资组合
+- - '##'
+  - 实际应用
+- - '##'
+  - 局限性与考量
+- - '##'
+  - 增强均值-方差优化
+- - '#'
+  - 5. 资本资产定价模型（CAPM）
+- - '##'
+  - CAPM 的理论基础
+- - '##'
+  - 使用 Python 的实践应用
+- - '###'
+  - 定义股票和市场指数代码
+- - '###'
+  - 从雅虎财经下载历史价格数据
+- - '###'
+  - 计算股票和市场的每日收益率
+- - '###'
+  - 进行回归分析以估计贝塔系数
+- - '###'
+  - 定义无风险利率和预期市场回报
+- - '###'
+  - 使用 CAPM 计算预期回报
+- - '###'
+  - 解读结果
+- - '##'
+  - CAPM 的实际应用
+- - '##'
+  - 局限性与考量
+- - '##'
+  - 增强 CAPM
+- - '#'
+  - 6. 夏普比率及其他绩效指标
+- - '##'
+  - 理解绩效指标
+- - '##'
+  - 夏普比率
+- - '###'
+  - 使用 Python 的实际实现
+- - '####'
+  - 定义投资组合的资产及其权重
+- - '####'
+  - 从雅虎财经下载历史价格数据
+- - '####'
+  - 计算每个资产的日收益率
+- - '####'
+  - 计算投资组合收益率
+- - '####'
+  - 定义无风险利率
+- - '####'
+  - 计算投资组合的平均收益率和标准差
+- - '####'
+  - 计算夏普比率
+- - '####'
+  - 解读结果
+- - '##'
+  - 其他表现指标
+- - '##'
+  - 表现指标的实际应用
+- - '##'
+  - 局限性与考量
+- - '##'
+  - 增强表现评估
+- - '#'
+  - 投资组合约束与优化
+- - '##'
+  - 理解投资组合约束
+- - '##'
+  - 使用 SciPy 进行实际实现
+- - '###'
+  - Define the portfolio's assets
+- - '###'
+  - Download historical price data from Yahoo Finance
+- - '###'
+  - Calculate daily returns
+- - '###'
+  - Calculate the covariance matrix
+- - '###'
+  - Define the risk-free rate
+- - '###'
+  - Define the expected annual returns (this can be obtained from a financial model
+    or historical data)
+- - '###'
+  - Define the number of assets
+- - '###'
+  - Define the optimization objective function (negative Sharpe Ratio)
+- - '###'
+  - Define the constraints
+- - '###'
+  - 'Define the bounds for each asset weight (example: 0 <= weight <= 0.5)'
+- - '###'
+  - Initial guess (equal distribution)
+- - '###'
+  - Perform the optimization
+- - '###'
+  - Extract the optimized weights
+- - '##'
+  - 解读结果
+- - '##'
+  - 投资组合约束的类型
+- - '##'
+  - 投资组合约束的实际应用
+- - '##'
+  - 增强投资组合优化
+- - '##'
+  - 8. 协方差矩阵估计
+- - '###'
+  - 理解协方差矩阵
+- - '##'
+  - 协方差矩阵估计方法
+- - '##'
+  - 使用 SciPy 进行实际实现
+- - '##'
+  - 协方差矩阵估计在投资组合管理中的重要性
+- - '##'
+  - 增强协方差矩阵估计
+- - '##'
+  - 实际应用与案例研究
+- - '##'
+  - 协方差矩阵估计的未来趋势
+- - '##'
+  - SciPy 中的优化算法
+- - '##'
+  - 理解金融中的优化
+- - '##'
+  - SciPy 中的关键优化函数
+- - '###'
+  - 'Example: Minimizing a quadratic function'
+- - '###'
+  - 'Example: Portfolio optimization'
+- - '###'
+  - 'Example: Fitting an exponential model to data'
+- - '###'
+  - 'Example: Constrained optimization'
+- - '##'
+  - 金融建模中的实际应用
+- - '###'
+  - 'Example: Mean-variance optimization'
+- - '###'
+  - 'Example: Calibrating a GARCH model'
+- - '##'
+  - 案例研究：构建一个优化的投资组合
+- - '###'
+  - 定义问题
+- - '###'
+  - 步骤 1：收集和准备数据
+- - '##'
+  - 投资组合优化案例研究
+- - '###'
+  - 第一步：获取数据
+- - '####'
+  - Define the list of stocks and the time period
+- - '####'
+  - Fetch the data
+- - '####'
+  - Calculate mean returns and covariance matrix
+- - '###'
+  - 第二步：定义优化问题
+- - '####'
+  - 'Define the objective function: negative Sharpe ratio'
+- - '####'
+  - 'Constraints: sum of weights equals 1'
+- - '####'
+  - 'Bounds: weights between 0 and 1'
+- - '####'
+  - 'Initial guess: equal weights'
+- - '####'
+  - Perform the optimization
+- - '###'
+  - 第三步：分析最优投资组合
+- - '###'
+  - 第四步：可视化结果
+- - '####'
+  - Generate random portfolios for comparison
+- - '###'
+  - 第五步：实施投资组合
+- - '#'
+  - 第六章：金融中的计量经济学模型与应用
+- - '##'
+  - 计量经济学的关键概念
+- - '##'
+  - 基本计量经济学分析分步指南
+- - '###'
+  - 第一步：导入库和加载数据
+- - '####'
+  - Download historical data for a stock and the market index
+- - '####'
+  - Calculate daily returns
+- - '####'
+  - Combine into a single DataFrame
+- - '###'
+  - 第二步：执行回归分析
+- - '###'
+  - 第三步：假设检验
+- - '####'
+  - 对斜率系数进行假设检验
+- - '###'
+  - 第四步：模型诊断
+- - '####'
+  - 异方差性检验（Breusch-Pagan）
+- - '####'
+  - 自相关检验（Durbin-Watson）
+- - '##'
+  - 在金融领域的应用
+- - '#'
+  - 广义矩估计法（GMM）
+- - '##'
+  - GMM 的本质
+- - '##'
+  - 关键概念与方程
+- - '##'
+  - 在 Python 中实现 GMM
+- - '###'
+  - 第一步：导入库和加载数据
+- - '####'
+  - 下载一只股票和无风险利率的历史数据
+- - '####'
+  - 计算每日超额回报
+- - '####'
+  - 创建解释变量（例如，市场回报、规模、价值因子）
+- - '####'
+  - 合并成一个 DataFrame
+- - '###'
+  - 第二步：定义矩条件
+- - '###'
+  - 第三步：使用 GMM 估计参数
+- - '###'
+  - 第四步：解读结果
+- - '##'
+  - GMM 在金融中的应用
+- - '#'
+  - 向量自回归（VAR）模型
+- - '##'
+  - VAR 模型的基础
+- - '##'
+  - VAR 建模的关键概念和步骤
+- - '##'
+  - 在 Python 中实现 VAR 模型
+- - '###'
+  - 第一步：导入库和加载数据
+- - '####'
+  - Download historical data for S&P 500, US Treasury yield, and unemployment rate
+- - '####'
+  - Resample data to monthly frequency
+- - '####'
+  - Combine into a single DataFrame
+- - '###'
+  - 第二步：设定 VAR 模型
+- - '####'
+  - Create VAR model instance
+- - '####'
+  - Select optimal lag length
+- - '####'
+  - Fit the VAR model with the selected lag length
+- - '###'
+  - 第三步：分析脉冲响应函数
+- - '####'
+  - Generate impulse response functions
+- - '###'
+  - 第四步：进行方差分解
+- - '####'
+  - Perform variance decomposition
+- - '###'
+  - 第五步：进行格兰杰因果检验
+- - '####'
+  - Conduct Granger causality tests
+- - '##'
+  - VAR 模型在金融中的应用
+- - '###'
+  - 宏观经济预测
+- - '###'
+  - 金融市场分析
+- - '###'
+  - 风险管理
+- - '###'
+  - 政策影响评估
+- - '###'
+  - 金融体系的相互关联性
+- - '##'
+  - 协整与误差修正模型
+- - '###'
+  - 协整的概念
+- - '###'
+  - 恩格尔-格兰杰两步法
+- - '###'
+  - 误差修正模型（ECMs）
+- - '###'
+  - Python 中的实际应用
+- - '####'
+  - 步骤 1：导入库和加载数据
+- - '#####'
+  - 下载股票价格（SPY）和利率（10 年期国债收益率）的历史数据
+- - '#####'
+  - 合并为一个 DataFrame
+- - '####'
+  - 步骤 2：检验协整
+- - '#####'
+  - 步骤 1：协整回归
+- - '#####'
+  - 步骤 2：检验残差的平稳性
+- - '####'
+  - 步骤 3：估计误差修正模型
+- - '#####'
+  - 创建滞后变量
+- - '#####'
+  - 创建差分变量
+- - '#####'
+  - 删除缺失值
+- - '#####'
+  - 估计 ECM
+- - '###'
+  - 协整与 ECMs 在金融中的应用
+- - '##'
+  - 使用 GARCH 建模波动率
+- - '###'
+  - 理解金融市场中的波动率
+- - '###'
+  - GARCH 模型
+- - '###'
+  - 在 Python 中实现 GARCH
+- - '####'
+  - 步骤 1：导入库和加载数据
+- - '#####'
+  - Download historical data for SPY
+- - '#####'
+  - Calculate daily returns
+- - '####'
+  - 步骤 2：拟合 GARCH 模型
+- - '#####'
+  - Specify the GARCH(1,1) model
+- - '#####'
+  - Fit the model
+- - '#####'
+  - Print the model summary
+- - '####'
+  - 步骤 3：预测波动率
+- - '#####'
+  - Forecast the next 5 days of volatility
+- - '#####'
+  - Extract the conditional variances
+- - '###'
+  - GARCH 模型在金融中的应用
+- - '###'
+  - 高级 GARCH 模型
+- - '##'
+  - 结构方程建模
+- - '###'
+  - 结构方程建模简介
+- - '###'
+  - SEM 的关键概念
+- - '##'
+  - SEM 在 Python 中的实际应用
+- - '###'
+  - 步骤 1：导入库和加载数据
+- - '####'
+  - 示例数据：经济指标和股票指数收益率
+- - '###'
+  - 步骤 2：指定 SEM 模型
+- - '####'
+  - 定义 SEM 模型
+- - '###'
+  - 步骤 3：拟合模型
+- - '####'
+  - 拟合模型
+- - '####'
+  - 打印模型摘要
+- - '##'
+  - SEM 在金融领域的应用
+- - '##'
+  - 高级 SEM 技术
+- - '##'
+  - 挑战与考量
+- - '##'
+  - 贝叶斯计量经济学
+- - '###'
+  - 贝叶斯计量经济学的原理
+- - '###'
+  - 贝叶斯推断与金融数据
+- - '##'
+  - 金融中的贝叶斯计量经济学
+- - '###'
+  - 贝叶斯计量经济学的优势
+- - '###'
+  - 在金融中的应用
+- - '###'
+  - 案例研究：贝叶斯投资组合优化
+- - '####'
+  - 预期收益（均值）和协方差矩阵的先验分布
+- - '####'
+  - 观测数据：三种资产的样本收益率
+- - '####'
+  - 贝叶斯更新：后验分布
+- - '####'
+  - 使用后验均值和协方差计算最优投资组合权重
+- - '###'
+  - 挑战与考量
+- - '#'
+  - 高频数据分析
+- - '##'
+  - 理解高频数据
+- - '##'
+  - 高频数据分析中的挑战
+- - '##'
+  - 高频数据分析的关键技术
+- - '###'
+  - Load high-frequency trade data
+- - '###'
+  - Plotting trade prices
+- - '###'
+  - Calculate realized volatility
+- - '###'
+  - Aggregating order book data
+- - '###'
+  - Plotting order book
+- - '###'
+  - Example of a simple market making strategy
+- - '##'
+  - 在金融领域的应用
+- - '##'
+  - 案例研究：高频交易策略
+- - '###'
+  - Calculate moving average and standard deviation
+- - '###'
+  - Define entry and exit thresholds
+- - '###'
+  - Implementing mean reversion strategy
+- - '###'
+  - Plotting strategy signals
+- - '##'
+  - 实际应用：资产价格建模
+- - '###'
+  - 资产价格建模的基本概念
+- - '###'
+  - 数据准备与预处理
+- - '##'
+  - 构建预测模型
+- - '###'
+  - 1. ARIMA 模型
+- - '####'
+  - Load historical stock price data
+- - '####'
+  - Handle missing values by forward filling
+- - '####'
+  - Normalize the data
+- - '####'
+  - Log transformation for stationarity
+- - '####'
+  - Fit ARIMA model
+- - '####'
+  - Forecast future log returns
+- - '###'
+  - 2. GARCH 模型
+- - '####'
+  - Fit GARCH model
+- - '####'
+  - Forecast future volatility
+- - '###'
+  - 3. 向量自回归（VAR）模型
+- - '####'
+  - Load multivariate time series data
+- - '####'
+  - Fit VAR model
+- - '####'
+  - Forecast future values
+- - '##'
+  - 在金融领域的应用
+- - '###'
+  - 1. 风险管理
+- - '###'
+  - 2. 投资组合优化
+- - '###'
+  - 3. 算法交易
+- - '####'
+  - Example of a momentum trading strategy
+- - '###'
+  - 4. 经济预测
+- - '###'
+  - 5. 衍生品估值
+- - '####'
+  - Monte Carlo simulation for option pricing
+- - '##'
+  - 案例研究：使用机器学习预测股票价格
+- - '###'
+  - Scale the data
+- - '###'
+  - Prepare the dataset for LSTM
+- - '###'
+  - Build the LSTM model
+- - '###'
+  - Predicting future prices
+- - '###'
+  - Plotting the results
+- - '##'
+  - 案例研究：预测经济指标
+- - '###'
+  - 理解经济指标
+- - '###'
+  - 数据收集与预处理
+- - '##'
+  - 使用 VAR 模型进行经济指标预测
+- - '###'
+  - 数据准备与可视化
+- - '####'
+  - Load economic data
+- - '####'
+  - Handle missing values
+- - '####'
+  - Normalize the data
+- - '####'
+  - Visualize the data
+- - '###'
+  - 特征选择与模型构建
+- - '####'
+  - Correlation analysis
+- - '####'
+  - Select top correlated indicators
+- - '####'
+  - Prepare the dataset with selected features
+- - '####'
+  - Split the data into training and test sets
+- - '####'
+  - Fit the VAR model
+- - '####'
+  - Model summary
+- - '###'
+  - 预测与模型验证
+- - '####'
+  - Forecast future values
+- - '####'
+  - Plotting the forecasted vs actual GDP growth
+- - '####'
+  - Calculate Mean Absolute Error (MAE)
+- - '###'
+  - 结果解读
+- - '###'
+  - 高级技术：引入外生变量
+- - '####'
+  - Load exogenous variables
+- - '####'
+  - Normalize exogenous variables
+- - '####'
+  - Fit VAR model with exogenous variables
+- - '####'
+  - Forecast with exogenous variables
+- - '####'
+  - Plotting the updated forecast
+- - '####'
+  - Calculate updated MAE
+- - '###'
+  - 应用与启示
+- - '#'
+  - 第 7 章：高级主题与案例研究
+- - '##'
+  - 环境设置
+- - '###'
+  - Install necessary libraries
+- - '###'
+  - Import libraries
+- - '###'
+  - Load historical data for a financial instrument (e.g., S&P 500)
+- - '##'
+  - 开发一个简单的移动平均线（SMA）交叉策略
+- - '#'
+  - 回测策略与高级技术
+- - '##'
+  - 简单移动平均线交叉策略
+- - '###'
+  - Define short and long windows
+- - '###'
+  - Create signals
+- - '###'
+  - Plot signals
+- - '##'
+  - 评估策略表现
+- - '###'
+  - Calculate returns
+- - '###'
+  - Calculate cumulative strategy returns
+- - '###'
+  - Plot cumulative returns
+- - '###'
+  - Calculate Sharpe ratio
+- - '###'
+  - Calculate maximum drawdown
+- - '##'
+  - 高级回测技术
+- - '###'
+  - 纳入交易成本和滑点
+- - '####'
+  - Define transaction cost (e.g., 0.1% per trade)
+- - '####'
+  - Calculate strategy returns with transaction costs
+- - '####'
+  - Recalculate cumulative strategy returns
+- - '####'
+  - Plot strategy returns with and without transaction costs
+- - '###'
+  - 蒙特卡洛模拟
+- - '####'
+  - Monte Carlo simulation
+- - '####'
+  - Plot Monte Carlo simulation results
+- - '##'
+  - 解读回测结果
+- - '###'
+  - Sensitivity analysis on moving average windows
+- - '##'
+  - 压力测试和情景分析
+- - '###'
+  - 压力测试的作用和意义
+- - '###'
+  - 压力测试的类型
+- - '##'
+  - 在 Python 中设置压力测试
+- - '###'
+  - 安装必要的库
+- - '###'
+  - 导入库
+- - '###'
+  - 加载金融工具（例如标普 500）的历史数据
+- - '##'
+  - 实施敏感性分析
+- - '###'
+  - 定义一个函数来模拟利率变化
+- - '###'
+  - 模拟利率变化为-2%、-1%、0%、1%和 2%
+- - '###'
+  - 绘制结果
+- - '##'
+  - 情景分析
+- - '###'
+  - 定义一个函数来模拟情景分析
+- - '###'
+  - 模拟市场崩盘-5%和利率上升 1%
+- - '###'
+  - 绘制结果
+- - '##'
+  - 逆向压力测试
+- - '###'
+  - 定义一个用于逆向压力测试的函数
+- - '###'
+  - 识别导致 20%回撤的情景
+- - '###'
+  - 打印结果
+- - '##'
+  - 高级压力测试技术
+- - '###'
+  - 风险价值（VaR）和条件风险价值（CVaR）
+- - '####'
+  - 定义一个计算 VaR 和 CVaR 的函数
+- - '####'
+  - 计算标普 500 的 VaR 和 CVaR
+- - '###'
+  - 用于压力测试的蒙特卡洛模拟
+- - '####'
+  - 用于压力测试的蒙特卡洛模拟
+- - '####'
+  - 绘制蒙特卡洛模拟结果
+- - '##'
+  - 解释压力测试和情景分析结果
+- - '##'
+  - 算法交易策略
+- - '###'
+  - 算法交易简介
+- - '###'
+  - 算法交易策略类型
+- - '##'
+  - 设置算法交易环境
+- - '###'
+  - Install necessary libraries
+- - '###'
+  - Import libraries
+- - '###'
+  - Load historical data for a financial instrument (e.g., S&P 500)
+- - '##'
+  - 趋势跟踪策略
+- - '###'
+  - Calculate moving averages
+- - '###'
+  - Generate trading signals
+- - '###'
+  - Plot the trading signals
+- - '##'
+  - 均值回归策略
+- - '###'
+  - Calculate Bollinger Bands
+- - '###'
+  - Generate trading signals
+- - '###'
+  - Plot the trading signals
+- - '##'
+  - 套利策略
+- - '###'
+  - Load historical data for two correlated assets (e.g., S&P 500 and NASDAQ 100)
+- - '###'
+  - Calculate the spread between the two assets
+- - '###'
+  - Generate trading signals based on the mean and standard deviation of the spread
+- - '###'
+  - Plot the trading signals
+- - '##'
+  - 做市策略
+- - '###'
+  - Simulate market making strategy
+- - '###'
+  - Generate trading signals
+- - '###'
+  - Plot the trading signals
+- - '##'
+  - 统计套利
+- - '###'
+  - 统计套利策略
+- - '###'
+  - 计算价差的 Z 分数以进行统计套利
+- - '###'
+  - 基于 Z 分数阈值生成交易信号
+- - '###'
+  - 绘制交易信号
+- - '##'
+  - 回测算法交易策略
+- - '###'
+  - 定义一个用于回测的函数
+- - '###'
+  - 回测趋势跟踪策略
+- - '###'
+  - 绘制结果
+- - '##'
+  - 在实盘环境中实施算法交易策略
+- - '#'
+  - 机器学习在金融模型中的集成
+- - '##'
+  - 金融中的机器学习简介
+- - '##'
+  - 关键机器学习概念
+- - '##'
+  - 为机器学习准备金融数据
+- - '###'
+  - 加载金融数据
+- - '###'
+  - 处理缺失值
+- - '###'
+  - 特征工程
+- - '###'
+  - 归一化数据
+- - '##'
+  - 实施机器学习模型
+- - '###'
+  - 1. 用于股票价格预测的线性回归
+- - '####'
+  - 将数据分割为训练集和测试集
+- - '####'
+  - 训练线性回归模型
+- - '####'
+  - 预测和评估
+- - '###'
+  - 2. 用于信用评分的随机森林
+- - '####'
+  - 假设 'X' 包含特征，'y' 包含信用度标签
+- - '####'
+  - 分割数据
+- - '####'
+  - 训练随机森林模型
+- - '####'
+  - 预测和评估
+- - '###'
+  - 3. 用于时间序列预测的 LSTM 网络
+- - '####'
+  - Preparing data for LSTM
+- - '####'
+  - Reshape for LSTM [samples, time steps, features]
+- - '####'
+  - Build LSTM model
+- - '####'
+  - Predict and evaluate
+- - '##'
+  - 模型评估与验证
+- - '###'
+  - Cross-validation example
+- - '##'
+  - 实施挑战与最佳实践
+- - '###'
+  - Assuming 'rf_model' is a trained RandomForest model
+- - '###'
+  - Plot SHAP values
+- - '##'
+  - 风险管理技术
+- - '###'
+  - 理解金融风险
+- - '###'
+  - 风险度量与量化
+- - '###'
+  - 使用 Python 实施风险指标
+- - '####'
+  - 计算在险价值（VaR）
+- - '#####'
+  - Load historical price data
+- - '#####'
+  - Calculate VaR at 95% confidence level
+- - '####'
+  - 计算条件在险价值（CVaR）
+- - '###'
+  - 分散化：核心风险管理策略
+- - '####'
+  - 投资组合分散化示例
+- - '#####'
+  - Sample asset returns
+- - '#####'
+  - Portfolio weights
+- - '#####'
+  - Expected portfolio return
+- - '#####'
+  - Portfolio variance
+- - '###'
+  - 对冲策略
+- - '####'
+  - 示例：使用期权进行对冲
+- - '##'
+  - 风险管理最佳实践
+- - '##'
+  - 压力测试示例
+- - '###'
+  - Sample portfolio returns under different scenarios
+- - '###'
+  - Portfolio weights
+- - '###'
+  - Calculate portfolio returns under each scenario
+- - '###'
+  - Stress test results
+- - '#'
+  - 衍生品建模与期权定价
+- - '##'
+  - 理解衍生品与期权
+- - '##'
+  - 期权定价模型
+- - '###'
+  - 布莱克-斯科尔斯模型
+- - '####'
+  - Parameters
+- - '####'
+  - Calculate call and put option prices
+- - '###'
+  - 二叉树模型
+- - '####'
+  - Parameters
+- - '####'
+  - Calculate call and put option prices
+- - '##'
+  - 希腊字母：敏感性指标
+- - '###'
+  - Parameters
+- - '###'
+  - Calculate Delta and Gamma
+- - '##'
+  - 实际应用与策略
+- - '###'
+  - 示例：备兑看涨期权策略
+- - '####'
+  - Assuming you hold 100 shares of a stock currently priced at $100
+- - '####'
+  - Sell one call option
+- - '####'
+  - Potential outcomes
+- - '#'
+  - 行为金融模型
+- - '##'
+  - 理解行为金融学
+- - '##'
+  - 前景理论与价值函数
+- - '###'
+  - Example data
+- - '###'
+  - Plotting the value function
+- - '##'
+  - 锚定与调整
+- - '###'
+  - Example data
+- - '###'
+  - Apply anchoring and adjustment
+- - '###'
+  - Plotting the adjustments
+- - '##'
+  - 交易中的过度自信
+- - '###'
+  - Simulate stock returns
+- - '###'
+  - Overconfident trader vs. rational trader
+- - '###'
+  - Plotting the performance
+- - '##'
+  - 羊群行为与市场泡沫
+- - '###'
+  - 参数设置
+- - '###'
+  - 模拟羊群行为
+- - '###'
+  - 绘制结果
+- - '##'
+  - 实际应用与策略
+- - '###'
+  - 示例：基于情绪分析的交易
+- - '####'
+  - 示例新闻标题
+- - '####'
+  - 转换为 DataFrame
+- - '####'
+  - 计算情绪分数
+- - '####'
+  - 显示结果
+- - '#'
+  - 金融数据可视化技术
+- - '##'
+  - 金融数据可视化的重要性
+- - '##'
+  - 金融可视化必备的 Python 库
+- - '##'
+  - Matplotlib：金融可视化的基础
+- - '###'
+  - 折线图与时间序列
+- - '####'
+  - 示例金融时间序列数据
+- - '####'
+  - 绘制时间序列
+- - '###'
+  - K 线图
+- - '####'
+  - 示例 OHLC（开盘价、最高价、最低价、收盘价）数据
+- - '####'
+  - 绘制 K 线图
+- - '##'
+  - Seaborn：增强统计图形
+- - '###'
+  - 热力图
+- - '####'
+  - 示例相关矩阵
+- - '####'
+  - 绘制热力图
+- - '###'
+  - 成对图
+- - '####'
+  - 示例金融数据
+- - '####'
+  - 绘制成对图
+- - '##'
+  - Plotly：交互式与动态可视化
+- - '###'
+  - 交互式折线图
+- - '####'
+  - 示例金融时间序列数据
+- - '###'
+  - 交互式 K 线图
+- - '##'
+  - 高级可视化技术
+- - '###'
+  - 3D 曲面图
+- - '####'
+  - Sample data
+- - '##'
+  - 交互式仪表板
+- - '###'
+  - Sample dashboard application
+- - '##'
+  - 实际应用：构建金融仪表板
+- - '##'
+  - 示例：月度绩效仪表板
+- - '###'
+  - Sample financial performance data
+- - '##'
+  - 案例研究：预测股市走势
+- - '###'
+  - 目标
+- - '###'
+  - 数据收集
+- - '####'
+  - Download historical stock data for Apple Inc.
+- - '###'
+  - 数据预处理
+- - '####'
+  - Handling missing values
+- - '####'
+  - Extracting the closing prices
+- - '####'
+  - Scaling the data
+- - '###'
+  - 探索性数据分析（EDA）
+- - '####'
+  - Plotting the closing prices
+- - '###'
+  - 构建预测模型
+- - '####'
+  - 自回归积分滑动平均模型（ARIMA）
+- - '#####'
+  - Splitting the data into training and testing sets
+- - '#####'
+  - Fitting the ARIMA model
+- - '#####'
+  - Making predictions
+- - '####'
+  - 长短期记忆网络（LSTM）
+- - '#####'
+  - Preparing the data for LSTM
+- - '#####'
+  - Reshaping the data to fit the LSTM input
+- - '#####'
+  - Building the LSTM model
+- - '#####'
+  - Training the LSTM model
+- - '#####'
+  - Making predictions
+- - '#####'
+  - Transforming the predictions back to the original scale
+- - '###'
+  - 模型评估
+- - '####'
+  - ARIMA model evaluation
+- - '####'
+  - LSTM model evaluation
+- - '##'
+  - 实现最佳模型
+- - '##'
+  - 实际应用：实时股票价格预测
+- - '###'
+  - Real-time prediction function
+- - '###'
+  - Example usage
+- - '###'
+  - Continuously update predictions (e.g., every minute)
+- - '##'
+  - 0.76c) 金融建模的未来趋势与研究方向
+- - '###'
+  - 人工智能与机器学习
+- - '####'
+  - Example of implementing AutoML with a financial dataset
+- - '#####'
+  - Initialize H2O cluster
+- - '#####'
+  - Load and preprocess data
+- - '#####'
+  - Define AutoML model
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 大数据与高级分析
+- - '####'
+  - Initialize Spark session
+- - '####'
+  - Load alternative data (e.g., social media sentiment)
+- - '####'
+  - Perform real-time data processing
+- - '####'
+  - 'Example: Filter and aggregate sentiment data'
+- - '###'
+  - ESG 整合
+- - '####'
+  - Load ESG data
+- - '####'
+  - 'Example: Incorporating ESG scores into a financial model'
+- - '#####'
+  - Merge ESG data with financial performance data
+- - '#####'
+  - Build a regression model considering ESG scores
+- - '#####'
+  - Evaluate model performance
+- - '###'
+  - 量子计算
+- - '####'
+  - 关键发展
+- - '####'
+  - 实际应用
+- - '#####'
+  - Initialize quantum circuit for a simple optimization problem
+- - '#####'
+  - Execute the quantum circuit
