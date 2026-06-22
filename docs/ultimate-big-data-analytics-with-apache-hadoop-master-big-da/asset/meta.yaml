@@ -1,0 +1,1570 @@
+name: Ultimate Big Data Analytics with Apache Hadoop： Master Big Data Analytics with
+  Apache Hadoop Using Apache Spark, Hive, and Python
+name_cn: Apache Hadoop 大数据分析终极指南：使用 Apache Spark、Hive 和 Python 掌握大数据分析
+slug: ultimate-big-data-analytics-with-apache-hadoop-master-big-da
+toc:
+- - '#'
+  - Apache Hadoop 终极大数据分析
+- - '##'
+  - 使用 Apache Spark、Hive 和 Python 掌握 Apache Hadoop 大数据分析
+- - '#'
+  - Simhadri Govindappa
+- - '#'
+  - 献词
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于技术审校者
+- - '#'
+  - 致谢
+- - '#'
+  - 前言
+- - '##'
+  - 1\. Hadoop 与 ASF 简介
+- - '##'
+  - 2\. 大数据分析概述
+- - '##'
+  - 3\. Hadoop、Yarn、MapReduce 和 Tez
+- - '##'
+  - 4\. 分布式查询引擎：Apache Hive
+- - '##'
+  - 5\. 分布式查询引擎：Apache Spark
+- - '##'
+  - 6\. 文件格式和表格式（Apache Iceberg、Hudi 和 Delta）
+- - '##'
+  - 7\. Python 与 Hadoop 生态系统用于大数据分析 - BI
+- - '##'
+  - 8\. Hadoop 生态系统中的数据科学与机器学习
+- - '##'
+  - 9\. 云计算与其他 Apache 项目简介
+- - '#'
+  - 致谢
+- - '#'
+  - Apache Hive
+- - '#'
+  - Apache Iceberg
+- - '#'
+  - Apache ORC（优化行列式存储）
+- - '#'
+  - Apache Parquet
+- - '#'
+  - Apache Avro
+- - '#'
+  - Delta Lake
+- - '#'
+  - Apache Hudi
+- - '#'
+  - Jupyter Notebook
+- - '#'
+  - Java
+- - '#'
+  - Python
+- - '#'
+  - PyTorch
+- - '#'
+  - TensorFlow
+- - '#'
+  - scikit-learn (sklearn)
+- - '#'
+  - XGBoost
+- - '#'
+  - Apache Ranger
+- - '#'
+  - Apache Flink
+- - '#'
+  - Apache Druid
+- - '#'
+  - Apache Impala
+- - '#'
+  - Apache Airflow
+- - '##'
+  - 免责声明
+- - '#'
+  - 下载代码包和彩色图片
+- - '#'
+  - 勘误
+- - '#'
+  - 您知道吗
+- - '#'
+  - 盗版
+- - '#'
+  - 您有兴趣与我们合作著书吗？
+- - '#'
+  - 评论
+- - '#'
+  - 第 1 章
+- - '##'
+  - Hadoop 和 ASF 简介
+- - '#'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - Apache Hadoop
+- - '#'
+  - Hadoop：一切的起点
+- - '#'
+  - Google File System (GFS) 和 MapReduce
+- - '#'
+  - Google File System
+- - '#'
+  - 'MapReduce: Simplified Data Processing on Large Clusters'
+- - '#'
+  - 加入 Apache Software Foundation：Hadoop 生态系统的开端
+- - '##'
+  - Apache 软件基金会（ASF）
+- - '##'
+  - ASF：一切开始的地方
+- - '##'
+  - Apache 基金会旗下的项目
+- - '##'
+  - ASF 对 Hadoop 生态系统的重要性
+- - '##'
+  - 创新与持续改进
+- - '##'
+  - 可扩展性与适应性
+- - '##'
+  - 社区协作与知识共享
+- - '##'
+  - 把握机遇：为何你应该了解 Hadoop 生态系统
+- - '#'
+  - Hadoop 生态系统的实际应用
+- - '#'
+  - 结论
+- - '#'
+  - 要点回顾
+- - '#'
+  - 问题
+- - '#'
+  - 参考文献
+- - '#'
+  - 第 2 章
+- - '##'
+  - 大数据分析概览
+- - '#'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - 大数据分析简介
+- - '#'
+  - 大数据的六个 V
+- - '#'
+  - 量
+- - '#'
+  - 速
+- - '#'
+  - 类
+- - '#'
+  - 真
+- - '##'
+  - 价值
+- - '##'
+  - 可变性
+- - '##'
+  - Hadoop 生态系统概述
+- - '##'
+  - Hadoop 生态系统中的 Apache 项目
+- - '#'
+  - 现代数据架构：数据湖仓
+- - '#'
+  - 数据库
+- - '#'
+  - 数据仓库
+- - '#'
+  - 数据湖
+- - '#'
+  - 数据湖仓
+- - '##'
+  - 数据仓库、数据湖和数据湖仓的比较
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '#'
+  - 问题
+- - '#'
+  - 第 3 章
+- - '##'
+  - Hadoop 与 YARN、MapReduce 和 Tez
+- - '###'
+  - 简介
+- - '###'
+  - 结构
+- - '###'
+  - 第一部分：先决条件
+- - '###'
+  - Docker 简介
+- - '###'
+  - 容器化与 Docker 的作用
+- - '###'
+  - 安装
+- - '#'
+  - 在 Windows 笔记本电脑上安装 Docker
+- - '##'
+  - 步骤 1：检查系统要求
+- - '##'
+  - 步骤 2：下载 Docker Desktop
+- - '##'
+  - 步骤 3：安装过程
+- - '##'
+  - 步骤 4：配置
+- - '##'
+  - 步骤 5：验证安装
+- - '#'
+  - 第二部分：理论
+- - '#'
+  - HDFS：Hadoop 分布式文件系统
+- - '#'
+  - Hadoop 架构
+- - '##'
+  - 假设与目标
+- - '#'
+  - Hadoop 架构的关键组件
+- - '##'
+  - 数据复制
+- - '##'
+  - 基于块的存储
+- - '##'
+  - 机架感知
+- - '##'
+  - 数据复制
+- - '##'
+  - 通信协议
+- - '##'
+  - 数据组织
+- - '##'
+  - 元数据和持久化
+- - '##'
+  - 健壮性和容错性
+- - '##'
+  - 块放置策略
+- - '##'
+  - 可访问性
+- - '##'
+  - 空间回收
+- - '##'
+  - Hadoop 文件系统
+- - '###'
+  - 本地文件 (`fs.LocalFileSystem`)
+- - '###'
+  - HDFS (`hdfs.DistributedFileSystem`)
+- - '###'
+  - WebHDFS (`hdfs.web.WebHdfsFileSystem`)
+- - '###'
+  - 安全 WebHDFS (`hdfs.web.SWebHdfsFileSystem`)
+- - '#'
+  - Hadoop 的优势
+- - '#'
+  - Hadoop 在 Hadoop 技术栈中的位置
+- - '#'
+  - Hadoop 另一种资源协调器（YARN）
+- - '#'
+  - YARN 的关键组件
+- - '#'
+  - 架构：YARN 如何工作
+- - '#'
+  - YARN 的优势
+- - '#'
+  - YARN 在 Hadoop 技术栈中的位置
+- - '#'
+  - Hadoop 和 YARN 配置文件与端口
+- - '#'
+  - 配置文件
+- - '#'
+  - 端口
+- - '#'
+  - MapReduce
+- - '#'
+  - MapReduce 范式
+- - '#'
+  - MapReduce 作业剖析
+- - '#'
+  - MapReduce 的优势
+- - '#'
+  - MapReduce 的用例
+- - '#'
+  - MapReduce 在 Hadoop 技术栈中的位置
+- - '#'
+  - Hadoop Streaming API：使用自定义脚本简化 MapReduce
+- - '#'
+  - Hadoop Streaming 的工作原理
+- - '#'
+  - Hadoop Streaming 的优势
+- - '#'
+  - Apache Tez
+- - '#'
+  - Tez 架构的关键组件
+- - '#'
+  - Tez 的优势
+- - '##'
+  - Tez 在 Hadoop 技术栈中的位置
+- - '##'
+  - 第三部分：Hadoop 和 YARN 动手实践部分
+- - '##'
+  - 搭建 Hadoop 集群
+- - '##'
+  - 在伪分布式模式下搭建单节点集群
+- - '##'
+  - 先决条件
+- - '##'
+  - 设置 Hadoop、YARN 和 MR
+- - '##'
+  - 步骤 8：创建用户并暴露所需端口
+- - '##'
+  - 步骤 9：包含 Hadoop 和先决条件的最终 Docker 脚本
+- - '#'
+  - 步骤 1：平台选择
+- - '#'
+  - 步骤 2：用户配置
+- - '#'
+  - 步骤 3：更新 APT 仓库
+- - '#'
+  - 步骤 4：安装 Java
+- - '#'
+  - 步骤 5：实用工具
+- - '#'
+  - 设置 sock 代理
+- - '#'
+  - 无密码 SSH
+- - '#'
+  - 步骤 6：下载 hadoop-3.3.6 并解压 tar.gz
+- - '#'
+  - 步骤 7：复制配置文件和引导脚本
+- - '#'
+  - 步骤 8：创建用户
+- - '#'
+  - HDFS 端口
+- - '#'
+  - YARN 端口
+- - '#'
+  - SOCKS 端口
+- - '#'
+  - HDFS 数据节点
+- - '##'
+  - 步骤 10：构建 Docker 镜像
+- - '##'
+  - 步骤 11：验证设置并登录集群
+- - '##'
+  - Docker 容器启动
+- - '##'
+  - Docker 容器列表
+- - '##'
+  - 登录到 Docker 容器并检查 Java 版本
+- - '##'
+  - 运行简单的 Hadoop 命令
+- - '##'
+  - JPS 命令
+- - '#'
+  - 探索 Hadoop 和 YARN 命令
+- - '#'
+  - Hadoop 命令：驾驭大数据领域
+- - '#'
+  - HDFS 命令
+- - '#'
+  - 示例
+- - '#'
+  - MapReduce 作业提交命令
+- - '#'
+  - Hadoop 配置命令
+- - '#'
+  - 其他 Hadoop 实用工具
+- - '#'
+  - Hadoop `NameNode` UI
+- - '#'
+  - Hadoop `NameNode` UI 的关键特性
+- - '#'
+  - YARN 资源管理器 UI
+- - '#'
+  - YARN UI 的关键特性
+- - '#'
+  - MapReduce 实践
+- - '#'
+  - Java：单词计数 MapReduce 作业
+- - '#'
+  - 代码解释
+- - '#'
+  - 编译和运行单词计数 MapReduce 作业
+- - '##'
+  - 运行 Word Count MapReduce 作业
+- - '##'
+  - Python：使用 Hadoop Streaming API 的 Word Count MR 作业
+- - '###'
+  - Mapper 脚本（`mapper.py`）：
+- - '#'
+  - 'Input: Lines of text'
+- - '#'
+  - 'Output: Key-value pairs (word, 1) for each word in the input'
+- - '###'
+  - Mapper（`mapper.py`）说明：
+- - '###'
+  - Reducer 脚本（`reducer.py`）：
+- - '#'
+  - 'Input: Key-value pairs (word, 1)'
+- - '#'
+  - 'Output: Key-value pairs (word, total_count)'
+- - '###'
+  - Reducer（`reducer.py`）说明：
+- - '###'
+  - 使用 Hadoop Streaming 运行 Word Count 作业：
+- - '##'
+  - Perl：使用 Hadoop Streaming API 的 Word Count MR 作业
+- - '###'
+  - Mapper（`mapper.pl`）：
+- - '###'
+  - Reducer（`reducer.pl`）：
+- - '#'
+  - Print the last word
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 使用 Docker 的前置条件
+- - '##'
+  - Hadoop 分布式文件系统 (HDFS)
+- - '##'
+  - 另一种资源协调器 (YARN)
+- - '##'
+  - MapReduce 范式
+- - '##'
+  - Hadoop Streaming API
+- - '##'
+  - Apache Tez
+- - '##'
+  - 动手实践部分
+- - '##'
+  - 用户界面
+- - '##'
+  - 大数据分析
+- - '##'
+  - 在 Hadoop 技术栈中的位置
+- - '##'
+  - 优势
+- - '#'
+  - 练习
+- - '#'
+  - 答案
+- - '#'
+  - 第四章
+- - '##'
+  - 分布式查询引擎：Apache Hive
+- - '#'
+  - 简介
+- - '#'
+  - 结构
+- - '#'
+  - 第一部分：理论
+- - '##'
+  - Apache Hive
+- - '##'
+  - Apache Hive 简介
+- - '###'
+  - 类比：图书馆
+- - '###'
+  - 类比：数据餐厅
+- - '##'
+  - Apache Hive：架构
+- - '###'
+  - Hive Metastore (HMS)
+- - '###'
+  - Hive Server 2 (HS2)
+- - '##'
+  - 驱动器
+- - '##'
+  - 编译器
+- - '##'
+  - 执行引擎
+- - '##'
+  - Hive 客户端：JDBC、ODBC、Beeline 和 Thrift
+- - '#'
+  - Hive 查询语言 (HQL)
+- - '#'
+  - 数据类型
+- - '#'
+  - Hive 数据模型
+- - '#'
+  - 表
+- - '#'
+  - 分区
+- - '#'
+  - 桶
+- - '#'
+  - 创建分区和分桶表
+- - '#'
+  - Hive 中的托管表和外部表
+- - '#'
+  - 托管表
+- - '#'
+  - 外部表
+- - '#'
+  - 事务型托管表
+- - '#'
+  - 仅插入型托管表
+- - '#'
+  - 在托管表和外部表之间选择
+- - '#'
+  - Hive ACID（原子性、一致性、隔离性、持久性）
+- - '#'
+  - 使用 Hive 压缩处理小文件问题
+- - '#'
+  - Hive 压缩
+- - '#'
+  - 压缩器
+- - '#'
+  - 增量文件压缩
+- - '##'
+  - Initiator（发起器）
+- - '##'
+  - Worker（工作器）
+- - '##'
+  - Cleaner（清理器）
+- - '##'
+  - '`AcidHouseKeeperService`'
+- - '##'
+  - Hive LLAP：低延迟分析处理
+- - '###'
+  - Hive LLAP 的关键特性
+- - '###'
+  - Hive LLAP 的使用场景
+- - '###'
+  - 配置与优化
+- - '##'
+  - Hive 用户自定义函数（UDFs）
+- - '###'
+  - 理解 Hive UDFs
+- - '##'
+  - 创建和注册 Hive UDF
+- - '##'
+  - Hive UDF 的应用
+- - '##'
+  - Hive 在 Hadoop 堆栈中的位置
+- - '#'
+  - 第二部分
+- - '##'
+  - Tez 和 Apache Hive 实践
+- - '##'
+  - 安装
+- - '###'
+  - 步骤 3：构建 Docker 镜像、启动容器并登录容器
+- - '###'
+  - 步骤 4：启动 Beeline 并执行简单查询以验证设置
+- - '##'
+  - 查询数据
+- - '#'
+  - Hive 数据操作与服务
+- - '##'
+  - 数据操作语言 (DML) 查询
+- - '###'
+  - 1. 创建表
+- - '###'
+  - 2. 插入数据
+- - '###'
+  - 3. 查询数据
+- - '###'
+  - 4. 更新数据
+- - '###'
+  - 5. 删除数据
+- - '###'
+  - 6. 数据排序
+- - '###'
+  - 7. 数据聚合
+- - '###'
+  - 8. 表连接
+- - '###'
+  - 9. 子查询
+- - '###'
+  - 10. 创建视图
+- - '###'
+  - 11. 使用 SELECT 插入数据
+- - '###'
+  - 12. 合并数据 (Upsert)
+- - '##'
+  - 数据定义语言 (DDL) 查询
+- - '###'
+  - 13. 重命名表
+- - '###'
+  - 14. 添加列
+- - '###'
+  - 15. 删除表
+- - '###'
+  - 16. 截断表
+- - '#'
+  - Hive 服务：扩展 Hive 的实用性
+- - '#'
+  - 创建一个简单的 Hive 用户自定义函数（UDF）用于单词计数
+- - '#'
+  - ACID 表与压缩
+- - '#'
+  - 结论
+- - '#'
+  - 问题
+- - '#'
+  - 第 5 章
+- - '##'
+  - 分布式查询引擎：Apache Spark
+- - '#'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - 第一部分：理论
+- - '#'
+  - Apache Spark
+- - '#'
+  - Apache Spark 简介
+- - '#'
+  - 类比：Hadoop 交响乐团
+- - '#'
+  - 类比：大公司的经理
+- - '#'
+  - Apache Spark 的关键特性
+- - '#'
+  - 术语表
+- - '#'
+  - Apache Spark 架构：全面概述
+- - '#'
+  - Apache Spark 架构：高层概述
+- - '#'
+  - 分布式数据处理的抽象层：弹性分布式数据集和 DataFrame
+- - '#'
+  - 弹性分布式数据集
+- - '#'
+  - Apache Spark 中的 DataFrame：结构化数据处理
+- - '#'
+  - 共享变量
+- - '##'
+  - 广播变量：高效的数据分发
+- - '#'
+  - 将变量 'lookupTable' 广播到所有工作节点
+- - '#'
+  - 在任务中访问广播变量
+- - '##'
+  - 累加器：聚合结果
+- - '#'
+  - 初始化一个用于计数元素的累加器
+- - '#'
+  - 在任务中使用累加器
+- - '#'
+  - Apache Spark 中的统一编程模型与抽象层
+- - '##'
+  - 统一编程模型
+- - '##'
+  - 分布式数据处理的抽象层
+- - '##'
+  - Apache Spark 中的作业执行：一个协调的过程
+- - '##'
+  - Spark 的可扩展性与速度
+- - '###'
+  - 可扩展性
+- - '##'
+  - 速度
+- - '##'
+  - 整体影响
+- - '##'
+  - Spark on YARN：集群模式与客户端模式
+- - '###'
+  - 集群模式：高效资源利用
+- - '###'
+  - 客户端模式：增强调试与监控
+- - '##'
+  - SPARK 在 Hadoop 堆栈中的位置
+- - '#'
+  - 第二部分：实践操作
+- - '#'
+  - 安装
+- - '#'
+  - 运行我们的第一个 Spark 程序
+- - '#'
+  - 代码解释
+- - '#'
+  - 输出解释
+- - '#'
+  - Spark：用户体验与支持的 API
+- - '#'
+  - Spark 独立应用程序
+- - '#'
+  - Spark 交互式 Shell
+- - '#'
+  - Spark UI：监控与优化性能
+- - '#'
+  - DataFrame API
+- - '#'
+  - RDD
+- - '#'
+  - Apache Spark 中的转换与操作
+- - '#'
+  - 转换
+- - '#'
+  - 操作
+- - '#'
+  - Apache Spark RDD API 与性能调优
+- - '##'
+  - RDD 常用操作
+- - '##'
+  - 性能调优
+- - '##'
+  - 使用 Apache Spark 进行天气数据的探索性数据分析
+- - '##'
+  - 分析摘要
+- - '##'
+  - Spark 如何简化操作
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 6 章
+- - '##'
+  - 文件格式与表格式（Apache Iceberg、Hudi 和 Delta）
+- - '###'
+  - 引言
+- - '###'
+  - 结构
+- - '#'
+  - 第一部分
+- - '##'
+  - 探索文件格式
+- - '##'
+  - 理解文件格式
+- - '##'
+  - 优化行列式（ORC）表格式
+- - '###'
+  - 动机
+- - '###'
+  - 关键特性
+- - '##'
+  - 列式存储
+- - '##'
+  - 压缩技术
+- - '##'
+  - 谓词下推
+- - '##'
+  - 轻量级索引
+- - '##'
+  - 模式演化
+- - '##'
+  - 使用场景
+- - '##'
+  - 延伸阅读
+- - '##'
+  - Parquet 表格式
+- - '##'
+  - 设计动机
+- - '##'
+  - 关键特性
+- - '##'
+  - 使用场景
+- - '##'
+  - 延伸阅读
+- - '##'
+  - Avro 表格式
+- - '##'
+  - 设计动机
+- - '##'
+  - 主要特性
+- - '##'
+  - 使用场景
+- - '##'
+  - 三种格式的比较概览
+- - '##'
+  - 压缩比较：zstd、Snappy、LZ4 与文件格式
+- - '##'
+  - 为您的使用场景选择合适的格式
+- - '#'
+  - 文件格式在 Hadoop 堆栈中的位置
+- - '#'
+  - 第二部分
+- - '#'
+  - 表格式：赋能数据湖与湖仓一体
+- - '#'
+  - 理解表格式
+- - '#'
+  - 定义表格式
+- - '#'
+  - 表格式与文件格式
+- - '#'
+  - 大数据的常见表格式
+- - '#'
+  - Delta Lake
+- - '#'
+  - Apache Hudi
+- - '#'
+  - Apache Iceberg - 革命性的大数据表管理
+- - '#'
+  - 理解其必要性
+- - '#'
+  - 掌握 Iceberg 领域：关键术语
+- - '#'
+  - Apache Iceberg 的主要特性
+- - '#'
+  - 实际用例
+- - '#'
+  - Apache Iceberg 在 Hadoop 技术栈中的位置
+- - '#'
+  - 第三部分：实践操作
+- - '#'
+  - 安装
+- - '#'
+  - 在 Hive 中创建 ORC、Parquet 和 Avro 格式的表
+- - '#'
+  - ORC 表
+- - '#'
+  - Parquet 表
+- - '#'
+  - Avro 表
+- - '#'
+  - 在 Spark 中创建 ORC、Parquet 和 Avro 格式的表
+- - '#'
+  - Apache Iceberg
+- - '#'
+  - Hive 中 Iceberg 表的 DDL 命令
+- - '#'
+  - Hive 中 Iceberg 表的 DML 命令
+- - '#'
+  - Apache Iceberg 与元数据表
+- - '#'
+  - 历史表
+- - '##'
+  - 审计数据变更
+- - '##'
+  - 快照表
+- - '##'
+  - 清单表
+- - '##'
+  - 分区表
+- - '##'
+  - 引用表
+- - '##'
+  - 分支与标签
+- - '###'
+  - 分支
+- - '###'
+  - 标签
+- - '##'
+  - 使用 Apache Iceberg 进行时间旅行
+- - '##'
+  - Apache Iceberg 中的模式演进
+- - '#'
+  - 结论：数据存储与管理的全面探索
+- - '#'
+  - 要点回顾
+- - '#'
+  - 问题
+- - '#'
+  - 第 7 章
+- - '##'
+  - 使用 Python 和 Hadoop 生态系统进行大数据分析 - 商业智能
+- - '#'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - 第一部分
+- - '##'
+  - 科学计算基础与大数据挑战
+- - '##'
+  - 使用 Python 进行科学计算和大数据分析简介
+- - '##'
+  - 科学计算和大数据分析对 PySpark 和 Hive 的需求
+- - '#'
+  - 将 PySpark 与 Hive 集成
+- - '#'
+  - Initialize PySpark session with Hive support
+- - '#'
+  - 用于 PySpark 和 Hive 科学计算的 Python 库
+- - '#'
+  - 商业智能（BI）平台及其与 Hadoop 生态系统的集成
+- - '#'
+  - 第二部分：实践操作
+- - '#'
+  - 设置 Python 开发环境
+- - '#'
+  - Anaconda（推荐用于生产用例）
+- - '#'
+  - 使用 MiniConda 和 Docker 进行安装
+- - '#'
+  - 将第 7 章所需的必要代码添加到我们现有的 docker 文件中
+- - '#'
+  - 第 7 章
+- - '##'
+  - 使用 Anaconda 命令行界面 (CLI) 创建 Python 环境
+- - '##'
+  - 激活环境
+- - '##'
+  - 安装所需软件包
+- - '##'
+  - 验证环境
+- - '##'
+  - 测试安装
+- - '#'
+  - 在 Jupyter Notebook 中设置 PySpark 会话
+- - '##'
+  - 步骤 1：配置 FindSpark
+- - '##'
+  - 步骤 2：导入 `SparkSession`
+- - '##'
+  - 步骤 3：初始化支持 Hive 的 `SparkSession`
+- - '#'
+  - Initialize SparkSession
+- - '#'
+  - 使用 Python 进行科学计算和大数据分析的实践示例
+- - '#'
+  - 示例 1：使用 PySpark 分析环境数据
+- - '##'
+  - 步骤 1：初始化 PySpark 会话
+- - '##'
+  - 步骤 2：加载环境数据
+- - '##'
+  - 步骤 3：数据清洗和预处理
+- - '##'
+  - 步骤 4：分析环境趋势
+- - '##'
+  - 步骤 5：可视化结果
+- - '#'
+  - 要点总结：利用 PySpark 进行科学计算——环境分析
+- - '#'
+  - 示例 2：使用 PySpark 进行基因组数据分析
+- - '#'
+  - 要点总结：利用 PySpark 推进基因组研究
+- - '#'
+  - 示例 3：使用 PySpark 分析 Hive 表中的失业数据
+- - '#'
+  - 要点总结：利用 PySpark 进行 Hive 表分析
+- - '#'
+  - 结论
+- - '#'
+  - 要点回顾
+- - '#'
+  - 问题
+- - '#'
+  - 第 8 章
+- - '##'
+  - 使用 Hadoop 生态系统进行数据科学与机器学习
+- - '###'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - 第一部分
+- - '#'
+  - 理解全景：人工智能、深度学习与机器学习
+- - '#'
+  - 人工智能
+- - '#'
+  - 机器学习
+- - '#'
+  - 监督学习算法
+- - '#'
+  - 无监督学习算法
+- - '##'
+  - 降维技术
+- - '##'
+  - 关联规则挖掘
+- - '##'
+  - 强化学习
+- - '##'
+  - 深度学习
+- - '##'
+  - 深度学习成功的关键因素
+- - '##'
+  - 跨领域的变革性进展
+- - '##'
+  - 深入了解流行的机器学习库
+- - '##'
+  - SparkML：赋能可扩展的机器学习
+- - '###'
+  - 可扩展性与分布式计算
+- - '###'
+  - 丰富的算法和实用工具集
+- - '###'
+  - 与 Spark 生态系统的集成
+- - '###'
+  - 易用性与灵活性
+- - '##'
+  - 理解数据科学
+- - '#'
+  - 特别说明：深入探索数据科学
+- - '#'
+  - 利用 Hadoop 进行数据科学与机器学习
+- - '#'
+  - Hadoop 生态系统中的数据科学工作流程
+- - '#'
+  - 现实世界的应用
+- - '#'
+  - 第二部分
+- - '#'
+  - SparkML
+- - '#'
+  - 基础统计
+- - '#'
+  - 相关性
+- - '#'
+  - 假设检验
+- - '#'
+  - 汇总器
+- - '#'
+  - create summarizer for multiple metrics "mean" and "count"
+- - '#'
+  - compute statistics for multiple metrics with weight
+- - '#'
+  - compute statistics for multiple metrics without weight
+- - '#'
+  - compute statistics for single metric "mean" with weight
+- - '#'
+  - compute statistics for single metric "mean" without weight
+- - '#'
+  - ML 管道
+- - '#'
+  - Prepare training data from a list of (label, features) tuples.
+- - '#'
+  - Create a LogisticRegression instance. This instance is an Estimator.
+- - '#'
+  - Print out the parameters, documentation, and any default values.
+- - '#'
+  - Learn a LogisticRegression model. This uses the parameters stored in lr.
+- - '#'
+  - Since model1 is a Model (i.e., a transformer produced by an Estimator),
+- - '#'
+  - we can view the parameters it used during fit().
+- - '#'
+  - 'This prints the parameter (name: value) pairs, where names are unique IDs for
+    this'
+- - '#'
+  - LogisticRegression instance.
+- - '#'
+  - We may alternatively specify parameters using a Python dictionary as a paramMap
+- - '#'
+  - Specify multiple Params.
+- - '#'
+  - You can combine paramMaps, which are python dictionaries.
+- - '#'
+  - Change output column name
+- - '#'
+  - Now learn a new model using the paramMapCombined parameters.
+- - '#'
+  - paramMapCombined 会覆盖之前通过 `lr.set*` 方法设置的所有参数。
+- - '#'
+  - 准备测试数据
+- - '#'
+  - 使用 `Transformer.transform()` 方法在测试数据上进行预测。
+- - '#'
+  - '`LogisticRegression.transform` 将仅使用 ''features'' 列。'
+- - '#'
+  - 请注意，`model2.transform()` 输出的是 "myProbability" 列，而不是通常的
+- - '#'
+  - '''probability'' 列，因为我们之前重命名了 `lr.probabilityCol` 参数。'
+- - '#'
+  - 模型选择（超参数调优）
+- - '#'
+  - 使用 SparkML 进行特征提取、转换和选择
+- - '#'
+  - 特征提取器
+- - '#'
+  - 特征转换器
+- - '#'
+  - 特征选择器
+- - '#'
+  - 局部敏感哈希（LSH）
+- - '#'
+  - 练习：SparkML 中的多层感知机分类器
+- - '#'
+  - 架构与操作
+- - '##'
+  - 优化与训练
+- - '##'
+  - 在 SparkML 中的使用示例
+- - '#'
+  - create summarizer for multiple metrics "mean" and "count"
+- - '#'
+  - compute statistics for multiple metrics with weight
+- - '#'
+  - compute statistics for multiple metrics without weight
+- - '#'
+  - compute statistics for single metric "mean" with weight
+- - '#'
+  - compute statistics for single metric "mean" without weight
+- - '##'
+  - 结论
+- - '##'
+  - 要点回顾
+- - '##'
+  - 问题
+- - '#'
+  - 第 9 章
+- - '##'
+  - 云计算与其他 Apache 项目简介
+- - '###'
+  - 引言
+- - '#'
+  - 结构
+- - '#'
+  - 第一部分：拥抱云
+- - '#'
+  - 超大规模云服务商：AWS、GCP 和 Azure
+- - '#'
+  - 亚马逊网络服务（AWS）
+- - '#'
+  - 谷歌云平台（GCP）
+- - '#'
+  - 微软 Azure
+- - '#'
+  - 理解云服务模型
+- - '#'
+  - 解释 SaaS、PaaS 和 IaaS 及其影响
+- - '#'
+  - 软件即服务 (SaaS)
+- - '#'
+  - 平台即服务 (PaaS)
+- - '#'
+  - 基础设施即服务 (IaaS)
+- - '#'
+  - Hadoop 技术栈云范式
+- - '#'
+  - 本地部署
+- - '#'
+  - 混合云架构
+- - '#'
+  - 多云和云原生策略
+- - '#'
+  - 不同部署模型的比较和优势
+- - '##'
+  - 本地部署
+- - '##'
+  - 混合云架构
+- - '##'
+  - 多云和云原生策略
+- - '#'
+  - Hadoop 生态系统中的主要参与者
+- - '#'
+  - 第二部分：探索 Apache 的多样化格局
+- - '#'
+  - Apache Ranger：集中式安全管理
+- - '#'
+  - Apache Ranger 用于安全管理的特性
+- - '#'
+  - Apache Hudi：高效的数据湖管理
+- - '#'
+  - Apache Hudi 在数据湖管理中的作用
+- - '#'
+  - Apache Airflow：工作流编排
+- - '#'
+  - Apache Airflow 的工作流管理能力
+- - '#'
+  - Apache Kafka：实时数据流
+- - '#'
+  - 实时数据流
+- - '#'
+  - Apache Kafka 的关键特性
+- - '#'
+  - Apache Impala：实时 SQL 分析
+- - '#'
+  - Apache Impala 用于 Hadoop 上的实时 SQL 分析
+- - '#'
+  - Apache Druid：交互式分析
+- - '#'
+  - Apache Druid 用于交互式分析
+- - '#'
+  - Apache Flink：流处理
+- - '#'
+  - Apache Flink 及其在流处理和实时分析方面的能力
+- - '#'
+  - 延伸阅读
+- - '#'
+  - Apache NiFi：数据流管理
+- - '#'
+  - Apache NiFi 在 Hadoop 环境中用于数据流管理和自动化的概述
+- - '#'
+  - 在 Hadoop 环境中的用例
+- - '#'
+  - 延伸阅读
+- - '#'
+  - Apache Cassandra：分布式 NoSQL 数据库
+- - '#'
+  - Apache Cassandra 用于分布式数据管理的概述
+- - '#'
+  - 在 Hadoop 环境中的用例
+- - '#'
+  - 延伸阅读
+- - '#'
+  - 结论
+- - '#'
+  - 要点回顾
+- - '#'
+  - 问题
+- - '#'
+  - 延伸阅读
+- - '#'
+  - 索引
+- - '#'
+  - Apache Hive
+- - '#'
+  - Apache Hudi
+- - '#'
+  - Apache Iceberg
+- - '#'
+  - Apache Ranger
+- - '#'
+  - Apache 软件基金会 (ASF)
+- - '#'
+  - Apache Spark
+- - '#'
+  - Apache Tez
+- - '#'
+  - ApplicationMaster
+- - '#'
+  - ARRAY
+- - '#'
+  - 人工智能 (AI)
+- - '#'
+  - Avro 表格式
+- - '#'
+  - AWS
+- - '#'
+  - BI
+- - '#'
+  - 大数据
+- - '#'
+  - 分支
+- - '#'
+  - 商业智能 (BI)
+- - '#'
+  - 云服务
+- - '#'
+  - 压缩
+- - '#'
+  - 数据库
+- - '#'
+  - D
+- - '##'
+  - 数据结构 23
+- - '##'
+  - 查询语言 24
+- - '##'
+  - 模式 23
+- - '##'
+  - DataFrame API 172 , 173
+- - '##'
+  - DataFrame 149
+- - '###'
+  - DataFrame，关键方面
+- - '##'
+  - DataFrame/RDD，关键区别 150
+- - '##'
+  - 数据湖 26
+- - '##'
+  - 数据湖仓 27
+- - '###'
+  - 数据湖仓，特性
+- - '###'
+  - 数据湖，关键特性
+- - '##'
+  - 数据科学 265
+- - '###'
+  - 数据科学应用领域
+- - '###'
+  - 数据科学，概念
+- - '###'
+  - 数据科学 Hadoop 工作流
+- - '###'
+  - 数据科学，关键组件
+- - '##'
+  - 数据仓库 24
+- - '###'
+  - 数据仓库，关键方面
+- - '##'
+  - 深度学习 259
+- - '###'
+  - 深度学习，领域
+- - '###'
+  - 深度学习，关键因素
+- - '###'
+  - 深度学习，应用
+- - '##'
+  - DELETE 116
+- - '###'
+  - Delta 文件压缩，类型
+- - '##'
+  - Delta Lake 198
+- - '###'
+  - Delta Lake，特性
+- - '##'
+  - 部署模型，优势 293 , 294
+- - '##'
+  - Docker 35
+- - '###'
+  - Dockerfile 前提条件，设置 63 - 71
+- - '###'
+  - Docker，安装步骤 36 - 38
+- - '###'
+  - Docker，关键组件
+- - '###'
+  - Docker 的角色，容器化 35
+- - '#'
+  - E
+- - '##'
+  - 探索性数据分析 (EDA) 178 - 180
+- - '#'
+  - F
+- - '##'
+  - 特征提取器 277
+- - '###'
+  - 特征提取器，数据类型 277
+- - '##'
+  - 特征选择器 278
+- - '##'
+  - 特征转换器 277
+- - '##'
+  - 文件格式 185 , 186
+- - '###'
+  - 文件格式，概念
+- - '###'
+  - 文件格式，用例
+- - '#'
+  - G
+- - '##'
+  - GCP，云服务 286 , 287
+- - '##'
+  - GFS，历史 3
+- - '##'
+  - Google 文件系统 (GFS) 3
+- - '#'
+  - H
+- - '##'
+  - Hadoop 集群 62
+- - '###'
+  - Hadoop 集群，模式
+- - '###'
+  - Hadoop 集群，前提条件
+- - '##'
+  - Hadoop 配置 50
+- - '###'
+  - Hadoop 配置，命令 75 , 76
+- - '###'
+  - Hadoop 配置，关键文件
+- - '##'
+  - Hadoop 生态系统 18
+- - '###'
+  - 关于 8
+- - '###'
+  - Hadoop 生态系统，组件
+- - '###'
+  - Hadoop 生态系统，机遇
+- - '###'
+  - Hadoop 生态系统，实际应用
+- - '###'
+  - Hadoop 生态系统，角色
+- - '###'
+  - Hadoop 生态系统，术语
+- - '#'
+  - Hadoop NameNode UI
+- - '#'
+  - Hadoop 技术栈
+- - '#'
+  - 混合云
+- - '#'
+  - 多云
+- - '#'
+  - 本地部署
+- - '#'
+  - Hadoop Streaming
+- - '#'
+  - HDFS
+- - '#'
+  - Hadoop 文件系统
+- - '#'
+  - 历史表
+- - '#'
+  - Hive ACID
+- - '#'
+  - Hive 客户端
+- - '#'
+  - Hive 压缩
+- - '#'
+  - Hive 数据
+- - '#'
+  - Hive LLAP
+- - '#'
+  - Hive 查询语言 (HQL)
+- - '#'
+  - Hive
+- - '#'
+  - Hive SQL
+- - '#'
+  - Hive UDFs
+- - '#'
+  - Hive 用户定义函数 (UDFs)
+- - '#'
+  - HMS
+- - '#'
+  - HQL
+- - '#'
+  - HS2
+- - '#'
+  - Hyperscaler
+- - '#'
+  - I
+- - '#'
+  - 内部表
+- - '#'
+  - L
+- - '#'
+  - M
+- - '#'
+  - 清单表
+- - '#'
+  - MapReduce
+- - '##'
+  - 阶段，映射 53
+- - '##'
+  - 阶段，归约 53
+- - '##'
+  - 洗牌，排序 53
+- - '##'
+  - MapReduce，关键组件
+- - '##'
+  - MapReduce，用例 55
+- - '##'
+  - Microsoft Azure，服务 287
+- - '##'
+  - MiniConda 236 - 239
+- - '##'
+  - ML 管道 273
+- - '###'
+  - ML 管道，关键方面
+- - '##'
+  - 多层感知机分类器 (MLPC) 279
+- - '##'
+  - O
+- - '##'
+  - 优化行列式 (ORC) 186 , 187
+- - '###'
+  - ORC，概念 187
+- - '###'
+  - ORC，延伸阅读 188
+- - '###'
+  - ORC，关键特性
+- - '###'
+  - ORC，用例 188
+- - '##'
+  - P
+- - '##'
+  - Parquet 表格式 188
+- - '###'
+  - Parquet 表格式，概念 189
+- - '###'
+  - Parquet 表格式，特性
+- - '###'
+  - Parquet 表格式，延伸阅读 190
+- - '###'
+  - Parquet 表格式，用例 190
+- - '##'
+  - 分区表 215
+- - '##'
+  - 性能调优 177
+- - '###'
+  - 性能调优，策略
+- - '##'
+  - PySpark 数据分析，步骤
+- - '##'
+  - R
+- - '##'
+  - RDD 173
+- - '###'
+  - RDD，功能
+- - '##'
+  - 引用表 215
+- - '##'
+  - 弹性分布式数据集 (RDDs) 148
+- - '##'
+  - ResourceManager 47
+- - '##'
+  - S
+- - '##'
+  - 科学计算 223 , 224
+- - '###'
+  - 科学计算，挑战
+- - '###'
+  - 科学计算，概念
+- - '###'
+  - 科学计算，库
+- - '###'
+  - 科学计算，原因
+- - '##'
+  - 自包含应用程序 167
+- - '##'
+  - 共享变量 151
+- - '###'
+  - 共享变量，类型
+- - '##'
+  - 小文件问题 115
+- - '###'
+  - 小文件问题，原因
+- - '##'
+  - 快照表 213
+- - '##'
+  - Spark DataFrame API，结构
+- - '##'
+  - Spark，海量规模
+- - '##'
+  - Spark 影响，关键领域
+- - '##'
+  - Spark 交互式 Shell 168
+- - '##'
+  - Spark 作业，组件
+- - '##'
+  - SparkML，概念
+- - '##'
+  - SparkML，核心组件
+- - '##'
+  - SparkML，工具
+- - '##'
+  - Spark，模式
+- - '##'
+  - Spark 速度，关键方面
+- - '##'
+  - Spark UI 168
+- - '###'
+  - Spark UI，关键方面
+- - '##'
+  - STRUCT 108
+- - '##'
+  - 监督学习算法，技术
+- - '#'
+  - 逻辑回归 257
+- - '#'
+  - 神经网络 257
+- - '#'
+  - 支持向量机 (SVMs) 257
+- - '##'
+  - 表/文件格式，比较 197
+- - '##'
+  - 表格式 196
+- - '###'
+  - 表格式，关键方面
+- - '###'
+  - 表格式，类型
+- - '##'
+  - 标签 216
+- - '###'
+  - 标签，用例
+- - '##'
+  - 转换，类型
+- - '##'
+  - 统一编程模型，关键方面
+- - '#'
+  - YARN 46
+- - '###'
+  - YARN，优势
+- - '###'
+  - YARN，命令 77
+- - '###'
+  - YARN，关键组件
+- - '###'
+  - YARN，操作
+- - '##'
+  - YARN UI 82
+- - '###'
+  - YARN UI，关键特性
