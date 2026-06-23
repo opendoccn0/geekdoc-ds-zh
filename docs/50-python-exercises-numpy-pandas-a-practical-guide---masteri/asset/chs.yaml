@@ -1,0 +1,356 @@
+- "\n![](img/image_rsrc1JG.jpg)\n\n# 50 个 Python 练习：NumPy 与 Pandas\n\n实用指南 - 掌握数据框、数据操作与图表创建\n\
+  \nDaniel Christofis\n\n## 目录\n\n标题页\n\n简要说明\n\n引言\n\n安装所需库\n\n项目 1：Pandas 与 NumPy\
+  \ 基础入门\n\n项目 2：数据筛选与排序\n\n项目 3：数据分组与聚合\n\n项目 4：数据清洗与探索\n\n项目 5：数据合并、连接与拼接\n\n项目\
+  \ 6：数据可视化与描述性统计\n\n项目 7：Pandas 高级函数与技巧\n\n项目 8：特征工程与选择项目\n\n项目 1 解答\n\n项目 2 解答\n\
+  \n项目 3 解答\n\n项目 4 解答\n\n项目 5 解答\n\n项目 6 解答\n\n项目 7 解答\n\n项目 8 解答\n\n## 简要说明\n\n\
+  我们希望您享受最近从亚马逊购买的商品！我们想借此机会善意提醒您，为您购买的产品留下评论非常重要。您的反馈对我们和其他潜在买家都极其宝贵。\n\n通过分享您对产品的想法和体验，您能帮助他人做出明智的决定。您的评论可以成为其他客户的指路明灯，确保他们选择最适合自身需求的产品。\n\
+  \n如果您能抽出几分钟时间撰写一篇诚实的评论，我们将不胜感激。您的反馈有助于我们改进产品和服务，实现多方共赢。\n\n感谢您成为尊贵的客户，并考虑撰写评论。我们真心感谢您的支持。\n\
+  \n介绍我的个人博客。保持联系！\n\n[`premiumbookself.wordpress.com/`](https://premiumbookself.wordpress.com/)\n\
+  \n![黑色背景上的二维码，自动生成描述](img/image_rsrc1JH.jpg)![](img/image_rsrc1JJ.jpg)![](img/image_rsrc1JK.jpg)![](img/image_rsrc1JM.jpg)![](img/image_rsrc1JN.jpg)\n\
+  \n## 引言\n\n在数据研究的广阔领域中，NumPy 和 Pandas 已成为 Python 数据环境的王者。这些库不仅让专业人士能够轻松管理和操作数据，也让新手能够轻松、直观地深入数据分析领域。《50\
+  \ 个 Python 练习：NumPy 与 Pandas》经过精心设计，旨在让您体验真实世界的问题，锻炼您的问题解决能力，并磨练您的编程技巧。\n\n本书提供了广泛的活动，分为八个项目。每个项目专注于一个独特的主题，将您从数据操作的基础知识带入特征工程的深度。\n\
+  \n## 项目 1：Pandas 与 NumPy 基础入门\n\n掌握数据处理的基础。深入从加载数据集到基本计算的任务，为更高级的项目奠定基础。\n\n## 项目\
+  \ 2：数据筛选与排序\n\n学习如何筛选数据并以有意义的方式呈现。本节强调结构化和组织数据以进行更好分析的重要性。\n\n## 项目 3：数据分组与聚合\n\n\
+  更深入地探究数据，将其分解为有意义的组，并提取可用于驱动业务决策或支持数据模型的聚合洞察。\n\n## 项目 4：数据清洗与探索\n\n每位数据科学家都知道原始数据通常很杂乱。在这里，我们承担清洗、转换和探索数据集的关键任务，为后续分析或建模做好准备。\n\
+  \n### 项目 5：数据合并、连接与拼接\n\n数据并不总是以单一、整洁的包形式出现。探索如何组合数据集，无论是将它们堆叠起来，还是基于共同属性进行连接。\n\
+  \n### 项目 6：数据可视化与描述性统计\n\n图片通常比数字更有说服力。深入数据可视化的艺术与科学，同时运用描述性统计来捕捉数据集的精髓。\n\n###\
+  \ 项目 7：Pandas 高级函数与技巧\n\n进入高级数据操作的领域。本节深入探讨 Pandas 提供的一些更复杂的功能，这些功能可以极大地简化您的数据处理工作流程。\n\
+  \n### 项目 8：特征工程与选择\n\n在机器学习和预测建模的世界中，您提供给模型的特征至关重要。掌握制作、选择和转换特征的艺术，以提升后续模型的性能。\n\
+  \n## 安装所需库\n\n在开始练习之前，确保您已安装所有必需的库至关重要。本书主要利用 NumPy 和 Pandas 的强大功能，以及一些用于特定任务的额外库。\n\
+  \n要安装必要的库，您可以使用 Python 的包管理器`pip`。只需打开您的终端或命令提示符，输入以下命令：\n\n![带有白色文本的黑色屏幕，自动生成描述](img/image_rsrc1JP.jpg)\n\
+  \n安装完成后，您就可以开始《50 个 Python 练习：NumPy 与 Pandas》的精彩旅程了。编码愉快！\n\n## 项目 1：Pandas 与 NumPy\
+  \ 基础入门\n\n导入'NumPy'和'Pandas'库，以及来自 seaborn 的'Titanic'数据集。\n\n```python\nimport seaborn\
+  \ as sns\nimport numpy as np\nimport pandas as pd\ntitanic = sns.load_dataset('titanic')\n\
+  ```\n\n1-1. 使用 Seaborn 加载 Titanic 数据集并显示前 5 行。\n\n1-2. 显示数据集的最后 5 行。\n\n1-3. 获取每列的数据类型。\n\
+  \n1-4. 将'sex'列转换为分类类型。\n\n1-5. 计算'fare'列的总和。\n\n1-6. 获取'age'列的均值和标准差。\n\n1-7. 从\
+  \ Titanic 数据框的'age'列创建一个 NumPy 数组。\n\n## 项目 2：数据筛选与排序\n\n导入'NumPy'和'Pandas'库，以及来自\
+  \ seaborn 的'Titanic'数据集。\n\n```python\nimport seaborn as sns\nimport numpy as np\n\
+  import pandas as pd\ntitanic = sns.load_dataset('titanic')\n```\n\n2-1. 筛选出'age'列值缺失的行。\n\
+  \n2-2. 检索年龄大于 50 的行。\n\n2-3. 基于多个条件筛选数据（例如，年龄 > 30 且 'sex' 为 'female'）。\n\n2-4.\
+  \ 按'fare'列升序对数据集进行排序。\n\n2-5. 按多列对数据集进行排序（例如，先按'class'，然后按'age'）。\n\n2-6. 排序后重置数据框的索引。\n\
+  \n2-7. 查找并显示'embarked'列值为'C'（瑟堡）且'fare'在 90 百分位数内的行。\n\n## 项目 3：数据分组与聚合\n\n导入'Pandas'库，以及来自\
+  \ seaborn 的'iris'数据集。\n\n```python\nimport pandas as pd\nimport seaborn as sns\n\
+  iris = sns.load_dataset('iris')\n```\n\n3-1：显示数据集的前 5 行。\n\n3-2：获取数据集中每个数值列的描述（计数、均值、标准差、最小值、最大值）。\n\
+  \n3-3：按'species'列对数据集进行分组，并获取每个物种每列的平均值。\n\n3-4：哪个物种的平均花萼长度最高？\n\n3-5：筛选出'setosa'物种的数据集。该物种的'petal_width'列有多少个唯一值，每个唯一值的计数是多少？\n\
+  \n3-6：识别花瓣宽度最大的物种。此外，找到其对应的平均花萼宽度。\n\n3-7：创建一个以物种为行的数据透视表。该表应显示每个物种的平均花瓣长度和花萼长度。\n\
+  \n## 项目 4：数据清洗与探索\n\n数据集：\n\n```python\nimport seaborn as sns\nimport pandas as\
+  \ pd\n# 从 seaborn 加载 mpg 数据集\nmpg = sns.load_dataset('mpg')\n```\n\n4-1：显示数据集的最后\
+  \ 7 行。\n\n\n\n### 4-2：'horsepower' 列中有多少个缺失值？请用该列的中位数替换它们。\n\n### 4-3：筛选出 'origin'\
+  \ 为 'usa' 且 'cylinders' 等于 4 的汽车。数据集中有多少辆这样的汽车？\n\n### 4-4：找出 'mpg' 最高的汽车的品牌和型号。它的\
+  \ mpg 是多少？\n\n### 4-5：创建一个新列 'displacement_to_power'，其值为 'displacement' 与 'horsepower'\
+  \ 的比值。哪款汽车的品牌和型号拥有最高的 'displacement_to_power' 比率？\n\n### 4-6：按 'origin' 对数据集进行分组，并计算每个组的平均\
+  \ 'mpg'。哪个 'origin' 的平均 mpg 最高？\n\n### 4-7：筛选出 'mpg' 低于第 10 百分位数的汽车。执行此操作后，数据集中还剩下多少辆汽车？\n\
+  \n## 项目 5：合并、连接与拼接\n\n导入两个数据集：\n\n```python\nimport seaborn as sns\nimport pandas\
+  \ as pd\n\n# 加载数据集\ntips = sns.load_dataset('tips')\nflights = sns.load_dataset('flights')\n\
+  ```\n\n### 5-1：将 'tips' 和 'flights' 数据框垂直拼接（请注意，这两个数据集是不同的；这更多是为了练习而非实际用途）。\n\n\
+  ### 5-2：将 'tips' 与一个包含额外列（例如 \"discount\"）的数据框基于共同列 \"total_bill\" 进行合并。\n\n###\
+  \ 5-3：在 'tips' 数据框与另一个包含 \"total_bill\" 和新列 \"feedback\" 的数据框之间执行左连接。\n\n### 5-4：在\
+  \ 'tips' 与一个包含 \"total_bill\" 和 \"restaurant_review\" 列的数据框之间执行外连接。\n\n### 5-5：将\
+  \ 'tips' 和 'flights' 数据框水平拼接。\n\n### 5-6：处理合并两个数据框时的重叠列：'tips' 与一个包含 \"total_bill\"\
+  、\"tip\" 和 \"dining_experience\" 的数据框。\n\n### 5-7：使用基于 \"total_bill\" 和 \"tip\"\
+  \ 列的多级索引合并 'tips' 与另一个数据框。\n\n## 项目 6：可视化与描述性统计\n\n使用的数据集和额外库：\n\n```python\nimport\
+  \ seaborn as sns\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport scipy.stats\
+  \ as stats\n\ntips = sns.load_dataset('tips')\n```\n\n### 6-1：使用 Pandas 为 'total_bill'\
+  \ 列生成直方图。\n\n### 6-2：计算并显示整个 tips 数据集的相关矩阵。\n\n### 6-3：使用 Pandas 生成 'total_bill'\
+  \ 和 'tip' 列之间的散点图。\n\n### 6-4：计算并显示 'total_bill' 列的偏度和峰度。\n\n### 6-5：使用 `value_counts`\
+  \ 方法显示 'day' 列中唯一值的频率。随后，将其可视化为条形图。\n\n### 6-6：为 'total_bill' 列生成箱线图以可视化异常值。\n\n\
+  ### 6-7：计算 'total_bill' 列的 IQR（四分位距）。\n\n## 项目 7：高级 Pandas 函数与技术\n\n数据集：\n\n```python\n\
+  import seaborn as sns\nimport numpy as np\nimport pandas as pd\n\ndiamonds = sns.load_dataset('diamonds')\n\
+  ```\n\n### 7-1：使用 `query` 方法筛选 diamonds 数据集中切割为 \"Ideal\" 且价格大于 $500 的行。\n\n###\
+  \ 7-2：从 diamonds 数据集中提取颜色列匹配正则表达式模式 \"^[EF]$\" 的行。\n\n### 7-3：将 diamonds 数据集的 'color'\
+  \ 列设置为索引，然后将其重置回一列。\n\n### 7-4：使用 `eval` 函数计算价格除以克拉数，并将结果存储在名为 \"price_per_carat\"\
+  \ 的新列中。\n\n### 7-5：在 diamonds 数据集中创建一个名为 'high_price' 的新列，如果价格大于 $1000 则为 True，否则为\
+  \ False。为此使用 `np.where` 函数。\n\n### 7-6：查找并删除 diamonds 数据集中方差低于阈值 1 的列。\n\n### 7-7：使用\
+  \ `melt` 函数重塑 diamonds 数据集，以 'color' 和 'cut' 作为 ID 变量。\n\n## 项目 8：特征工程与选择项目\n\n\
+  （可选）\n\n使用的数据集和额外库：\n\n```python\nimport seaborn as sns\nimport pandas as pd\nfrom\
+  \ sklearn.preprocessing import StandardScaler, OneHotEncoder\nfrom sklearn.decomposition\
+  \ import PCA\nfrom statsmodels.stats.outliers_influence import variance_inflation_factor\n\
+  \ntitanic = sns.load_dataset('titanic')\n```\n\n### 8-1：基于泰坦尼克号数据集中的现有列，即表示船上兄弟姐妹/配偶数量的\
+  \ 'sibsp' 和表示父母/子女数量的 'parch'，你能否创建一个名为 'family_size' 的新列来表示每位乘客的总家庭规模？\n\n### 8-2：泰坦尼克号数据集中的\
+  \ 'class' 列指的是乘客等级，是一个分类列。你能否使用独热编码转换此列，同时确保删除第一个类别以避免多重共线性？\n\n### 8-3：年龄是泰坦尼克号数据集中的一个基本连续变量。你能否使用\
+  \ z-score 标准化技术对 'age' 列进行归一化？这有助于根据年龄与平均年龄的偏差来表示年龄。\n\n### 8-4：降维有助于减少噪声并提高计算效率。使用\
+  \ PCA（主成分分析），你能否降低数据集的维度？对于此任务，仅考虑 'age' 和 'fare' 列。\n\n### 8-5：多重共线性在构建预测模型时可能是一个问题。对于泰坦尼克号数据集，你能否计算\
+  \ 'age'、'fare' 和独热编码后的 'class' 列的方差膨胀因子（VIF）？VIF 大于 10 的特征通常被认为具有高度多重共线性。\n\n###\
+  \ 8-6：为了更好的可解释性和分类，你能否将泰坦尼克号数据集的 'age' 列分组到自定义组中：'child'（0-18 岁）、'young_adult'（18-35\
+  \ 岁）、'adult'（35-60 岁）和 'senior'（60 岁以上）？\n\n### 8-7：目标均值编码，也称为似然编码，是一种基于目标变量的平均值对分类列进行编码的方法。使用此技术，你能否根据\
+  \ 'survived' 列对泰坦尼克号数据集中的 'embark_town' 列进行编码？\n\n## 项目 1 解答\n\n```python\nimport\
+  \ seaborn as sns\nimport numpy as np\nimport pandas as pd\n\n# 加载数据集\ntitanic =\
+  \ sns.load_dataset('titanic')\n\n# 1-1. 使用 Seaborn 加载泰坦尼克号数据集并显示前 5 行。\nprint(\"\
+  #1-1:\\n\", titanic.head())\n\n# 1-2. 显示数据集的后 5 行。\nprint(\"#1-2:\\n\", titanic.tail())\n\
+  \n# 1-3. 获取每列的数据类型。\nprint(\"#1-3:\\n\", titanic.dtypes)\n\n# 1-4. 将 'sex' 列转换为分类类型。\n\
+  titanic['sex'] = titanic['sex'].astype('category')\nprint(\"#1-4:\\n\", titanic['sex'].dtypes)\n\
+  \n# 1-5. 计算 'fare' 列的总和。\nfare_sum = titanic['fare'].sum()\nprint(\"#1-5: Fare 列总和:\"\
+  , fare_sum)\n\n# 1-6. 获取 'age' 列的平均值和标准差。\nage_mean = titanic['age'].mean()\nage_std\
+  \ = titanic['age'].std()\nprint(\"#1-6:\\n 平均年龄:\", age_mean, \"\\n 年龄标准差:\", age_std)\n\
+  \n# 1-7. 从泰坦尼克号数据框的 'age' 列创建一个 NumPy 数组。\nage_array = titanic['age'].to_numpy()\n\
+  print(\"#1-7:\\n\", age_array)\n```\n\n## 项目 1 输出\n\n```\n#1-1:\nsurvived  pclass\
+  \     sex   age  sibsp  parch ...\n0        0       3    male  22.0      1     \
+  \ 0  \n1        1       1  female  38.0      1      0\n2        1       3  female\
+  \  26.0      0      0  \n3        1       1  female  35.0      1      0\n4     \
+  \   0       3    male  35.0      0      0\n\n#1-2:\nsurvived  pclass     sex   age\
+  \  sibsp  parch ...\n886        0       2    male  27.0      0      0\n887     \
+  \   1       1  female  19.0      0      0\n888        0       3  female   NaN  \
+  \    1      2\n889        1       1    male  26.0      0      0\n890        0  \
+  \     3    male  32.0      0      0  \n\n#1-3:\nsurvived         int64\npclass \
+  \          int64\nsex             object\nage            float64\nsibsp        \
+  \    int64\nparch            int64\nfare           float64\nembarked        object\n\
+  class          category\nwho             object\nadult_male        bool\ndeck  \
+  \        category\nembark_town     object\nalive           object\nalone       \
+  \      bool\ndtype: object\n\n#1-4:\ncategory\n\n#1-5: Fare 列总和: 28693.9493\n\n\
+  #1-6:\n平均年龄: 29.69911764705882\n```\n\n\n\n年龄标准差：14.526497332334044\n\n#1-7:\n\n\
+  [22\\. 38\\. 26\\. ... nan 26\\. 32.]\n\n## 项目 2 解答\n\n```python\nimport seaborn\
+  \ as sns\nimport numpy as np\nimport pandas as pd\n\ntitanic = sns.load_dataset('titanic')\n\
+  \n# 2-1. 过滤掉'age'列值缺失的行。\nage_not_missing = titanic.dropna(subset=['age'])\nprint(\"\
+  #2-1\", age_not_missing.head())\n\n# 2-2. 检索年龄大于 50 的行。\nage_above_50 = titanic[titanic['age']\
+  \ > 50]\nprint(\"#2-2\", age_above_50.head())\n\n# 2-3. 基于多个条件过滤数据（例如，年龄 > 30 且\
+  \ 'sex' 为 'female'）。\nfemales_above_30 = titanic[(titanic['age'] > 30) & (titanic['sex']\
+  \ == 'female')]\nprint(\"#2-3\", females_above_30.head())\n\n# 2-4. 根据'fare'列按升序对数据集进行排序。\n\
+  sorted_by_fare = titanic.sort_values(by='fare')\nprint(\"#2-4\", sorted_by_fare.head())\n\
+  \n# 2-5. 根据多个列对数据集进行排序（例如，先按'class'，然后按'age'）。\nsorted_by_class_age = titanic.sort_values(by=['class',\
+  \ 'age'])\nprint(\"#2-5\", sorted_by_class_age.head())\n\n# 2-6. 排序后重置 DataFrame\
+  \ 的索引。\nreset_index_df = sorted_by_class_age.reset_index(drop=True)\nprint(\"#2-6\"\
+  , reset_index_df.head())\n\n# 2-7. 查找并显示'embarked'列值为'C'（瑟堡）且'fare'在 90 百分位数内的行。\n\
+  cherbourg_high_fare = titanic[(titanic['embarked'] == 'C') &\n    (titanic['fare']\
+  \ > titanic['fare'].quantile(0.90))]\nprint(\"#2-7\", cherbourg_high_fare)\n```\n\
+  \n## 项目 2 输出\n\n```\n#2-1:\n   survived  pclass     sex   age  sibsp  parch ...\n\
+  0         0       3    male  22.0      1      0\n1         1       1  female  38.0\
+  \      1      0\n2         1       3  female  26.0      0      0\n3         1  \
+  \     1  female  35.0      1      0\n4         0       3    male  35.0      0  \
+  \    0\n\n#2-2:\n   survived  pclass     sex   age  sibsp  parch ...\n6        \
+  \ 0       1    male  54.0      0      0\n11        1       1  female  58.0     \
+  \ 0      0\n15        1       2  female  55.0      0      0\n\n#2-3:\n   survived\
+  \  pclass     sex   age  sibsp  parch     fare ...\n1         1       1  female\
+  \  38.0      1      0  71.2833\n3         1       1  female  35.0      1      0\
+  \  53.1000\n11        1       1  female  58.0      0      0  26.5500\n\n#2-4:\n\
+  \   survived  pclass  sex  age  sibsp  parch  fare ...\n179       0       3  male\
+  \  NaN      0      0   0.0\n263       0       1  male  NaN      0      0   0.0\n\
+  302       0       3  male  NaN      0      0   0.0\n\n#2-5:\n   survived  pclass\
+  \  sex   age  ...    class    who ...\n20        0       2  male  35.0  ...   Second\
+  \    man\n21        1       2  male  34.0  ...   Second    man\n33        0    \
+  \   2  male  66.0  ...   Second    man\n\n#2-6:\n   survived  pclass     sex   age\
+  \  sibsp  parch  ...\n0         0       2    male  35.0      0      0\n1       \
+  \  1       2    male  34.0      0      0\n2         0       2    male  66.0    \
+  \  0      0\n\n#2-7:\n   survived ...      fare embarked ... deck ...  embark_town\
+  \ alive  alone\n31        1       146.5208        C      Cherbourg   yes  False\n\
+  195       1       146.5208        C      Cherbourg   yes   True\n305       1   \
+  \    151.5500        C      Cherbourg   yes  False\n```\n\n## 项目 3 解答\n\n```python\n\
+  import pandas as pd\nimport seaborn as sns\n\niris = sns.load_dataset('iris')\n\n\
+  # 3-1: 显示数据集的前 5 行。\nprint(iris.head())\n\n# 3-2: 获取每个数值列的描述（计数、均值、标准差、最小值、最大值）。\n\
+  print(iris.describe())\n\n# 3-3: 按'species'对数据集进行分组，并获取每个物种各列的平均值。\ngrouped_by_species\
+  \ = iris.groupby('species').mean()\nprint(grouped_by_species)\n\n# 3-4: 找出平均花萼长度最高的物种。\n\
+  max_sepal_length_species = grouped_by_species['sepal_length'].idxmax()\nprint(\"\
+  平均花萼长度最高的物种:\", max_sepal_length_species)\n\n# 3-5: 筛选 setosa 物种的数据，并获取'petal_width'列中每个唯一值的计数。\n\
+  setosa_petal_width_count = iris[iris['species'] == 'setosa']['petal_width'].value_counts()\n\
+  print(setosa_petal_width_count)\n\n# 3-6: 使用聚合，找出花瓣宽度最大的物种及其对应的平均花萼宽度。\nagg_data\
+  \ = iris.groupby('species').agg({'petal_width': 'max',\n                       \
+  \                 'sepal_width': 'mean'})\nspecies_max_petal_width = agg_data['petal_width'].idxmax()\n\
+  avg_sepal_width = agg_data.loc[species_max_petal_width, 'sepal_width']\nprint(f\"\
+  花瓣宽度最大的物种: {species_max_petal_width}, 其平均花萼宽度为: {avg_sepal_width}\")\n\n# 3-7: 创建一个透视表，以物种为行，平均花瓣长度和花萼长度为值。\n\
+  pivot_table = iris.pivot_table(index='species', values=['petal_length', 'sepal_length'],\
+  \ aggfunc='mean')\nprint(pivot_table)\n```\n\n## 项目 3 输出\n\n```\n#3-1:\n   sepal_length\
+  \  sepal_width  petal_length  petal_width species\n0           5.1          3.5\
+  \           1.4          0.2  setosa\n1           4.9          3.0           1.4\
+  \          0.2  setosa\n2           4.7          3.2           1.3          0.2\
+  \  setosa\n3           4.6          3.1           1.5          0.2  setosa\n4  \
+  \         5.0          3.6           1.4          0.2  setosa\n\n#3-2:\n       sepal_length\
+  \  sepal_width  petal_length  petal_width\ncount    150.000000   150.000000    150.000000\
+  \   150.000000\nmean       5.843333     3.057333      3.758000     1.199333\nstd\
+  \        0.828066     0.435866      1.765298     0.762238\nmin        4.300000 \
+  \    2.000000      1.000000     0.100000\n...\n\n#3-3:\n            sepal_length\
+  \  sepal_width  petal_length  petal_width\nspecies\nsetosa            5.006    \
+  \    3.428         1.462        0.246\nversicolor        5.936        2.770    \
+  \     4.260        1.326\nvirginica         6.588        2.974         5.552   \
+  \     2.026\n\n#3-4:\n平均花萼长度最高的物种: virginica\n\n#3-5:\n0.2    28\n0.4     7\n0.3\
+  \     7\n0.1     6\n0.5     1\n0.6     1\nName: petal_width, dtype: int64\n\n#3-6:\n\
+  花瓣宽度最大的物种: virginica, 其平均花萼宽度为: 2.974\n\n#3-7:\n            petal_length  sepal_length\n\
+  species\nsetosa            1.462         5.006\nversicolor        4.260        \
+  \ 5.936\nvirginica         5.552         6.588\n```\n\n## 项目 4 解答\n\n```python\n\
+  import seaborn as sns\nimport pandas as pd\n\n# 从 seaborn 加载 mpg 数据集\nmpg = sns.load_dataset('mpg')\n\
+  \n# 4-1: 显示数据集的最后 7 行。\nprint(\"#4-1:\")\nprint(mpg.tail(7))\n\n# 4-2: 找出'horsepower'中的缺失值并用中位数替换。\n\
+  missing_values_count = mpg['horsepower'].isna().sum()\nmpg['horsepower'].fillna(mpg['horsepower'].median(),\
+  \ inplace=True)\nprint(\"\\n#4-2:\")\nprint(f\"'horsepower'中替换的缺失值数量: {missing_values_count}\"\
+  )\n\n# 4-3: 筛选'origin'为'usa'且气缸数为 4 的数据。\nfiltered_cars = mpg[(mpg['origin'] ==\
+  \ 'usa') & (mpg['cylinders'] == 4)]\nprint(\"\\n#4-3:\")\nprint(f\"来自'usa'且气缸数为\
+  \ 4 的汽车数量: {len(filtered_cars)}\")\n\n# 4-4: 找出 mpg 最高的汽车。\nhighest_mpg_row = mpg[mpg['mpg']\
+  \ == mpg['mpg'].max()]\nprint(\"\\n#4-4:\")\nprint(f\"\"\"mpg 最高的汽车:\n  {highest_mpg_row['name'].values[0]}\
+  \ - MPG:\n  {highest_mpg_row['mpg'].values[0]}\"\"\")\n\n# 4-5: 创建'displacement_to_power'列并找出比率最高的汽车。\n\
+  mpg['displacement_to_power'] = mpg['displacement'] / mpg['horsepower']\nhighest_ratio_row\
+  \ = mpg[mpg['displacement_to_power'] == mpg['displacement_to_power'].max()]\nprint(\"\
+  #4-5:\")\nprint(f\"'displacement_to_power'比率最高的汽车: {highest_ratio_row['name'].values[0]}\
+  \ - 比率: {highest_ratio_row['displacement_to_power'].values[0]}\")\n\n# 4-6: 按'origin'分组并计算平均\
+  \ mpg。\navg_mpg_by_origin = mpg.groupby('origin')['mpg'].mean()\nhighest_avg_mpg_origin\
+  \ = avg_mpg_by_origin.idxmax()\nprint(\"\\n#4-6:\")\n```\n\n\n\n## 项目 4 输出\n\n###\
+  \ #4-1\n\n```\nmpg  cylinders  displacement  horsepower ...\n387  27.0        4\
+  \             140.0        86.0     \n388  44.0        4             97.0      \
+  \   52.0     \n389  32.0        4             135.0        84.0     \n390  28.0\
+  \        4             120.0        79.0     \n391  31.0        4             119.0\
+  \        82.0     \n```\n\n### #4-2\n\n`'horsepower'` 中替换的缺失值数量：6\n\n### #4-3\n\n\
+  来自 `'usa'` 且拥有 4 个气缸的汽车数量：72\n\n### #4-4\n\n燃油效率最高的汽车：\n`mazda glc` - 燃油效率：46.6\n\
+  \n### #4-5\n\n`'displacement_to_power'` 比率最高的汽车：\n`peugeot 504` - 比率：2.5396825396825395\n\
+  \n### #4-6\n\n平均燃油效率最高的产地：\n`europe` - 平均燃油效率：27.89\n\n### #4-7\n\n移除燃油效率低于第 10\
+  \ 百分位数的汽车后剩余的数量：356\n\n## 项目 5 解决方案\n\n```python\nimport seaborn as sns\nimport\
+  \ pandas as pd\n\n# 加载数据集\ntips = sns.load_dataset('tips')\nflights = sns.load_dataset('flights')\n\
+  \n#5-1\nconcat_vertically = pd.concat([tips, flights], axis=0)\nprint(\"#5-1:\"\
+  )\nprint(concat_vertically.head())\n\n#5-2\ndf_discount = pd.DataFrame({\n    'total_bill':\
+  \ [16.99, 10.34, 21.01],\n    'discount': [10, 5, 7]\n})\nmerged_df = pd.merge(tips,\
+  \ df_discount, on='total_bill', how='inner')\nprint(\"\\n#5-2:\")\nprint(merged_df.head())\n\
+  \n#5-3\ndf_feedback = pd.DataFrame({\n    'total_bill': [16.99, 10.34, 21.01],\n\
+  \    'feedback': ['Good', 'Average', 'Excellent']\n})\nleft_joined = pd.merge(tips,\
+  \ df_feedback, on='total_bill', how='left')\nprint(\"\\n#5-3:\")\nprint(left_joined.head())\n\
+  \n#5-4\ndf_review = pd.DataFrame({\n    'total_bill': [16.99, 10.34, 15.00],\n \
+  \   'restaurant_review': ['4 stars', '3 stars', '5 stars']\n})\nouter_joined = pd.merge(tips,\
+  \ df_review, on='total_bill', how='outer')\nprint(\"\\n#5-4:\")\nprint(outer_joined.head())\n\
+  \n#5-5\nconcat_horizontally = pd.concat([tips, flights], axis=1)\nprint(\"\\n#5-5:\"\
+  )\nprint(concat_horizontally.head())\n\n#5-6\ndf_experience = pd.DataFrame({\n \
+  \   'total_bill': [16.99, 10.34, 21.01],\n    'tip': [1.01, 1.66, 3.50],\n    'dining_experience':\
+  \ ['Casual', 'Formal', 'Casual']\n})\nmerged_overlapping = pd.merge(tips, df_experience,\
+  \ on=['total_bill', 'tip'], how='inner')\nprint(\"\\n#5-6:\")\nprint(merged_overlapping.head())\n\
+  \n#5-7\nmulti_index_df = pd.DataFrame({\n    'total_bill': [16.99, 10.34, 21.01],\n\
+  \    'tip': [1.01, 1.66, 3.50],\n    'meal_preference': ['Veg', 'Non-Veg', 'Non-Veg']\n\
+  }).set_index(['total_bill', 'tip'])\nmerged_multiindex = pd.merge(tips.set_index(['total_bill',\
+  \ 'tip']), multi_index_df, left_index=True, right_index=True)\nprint(\"\\n#5-7:\"\
+  )\nprint(merged_multiindex.head())\n```\n\n## 项目 5 输出\n\n### #5-1\n\n```\ntotal_bill\
+  \   tip     sex smoker  day    time  size ...\n0       16.99  1.01  Female     No\
+  \  Sun  Dinner   2.0   \n1       10.34  1.66    Male     No  Sun  Dinner   3.0 \
+  \  \n2       21.01  3.50    Male     No  Sun  Dinner   3.0   \n3       23.68  3.31\
+  \    Male     No  Sun  Dinner   2.0\n4       24.59  3.61  Female     No  Sun  Dinner\
+  \   4.0\n```\n\n### #5-2\n\n```\ntotal_bill   tip     sex smoker  day    time  size\
+  \ ...\n0       16.99  1.01  Female     No  Sun  Dinner     2\n1       10.34  1.66\
+  \    Male     No  Sun  Dinner     3\n2       21.01  3.50    Male     No  Sun  Dinner\
+  \     3\n```\n\n### #5-3\n\n```\ntotal_bill   tip     sex smoker  day    time  size\
+  \ ...\n0       16.99  1.01  Female     No  Sun  Dinner     2\n1       10.34  1.66\
+  \    Male     No  Sun  Dinner     3\n```\n\n### #5-4\n\n```\ntotal_bill   tip  \
+  \   sex smoker  day    time  size ...\n0       16.99  1.01  Female     No  Sun \
+  \ Dinner     2\n1       10.34  1.66    Male     No  Sun  Dinner     3\n```\n\n###\
+  \ #5-5\n\n```\ntotal_bill   tip     sex smoker  day    time  size ...\n0       16.99\
+  \  1.01  Female     No  Sun  Dinner   2.0\n1       10.34  1.66    Male     No  Sun\
+  \  Dinner   3.0\n2       21.01  3.50    Male     No  Sun  Dinner   3.0\n3      \
+  \ 23.68  3.31    Male     No  Sun  Dinner   2.0\n4       24.59  3.61  Female   \
+  \  No  Sun  Dinner   4.0\n```\n\n### #5-6\n\n```\ntotal_bill   tip     sex smoker\
+  \  day    time  size ...\n0       16.99  1.01  Female     No  Sun  Dinner     2\
+  \           \n1       10.34  1.66    Male     No  Sun  Dinner     3\n```\n\n###\
+  \ #5-7\n\n```\nsex smoker  day    time  size ...\ntotal_bill tip               \
+  \                         \n16.99      1.01 Female     No  Sun  Dinner     2\n10.34\
+  \      1.66   Male     No  Sun  Dinner     3\n```\n\n## 项目 6 解决方案\n\n```python\n\
+  import seaborn as sns\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport\
+  \ scipy.stats as stats\n\n# 加载数据集\ntips = sns.load_dataset('tips')\n\n#6-1:\ntips['total_bill'].hist(edgecolor='black')\n\
+  plt.xlabel('Total Bill')\nplt.ylabel('Frequency')\nplt.title('Histogram of Total\
+  \ Bill')\nplt.show()\n\n#6-2:\ncorrelation_matrix = tips.corr()\nprint(correlation_matrix)\n\
+  \n#6-3:\ntips.plot.scatter(x='total_bill', y='tip')\nplt.xlabel('Total Bill')\n\
+  plt.ylabel('Tip')\nplt.title('Scatter plot of Total Bill vs Tip')\nplt.show()\n\n\
+  #6-4:\nskewness = tips['total_bill'].skew()\nkurtosis = tips['total_bill'].kurt()\n\
+  print(f\"Skewness: {skewness}\")\nprint(f\"Kurtosis: {kurtosis}\")\n\n#6-5:\nvalue_counts\
+  \ = tips['day'].value_counts()\nprint(value_counts)\nvalue_counts.plot(kind='bar')\n\
+  plt.xlabel('Day')\nplt.ylabel('Frequency')\nplt.title('Frequency of unique values\
+  \ in Day column')\nplt.show()\n\n#6-6:\ntips.boxplot(column='total_bill')\nplt.xlabel('Total\
+  \ Bill')\nplt.ylabel('Value')\nplt.title('Box plot of Total Bill')\nplt.show()\n\
+  \n#6-7:\nQ1 = tips['total_bill'].quantile(0.25)\nQ3 = tips['total_bill'].quantile(0.75)\n\
+  IQR = Q3 - Q1\nprint(f\"IQR for total_bill: {IQR}\")\n```\n\n## 项目 6 输出\n\n### #6-1\n\
+  \n![](img/image_rsrc1JR.jpg)\n\n### #6-2\n\n```\ntotal_bill       tip      size\n\
+  total_bill  1.000000  0.675734  0.598315\ntip         0.675734  1.000000  0.489299\n\
+  size        0.598315  0.489299  1.000000\n```\n\n### #6-3\n\n![](img/image_rsrc1JS.jpg)\n\
+  \n### #6-4\n\n偏度：1.1332130376158205\n峰度：1.2184840156638854\n\n### #6-5\n\n```\n\
+  Sat      87\nSun      76\nThur    62\nFri      19\nName: day, dtype: int64\n```\n\
+  \n![](img/image_rsrc1JT.jpg)\n\n### #6-6\n\n![](img/image_rsrc1JU.jpg)\n\n### #6-7\n\
+  \n`total_bill` 的四分位距：10.779999999999998\n\n## 项目 7 解决方案\n\n```python\nimport seaborn\
+  \ as sns\nimport numpy as np\nimport pandas as pd\n\n# 加载数据集\ndiamonds = sns.load_dataset('diamonds')\n\
+  \n#7-1:\nfiltered_diamonds = diamonds.query('cut == \"Ideal\" and price > 500')\n\
+  print(filtered_diamonds)\n\n#7-2:\npattern_matched_rows = diamonds[diamonds['color'].str.match('^[EF]$')]\n\
+  print(pattern_matched_rows)\n\n#7-3:\ndiamonds_with_color_index = diamonds.set_index('color')\n\
+  reset_diamonds = diamonds_with_color_index.reset_index()\nprint(reset_diamonds)\n\
+  \n#7-4:\ndiamonds['price_per_carat'] = diamonds.eval('price / carat')\nprint(diamonds[['price',\
+  \ 'carat', 'price_per_carat']])\n\n#7-5:\ndiamonds['high_price'] = np.where(diamonds['price']\
+  \ > 1000, True, False)\nprint(diamonds[['price', 'high_price']])\n\n#7-6:\nlow_variance_cols\
+  \ = diamonds.var()[diamonds.var() < 1].index.tolist()\ndiamonds_dropped = diamonds.drop(columns=low_variance_cols)\n\
+  print(diamonds_dropped)\n\n#7-7:\nmelted_diamonds = diamonds.melt(id_vars=['color',\
+  \ 'cut'])\nprint(melted_diamonds)\n```\n\n## 项目 7 输出\n\n### #7-1\n\n```\ncarat \
+  \   cut color clarity  depth  table  price ...    \n60      0.35  Ideal     I  \
+  \   VS1   60.9   57.0    552\n62      0.30  Ideal     D     SI1   62.5   57.0  \
+  \  552\n63      0.30  Ideal     D     SI1   62.1   56.0    552\n65      0.28  Ideal\
+  \     G    VVS2   61.4   56.0    553\n66      0.32  Ideal     I    VVS1   62.0 \
+  \  55.3    553\n...      ...    ...   ...     ...    ...    ...    ...\n53925  \
+  \ 0.79  Ideal     I     SI1   61.6   56.0   2756\n53926   0.71  Ideal     E    \
+  \ SI1   61.9   56.0   2756\n53929   0.71  Ideal     G     VS1   61.4   56.0   2756\n\
+  ```\n\n\n\n## 项目 7 解答\n\n### 7-1\n\n```\n53935   0.72  Ideal     D     SI1   60.8\
+  \   57.0   2757\n\n53939   0.75  Ideal     D     SI2   62.2   55.0   2757\n\n[20919\
+  \ 行 x 10 列]\n```\n\n### 7-2\n\n```\ncarat        cut color clarity  depth  table\
+  \  price ...    \n\n0       0.23      Ideal     E     SI2   61.5   55.0    326\n\
+  \n1       0.21    Premium     E     SI1   59.8   61.0    326\n\n2       0.23   \
+  \    Good     E     VS1   56.9   65.0    327\n\n8       0.22       Fair     E  \
+  \   VS2   65.1   61.0    337\n\n12      0.22    Premium     F     SI1   60.4   61.0\
+  \    342\n\n...      ...        ...   ...     ...    ...    ...    ...   \n\n53928\
+  \   0.79    Premium     E     SI2   61.4   58.0   2756\n\n53930   0.71    Premium\
+  \     E     SI1   60.5   55.0   2756\n\n53931   0.71    Premium     F     SI1  \
+  \ 59.8   62.0   2756\n\n53932   0.70  Very Good     E     VS2   60.5   59.0   2757\n\
+  \n53933   0.70  Very Good     E     VS2   61.2   59.0   2757\n\n[19339 行 x 10 列]\n\
+  ```\n\n### 7-3\n\n```\ncolor  carat        cut clarity  depth  table  price ...\n\
+  \n0         E   0.23      Ideal     SI2   61.5   55.0    326\n\n1         E   0.21\
+  \    Premium     SI1   59.8   61.0    326\n\n2         E   0.23       Good     VS1\
+  \   56.9   65.0    327\n\n3         I   0.29    Premium     VS2   62.4   58.0  \
+  \  334\n\n4         J   0.31       Good     SI2   63.3   58.0    335\n\n...    \
+  \ ...    ...        ...     ...    ...    ...    ...\n\n53935     D   0.72     \
+  \ Ideal     SI1   60.8   57.0   2757\n\n53936     D   0.72       Good     SI1  \
+  \ 63.1   55.0   2757\n\n53937     D   0.70  Very Good     SI1   62.8   60.0   2757\n\
+  \n53938     H   0.86    Premium     SI2   61.0   58.0   2757\n\n53939     D   0.75\
+  \      Ideal     SI2   62.2   55.0   2757\n\n[53940 行 x 10 列]\n```\n\n### 7-4\n\n\
+  ```\nprice  carat  price_per_carat\n\n0        326   0.23      1417.391304\n\n1\
+  \        326   0.21      1552.380952\n\n2        327   0.23      1421.739130\n\n\
+  3        334   0.29      1151.724138\n\n4        335   0.31      1080.645161\n\n\
+  ...      ...    ...              ...\n\n53935   2757   0.72      3829.166667\n\n\
+  53936   2757   0.72      3829.166667\n\n53937   2757   0.70      3938.571429\n\n\
+  53938   2757   0.86      3205.813953\n\n53939   2757   0.75      3676.000000\n\n\
+  [53940 行 x 3 列]\n```\n\n### 7-5\n\n```\nprice  high_price\n\n0        326      \
+  \ False\n\n1        326       False\n\n2        327       False\n\n3        334\
+  \       False\n\n4        335       False\n\n...      ...         ...\n\n53935 \
+  \  2757        True\n\n53936   2757        True\n\n53937   2757        True\n\n\
+  53938   2757        True\n\n53939   2757        True\n\n[53940 行 x 2 列]\n```\n\n\
+  ### 7-6\n\n```\ncut color clarity  depth  table  price ...\n\n0          Ideal \
+  \    E     SI2   61.5   55.0    326\n\n1        Premium     E     SI1   59.8   61.0\
+  \    326\n\n2           Good     E     VS1   56.9   65.0    327  \n\n3        Premium\
+  \     I     VS2   62.4   58.0    334\n\n4           Good     J     SI2   63.3  \
+  \ 58.0    335\n\n...          ...   ...     ...    ...    ...    ...\n\n53935  \
+  \    Ideal     D     SI1   60.8   57.0   2757\n\n53936       Good     D     SI1\
+  \   63.1   55.0   2757\n\n53937  Very Good     D     SI1   62.8   60.0   2757\n\n\
+  53938    Premium     H     SI2   61.0   58.0   2757\n\n53939      Ideal     D  \
+  \   SI2   62.2   55.0   2757   \n```\n\n### 7-7\n\n```\ncolor        cut    variable\
+  \ value\n\n0          E      Ideal       carat  0.23\n\n1          E    Premium\
+  \       carat  0.21\n\n2          E       Good       carat  0.23\n\n3          I\
+  \    Premium       carat  0.29\n\n4          J       Good       carat  0.31\n\n\
+  ...      ...        ...         ...   ...\n\n539395     D      Ideal  high_price\
+  \  True\n\n539396     D       Good  high_price  True\n\n539397     D  Very Good\
+  \  high_price  True\n\n539398     H    Premium  high_price  True\n\n539399     D\
+  \      Ideal  high_price  True\n\n[539400 行 x 4 列]\n```\n\n## 项目 8 解答\n\n```python\n\
+  import seaborn as sns\n\nimport pandas as pd\n\nfrom sklearn.preprocessing import\
+  \ StandardScaler, OneHotEncoder\n\nfrom sklearn.decomposition import PCA\n\nfrom\
+  \ statsmodels.stats.outliers_influence import variance_inflation_factor\n\n# 加载数据集\n\
+  \ntitanic = sns.load_dataset('titanic')\n\n# 8-1\n\ntitanic['family_size'] = titanic['sibsp']\
+  \ + titanic['parch']\n\nprint(\"#8-1:\\n\", titanic['family_size'].head())\n\n###\
+  \ 8-2\n\nencoder = OneHotEncoder(drop='first', sparse=False)\n\nencoded_class =\
+  \ encoder.fit_transform(titanic[['class']])\n\nencoded_df = pd.DataFrame(encoded_class,\
+  \ columns=encoder.get_feature_names(['class']))\n\ntitanic = pd.concat([titanic,\
+  \ encoded_df], axis=1)\n\nprint(\"#8-2:\\n\", titanic[encoded_df.columns].head())\n\
+  \n### 8-3\n\nscaler = StandardScaler()\n\ntitanic['age_z'] = scaler.fit_transform(titanic[['age']])\n\
+  \nprint(\"#8-3:\\n\", titanic['age_z'].head())\n\n### 8-4\n\n# 注意：通常情况下，你会移除分类变量或对其进行独热编码，但为了简单起见，这里我们只使用\
+  \ 'age' 和 'fare'。\n\npca = PCA(n_components=1)\n\ntitanic['pca_component'] = pca.fit_transform(titanic[['age',\
+  \ 'fare']])\n\nprint(\"#8-4:\\n\", titanic['pca_component'].head())\n\n# 8-5\n\n\
+  # 计算 age、fare 和独热编码后的 class 列的 VIF\n\nfeatures = ['age', 'fare', 'class_Second',\
+  \ 'class_Third']\n\nvif_data = pd.DataFrame()\n\nvif_data['feature'] = features\n\
+  \nvif_data['VIF'] = [variance_inflation_factor(titanic[features].values, i) for\
+  \ i in range(titanic[features].shape[1])]\n\nprint(\"#8-5:\\n\", vif_data)\n\n#\
+  \ 8-6\n\nbins = [0, 18, 35, 60, 100]\n\nlabels = ['child', 'young_adult', 'adult',\
+  \ 'senior']\n\ntitanic['age_group'] = pd.cut(titanic['age'], bins=bins, labels=labels,\
+  \ right=False)\n\nprint(\"#8-6:\\n\", titanic['age_group'].head())\n\n### 8-7\n\n\
+  mean_encode = titanic.groupby('embark_town')['survived'].mean()\n\ntitanic['embark_encoded']\
+  \ = titanic['embark_town'].map(mean_encode)\n\nprint(\"#8-7:\\n\", titanic['embark_encoded'].head())\n\
+  ```\n\n## 项目 8 输出\n\n```\n#8-1:\n\n0    1\n\n1    1\n\n2    0\n\n3    1\n\n4   \
+  \ 0\n\nName: family_size, dtype: int64\n\n#8-2:\n\nclass_Second  class_Third\n\n\
+  0          0.0          1.0\n\n1          0.0          0.0\n\n2          0.0   \
+  \       1.0\n\n3          0.0          0.0\n\n4          0.0          1.0\n\n#8-3:\n\
+  \n0   -0.592481\n\n1    0.638789\n\n2   -0.284663\n\n3    0.407926\n\n4    0.407926\n\
+  \nName: age_z, dtype: float64\n\n#8-4:\n\n0   -20.493525\n\n1    40.918998\n\n2\
+  \   -18.387374\n\n3    23.506727\n\n4   -17.887235\n\nName: pca_component, dtype:\
+  \ float64\n\n#8-5:\n\nfeature       VIF\n\n0        age  4.395834\n\n1       fare\
+  \  1.691754\n\n2  class_Second  1.859111\n\n3  class_Third  2.931346\n\n#8-6:\n\n\
+  0    young_adult\n\n1          adult\n\n2    young_adult\n\n3          adult\n\n\
+  4          adult\n\nName: age_group, dtype: category\n\nCategories (4, object):\
+  \ ['child' < 'young_adult' < 'adult' < 'senior']\n\n#8-7:\n\n0\n```\n"
