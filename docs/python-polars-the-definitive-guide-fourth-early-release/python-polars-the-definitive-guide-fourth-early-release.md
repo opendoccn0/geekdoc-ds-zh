@@ -1,56 +1,27 @@
+# Python Polars 权威指南（第四版早期发布）
 
 
-# Python Polars：权威指南
 
-使用快速且富有表现力的 DataFrame API 进行数据转换、分析和可视化
 
-Jeroen Janssens
-& Thijs Nieuwdorp
-前言作者：Ritchie Vink
+
 
 **极速数据分析**
 
 通过早期发布电子书，您可以在书籍的最早期形式——作者撰写时的原始未编辑内容——中获取书籍，从而在这些书籍正式发布之前很久就能利用这些技术。
 
-Jeroen Janssens 和 Thijs Nieuwdorp
 
-北京 • 波士顿 • 法纳姆 • 塞瓦斯托波尔 • 东京
 
-作者：Jeroen Janssens 和 Thijs Nieuwdorp
 
-版权所有 © 2024 Jeroen Janssens 和 Thijs Nieuwdorp。保留所有权利。
 
-印刷于美国。
 
-由 O’Reilly Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
 
-O’Reilly 图书可用于教育、商业或销售推广用途。大多数书籍也提供在线版本（[http://oreilly.com](http://oreilly.com)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 *corporate@oreilly.com*。
 
-- 组稿编辑：Aaron Black
-- 开发编辑：Sarah Grey
-- 生产编辑：Jonathon Owen
-- 内页设计师：David Futato
-- 封面设计师：Karen Montgomery
-- 插画师：Kate Dullea
 
-- 2024年11月：第一版
 
-## 早期发布修订历史
 
-- 2023-11-21：首次发布
-- 2024-01-30：第二次发布
-- 2024-03-29：第三次发布
-- 2024-05-23：第四次发布
 
-发布详情请参见 [http://oreilly.com/catalog/errata.csp?isbn=9781098156084](http://oreilly.com/catalog/errata.csp?isbn=9781098156084)。
 
-O’Reilly 标志是 O’Reilly Media, Inc. 的注册商标。*Python Polars：权威指南*、封面图片及相关商业外观是 O’Reilly Media, Inc. 的商标。
 
-本书中表达的观点为作者观点，不代表出版商观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的损害责任。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-15608-4
-
-[LSI]
 
 ## 第1章 初步上手
 

@@ -1,6 +1,7 @@
+# Python Polars 权威指南：使用快速且富有表现力的 DataFrame API 进行数据转换、分析与可视化
 
 
-# Python Polars 权威指南
+
 
 
 释放 Polars 的强大功能，这是一个用于转换、分析和可视化数据的 Python 包。在这本实践指南中，Jeroen Janssens 和 Thijs Nieuwdorp 将带你了解 Polars 的每一项功能，向你展示如何将其用于现实世界的任务，如数据整理、探索性数据分析、构建数据管道等。
@@ -68,13 +69,6 @@ Jeroen 和 Thijs 为了创作这本非凡的好书所投入的深度令人印象
 
 > —Marco Gorelli，Quansight 高级软件工程师，Polars 和 pandas 核心贡献者，Narwhals 创建者
 
-# Python Polars：权威指南
-
-使用快速且富有表现力的 DataFrame API 进行数据转换、分析和可视化
-
-Jeroen Janssens 和 Thijs Nieuwdorp
-
-![](img/094d66f3df5acfda8eb1b5f6d2002878_6_0.png)
 
 
 ## 前言
