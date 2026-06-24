@@ -1,18 +1,10 @@
+# 程序员数学入门指南
 
 
-# 程序员的数学入门
 
-Jeremy Kun
 
-版权所有 © 2020 Jeremy Kun
 
-保留所有权利。未经出版商明确书面许可，不得以任何方式复制或使用本书或其任何部分，但书评中简短引用的使用除外。
 
-本书中使用的所有图像均为作者原创作品或属于公共领域。特别说明的是，唯一非原创的图像出现在群论章节中，具体包括来自欧文·琼斯设计杰作《装饰的语法》（1856年）的纹理、M.C. 埃舍尔的《圆极限IV》（1960年），以及两幅来自维基百科的公共领域图表。
-
-第二版，2020年。
-
-pimbook.org
 
 献给我的妻子，Erin。
 
@@ -21,46 +13,6 @@ pimbook.org
 特别感谢在 pimbook.org 提交第一版勘误的读者，包括 Abhinav Upadhyay、Abhishek Bhatia、Alejandro Baldominos、Andrei Paleyes、Arman Yessenamanov、Arthur Allshire、Arunoda Susiripala、Bilal Karim Reffas、Brian Cloutier、Brian van den Broek、Britton Winterrose、Cedric Buceriuss、Changyoung Koh、Charlie Mead、Chris G、Chrislain Razafimahefa、Darin Brezeale、David Bimmler、David Furcy、David Shockley、David Wu、Devin Conathan、Don-Duong Quach、Fidel Barrera-Cruz、Francis Huynh、Glen De Cauwsemaecker、Harry Altman、Ivan Katanic、Jaime、Jan Moren、Jason Hooper、K. Alex Mills、Kenytt Avery、Konstantin Weitz、Leandro Motta Barros、Luke A.、Marco Craveiro、Matthijs、Maximilian Schlund、Meji Abidoye、Michael Cohen、Michaël Defferrard、Nicolas Krause、Nikita V.、Oliver Sampson、Ondrej Slamecka、Patrick Stingley、Rich Yonts、Rodrigo Ariel Sota、Ryan Troxler、Seth Yastrov、Simon Skrede、Sriram Srinivasan、Steve Dwyer、Steven D. Brown、Tim Wilkens、Timo Vesalainen、Tyler Smith、Wojciech Kryscinski 和 Zorro。
 
 特别感谢 John Peloquin 为第二版进行的全面技术审阅，以及 Devin Ivy 对第一版部分内容的技术审阅。
-
-## 目录
-
-我们的目标
-
-第1章. 像编程一样，数学也有文化
-
-第2章. 多项式
-
-- 2.1 多项式、Java 与定义
-- 2.2 更多记法
-- 2.3 存在性与唯一性
-- 2.4 在代码中实现
-- 2.5 应用：秘密共享
-- 2.6 文化回顾
-- 2.7 练习
-- 2.8 章节注释
-
-第3章. 关于节奏与耐心
-
-第4章. 集合
-
-- 4.1 集合、函数及其映射
-- 4.2 巧妙的双射与计数
-- 4.3 归纳法与反证法证明
-- 4.4 应用：稳定婚姻问题
-- 4.5 文化回顾
-- 4.6 练习
-- 4.7 章节注释
-
-第5章. 变量名、重载与你的大脑
-
-第6章. 图
-
-- 6.1 图的定义
-- 6.2 图着色
-- 6.3 寄存器分配与难度
-- 6.4 平面性与欧拉示性数
-- 6.5 应用：五色定理
-- 6.6 近似着色
 
 ## 12.9 练习
 
