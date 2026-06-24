@@ -1,70 +1,9 @@
-
-
-# O'REILLY
-
-# 第2版
-
-# Python数据科学手册
-
-数据处理必备工具
-
-![](img/35dfe77dc27e9ce6009e9c204a349fe5_0_0.png)
+# Python 数据科学手册，第 2 版（第二版早期发布）
 
 早期发布
 原始未编辑
 
-Jake VanderPlas
-
-# Python数据科学手册
-
-第2版
-
-数据处理必备工具
-
 > 通过早期发布的电子书，您可以在书籍的最早期形式中获取内容——即作者在写作过程中的原始未编辑内容——从而在这些书籍正式发布之前很久就能利用这些技术。
-
-## Jake VanderPlas
-
-# Python数据科学手册
-
-作者：Jake VanderPlas
-
-版权所有 © 2022 Jake VanderPlas。保留所有权利。
-
-印刷于美国。
-
-由O’Reilly Media, Inc.出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O’Reilly书籍可用于教育、商业或销售推广用途。大多数书籍也提供在线版本（[http://oreilly.com](http://oreilly.com)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938或*corporate@oreilly.com*。
-
-收购编辑：Jessica Haberman
-
-开发编辑：Jill Leonard
-
-制作编辑：Daniel Elfanbaum
-
-内页设计师：David Futato
-
-封面设计师：Karen Montgomery
-
-插画师：Kate Dullea
-
-2022年12月：第二版
-
-## 早期发布修订历史
-
-- 2022-01-18：首次发布
-- 2022-03-29：第二次发布
-
-发布详情请参见[http://oreilly.com/catalog/errata.csp?isbn=9781098121228](http://oreilly.com/catalog/errata.csp?isbn=9781098121228)。
-
-O’Reilly标志是O’Reilly Media, Inc.的注册商标。*Python数据科学手册*、封面图像及相关商业外观是O’Reilly Media, Inc.的商标。
-
-本书中表达的观点是作者的观点，不代表出版商的观点。虽然出版商和作者已尽最大努力确保本书中包含的信息和说明准确无误，但出版商和作者对任何错误或遗漏不承担任何责任，包括但不限于因使用或依赖本书而造成的损害的责任。使用本书中包含的信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权的约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-12116-7
-
-[LSI]
 
 # 前言
 

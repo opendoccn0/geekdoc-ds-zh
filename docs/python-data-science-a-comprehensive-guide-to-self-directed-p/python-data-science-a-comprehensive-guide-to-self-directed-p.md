@@ -1,26 +1,11 @@
+# Python 数据科学：Python 自主编程学习综合指南
 
 
-# PYTHON 数据科学
 
-自主学习 Python 编程的综合指南
 
-Vere Salazar
 
-版权所有 © 2024，保留所有权利。
 
-未经出版商或作者书面许可，不得以任何形式复制本书的任何部分，美国版权法允许的情况除外。
 
-本出版物旨在就所涵盖的主题提供准确且权威的信息。其销售基于以下理解：作者和出版商均未提供法律、投资、会计或其他专业服务。尽管出版商和作者已尽最大努力编写本书，但他们对本书内容的准确性或完整性不作任何陈述或保证，并明确否认任何关于适销性或特定用途适用性的默示保证。销售代表或书面销售材料不得创建或扩展任何保证。本文所含的建议和策略可能不适用于您的情况。您应在适当时咨询专业人士。对于任何利润损失或任何其他商业损害，包括但不限于特殊、附带、后果性、个人或其他损害，出版商和作者均不承担任何责任。
-
-## 目录
-
-- [引言](Introduction)
-- [第 1 章：数据科学与数据分析有何不同](Chapter%201:%20What%20is%20the%20difference%20between%20data%20science%20and%20analysis)
-- [第 2 章：NumPy 简介](Chapter%202:%20NumPy%20introduction)
-- [第 3 章：使用 Pandas 处理数据](Chapter%203:%20Manipulation%20data%20with%20Pandas)
-- [第 4 章：使用 Matplotlib 进行可视化](Chapter%204:%20Visualization%20with%20Matplotlib)
-- [第 5 章：机器学习](Chapter%205:%20Machine%20learning)
-- [结论](Conclusion)
 
 ## 引言
 
