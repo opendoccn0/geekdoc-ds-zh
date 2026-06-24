@@ -1,31 +1,11 @@
+# SciPy 和 StatsModels 金融建模：Python 数据驱动决策解锁指南
+
 
 ![](img/image_rsrc87J.jpg)
 
-# 使用 SciPy 和 StatsModels 进行金融建模
-
-Hayden Van Der Post
-
-Reactive 出版社
 
 ![](img/image_rsrc87K.jpg)
 
-## 目录
-
-书名页
-
-第 1 章：金融建模简介
-
-第 2 章：金融统计基础
-
-第 3 章：使用 SciPy 进行时间序列建模
-
-第 4 章：使用 StatsModels 进行回归分析
-
-第 5 章：使用 SciPy 进行投资组合优化
-
-第 6 章：金融计量经济学模型与应用
-
-第 7 章：高级主题与案例研究
 
 ## 第 1 章：金融建模简介
 

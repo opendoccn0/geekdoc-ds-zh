@@ -1,13 +1,5 @@
+# 胰腺癌分类与预测：基于尿液生物标志物的机器学习 Python GUI 应用数据科学工作坊
 
-```markdown
-![](img/cover.jpg)
-
-![img](img/cover.jpg)
-
-# 应用数据科学研讨会：使用 Python GUI 和机器学习基于尿生物标志物进行胰腺癌分类和预测
-
-## 第二版
-```
 
 
 

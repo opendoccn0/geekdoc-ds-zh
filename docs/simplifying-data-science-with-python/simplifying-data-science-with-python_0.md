@@ -1,11 +1,9 @@
+# Python 数据科学简化指南
+
 
 ![](img/cover.jpg)
 
 ![img](img/cover.jpg)
-
-用 Python 简化数据科学
-
-作者：比利·大卫·米利肯
 
 # 第 1 章 - Python 入门
 

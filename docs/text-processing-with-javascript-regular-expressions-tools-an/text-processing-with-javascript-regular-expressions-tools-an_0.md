@@ -1,21 +1,6 @@
+# JavaScript 文本处理：正则表达式、工具与最佳性能技术
 
-![](img/cover.jpg)
 
-![Pragmatic Bookshelf](img/cover.jpg "Pragmatic Bookshelf")
-
-# 使用 JavaScript 进行文本处理
-
-## 实现最佳性能的正则表达式、工具与技巧
-
-### 作者：Faraz K. Kelhini
-
-版本：P1.0（2023 年 12 月）
-
-版权所有 © 2024 The Pragmatic Programmers, LLC。本书授权给购买者个人使用。我们未对本书进行版权保护，因为这会限制您将其用于自身目的的能力。请不要辜负这份信任——您可以在所有设备上使用本书，但请不要将此副本与团队其他成员、朋友共享，或通过文件共享服务传播。谢谢。
-
-制造商和销售商用于区分其产品的许多名称已被声明为商标。当这些名称出现在本书中，并且 The Pragmatic Programmers, LLC 已知存在商标声明时，这些名称已以首字母大写或全大写形式印刷。The Pragmatic Starter Kit、The Pragmatic Programmer、Pragmatic Programming、Pragmatic Bookshelf 以及链接 *g* 设备是 The Pragmatic Programmers, LLC 的商标。
-
-在本书的编写过程中，我们已采取一切预防措施。但是，对于因使用本书所含信息（包括程序清单）而可能产生的任何错误、遗漏或损害，出版商不承担任何责任。
 
 ## 关于 Pragmatic Bookshelf
 
@@ -43,7 +28,6 @@ Pragmatic Bookshelf
 
 如需国际版权事宜，请联系 rights@pragprog.com。
 
-版权所有 © 2024, The Pragmatic Bookshelf。
 
 ## 《使用 JavaScript 进行文本处理》早期赞誉
 
@@ -96,7 +80,6 @@ Pragmatic Bookshelf
 
 Faraz K. Kelhini
 
-版权所有 © 2024, The Pragmatic Bookshelf.
 
 # 前言
 
@@ -142,7 +125,6 @@ Faraz K. Kelhini
 
 [`pragprog.com/titles/fkjavascript/text-processing-with-javascript/#resources`](https://pragprog.com/titles/fkjavascript/text-processing-with-javascript/#resources)
 
-版权所有 © 2024, The Pragmatic Bookshelf.
 
 # 第 1 章
 
@@ -2285,7 +2267,6 @@ DOMException: Clipboard write was blocked due to lack of user activation.
 
 [`caniuse.com/?search=Clipboard`](https://caniuse.com/?search=Clipboard)
 
-版权所有 © 2024, The Pragmatic Bookshelf.
 
 # 第 2 章
 

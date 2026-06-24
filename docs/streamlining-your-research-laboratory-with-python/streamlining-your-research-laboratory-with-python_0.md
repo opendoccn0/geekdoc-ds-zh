@@ -1,7 +1,4 @@
- 
- ![](img/9781394249893.jpg)
-
-![封面：Streamlining Your Research Laboratory with Python，作者 Mark F. Russo 和 William Neil](img/9781394249893.jpg)
+# python 实验室研究优化指南
 
 # 插图列表
 
@@ -696,46 +693,6 @@
 366. 362
 367. 363
 368. 364
-
-版权所有 © 2025 Mark F. Russo。保留所有权利，包括文本和数据挖掘以及人工智能或类似技术的训练权利。
-
-由 John Wiley & Sons, Inc. 出版，新泽西州霍博肯。
-
-同时在加拿大出版。
-
-未经出版商事先书面许可，或根据 1976 年美国版权法第 107 条或第 108 条的规定，或通过向版权结算中心（Copyright Clearance Center, Inc.）支付适当的每份复制费获得授权，地址：222 Rosewood Drive, Danvers, MA 01923，电话：(978) 750-8400，传真：(978) 750-4470，或访问其网站 [www.copyright.com](https://www.copyright.com)，不得以任何形式或任何方式复制、存储于检索系统或传播本出版物的任何部分。向出版商申请许可的请求应寄至：John Wiley & Sons, Inc. 许可部，111 River Street, Hoboken, NJ 07030，电话：(201) 748-6011，传真：(201) 748-6008，或在线访问 [`www.wiley.com/go/permission`](http://www.wiley.com/go/permission)。
-
-根据欧盟《通用产品安全条例》，制造商的授权代表为 Wiley-VCH GmbH，地址：Boschstr. 12, 69469 Weinheim, Germany，电子邮件：Product_Safety@wiley.com。
-
-商标：Wiley 和 Wiley 标志是 John Wiley & Sons, Inc. 及其关联公司在美国和其他国家的商标或注册商标，未经许可不得使用。所有其他商标均为其各自所有者的财产。John Wiley & Sons, Inc. 与本书中提及的任何产品或供应商无关联。
-
-责任限制/免责声明：尽管出版商和作者在准备本书时已尽最大努力，但他们对本书内容的准确性或完整性不作任何陈述或保证，并明确否认任何适销性或特定用途适用性的默示保证。不得由销售代表或书面销售材料创建或延长任何保证。本书中包含的建议和策略可能不适合您的情况。您应在适当时咨询专业人士。此外，读者应注意，本书中列出的网站可能在本书撰写之时至阅读之时已经发生变化或消失。对于任何利润损失或任何其他商业损害，包括但不限于特殊、附带、后果性或其他损害，出版商和作者概不负责。
-
-有关我们的其他产品和服务的一般信息，或技术支持，请联系我们的客户关怀部：美国境内请拨打 (800) 762-2974，美国境外请拨打 (317) 572-3993 或传真 (317) 572-4002。
-
-Wiley 还以多种电子格式出版其图书。印刷版中的某些内容可能在电子格式中不可用。有关 Wiley 产品的更多信息，请访问我们的网站 [www.wiley.com](https://www.wiley.com)。
-
-*国会图书馆编目数据：*
-
-
- 
-姓名：Russo, Mark F.，作者。| Neil, William（自动化专家），作者。
-
-书名：使用 Python 精简您的研究实验室 / Mark F. Russo, William Neil.
-
-描述：新泽西州霍博肯：Wiley，[2025] | 包含参考文献和索引。
-
-标识符：LCCN 2024062194 | ISBN 9781394249886（精装）| ISBN 9781394249909（epdf）| ISBN 9781394249893（epub）
-
-主题：LCSH：实验室—数据处理。| Python（计算机程序语言）
-
-分类：LCC Q183.A1 R885 2025 | DDC 502.85/5133—dc23/eng/20250127
-
-LC 记录可在 [`lccn.loc.gov/2024062194`](https://lccn.loc.gov/2024062194) 获取
-
-封面设计：Wiley
-
-封面图片：Min Fang 摄影，© Designer/Getty Images
 
 *献给我的女孩们，Jean、Emily 和 Gabrielle。你们三个就是我的全世界。*
 
