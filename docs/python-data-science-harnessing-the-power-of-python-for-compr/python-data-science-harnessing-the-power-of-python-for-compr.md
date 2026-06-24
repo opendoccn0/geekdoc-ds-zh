@@ -1,43 +1,25 @@
+# Python 数据科学：利用 Python 实现全面数据分析与可视化
 
 
-# 特里斯坦·韦伯斯特
 
-# Python 数据科学
 
-首次出版于 2023 年，作者：特里斯坦·韦伯斯特
 
-版权所有 © 2023，特里斯坦·韦伯斯特
 
-保留所有权利。未经出版商书面许可，不得以任何形式或任何方式（电子、机械、影印、录音、扫描或其他方式）复制、存储或传播本出版物的任何部分。未经许可复制本书、将其发布到网站或以任何其他方式分发均属非法。
 
-第一版
 
-本书由 Reedsy 专业排版
-了解更多请访问 [reedsy.com](https://reedsy.com)
 
-# 目录
 
-[引言](Introduction)
 
-[第 1 章：数据科学史](Chapter 1: Data Science History)
 
-[第 2 章：使用 Python 进行数据科学](Chapter 2: Work with Python for Data Science)
 
-[第 3 章：机器学习如何融入数据科学](Chapter 3: How Machine Learning Fits with Data Science)
 
-[第 4 章：数据科学模型与算法](Chapter 4: Data Science Models and Algorithms)
 
-[第 5 章：回归分析（线性回归与逻辑回归）](Chapter 5: Regression Analysis (Linear and Logistic Regression))
 
-[第 6 章：数据库交互](Chapter 6: Database Interaction)
 
-[第 7 章：数据科学中的数据挖掘技术](Chapter 7: Data Mining Techniques in Data Science)
 
-[第 8 章：决策树](Chapter 8: Decision Trees)
 
-[第 9 章：实际应用](Chapter 9: Practical Applications)
 
-[结论](Conclusion)
+
 
 # 引言
 
