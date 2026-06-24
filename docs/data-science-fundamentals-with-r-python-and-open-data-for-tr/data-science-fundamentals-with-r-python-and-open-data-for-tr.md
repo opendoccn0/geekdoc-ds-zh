@@ -1,96 +1,7 @@
+# R、Python 与开放数据的数据科学基础
 
 
-# 使用R、Python和开放数据掌握数据科学基础
 
-Marco Cremonini
-
-![](img/ba77fb769773db32ae551f8b5652b933_0_0.png)
-
-![](img/ba77fb769773db32ae551f8b5652b933_0_1.png)
-
-WILEY
-
-# 目录
-
-1.  [封面](Cover)
-2.  [目录](Table of Contents)
-3.  [书名页](Title Page)
-4.  [版权信息](Copyright)
-5.  [前言](Preface)
-6.  [关于配套网站](About the Companion Website)
-7.  [引言](Introduction)
-    1.  [方法](Approach)
-    2.  [开放数据](Open Data)
-    3.  [你学不到的内容](What You Don't Learn)
-8.  [1 数据科学的开源工具](1 Open-Source Tools for Data Science)
-    1.  [1.1 R语言与RStudio](1.1 R Language and RStudio)
-    2.  [1.2 Python语言与工具](1.2 Python Language and Tools)
-    3.  [1.3 高级纯文本编辑器](1.3 Advanced Plain Text Editor)
-    4.  [1.4 数据集的CSV格式](1.4 CSV Format for Datasets)
-    5.  [问题](Questions)
-9.  [2 简单的探索性数据分析](2 Simple Exploratory Data Analysis)
-    1.  [2.1 缺失值分析](2.1 Missing Values Analysis)
-    2.  [2.2 R：描述性统计与实用函数](2.2 R: Descriptive Statistics and Utility Functions)
-    3.  [2.3 Python：描述性统计与实用函数](2.3 Python: Descriptive Statistics and Utility Functions)
-    4.  [问题](Questions)
-10. [3 数据组织与初步数据框操作](3 Data Organization and First Data Frame Operations)
-    1.  [数据集](Datasets)
-    2.  [3.1 R：读取CSV数据集与列选择](3.1 R: Read CSV Datasets and Column Selection)
-    3.  [3.2 R：重命名与重定位列](3.2 R: Rename and Relocate Columns)
-    4.  [3.3 R：切片、创建与删除列](3.3 R: Slicing, Column Creation, and Deletion)
-    5.  [3.4 R：分离与合并列](3.4 R: Separate and Unite Columns)
-    6.  [3.5 R：数据框排序](3.5 R: Sorting Data Frames)
-    7.  [3.6 R：管道操作](3.6 R: Pipe)
-    8.  [3.7 Python：列选择](3.7 Python: Column Selection)
-    9.  [3.8 Python：重命名与重定位列](3.8 Python: Rename and Relocate Columns)
-    10. [3.9 Python：NumPy切片、索引选择、创建与删除列](3.9 Python: NumPy Slicing, Selection with Index, Column Creation and Deletion)
-    11. [3.10 Python：分离与合并列](3.10 Python: Separate and Unite Columns)
-    12. [3.11 Python：数据框排序](3.11 Python: Sorting Data Frame)
-    13. [问题](Questions)
-11. [4 使用逻辑条件进行子集选取](4 Subsetting with Logical Conditions)
-    1.  [4.1 逻辑运算符](4.1 Logical Operators)
-    2.  [4.2 R：行选择](4.2 R: Row Selection)
-12. [5 日期、字符串与缺失值操作](5 Operations on Dates, Strings, and Missing Values)
-    1.  [数据集](Datasets)
-    2.  [5.1 R：日期与字符串操作](5.1 R: Operations on Dates and Strings)
-    3.  [5.2 R：处理缺失值与数据类型转换](5.2 R: Handling Missing Values and Data Type Transformations)
-    4.  [5.3 R：日期、字符串与缺失值示例](5.3 R: Example with Dates, Strings, and Missing Values)
-    5.  [5.4 Python：日期与字符串操作](5.4 Python: Operations on Dates and Strings)
-    6.  [5.5 Python：处理缺失值与数据类型转换](5.5 Python: Handling Missing Values and Data Type Transformations)
-    7.  [5.6 Python：日期、字符串与缺失值示例](5.6 Python: Examples with Dates, Strings, and Missing Values)
-    8.  [问题](Questions)
-13. [6 数据透视与宽长格式转换](6 Pivoting and Wide-long Transformations)
-    1.  [数据集](Datasets)
-    2.  [6.1 R：数据透视](6.1 R: Pivoting)
-    3.  [6.2 Python：数据透视](6.2 Python: Pivoting)
-14. [7 分组与分组操作](7 Groups and Operations on Groups)
-    1.  [数据集](Dataset)
-    2.  [7.1 R：分组](7.1 R: Groups)
-    3.  [7.2 Python：分组](7.2 Python: Groups)
-    4.  [问题](Questions)
-15. [8 条件与迭代](8 Conditions and Iterations)
-    1.  [数据集](Datasets)
-    2.  [8.1 R：条件与迭代](8.1 R: Conditions and Iterations)
-    3.  [8.2 Python：条件与迭代](8.2 Python: Conditions and Iterations)
-    4.  [问题](Questions)
-16. [9 函数与多列操作](9 Functions and Multicolumn Operations)
-    1.  [9.1 R：用户自定义函数](9.1 R: User-defined Functions)
-    2.  [9.2 R：多列操作](9.2 R: Multicolumn Operations)
-    3.  [9.3 Python：用户自定义函数与Lambda函数](9.3 Python: User-defined and Lambda Functions)
-    4.  [问题](Questions)
-17. [10 连接数据框](10 Join Data Frames)
-    1.  [数据集](Datasets)
-    2.  [10.1 基本概念](10.1 Basic Concepts)
-    3.  [10.2 Python：连接操作](10.2 Python: Join Operations)
-    4.  [问题](Questions)
-18. [11 列表/字典数据格式](11 List/Dictionary Data Format)
-    1.  [数据集](Datasets)
-    2.  [11.1 R：列表数据格式](11.1 R: List Data Format)
-    3.  [11.2 R：JSON数据格式与用例](11.2 R: JSON Data Format and Use Cases)
-    4.  [11.3 Python：字典数据格式](11.3 Python: Dictionary Data Format)
-    5.  [问题](Questions)
-19. [索引](Index)
-20. [最终用户许可协议](End User License Agreement)
 
 # 表格列表
 
@@ -133,37 +44,6 @@ WILEY
     3.  图11.3 unnest_longer()函数的结果。
     4.  图11.4 诺贝尔奖JSON数据格式。
 
-# 使用R、Python和开放数据掌握数据科学基础
-
-Marco Cremonini
-
-米兰大学
-
-意大利
-
-![](img/ba77fb769773db32ae551f8b5652b933_7_0.png)
-
-版权所有 © 2024 John Wiley & Sons, Inc. 保留所有权利。
-
-由John Wiley & Sons, Inc.出版，地址：新泽西州霍博肯市。
-同时在加拿大出版。
-
-未经出版商事先书面许可，或未向版权结算中心（地址：马萨诸塞州丹弗斯市Rosewood Drive 222号，邮编01923，电话：(978) 750-8400，传真：(978) 750-4470，或访问网站 [www.copyright.com](http://www.copyright.com) 支付适当的每份费用，不得以任何形式或任何方式（电子、机械、影印、录制、扫描或其他方式）复制、存储在检索系统中或传播本出版物的任何部分，除非1976年美国版权法第107条或第108条允许。向出版商提出许可请求应致函：John Wiley & Sons, Inc. 权限部，地址：新泽西州霍博肯市River Street 111号，邮编07030，电话：(201) 748-6011，传真：(201) 748-6008，或在线访问 [http://www.wiley.com/go/permission](http://www.wiley.com/go/permission)。
-
-商标：Wiley和Wiley标志是John Wiley & Sons, Inc.和/或其关联公司在美国和其他国家的商标或注册商标，未经书面许可不得使用。所有其他商标均为其各自所有者的财产。John Wiley & Sons, Inc.与本书中提及的任何产品或供应商均无关联。
-
-责任限制/免责声明：虽然出版商和作者在准备本书时已尽最大努力，但他们对本书内容的准确性或完整性不作任何陈述或保证，并特别否认任何关于适销性或特定用途适用性的默示保证。销售代表或书面销售材料不得创建或扩展任何保证。本文包含的建议和策略可能不适用于您的情况。您应在适当情况下咨询专业人士。此外，读者应注意，在本书撰写完成至阅读期间，本书中列出的网站可能已更改或消失。对于任何利润损失或任何其他商业损害，包括但不限于特殊、附带、后果性或其他损害，出版商和作者均不承担任何责任。
-
-有关我们其他产品和服务的一般信息或技术支持，请在美国境内致电 (800) 762-2974 联系我们的客户服务部，在美国境外致电 (317) 572-3993 或传真 (317) 572-4002。
-
-Wiley还以多种电子格式出版其书籍。印刷版中出现的某些内容可能无法以电子格式获取。有关Wiley产品的更多信息，请访问我们的网站 [www.wiley.com](http://www.wiley.com)。
-
-**美国国会图书馆编目出版数据申请中：**
-
-精装本ISBN：9781394213245
-
-封面设计：Wiley
-封面图片：© Andriy Onufriyenko/Getty Images
 
 ## 前言
 

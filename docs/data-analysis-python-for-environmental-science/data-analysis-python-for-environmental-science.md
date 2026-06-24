@@ -1,54 +1,17 @@
+# 环境科学 Python 数据分析
 
 
-# 响应式出版
 
-# 数据
+
 
 ![](img/858857bf07662dbf9ae8c4f4782870a0_0_0.png)
 
-# 分析
-
-环境科学中的Python
-
-海登·范德波斯特
 
 ### 数据分析
 
-环境科学中的Python
-
-海登·范德波斯特
-
-**响应式出版**
 
 ![](img/858857bf07662dbf9ae8c4f4782870a0_1_0.png)
 
-版权所有 © 2024 响应式出版
-
-保留所有权利
-
-本书中描绘的人物和事件均为虚构。与任何真实人物（在世或已故）的相似之处纯属巧合，并非作者本意。
-
-未经出版商明确书面许可，不得以任何形式或任何方式（电子、机械、影印、录音或其他方式）复制本书任何部分，或将其存储在检索系统中，或进行传播。
-
-献给我的女儿，愿她知晓一切皆有可能。
-
-# 目录
-
-- [书名页](Title Page)
-- [版权页](Copyright)
-- [献词](Dedication)
-- [前言](Preface)
-- [如何学习Python编程](How to Learn Python Programming)
-- [第1章：Python中的数据类型与结构](Chapter 1: Data Types and Structures in Python)
-- [第2章：数据收集与获取](Chapter 2: Data Collection and Acquisition)
-- [第3章：数据清洗与准备](Chapter 3: Data Cleaning and Preparation)
-- [第4章：探索性数据分析](Chapter 4: Exploratory Data Analysis)
-- [第5章：环境数据的统计分析](Chapter 5: Statistical Analysis of Environmental)
-- [第6章：环境科学中的机器学习](Chapter 6: Machine Learning for Environmental)
-- [第7章：地理空间分析](Chapter 7: Geospatial Analysis)
-- [第8章：环境数据分析应用](Chapter 8: Environmental Data analysis Applications)
-- [教程：使用Python进行环境科学数据分析](Tutorial: Data Analysis for Environmental Science with Python)
-- [附加资源](Additional Resources)
 
 # 前言
 

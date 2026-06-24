@@ -1,3 +1,5 @@
+# Python GUI 机器学习实战：亚马逊股价可视化、预测与预测
+
 
 ![](img/cover.jpg)
 

@@ -1,39 +1,8 @@
+# 数据分析：Python 与 Excel 供应链应用：2024 供应链终极分析指南（供应链分析）
 
 
-## 数据分析
 
-Python 与 Excel 在供应链中的应用
 
-海登·范德波斯特
-
-Reactive 出版社
-
-## 目录
-
-- [书名页](Title Page)
-- [前言](Preface)
-- [第1章：供应链分析导论](Chapter 1: Introduction to Supply Chain Analytics)
-- [第2章：供应链分析的 Excel 基础](Chapter 2: Fundamentals of Excel for Supply Chain Analytics)
-- [第3章：供应链分析的 Python 入门](Chapter 3: Getting Started with Python for Supply Chain Analytics)
-- [第4章：数据收集与数据管理](Chapter 4: Data Collection and Data Management)
-- [第5章：需求预测与库存管理](Chapter 5: Demand Forecasting and Inventory Management)
-- [第6章：供应链优化技术](Chapter 6: Supply Chain Optimization Techniques)
-- [第7章：供应商绩效分析](Chapter 7: Supplier Performance Analysis)
-- [第8章：生产计划与控制](Chapter 8: Production Planning and Control)
-- [第9章：配送与物流](Chapter 9: Distribution and Logistics)
-- [第10章：供应链分析的未来趋势与高级主题](Chapter 10: Future Trends and Advanced Topics in Supply Chain Analytics)
-- [附录 A：教程](Appendix A: Tutorials)
-- [附录 B：索引](Appendix B: Index)
-- [附录 C：术语表](Appendix C: Glossary of Terms)
-- [附录 D：深化供应链分析理解的补充资源](Appendix D: Additional Resources for Deepening Understanding in Supply Chain Analytics)
-- [后记](Epilogue)
-
-## 版权声明
-
-© Reactive 出版社。保留所有权利。
-未经 Reactive 出版社事先书面许可，不得以任何形式或任何方式（包括影印、录制或其他电子或机械方法）复制、分发或传播本出版物的任何部分，但版权法允许的简短引述用于评论和某些其他非商业用途的情况除外。如需获取许可，请按以下地址致函出版商：
-
-本书仅供教育和信息参考之用。虽然出版商和作者已尽最大努力编写本书，但他们对本书内容的准确性或完整性不作任何陈述或保证，并明确否认任何关于适销性或特定用途适用性的默示保证。销售代表或书面销售材料均不能创建或扩展任何保证。本书所含的建议和策略可能并不适合您的具体情况。您应在适当情况下咨询专业人士。对于任何利润损失或任何其他商业损害，包括但不限于特殊、附带、后果性或其他损害，出版商和作者均不承担任何责任。
 
 ## 前言
 

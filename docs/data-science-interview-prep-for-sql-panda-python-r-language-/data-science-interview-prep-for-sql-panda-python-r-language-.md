@@ -1,6 +1,7 @@
+# 数据科学面试：SQL、Panda、Python、R语言、机器学习、DBMS与RDBMS等全面准备指南——数据科学家完整面试手册
 
 
-# 数据科学面试：SQL、Panda、Python、R语言、机器学习、DBMS与RDBMS等全面准备指南
+
 
 
 ## 引言

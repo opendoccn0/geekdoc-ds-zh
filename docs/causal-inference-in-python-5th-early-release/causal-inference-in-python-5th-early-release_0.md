@@ -1,3 +1,5 @@
+# Python 因果推断
+
 
 ![](img/cover.png)
 
@@ -15,42 +17,6 @@
 >
 > Pedro H. C. Sant’Anna，埃默里大学与 Causal Solutions
 
-# Python 中的因果推断
-
-作者：Matheus Facure
-
-版权所有 © 2023 Matheus Facure Alves。保留所有权利。
-
-印刷于美国。
-
-由 O’Reilly Media, Inc.出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O’Reilly 书籍可用于教育、商业或销售推广。大多数书籍也提供在线版本（[`oreilly.com`](http://oreilly.com)）。欲了解更多信息，请联系我们的企业/机构销售部门：800-998-9938 或`corporate@oreilly.com`。
-
-*   采购编辑：Nicole Butterfield
-*   开发编辑：Virginia Wilson
-*   生产编辑：Katherine Tozer
-*   文字编辑：Kim Cofer
-*   校对：James Fraleigh
-*   索引：Sue Klefstad
-*   内页设计：David Futato
-*   封面设计：Karen Montgomery
-*   插图：Kate Dullea
-*   2023 年 7 月：第一版
-
-# 第一版修订历史
-
-*   2023-07-14：首次发布
-
-发布详情请参见 [`oreilly.com/catalog/errata.csp?isbn=9781098140250`](http://oreilly.com/catalog/errata.csp?isbn=9781098140250)。
-
-O’Reilly 标志是 O’Reilly Media, Inc.的注册商标。《Python 中的因果推断》、封面图片及相关商业外观是 O’Reilly Media, Inc.的商标。
-
-本书所表达的观点为作者个人观点，不代表出版商观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的损害。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-14025-0
-
-[LSI]
 
 # 前言
 
