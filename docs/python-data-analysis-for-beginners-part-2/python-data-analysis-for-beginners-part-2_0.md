@@ -1,67 +1,13 @@
+# Python 数据分析初学者指南. 第 2 部分
+
 
 ![](img/cover.jpg)
 
 ![img](img/cover.jpg)
 
-Python 数据分析入门指南
 
-初学者获取有意义洞察的路径
 
-第二部分
 
-# 目录
-
-标题页
-
-I. 使用 Python 进行统计分析 | A. 统计分析简介
-
-B. 概率分布与假设检验
-
-C. 统计检验与显著性水平
-
-D. 相关性与回归分析
-
-II. 用于数据分析的机器学习 | A. 机器学习简介
-
-B. 监督与无监督学习算法
-
-C. 模型训练与评估
-
-D. 使用 scikit-learn 进行预测建模
-
-III. 时间序列分析 | A. 时间序列数据简介
-
-B. 时间序列分析与预测技术
-
-C. 时间序列分解与趋势分析
-
-D. ARIMA 及其他时间序列模型简介
-
-IV. 使用 Python 进行大数据分析 | A. 大数据概述及其挑战
-
-B. 分布式计算框架简介（Hadoop, Spark）
-
-C. 使用 PySpark 进行大数据分析
-
-V. 案例研究与实际项目 | A. 将数据分析技术应用于真实数据集
-
-B. 项目 1：分析销售数据并预测未来趋势
-
-C. 项目 2：社交媒体数据情感分析
-
-D. 项目 3：分析客户流失与留存
-
-VI. 结论 | A. 关键概念与技术回顾
-
-B. 鼓励进一步探索与学习
-
-C. 关于数据分析重要性的最终思考
-
-附录 | A. 额外资源与参考文献
-
-B. 关键术语表
-
-C. Python 数据分析库速查表
 
 | ![image](img/chapter_title_corner_decoration_left.png) | | ![image](img/chapter_title_corner_decoration_right.png) |
 

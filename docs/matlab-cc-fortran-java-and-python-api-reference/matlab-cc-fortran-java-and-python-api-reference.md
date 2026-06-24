@@ -1,15 +1,9 @@
+# MATLAB C／C++、Fortran、Java 和 Python API 参考手册
 
 
-# MATLAB C／C++、Fortran、Java 和 Python API 参考手册
 
 
-# 商标
 
-MATLAB 和 Simulink 是 The MathWorks, Inc. 的注册商标。有关其他商标列表，请参见 www.mathworks.com/trademarks。其他产品或品牌名称可能是其各自所有者的商标或注册商标。
-
-# 专利
-
-MathWorks 产品受一项或多项美国专利保护。更多信息，请参见 www.mathworks.com/patents。
 
 # 修订历史
 

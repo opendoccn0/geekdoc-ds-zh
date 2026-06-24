@@ -1,4 +1,5 @@
-# Python 与 Hadoop 基础：初学者编程指南 - 二合一
+# Python 与 Hadoop 基础：初学者编程指南 - 二合一 - 快速学习编程！Python 与 Hadoop 速成课程，快速启动指南，通过编程示例轻松入门教程书！
+
 
 ![](img/Image00000.jpg)
 

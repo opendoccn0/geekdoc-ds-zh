@@ -1,6 +1,7 @@
+# Python 与 JavaScript 数据可视化指南（第2版）（第七次早期发布）
 
 
-# Python 与 JavaScript 数据可视化指南（第2版）
+
 
 
 ## 第 1 章. Python 与 JavaScript 之间的语言学习桥梁
@@ -75,7 +76,6 @@ great for sharing code and trying out snippets, and usually allow you to add lib
 I need to continue from where I left off. Let me complete the translation:
 
 
- # 使用 Python 和 JavaScript 进行数据可视化
 
 抓取、清洗、探索和转换你的数据
 
@@ -86,7 +86,6 @@ I need to continue from where I left off. Let me complete the translation:
 
 Kyran Dale
 
-# 使用 Python 和 JavaScript 进行数据可视化
 
 抓取、清洗、探索和转换你的数据
 
@@ -96,51 +95,9 @@ Kyran Dale
 
 Kyran Dale
 
-# 使用 Python 和 JavaScript 进行数据可视化
 
-作者：Kyran Dale
 
-版权所有 © 2023 Kyran Dale Limited。保留所有权利。
 
-由 O'Reilly Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O'Reilly 图书可用于教育、商业或销售推广用途。大多数书目还提供在线版本（http://oreilly.com）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 corporate@oreilly.com。
-
-策划编辑：Michelle Smith
-
-开发编辑：Shira Evans
-
-制作编辑：Greg Hyman
-
-内页设计：David Futato
-
-封面设计：Karen Montgomery
-
-插图：Kate Dullea
-
-2016 年 7 月：第一版
-
-2022 年 12 月：第二版
-
-# 抢先版修订历史
-
-- 2021-09-29：第一次发布
-- 2021-12-"02：第二次发布
-- 2022-01-26：第三次发布
-- 2022-02-25：第四次发布
-- 2022-03-25：第五次发布
-- 2022-05-06：第六次发布
-- 2022-07-07：第七次发布
-
-详见 http://oreilly.com/catalog/errata.csp?isbn=9781098111878 了解发布详情。
-
-O'Reilly 标志是 O'Reilly Media, Inc. 的注册商标。*Data Visualization with Python and JavaScript*、封面图片以及相关商业外观均为 O'Reilly Media, Inc. 的商标。
-
-尽管出版商和作者已尽最大努力确保本作品中的信息和说明准确无误，但出版商和作者对任何错误或遗漏不承担任何责任，包括但不限于因使用或依赖本作品而造成的损害责任。使用本作品中的信息和说明的风险由您自行承担。如果本作品包含或描述的任何代码示例或其他技术受开源许可证或他人知识产权的约束，您有责任确保您的使用符合此类许可证和/或权利。
-
-978-1-098-11180-9
-
-## 第 1 章. Python 与 JavaScript 之间的语言学习桥梁
 
 > **抢先版读者须知**
 >
@@ -1783,7 +1740,6 @@ baz.bar # 'answer'
 
 25 现代 JavaScript 拥有真正的模块，可以导入和导出封装后的变量。使用这些模块会有一定开销，因为它们目前需要构建阶段才能在浏览器中使用。
 
-## 第 2 章 使用 Python 读写数据
 
 > **早期发行版读者须知**
 >
@@ -2826,7 +2782,6 @@ datetime.datetime(2021, 11, 16, 22, 55, 48, 738000, tzinfo=tzutc())
 - 4. 关于此 *延迟初始化* 的详细信息，请参阅 [SQLAlchemy](https://www.sqlalchemy.org/)。
 - 5. 这假设数据库尚不存在。如果存在，`Base...
 
-## 第 3 章 使用 Python 从网络获取数据
 
 > **致早期读者的说明**
 

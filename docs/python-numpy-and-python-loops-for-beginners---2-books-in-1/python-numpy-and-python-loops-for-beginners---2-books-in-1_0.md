@@ -1,43 +1,4 @@
-
-![](img/image_rsrc4WM.jpg)
-
-# PYTHON NUMPY 与 PYTHON 循环
-
-## 入门指南
-
-## 通过易于跟随的教程释放数据科学的力量
-
-**JP PARKER**
-
-第 1 章：Python NumPy 简介
-
-第 2 章：安装 NumPy 并设置环境
-
-第 3 章：理解 NumPy 数组
-
-第 4 章：数组操作与处理
-
-第 5 章：NumPy 中的索引与切片
-
-第 6 章：NumPy 中的广播
-
-第 7 章：用于统计分析的 NumPy 函数
-
-第 8 章：处理多维数组
-
-第 9 章：使用 Matplotlib 进行数据可视化
-
-第 10 章：数据分析与转换
-
-第 11 章：NumPy 与 Pandas 集成
-
-第 12 章：使用 NumPy 进行线性代数
-
-第 13 章：使用 NumPy 进行机器学习
-
-第 14 章：使用 NumPy 进行时间序列分析
-
-第 15 章：高级主题与资源
+# Python Numpy 与 Python 循环 初学者指南 - 二合一
 
 # 第 1 章：Python 编程简介
 
@@ -68,12 +29,6 @@
 # 第 14 章：Python 中的文件处理 - 读写数据
 
 # 第 15 章：实际应用与项目
-
-# PYTHON NUMPY 入门指南
-
-## 通过易于跟随的教程释放数据科学的力量
-
-**JP PARKER**
 
 **书籍简介：**
 

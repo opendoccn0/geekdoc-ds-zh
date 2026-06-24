@@ -1,6 +1,7 @@
+# Python 3 数据可视化：使用 Google Gemini（MLI 生成式 AI 系列）
 
 
-# Python 3 数据可视化：使用 Google Gemini
+
 
 
 ## 前言

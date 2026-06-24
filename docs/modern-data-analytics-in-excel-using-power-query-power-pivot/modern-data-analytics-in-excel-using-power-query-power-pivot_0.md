@@ -1,42 +1,4 @@
-
-![](img/cover.png)
-
-# Excel 中的现代数据分析
-
-作者：乔治·芒特
-
-版权所有 © 2024 Candid World Consulting, LLC。保留所有权利。
-
-印刷于美国。
-
-由 O'Reilly Media, Inc.出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O'Reilly 图书可用于教育、商业或销售推广用途。大多数图书也提供在线版本（[`oreilly.com`](http://oreilly.com)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 `corporate@oreilly.com`。
-
-*   组稿编辑：米歇尔·史密斯
-*   开发编辑：萨拉·亨特
-*   生产编辑：克里斯托弗·福彻
-*   文字编辑：佩内洛普·珀金斯
-*   校对：海伦娜·斯特林
-*   索引：BIM Creatives, LLC
-*   内页设计：大卫·富塔托
-*   封面设计：凯伦·蒙哥马利
-*   插图：凯特·杜利亚
-*   2024 年 5 月：第一版
-
-# 第一版修订历史
-
-*   2024-04-26：首次发布
-
-发布详情请参见 [`oreilly.com/catalog/errata.csp?isbn=9781098148829`](http://oreilly.com/catalog/errata.csp?isbn=9781098148829)。
-
-O'Reilly 标志是 O'Reilly Media, Inc.的注册商标。*Excel 中的现代数据分析*、封面图片及相关商业外观是 O'Reilly Media, Inc.的商标。
-
-本书所表达的观点为作者个人观点，不代表出版商观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的任何损害。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-098-14882-9
-
-[LSI]
+# Excel 现代数据分析：使用 Power Query、Power Pivot 等增强数据分析
 
 # 前言
 

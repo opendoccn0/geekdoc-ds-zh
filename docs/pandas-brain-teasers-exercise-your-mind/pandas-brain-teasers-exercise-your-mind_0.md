@@ -1,21 +1,6 @@
+# PANDAS 脑筋急转弯：锻炼你的思维
 
-![](img/cover.jpg)
 
-![Pragmatic Bookshelf](img/cover.jpg "Pragmatic Bookshelf")
-
-# Pandas 脑筋急转弯
-
-### 锻炼你的思维
-
-### 作者：Miki Tebeka
-
-版本：P1.0（2021 年 9 月）
-
-版权所有 © 2021 The Pragmatic Programmers, LLC。本书授权给购买者个人使用。我们未对本书进行版权保护，因为这会限制您将其用于自身目的的能力。请不要辜负这份信任——您可以在所有设备上使用本书，但请不要与团队其他成员、朋友或通过文件共享服务分享此副本。谢谢。
-
-制造商和销售商用于区分其产品的许多名称已被声明为商标。当这些名称出现在本书中，并且 The Pragmatic Programmers, LLC 已知存在商标声明时，这些名称已以首字母大写或全大写形式印刷。The Pragmatic Starter Kit、The Pragmatic Programmer、Pragmatic Programming、Pragmatic Bookshelf 以及链接 `g` 设备是 The Pragmatic Programmers, LLC 的商标。
-
-本书的编写已采取一切预防措施。但是，对于因使用本书所含信息（包括程序清单）而可能产生的任何错误、遗漏或损害，出版商不承担任何责任。
 
 ## 关于 Pragmatic Bookshelf
 
@@ -47,7 +32,6 @@ The Pragmatic Programmers
 
 献给所有数据极客们，你们太棒了！
 
-版权所有 © 2021, The Pragmatic Bookshelf。
 
 # 对 Pandas 脑筋急转弯的早期赞誉
 
@@ -89,7 +73,6 @@ Miki 是世界级的 Python 和 Go 专家，也是一位实践型专业人士。
 
 *   Uri Goren
 
-版权所有 © 2021, The Pragmatic Bookshelf。
 
 # 前言
 
@@ -173,7 +156,6 @@ In [3]: %run sanchez.py
 
 Miki Tebeka，2020 年 3 月
 
-版权所有 © 2021, The Pragmatic Bookshelf.
 
 # 第一部分
 

@@ -1,51 +1,11 @@
+# Excel 黑客：Python 高级 Excel 指南：玩转你的工作表！
+
 
 ![](img/image_rsrc2N9.jpg)
-
-# Excel 黑客：用 Python 玩转 Excel
-
-## 了解你的工作表！
-
-Hayden Van Der Post
-
-Reactive 出版社
 
 ![](img/image_rsrc2NA.jpg)
 
 献给我的女儿，愿她知晓一切皆有可能。
-
-## 目录
-
-扉页
-
-献词
-
-第 1 章：Excel 与 Python 简介
-
-第 2 章：面向 Excel 用户的 Python 基础
-
-第 3 章：精通 Excel 与 Python 中的数据类型
-
-第 4 章：使用 Python 处理 Excel 文件
-
-第 5 章：高级数据处理技巧
-
-第 6 章：使用 Python 在 Excel 中进行数据可视化
-
-第 7 章：使用 Python 自动化 Excel 任务
-
-第 8 章：Excel 与 Python 在财务分析中的应用
-
-第 9 章：Excel 加载项与 Python 扩展
-
-第 10 章：使用 Excel 和 Python 进行机器学习
-
-第 11 章：数据库与 Excel 的协同工作
-
-第 12 章：优化与解决复杂问题
-
-结语：用 Python 释放 Excel 的潜能
-
-附录资源
 
 # 第 1 章：Excel 与 Python 简介
 

@@ -1,37 +1,7 @@
-
-![](img/image_rsrc1EP.jpg)
-
-# Pandas 金融应用：精妙驾驭数字
-
-Hayden Van Der Post
-
-Reactive 出版社
-
-![](img/image_rsrc1ER.jpg)
+# 金融的 Pandas：数字精妙导航（Python 金融系列 第4册）
 
 献给我的女儿，愿她知晓一切皆有可能。
 
-## 目录
-
-书名页
-
-献词
-
-第 1 章：Pandas 与金融简介
-
-第 2 章：基本数据结构：Series 与 DataFrame
-
-第 3 章：使用 Pandas 进行时间序列分析
-
-第 4 章：高级数据处理技巧
-
-第 5 章：金融数据可视化
-
-第 6 章：使用 Pandas 进行真实世界金融项目
-
-第 7 章：高级金融主题：超越基础 Pandas
-
-第 8 章：最佳实践
 
 ## 第 1 章：Pandas 与金融简介
 

@@ -1,41 +1,6 @@
+# Python 数据科学入门指南
 
-![](img/cover-image.png)
 
-# 使用 Python 进行数据科学导论
-
-![书籍封面是计算机程序中表示条件语句的几行代码的截图。](img/artturi-jalli-g5_rxRjvKmg-unsplash.jpg)
-
-![矩形 矩形](img/image.png)
-
-![使用 Python 进行数据科学导论… 使用 Python 进行数据科学导论 Afrand Agah, Ph.D.](img/image-1.png)
-
-使用 Python 进行数据科学导论
-
-Afrand Agah, Ph.D.
-
-![宾夕法尼亚州开放教科书设计联盟成员 宾夕法尼亚州开放教科书设计联盟成员](img/image-2.png)
-
-宾夕法尼亚州开放教科书设计联盟成员
-
-![pa-adopt_seal_white_outline.png](https://paadopt.org/)
-
-![本作品是 PA-ADOPT 的一部分，采用知识共享署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）许可，除非另有说明。… 本作品是 PA-ADOPT 的一部分，采用知识共享署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）许可，除非另有说明。封面图片由 Artturi Jalli 在 Unsplash 上提供。本电子教材的内容是在美国教育部高等教育改进基金（FIPSE）的资助下开发的。然而，这些内容不一定代表教育部的政策，您不应假设其得到联邦政府的认可。本书中使用了 Verdana（© 2006 Microsoft Corporation）和 Courier New（© 2006 The Monotype Corporation）字体，这符合其许可协议：许可：您可以根据包含此字体的产品的最终用户许可协议（EULA）允许的方式使用此字体来显示和打印内容。您只能（i）根据此字体中包含的嵌入限制允许的方式将此字体嵌入内容中；以及（ii）将此字体临时下载到打印机或其他输出设备以帮助打印内容。嵌入：可编辑嵌入。此字体可以嵌入到文档中并临时加载到远程系统。包含此字体的文档可能是可编辑的（Apple Inc. (2021). Font Book (Version 10.0 (404)) [App].）。](images/image-3.png)
-
-本作品是[知识共享署名-非商业性使用 4.0 国际许可协议（CC](https://creativecommons.org/licenses/by-nc/4.0/)的一部分，除非另有说明。
-
-[BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/)作为 PA-ADOPT 的一部分，除非另有说明。
-
-[封面图片](https://unsplash.com/photos/black-flat-screen-computer-monitor-g5_rxRjvKmg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)由[Artturi Jalli](https://unsplash.com/@artturijalli?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)在[Unsplash](https://unsplash.com/)上提供。
-
-本电子教材的内容是在[美国教育部高等教育改进基金（FIPSE）](http://www.ed.gov/FIPSE/)的资助下开发的。然而，这些内容不一定代表教育部的政策，您不应假设其得到联邦政府的认可。
-
-本书中使用了[Verdana](https://learn.microsoft.com/en-us/typography/font-list/verdana)（© 2006 Microsoft Corporation）和[Courier New](https://learn.microsoft.com/en-us/typography/font-list/courier-new)（© 2006 The Monotype Corporation）字体，这符合其许可协议：
-
-许可：您可以根据包含此字体的产品的最终用户许可协议（EULA）允许的方式使用此字体来显示和打印内容。您只能（i）根据此字体中包含的嵌入限制允许的方式将此字体嵌入内容中；以及（ii）将此字体临时下载到打印机或其他输出设备以帮助打印内容。
-
-嵌入：可编辑嵌入。此字体可以嵌入到文档中并临时加载到远程系统。包含此字体的文档可能是可编辑的（Apple Inc. (2021). Font Book (Version 10.0 (404)) [App].）。
-
-![CC BY-NC](img/image-4.png)
 
 # 关于 PA-ADOPT
 
@@ -56,32 +21,6 @@ Afrand Agah, Ph.D.
 - 修改：调整、调整、修改或更改内容本身的权利
 - 混合：将原始或修改后的内容与其他开放内容结合以创建新内容的权利
 - 再分发：与他人共享原始内容、修改和混合版本的副本的权利。
-
-# 目录
-
-- 关于 PA-ADOPT
-- 前言
-- 关于 OER
-- 目录
-- 1. 安装 Python
-- 2. 编程简介
-  - 2.1. 变量
-    - 2.1.1. 布尔变量
-    - 2.1.2. 随机变量
-  - 2.2. 字符串
-  - 2.3. ASCII 码
-  - 2.4. 练习题
-- 3. 决策结构
-  - 3.1. 嵌套决策结构
-  - 3.2. 练习题
-- 4. 循环
-  - 4.1. While 循环
-  - 4.2. For 循环
-  - 4.3. 练习题
-  - 4.4. 嵌套循环
-  - 4.5. 练习题
-- 5. 函数
-  - 5.1. 无返回值和有返回值的函数
 
 
 

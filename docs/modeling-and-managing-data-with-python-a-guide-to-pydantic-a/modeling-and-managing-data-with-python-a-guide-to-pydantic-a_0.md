@@ -1,11 +1,10 @@
+# Python 数据建模与管理指南：Pydantic 和 SQLAlchemy
+
 
 ![](img/image_rsrc346.jpg)
 
-# 使用 Python 进行数据建模与管理
 
-## Pydantic 与 SQLAlchemy 指南
 
-Mike Murray
 
 # 掌握使用 Pydantic 和 SQLAlchemy 进行数据管理
 

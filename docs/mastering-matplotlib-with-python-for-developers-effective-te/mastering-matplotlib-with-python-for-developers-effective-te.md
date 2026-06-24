@@ -1,3002 +1,1470 @@
+# Python Matplotlib 高级指南：Python 数据可视化实用技巧
 
 
-# 开发者精通Python Matplotlib指南
+
 
 ![](img/7a071099960b474dd80e469df5768915_0_0.png)
 
-希拉姆·埃斯特班·希门尼斯
 
 ## 关于作者
 
 珍娜·G·梅伦德斯目前是一名专业软件开发者。在家乡一所名校担任近十年教师后，她决定投身于自己最大的热情——编程。在将职业生涯初期奉献给教学之后，她决定除了通过私人课程教学外，还为初学者编写一些编程书籍。如果你想了解更多关于编程和机器学习的知识，我可以帮助你。
 
-## 目录
 
-## 内容
 
-- [关于作者](#about-the-authors)
-- [目录](#table-of-contents)
-- [开发者精通Python Matplotlib指南](#mastering-matplotlib-with-python-for-developers)
-- 第一部分：简介
-- [第1章：Matplotlib环境设置](#chapter-1-environment-setup-for-matplotlib)
-    - 设置
-- [第2章：Matplotlib简介](#chapter-2-introduction-to-matplotlib)
-    - 导入matplotlib
-- [Matplotlib基础绘图](#basic-plots-in-matplotlib)
-- [使用Matplotlib绘制线图](#line-plot-using-matplotlib)
-- [使用Matplotlib绘制条形图](#bar-plot-using-matplotlib)
-- [使用Matplotlib绘制直方图](#histogram-using-matplotlib)
-- [使用Matplotlib绘制散点图](#scatter-plot-using-matplotlib)
-- [第3章：Python Matplotlib概述](#chapter-3-python-matplotlib-an-overview)
-    - 安装
-    - 基础
-    - 绘制条形图
 
-## 第4章：在Jupyter Notebook中使用Matplotlib
 
 在Jupyter Notebook中使用Matplotlib
 
-## 第5章：Matplotlib中的Pyplot
 
-- 安装Matplotlib
-- Matplotlib中的Pyplot是什么？
-- 在Matplotlib中绘图
-- Pyplot示例
-    - 示例1：使用matplotlib.pyplot绘制线性图
-    - 示例2：带线条格式的线性图
 
-## 第6章：Matplotlib – Axes类
 
-Axes类
 
-- axes()函数
-- add_axes()函数
-- ax.legend()函数
-- ax.plot()函数
 
-# 第二部分：多图绘制
 
-### 第1章：在Python中使用Matplotlib绘制多图
 
-- Python3
-- Python3
-- Python3
-- Python3
 
-### 第2章：在Python的Matplotlib中创建多个子图
 
-### 第3章：在Matplotlib中为子图添加标题
 
-**所需步骤**
 
-### 第4章：在Matplotlib中为所有子图设置单一主标题
 
-为所有子图设置单一标题
 
-- 示例1：
-    Python3
-- 示例2：
-    Python3
 
-### 第5章：在Matplotlib中创建不同大小的子图
 
-使用Gridspec在Matplotlib中创建不同大小的子图
 
-使用gridspec_kw在Matplotlib中创建不同大小的子图
 
-[在Matplotlib中使用subplot2grid创建不同大小的子图](https://www.geeksforgeeks.org/create-different-subplot-sizes-in-matplotlib-subplot2grid/)
 
-### 第6章：在Python的Matplotlib中设置子图间距
 
-[设置子图间距](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/)
 
-- [所需步骤](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/#steps-needed)
-- [使用tight_layout()方法设置子图间距](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/#using-tight_layout-method-to-set-the-spacing-between-subplots)
-- [使用subplots_adjust()方法设置子图间距](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/#using-subplots_adjust-method-to-set-the-spacing-between-subplots)
-- [使用subplots_tool()方法设置子图间距](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/#using-subplots_tool-method-to-set-the-spacing-between-subplots)
-- [使用constrained_layout()设置子图间距](https://www.geeksforgeeks.org/set-the-spacing-between-subplots-in-matplotlib-in-python/#using-constrained_layout-to-set-the-spacing-between-subplots)
 
-# 第三部分：折线图
 
-### 第1章：Matplotlib中的折线图
 
-- [简单折线图](https://www.geeksforgeeks.org/line-chart-in-matplotlib/)
-- [多图表](https://www.geeksforgeeks.org/line-chart-in-matplotlib/#multiple-charts)
-- [在同一坐标轴上绘制多个图表](https://www.geeksforgeeks.org/line-chart-in-matplotlib/#multiple-plots-on-the-same-axis)
-- [填充两个图表之间的区域](https://www.geeksforgeeks.org/line-chart-in-matplotlib/#fill-the-area-between-two-plots)
 
-### 第2章：Matplotlib中的折线图样式
 
-### 第3章：在Matplotlib中绘制多条线
 
-- [绘制单条水平线](https://www.geeksforgeeks.org/plot-multiple-lines-in-matplotlib/#plotting-a-single-horizontal-line)
-- [绘制单条垂直线](https://www.geeksforgeeks.org/plot-multiple-lines-in-matplotlib/#plotting-a-single-vertical-line)
-- [绘制一条水平线和一条垂直线](https://www.geeksforgeeks.org/plot-multiple-lines-in-matplotlib/#plotting-a-horizontal-and-a-vertical-line)
-- [绘制多条线](https://www.geeksforgeeks.org/plot-multiple-lines-in-matplotlib/#plotting-multiple-lines)
-- [绘制具有不同线条样式的多条线](https://www.geeksforgeeks.org/plot-multiple-lines-in-matplotlib/#plotting-multiple-lines-with-different-line-styles)
 
-### 第4章：从NumPy数组绘制折线图
 
-- [Python3](https://www.geeksforgeeks.org/plot-line-graph-from-numpy-array/#python3)
-- [Python3](https://www.geeksforgeeks.org/plot-line-graph-from-numpy-array/#python3-1)
 
-# 第四部分：条形图
 
-### 第1章：Matplotlib中的条形图
 
-- [创建条形图](https://www.geeksforgeeks.org/bar-plot-in-matplotlib/#creating-a-bar-plot)
-- [多个条形图](https://www.geeksforgeeks.org/bar-plot-in-matplotlib/#multiple-bar-plots)
-- [堆叠条形图](https://www.geeksforgeeks.org/bar-plot-in-matplotlib/#stacked-bar-plot)
 
-### 第2章：在Matplotlib中创建堆叠条形图
 
-### 第3章：Matplotlib中的堆叠百分比条形图
 
-### 第4章：在Matplotlib中绘制背靠背条形图
 
-- [所需步骤](https://www.geeksforgeeks.org/plotting-back-to-back-bar-charts-matplotlib/#steps-needed)
 
-# 第五部分：直方图
 
-### 第1章：在Python中使用Matplotlib绘制直方图
 
-- 创建直方图
-- 直方图自定义
 
-### 第2章：在Matplotlib中创建累积直方图
 
-### 第3章：在Matplotlib中同时绘制两个直方图
 
-- 如何使用Matplotlib绘制直方图
-    - matplotlib.pyplot.hist的语法
 
-### 第4章：在Python的Matplotlib中绘制重叠直方图
 
-### 第5章：Matplotlib直方图中的箱体大小
 
-- 方法1：
-- 方法2：
-- 方法3：
 
-### 第6章：在Python中使用NumPy计算一组数据的直方图
 
-## 第六部分：散点图
 
-### 第1章：Python中的matplotlib.pyplot.scatter()
 
-- matplotlib.pyplot.scatter()
-- Python3
-- Python3
 
-### 第2章：在Matplotlib的散点图中添加图例
 
-- Python3
-- Python3
-- Python3
-- Python3
 
-### 第3章：在Matplotlib中用线连接散点图点
 
-### 第4章：在Matplotlib中创建具有多种颜色的散点图
 
-- 使用参数标记颜色创建散点图
-- 使用颜色映射创建散点图
 
-### 第5章：在Matplotlib中增大散点大小
 
-- 方法
 
-## 第七部分：饼图
 
-### 第1章：在Python中使用Matplotlib绘制饼图
 
-- 创建饼图
-- Python3
-- 自定义饼图
-- Python3
-- Python3
 
-### 第2章：在Matplotlib饼图中为扇形设置边框
 
-### 第3章：在Matplotlib中径向移动饼图扇形
 
-## 第八部分：3D绘图
 
-### 第1章：在Python中使用Matplotlib进行三维绘图
 
-- 使用Matplotlib进行三维绘图的示例
-- 使用Matplotlib绘制三维线图
-- 使用Matplotlib绘制三维散点图
-- 使用Matplotlib库绘制曲面图
-- 使用Matplotlib库绘制线框图
-- 使用Matplotlib库绘制等高线图
-- 在Python中绘制曲面三角剖分
-- 在Python中绘制莫比乌斯带
 
-### 第2章：在Python中使用Matplotlib绘制三维散点图
 
-### 第3章：在Python中使用Matplotlib绘制三维曲面图
 
-- 创建三维曲面图
-- 渐变曲面图
-- 具有二维等高线投影的三维曲面图
 
-### 第4章：在Python中使用Matplotlib绘制三维线框图
 
-### 第5章：在Python中使用Matplotlib绘制三维等高线图
 
-### 第6章：在Python中使用Matplotlib绘制三角曲面图
 
-## 第7章：Python中的曲面图和等高线图
 
-- 曲面图
-    - 创建三维曲面图
-- 等高线图
-    - 创建等高线图
 
-### 第8章：在Python中更改三维图的角度
 
-## 第九部分：处理图像
 
-### 第1章：在Python中使用Matplotlib处理图像
 
-- 在Python中使用Matplotlib处理图像
 
-### 第2章：使用Matplotlib处理PNG图像
 
-## 第十部分：自定义绘图
 
-### 第1章：使用Matplotlib设置绘图样式
 
-### 第2章：在Matplotlib中更改绘图尺寸 – Python
 
-### 第3章：使用Python在Matplotlib中更改图形绘图的透明度
 
-**以下是一些示例，展示了如何使用 *matplotlib* 库更改图形绘图的透明度**
 
-### 第4章：使用Python在Matplotlib中更改图形绘图的颜色
 
-### 第5章：在Matplotlib中更改字体
 
-### 第6章：在Matplotlib中设置绘图背景颜色
 
-**设置绘图的外部和内部颜色**
 
-### 第7章：向Matplotlib添加文本
 
-### 第8章：使用Python更改Matplotlib颜色条尺寸
 
-# 使用Python精通Matplotlib：开发者指南
 
-# 第一部分：简介
 
-## 第1章：Matplotlib环境设置
 
-**Matplotlib** 是一个用于在Python中创建静态、动画和交互式可视化的综合软件包。它真的为你开启了一个充满可能性的全新世界！特别是当它与 [Numpy](https://numpy.org/) 或 [Pandas](https://pandas.pydata.org/) 库结合使用时，可以实现难以想象的功能。这些绘图可能会带来全新的见解。现在，问题出现了，即：如何让它在你的计算机上运行？但一个更基本的问题是，它的先决条件是什么，或者我们称之为软件在你的计算机上运行所需的依赖项？
 
-**依赖项**
 
-- [Python](https://www.python.org/) (>= 3.6)
-- [FreeType](https://freetype.org/) (>= 2.3)
-- [libpng](http://www.libpng.org/) (>= 1.2)
-- [NumPy](https://numpy.org/) (>= 1.11)
-- [setuptools](https://pypi.org/project/setuptools/)
-- [cycler](https://pypi.org/project/cycler/) (>= 0.10.0)
-- [dateutil](https://pypi.org/project/python-dateutil/) (>= 2.1)
-- [kiwisolver](https://pypi.org/project/kiwisolver/) (>= 1.0.0)
-- [pyparsing](https://pypi.org/project/pyparsing/)
 
-我们已经准备好在我们的系统上安装Matplotlib了！
 
-### 设置
 
-#### 在macOS上
 
-- 使用brew安装libpng和Freetype：
 
-```
 brew install libpng freetype pkg-config
-```
 
-- 如果你使用的是MacPorts，请改为执行以下命令：
 
-```
 port install libpng freetype pkgconfig
-```
 
-- 现在使用以下命令从源代码安装matplotlib：
 
-```
 python -mpip install
-```
 
-#### 在Linux上
 
-在Ubuntu上安装它是最简单的，因为你可以通过简单地使用以下命令来获取所有依赖项：
 
-```
 sudo apt-get build-dep python-matplotlib
-```
 
-## 第2章：Matplotlib简介
 
-Matplotlib是**Python**中一个用于数组二维绘图的惊人可视化库。Matplotlib是一个基于NumPy数组构建的多平台数据可视化库，旨在与更广泛的SciPy生态系统协同工作。它由John Hunter于2002年引入。可视化最大的好处之一是它允许我们以易于理解的视觉形式直观地访问大量数据。Matplotlib包含多种绘图类型，如折线图、条形图、散点图、直方图等。
 
-**安装：** Windows、Linux和macOS发行版都包含matplotlib及其大多数依赖项作为wheel包。运行以下命令安装matplotlib包。但在此之前，请确保系统上已安装Python和PIP：*要安装pip，你可以参考这篇文章：Python PIP* 在检查了系统中的**Python**和PIP后，你需要运行此命令来安装Matplotlib。
 
-```
 python -mpip install -U matplotlib
-```
 
-### 导入matplotlib
 
-成功安装matplotlib后，你可以运行此命令在系统上导入matplotlib。
 
-```
 import matplotlib
-```
 
-#### Matplotlib中的基本绘图
 
-Matplotlib提供了各种各样的绘图。绘图有助于理解趋势和模式，并建立关联。它们通常是用于推理定量信息的工具。这里介绍了一些示例绘图。
 
-#### 使用Matplotlib绘制折线图
 
-通过导入matplotlib模块，定义绘图的x和y值，使用plot()函数绘制数据，并使用show()函数显示绘图。plot()函数通过连接由x和y值定义的点来创建折线图。
 
-- Python3
 
-```python
 # 导入matplotlib模块
-
 from matplotlib import pyplot as plt
-
 # x轴值
-
 x = [5, 2, 9, 4, 7]
-
 # y轴值
-
 y = [10, 5, 8, 4, 2]
-
 # 绘图函数
-
 plt.plot(x,y)
-
 # 显示绘图的函数
-
 plt.show()
-```
 
-**输出：**
 
-![Matplotlib中的绘图](img/7a071099960b474dd80e469df5768915_12_0.png)
 
-#### 使用Matplotlib绘制条形图
 
-通过在Python中使用matplotlib库，我们可以访问该库提供的用于绘图的函数和类。定义了两个列表x和y。此函数通过接受x轴和y轴值作为参数来创建条形图，并基于这些值生成条形图。
 
-- Python3
 
-```python
 # 导入matplotlib模块
-from matplotlib import pyplot as plt
 
-# x轴值
 x = [5, 2, 9, 4, 7]
-
 # y轴值
-y = [10, 5, 8, 4, 2]
 
-# 绘制条形图的函数
 plt.bar(x,y)
-
 # 显示绘图的函数
-plt.show()
 ```
-
 **输出：**
-
 ![条形图](img/7a071099960b474dd80e469df5768915_14_0.png)
-
 #### 使用Matplotlib绘制直方图
-
 通过使用matplotlib模块定义直方图绘图的y轴值。使用hist()函数绘制直方图，并使用show()函数显示绘图。hist()函数基于y轴列表中的值创建直方图。
-
 - Python3
-
 ```python
-# 导入matplotlib模块
 
-from matplotlib import pyplot as plt
 
-# y轴值
 
-y = [10, 5, 8, 4, 2]
 
-# 绘制直方图的函数
 
-plt.hist(y)
 
-# 显示绘图的函数
 
-plt.show()
 ```
-
 **输出：**
-
 ![直方图](img/7a071099960b474dd80e469df5768915_15_0.png)
-
 #### 使用Matplotlib绘制散点图
-
 通过导入matplotlib模块，定义散点图的x和y值，使用scatter()函数绘制数据，并使用show()函数显示绘图。scatter()函数通过绘制由x和y值定义的单个数据点来创建散点图。
-
 - Python3
-
 ```python
-# 导入matplotlib模块
 
-from matplotlib import pyplot as plt
 
-# x轴值
 
-x = [5, 2, 9, 4, 7]
 
-# y轴值
 
-y = [10, 5, 8, 4, 2]
 
-# 绘制散点图的函数
 
-plt.scatter(x, y)
 
-# 显示绘图的函数
 
-plt.show()
 ```
-
 **输出：**
-
 ![散点图](img/7a071099960b474dd80e469df5768915_17_0.png)
-
 我们也可以通过提供标记样式为'o'来使用 **plot()** 方法绘制散点图。
-
 - Python3
-
 ```python
-# 导入matplotlib模块
 
-from matplotlib import pyplot as plt
 
-# x轴值
 
-x = [5, 2, 9, 4, 7]
 
-# y轴值
 
-y = [10, 5, 8, 4, 2]
 
-# 使用plot()方法绘制散点图的函数
 
-plt.plot(x,y,'o')
 
-# 显示绘图的函数
 
-plt.show()
 ```
-
 **输出：**
-
 ![使用plot()绘制的散点图](img/7a071099960b474dd80e469df5768915_18_0.png)
-
 ## 第3章：Python Matplotlib – 概述
-
 它是一个非常强大的绘图库，对使用Python和NumPy的人员非常有用。为了进行统计推断，可视化我们的数据变得非常必要，而Matplotlib正是可以为此目的提供极大帮助的工具。它提供了类似MATLAB的接口，唯一的区别是它使用Python并且是开源的。
-
 ### 安装
-
 在你的电脑上安装Matplotlib非常容易，你只需打开命令提示符并输入以下命令：
-
 ```
-python -m pip install -U matplotlib
 ```
-
 假设你使用的是最新版本的Python，即Python 3。如果你希望涉足机器学习领域，建议下载Anaconda包发行版，它预装了许多库，如Matplotlib、Numpy、Pandas、Scikit-learn，最重要的是Jupyter Notebook。
-
 ### 基础知识
-
 在进一步学习之前，让我们先明确基础知识：
-
 - **图形（Figure）** – 这是一个包含一个或多个坐标轴（axes）或绘图的完整图形。
-- **坐标轴（Axes）** – 一个图形通常包含多个坐标轴（绘图），在三维结构或对象的情况下可能包含两个或三个。每个坐标轴都有一个标题、一个X轴标签和一个Y轴标签。
 
-### 坐标轴与艺术家
 
-- **坐标轴-** 负责生成图形的边界范围。
 - **艺术家-** 它们大多与坐标轴绑定，我们在图形上看到的所有内容，如文本对象、线对象、集合对象等，都属于艺术家。
-
 现在我们已经了解了基础知识，让我们来绘制一个简单的图形：
-
 ### 绘制简单图形
-
 ```python
-import matplotlib.pyplot as plt
 import numpy as np
-```
 
-```python
 plt.plot([10,20,9,16],[23,45,56,100])
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_20_0.png)
-
 这里，我们传入两个数组作为输入，并使用 `show()` 来获取所需的图形。从图中可以看到，第一个数组出现在给定图形的 x 轴上，第二个数组出现在 y 轴上。现在让我们为图形添加标题。
-
 ```python
-plt.plot([10,20,9,16],[23,45,56,100])
 plt.title("first plot")
-plt.xlabel("x axis")
 plt.ylabel("y axis")
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_21_0.png)
-
 ### 绘制多组数据
-
 我们也可以通过在 `plot` 中传入多组 X 和 Y 轴参数来绘制多组数据。
-
 ```python
-x = np.arange(1,5)
 y= x**5
-plt.plot([10,20,30,40],[100,200,300,400],'go',x,y,'r^')
 plt.title("first plot")
-plt.xlabel("x axis")
 plt.ylabel("y axis")
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_22_0.png)
-
 ### 使用关键字字符串绘图
-
 有时我们的数据格式允许我们通过字符串访问特定变量，因此 Matplotlib 通过 `data` 关键字参数提供了这样的对象。利用这些，你可以使用与给定变量对应的字符串来生成图形。
-
 ```python
-data = {'a': np.arange(50),
         'c': np.random.randint(0, 50, 50),
-        'd': np.random.randn(50)}
 data['b'] = data['a'] + 10 * np.random.randn(50)
-data['d'] = np.abs(data['d']) * 100
 
-plt.scatter('a', 'b', c='c', s='d', data=data)
 plt.xlabel('entry a')
-plt.ylabel('entry b')
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_23_0.png)
 
-### 处理文本
 
-Matplotlib 有一个 `text()` 命令，可用于在任意位置添加文本，而 `label()` 和 `title()` 则用于在预定义位置添加文本。
 
-```python
 mu, sigma = 100, 15
-x = mu + sigma * np.random.randn(10000)
 
-#### 绘制数据的直方图
 n, bins, patches = plt.hist(x, 50, density=1, facecolor='r', alpha=0.75)
-
 plt.xlabel('Intellectual')
-plt.ylabel('Probability')
 plt.title('Histogram Of IQ')
-plt.text(60, .025, r'$\mu=100,\ \sigma=15$')
 plt.axis([40, 160, 0, 0.03])
-plt.grid(True)
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_24_0.png)
 
-#### 绘制条形图
 
-既然我们已经学习了如何使用文本以及如何绘制直方图，那么让我们继续学习如何绘制条形图。众所周知，条形图是最常见的图表类型，因此 Matplotlib 提供了一个 `bar()` 函数来制作条形图，该函数可以接受我们指定的所需参数。
 
-```python
 import matplotlib.pyplot as plt
-fig = plt.figure()
 ax = fig.add_axes([0,0,1,1])
-langs = ['C', 'C++', 'Java', 'Python', 'PHP']
 students = [23,17,35,29,12]
-ax.bar(langs,students)
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_25_0.png)
 
-#### 绘制饼图
 
-我们也可以简单地使用 `pie()` 命令并传入所需参数来绘制饼图。
 
-```python
 from matplotlib import pyplot as plt
-import numpy as np
 fig = plt.figure()
-ax = fig.add_axes([0,0,1,1])
 ax.axis('equal')
-langs = ['C', 'C++', 'Java', 'Python', 'PHP']
 students = [23,17,35,29,12]
-ax.pie(students, labels = langs,autopct='%1.2f%%')
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_26_0.png)
 
-#### 散点图与三维绘图
 
-这是最基本且应用最广泛的图表，尤其在解决回归问题时非常有用。假设我们要用两种不同的颜色（我们总是使用不同的颜色，因为这样图形更容易可视化）绘制男女生分数范围与分数的散点图。
 
-```python
 import matplotlib.pyplot as plt
-girls_grades = [89, 90, 70, 89, 100, 80, 90, 100, 80, 34]
 boys_grades = [30, 29, 49, 48, 100, 48, 38, 45, 20, 30]
-grades_range = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 fig=plt.figure()
-ax=fig.add_axes([0,0,1,1])
 ax.scatter(grades_range, girls_grades, color='r')
-ax.scatter(grades_range, boys_grades, color='b')
 ax.set_xlabel('Grades Range')
-ax.set_ylabel('Grades Scored')
 ax.set_title('scatter plot')
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_27_0.png)
-
 我们也可以在三维视图中查看上述散点图，但为此，我们需要导入另一个名为 `mplot3d` 的模块。导入模块后，我们需要通过向 `axes()` 传递关键字 `projection = '3d'` 来创建三维坐标轴。创建对象后，我们传入男女生分数和分数范围作为参数。
-
 ```python
-from mpl_toolkits import mplot3d
 ```
-
 ```python
-ax= plt.axes(projection='3d')
 ax.scatter3D(girls_grades,boys_grades)
-ax.set_xlabel("girls_grades")
 ax.set_ylabel("boys_grades")
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_28_0.png)
-
 ## 第四章：在 Jupyter Notebook 中使用 Matplotlib
-
 **Jupyter Notebook** 是一个开源的 Web 应用程序，允许你创建和共享包含实时代码、方程、可视化和叙述性文本的文档。其用途包括数据清洗与转换、数值模拟、统计建模、数据可视化、机器学习等等。**注意：** 更多信息，请参阅《如何使用 Jupyter Notebook – 终极指南》。
-
 **Matplotlib** 是用于数据可视化最流行的 Python 包之一。它是一个跨平台的库，用于从数组中的数据绘制二维图形。要开始使用，你只需进行必要的导入，准备一些数据，然后就可以在 **plot()** 函数的帮助下开始绘图。完成后，记得使用 **show()** 函数显示你的图形。Matplotlib 是用 Python 编写的，并利用了 Python 的数值数学扩展 **NumPy**。它包含多种图形，例如：
-
 - 折线图
-- 条形图
 - 散点图
-- 直方图
 - 以及更多
-
 ### 安装
-
 - **使用 pip 安装 Matplotlib：** Matplotlib 也可以使用 Python 包管理器 pip 进行安装。要使用 pip 安装 Matplotlib，请打开终端窗口并输入：
-
 ```bash
-pip install matplotlib
 ```
-
 - **使用 Anaconda Prompt 安装 Matplotlib：** Matplotlib 可以使用 Anaconda Prompt 进行安装。如果你的机器上有 Anaconda Prompt，通常可以在 Windows 开始菜单中找到。要安装 Matplotlib，请打开 Anaconda Prompt 并输入：
-
 ```bash
-conda install matplotlib
 ```
-
 ```
-pip install matplotlib
 Requirement already satisfied: matplotlib in c:\users\shard\anaconda3\lib\site-packages (3.0.3)
-Requirement already satisfied: numpy>=1.10.0 in c:\users\shard\anaconda3\lib\site-packages (from matplotlib) (1.16.2)
 Requirement already satisfied: cycler>=0.10 in c:\users\shard\anaconda3\lib\site-packages (from matplotlib) (0.10.0)
-Requirement already satisfied: kiwisolver>=1.0.1 in c:\users\shard\anaconda3\lib\site-packages (from matplotlib) (1.0.1)
 Requirement already satisfied: pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1 in c:\users\shard\anaconda3\lib\site-packages (from matplotlib) (2.3.1)
-Requirement already satisfied: python-dateutil>=2.1 in c:\users\shard\anaconda3\lib\site-packages (from matplotlib) (2.8.0)
 Requirement already satisfied: six in c:\users\shard\anaconda3\lib\site-packages (from cycler>=0.10->matplotlib) (1.14.0)
-Requirement already satisfied: setuptools in c:\users\shard\anaconda3\lib\site-packages (from kiwisolver>=1.0.1->matplotlib) (46.0.0.post20200309)
 Note: you may need to restart the kernel to use updated packages.
-```
 
-```python
 import matplotlib
-```
 
-### 在 Jupyter Notebook 中使用 Matplotlib
 
-安装完成后。让我们开始在 Jupyter Notebook 中使用 Matplotlib。我们将在 Jupyter Notebook 中使用 Matplotlib 绘制各种图形。
 
-### 折线图
 
-## 第五章：Matplotlib 中的 Pyplot
 
-Python 是使用最广泛的编程语言，而 **Matplotlib** 是一个用于在 Python 中创建静态、动画和交互式可视化的绘图库。Matplotlib 可以在 Python 脚本、Python 和 IPython shell、Web 应用服务器以及各种图形用户界面工具包（如 Tkinter、awxPython 等）中使用。
 
-**注意：** 更多信息，请参阅 Python Matplotlib – 概述
 
-### 安装 Matplotlib
 
-要使用 Pyplot，我们必须首先下载 Matplotlib 模块。为此，请输入以下命令：
 
-```
 pip install matplotlib
-```
 
-### Matplotlib 中的 Pyplot 是什么？
 
-**Pyplot** 是 Matplotlib 的一个模块，它提供了一个类似 MATLAB 的接口。Matplotlib 的设计目标是尽可能像 MATLAB 一样易用，同时能够使用 Python，并且具有免费和开源的优势。每个 pyplot 函数都会对图形进行一些更改：例如，创建图形、在图形中创建绘图区域、在绘图区域中绘制一些线条、用标签装饰绘图等。我们可以使用 Pyplot 绘制的各种图表包括**折线图**、**直方图**、**散点图**、**3D 图**、**图像**、**等高线图**和**极坐标图**。
 
-**语法：**
 
-```
 matplotlib.pyplot.plot(*args, scalex=True, scaley=True, data=None, **kwargs)
-```
 
-**参数：**
 
-此函数接受参数，使我们能够设置坐标轴比例和格式化图形。这些参数如下所述：-
 
-- **plot(x, y)**：使用默认的线条样式和颜色绘制 x 和 y。
 - **plot.axis([xmin, xmax, ymin, ymax])**：将 x 轴和 y 轴的比例从最小值缩放到最大值。
-- **plot.(x, y, color='green', marker='o', linestyle='dashed', linewidth=2, markersize=12)**：使用大小为 12 的圆形标记和绿色、宽度为 2 的虚线样式标记 x 和 y 坐标。
 - **plot.xlabel('X-axis')**：为 x 轴命名。
-- **plot.ylabel('Y-axis')**：为 y 轴命名。
 - **plot(x, y, label = 'Sample line ')**：绘制的示例线将显示为图例。
-
 ### 在 Matplotlib 中绘图
-
 我们将导入 matplotlib 库，然后绘制一些示例数据点。
-
 - Python3
-
 ```
-# Python program to show plot function
 
-import matplotlib.pyplot as plt
 
-plt.plot([1, 2, 3, 4], [1, 4, 9, 16])
 plt.axis([0, 6, 0, 20])
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_42_0.png)
-
 plot 函数在具有指定比例的线性图中标记 x 坐标 (1, 2, 3, 4) 和 y 坐标 (1, 4, 9, 16)。
-
 ### Pyplot 示例
-
 为了举例说明，我们将使用印度和孟加拉国的电力消耗数据集。这里，我们使用 Google Public Data 作为数据源。
-我们将绘制印度和孟加拉国以年份为 X 轴的千瓦时电力消耗图。
 
-#### 示例 1：使用 matplotlib.pyplot 的线性图
 
-- Python3
 
-```
 # Python Program to illustrate Linear Plotting
-
 import matplotlib.pyplot as plt
-
 # year contains the x-axis values
-# and e-india & e-bangladesh
 # are the y-axis values for plotting
-
 year = [1972, 1982, 1992, 2002, 2012]
-
 e_india = [100.6, 158.61, 305.54, 394.96, 724.79]
-
 e_bangladesh = [10.5, 25.21, 58.65, 119.27, 274.87]
-
 # plotting of x-axis(year) and
-# y-axis(power consumption)
 # with different colored labels of two countries
-
 plt.plot(year, e_india, color ='orange',
-         label ='India')
 
-plt.plot(year, e_bangladesh, color ='g',
          label ='Bangladesh')
-
 # naming of x-axis and y-axis
-plt.xlabel('Years')
 plt.ylabel('Power consumption in kWh')
-
 # naming the title of the plot
-plt.title('Electricity consumption per capita\nof India and Bangladesh')
 
-plt.legend()
 plt.show()
-```
 
-# 输出：
 
-![](img/7a071099960b474dd80e469df5768915_45_0.png)
 
-折线图
 
-#### 示例 2：带线条格式化的线性图
 
-在这个例子中，我们将绘制相同的图表，但对绘制的线条进行一些变化。我们可以使用虚线或带标记的线。
 
-- Python3
 
-```
 # Python Program to illustrate Linear Plotting
-
 import matplotlib.pyplot as plt
-
 year = [1972, 1982, 1992, 2002, 2012]
-
 e_india = [100.6, 158.61, 305.54,
-           394.96, 724.79]
 
-e_bangladesh = [10.5, 25.21, 58.65,
                 119.27, 274.87]
-
 # formatting of line style and
-# plotting of co-ordinates
 plt.plot(year, e_india, color ='orange',
-         marker ='o', markersize = 12,
          label ='India')
-
 plt.plot(year, e_bangladesh, color ='g',
-         linestyle ='dashed', linewidth = 2,
          label ='Bangladesh')
-
 plt.xlabel('Years')
-plt.ylabel('Power consumption in kWh')
 
-plt.title('Electricity consumption per \ncapita of India and Bangladesh')
 plt.legend()
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_47_0.png)
-
 ## 第六章：Matplotlib – Axes 类
-
 Matplotlib 是用于数据可视化的 Python 包之一。你可以使用 NumPy 库将数据转换为数组，它是 Python 的数值数学扩展。Matplotlib 库用于从数组中的数据创建 2D 图。
-
 ### Axes 类
-
 Axes 是创建子图最基本、最灵活的单元。Axes 允许将绘图放置在图形中的任何位置。一个给定的图形可以包含多个 axes，但一个给定的 axes 对象只能在一个图形中。Axes 包含两个轴对象（2D 情况下），以及三个轴对象（3D 情况下）。让我们看看这个类的一些基本函数。
-
 ### axes() 函数
-
 axes() 函数创建一个 axes 对象，其参数是一个包含 4 个元素的列表 [left, bottom, width, height]。现在让我们简要了解一下 axes() 函数。
-
 语法：
-
 ```
-axes([left, bottom, width, height])
 ```
-
 示例：
-
 ```
-import matplotlib.pyplot as plt
 ```
-
 ## 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_49_0.png)
-
 在 `axes([0.1, 0.1, 0.8, 0.8])` 中，第一个 '0.1' 表示左侧坐标轴与图形窗口边界的距离是图形窗口总宽度的 10%。第二个 '0.1' 表示底部坐标轴与图形窗口边界的距离是图形窗口总高度的 10%。第一个 '0.8' 表示坐标轴从左到右的宽度是 80%，后一个 '0.8' 表示坐标轴从底到顶的高度是 80%。
-
 ### add_axes() 函数
-
 或者，你也可以通过调用 `add_axes()` 方法将坐标轴对象添加到图形中。它返回坐标轴对象，并在位置 [left, bottom, width, height] 添加坐标轴，其中所有量都是图形宽度和高度的分数。
-
 #### 语法：
-
 add_axes([left, bottom, width, height])
-
 #### 示例：
-
 ```python
-import matplotlib.pyplot as plt
 
-fig = plt.figure()
 
-#[left, bottom, width, height]
 ax = fig.add_axes([0, 0, 1, 1])
-```
 
-## 输出：
 
-![](img/7a071099960b474dd80e469df5768915_51_0.png)
 
-### ax.legend() 函数
 
-通过调用坐标轴类的 **legend()** 函数，可以为绘图图形添加图例。它包含三个参数。
 
-**语法：**
 ax.legend(handles, labels, loc)
-其中 *labels* 指的是字符串序列，*handles* 是 Line2D 或 Patch 实例的序列，*loc* 可以是字符串或整数，用于指定图例的位置。
 
-**示例：**
 
-```python
 import matplotlib.pyplot as plt
-
 fig = plt.figure()
-
 #[left, bottom, width, height]
-ax = plt.axes([0.1, 0.1, 0.8, 0.8])
 
-ax.legend(labels = ('label1', 'label2'),
           loc = 'upper left')
-```
 
-## 输出：
 
-![](img/7a071099960b474dd80e469df5768915_52_0.png)
 
-### ax.plot() 函数
 
-坐标轴类的 plot() 函数将一个数组的值相对于另一个数组的值绘制为线或标记。
 **语法：** `plt.plot(X, Y, 'CLM')`
-**参数：**
 *X* 是 x 轴。
-*Y* 是 y 轴。
 *'CLM'* 代表颜色、线型和标记。
-
 **注意：** 线可以有不同的样式，例如点线 (':')、虚线 ('--')、实线 ('-') 等等。
-
 #### 标记代码
-
 | 字符 | 描述 |
-| :--- | :--- |
 | '.' | 点标记 |
-| 'o' | 圆形标记 |
 | '+' | 加号标记 |
-| 's' | 方形标记 |
 | 'D' | 菱形标记 |
-| 'H' | 六边形标记 |
 
-**示例：** 以下示例显示了 **正弦** 和 **余弦** 函数的图形。
 
-```python
 import matplotlib.pyplot as plt
-import numpy as np
 
-X = np.linspace(-np.pi, np.pi, 15)
 C = np.cos(X)
-S = np.sin(X)
 
-# [left, bottom, width, height]
 ax = plt.axes([0.1, 0.1, 0.8, 0.8])
-
 # 'bs:' 表示蓝色、方形标记和点线。
-ax1 = ax.plot(X, C, 'bs:')
 
-#'ro-' 表示红色、圆形标记和实线。
 ax2 = ax.plot(X, S, 'ro-')
-
 ax.legend(labels = ('Cosine Function',
-                    'Sine Function'),
           loc = 'upper left')
-
 ax.set_title("Trigonometric Functions")
-
 plt.show()
-```
 
-## 输出：
 
-### 三角函数
 
-![](img/7a071099960b474dd80e469df5768915_55_0.png)
 
-# 第二部分：多图绘制
 
-## 第一章：在 Python 中使用 Matplotlib 绘制多子图
 
-**Matplotlib** 是一个 Python 库，可用于绘制图形和图表。绘制多图或多子图通常用于比较两条曲线或显示多个图中的渐进变化，这可以通过子图来实现。子图是在同一图形中绘制多个图形/图表/绘图时需要理解的最重要和最基本的概念之一，本教程将向你展示如何操作。
 **subplot()** 函数可以在 matplotlib 的 pyplot 模块中找到，该模块为 Python 中的绘图提供了类似 MATLAB 的框架。该函数的原型如下所示：
-matplotlib.pyplot.subplot(nrows, ncols, index)
 
-也可以提供某些关键字参数。
 
-### 堆叠图
 首先，让我们尝试通过将一个图堆叠在另一个图之上来绘制一系列图（这里是 3 个）。由于我们是将它们堆叠起来，因此改变的是行数 (nrows)，这意味着 ncols 保持为 1。每个子图由 index 参数标识。
-
 ### Python3
-
 ```python
-import matplotlib.pyplot as plt
 import numpy as np
-
 x = np.arange(0, 10, 0.01)
-
 # 注意 nrows = 图像数量
-plt.subplot(3, 1, 1)
 plt.plot(x, np.sin(x))
-
 # ncols 保持为 1
-plt.subplot(3, 1, 2)
 plt.plot(x, np.cos(x))
-
 # 每个图像都有一个唯一的索引
-plt.subplot(3, 1, 3)
 plt.plot(x, x)
-
 plt.show()
-```
 
-## 输出：
 
-![](img/7a071099960b474dd80e469df5768915_59_0.png)
 
-### 网格图
 
-接下来，我们将尝试将一些图形绘制为网格，即具有多列的多图。在这里，我们将创建一个包含 4 个图的多图，将其设为 2×2 网格，这意味着 nrows=2 且 ncols=2，每个图像再次通过 index 标识，顺序为**行优先**。
 
-### Python3
 
-```python
 import matplotlib.pyplot as plt
-import numpy as np
 
-x = np.arange(0, 10, 0.01)
 
-plt.subplot(2, 2, 1)
 plt.plot(x, np.sin(x))
-
 plt.subplot(2, 2, 2)
-plt.plot(x, np.cos(x))
 
-plt.subplot(2, 2, 3)
 plt.plot(x, x)
-
 plt.subplot(2, 2, 4)
-plt.plot(x, 5-x)
 
-plt.show()
 ```
-
 ## 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_60_0.png)
-
 如果我们想创建一个多图，其中一个图**重叠**在另一个图上，有点像我们最小化 YouTube 视频时，它仍在右下角的小窗口中运行，那么 add_subplot() 函数可以实现这一点。
-
 ### Python3
-
 ```python
-import matplotlib.pyplot as plt
 import numpy as np
-
 fig = plt.figure()
-x = np.arange(0, 10, 0.01)
 
-plt.plot(x, x-5)
 plt.title("Not so Tiny")
-
 fig.add_subplot(2, 2, 4)
-plt.plot(x, 5-x)
 plt.title("Tiny Plot")
-
 plt.show()
-```
 
-## 输出：
 
-![](img/7a071099960b474dd80e469df5768915_62_0.png)
 
-哦，还有，对于我们实现的所有子图函数，如果 nrows、ncols 和 index 小于 10，除了以 (nrows, ncols, index) 格式提供参数外，还可以以 (nrows*100+ncols*10+index) 的三位数格式传递，输出结果将保持不变。我们何不用网格图来试试呢？
 
-### Python3
 
-```python
 import matplotlib.pyplot as plt
-import numpy as np
 
-x = np.arange(0, 10, 0.01)
 
-plt.subplot(221)
 plt.plot(x, np.sin(x))
-
 plt.subplot(222)
-plt.plot(x, np.cos(x))
 
-plt.subplot(223)
 plt.plot(x, x)
-
 plt.subplot(224)
-plt.plot(x, 5-x)
 
-plt.show()
 ```
-
 ## 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_63_0.png)
-
 即使我们使用三位数格式传递参数，输出结果仍然保持不变。
-
 ## 第二章：在 Python 的 Matplotlib 中创建多个子图
-
 要创建多个子图，请使用 [matplotlib.pyplot.subplots](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) 方法，该方法**返回图形以及坐标轴对象或坐标轴对象数组**。subplots() 方法的 **nrows、ncols** 属性确定子图网格的行数和列数。默认情况下，它返回一个包含单个绘图的图形。对于每个坐标轴对象（即绘图），我们可以设置标题（通过 **set_title()** 设置）、x 标签（通过 **set_xlabel()** 设置）和 y 标签（通过 **set_ylabel()** 设置）。
-
 让我们看看这是如何工作的
-
 1. 当我们仅在一个方向上调用 subplots() 方法时，它返回一个坐标轴对象的一维数组，即子图。
-2. 我们可以像访问数组元素一样使用索引来访问这些坐标轴对象。要创建特定的子图，请在坐标轴的相应索引上调用 matplotlib.pyplot.plot()。请参考下图以更好地理解
 
-![](img/7a071099960b474dd80e469df5768915_64_0.png)
 
-### 示例 1：子图的一维数组
 
-- Python3
 
-```python
 # 导入库
-import matplotlib.pyplot as plt
 
-# 要显示的一些数据
 x = [1, 2, 3]
-y = [0, 1, 0]
 z = [1, 0, 1]
-
 # 创建 2 个子图
-fig, ax = plt.subplots(2)
 
-# 通过返回的数组访问每个坐标轴对象以绘制数据
 ax[0].plot(x, y)
-ax[1].plot(x, z)
 ```
-
 ## 输出：
-
 ### 示例2：在两个方向上堆叠会返回一个包含坐标轴对象的二维数组。
-
 - Python3
-
 ```python
-# 导入库
 
-import matplotlib.pyplot as plt
 
-import numpy as np
 
-# 用于绘图的数据
 x = np.arange(0.0, 2.0, 0.01)
-y = 1 + np.sin(2 * np.pi * x)
 
-# 创建6个子图并立即解包输出数组
 fig, ((ax1, ax2), (ax3, ax4), (ax5, ax6)) = plt.subplots(3, 2)
-ax1.plot(x, y, color="orange")
 ax2.plot(x, y, color="green")
-ax3.plot(x, y, color="blue")
 ax4.plot(x, y, color="magenta")
-ax5.plot(x, y, color="black")
 ax6.plot(x, y, color="red")
-```
 
-## 第三章：在Matplotlib中为子图添加标题
 
-在本文中，我们将了解如何在Matplotlib中为子图添加标题？让我们讨论一些概念：
 
-- **Matplotlib：** Matplotlib是Python中一个强大的可视化库，用于绘制数组的二维图形。Matplotlib是一个基于NumPy数组构建的多平台数据可视化库，旨在与更广泛的SciPy生态系统协同工作。它由John Hunter于2002年引入。
 - **子图：** matplotlib库pyplot模块中的`subplots()`函数用于创建一个图形和一组子图。当我们想在同一图形中显示两个或更多图形时，就需要子图。
-- **图形标题：** matplotlib模块中的`title()`方法用于指定所描绘可视化的标题，并使用各种属性显示标题。
 
-### 所需步骤
 
-- 导入库
 - 创建/加载数据
-- 创建子图
 - 绘制子图
-- 为子图设置标题。
 
-### 示例1：（使用`set_title()`方法）
 
-我们使用`matplotlib.axes._axes.Axes.set_title(label)`方法为当前子图坐标轴设置标题（字符串标签）。
 
-- Python3
 
-```python
 # 导入包
-
 import numpy as np
-
 import matplotlib.pyplot as plt
-
 # 创建数据
-x = np.array([1, 2, 3, 4, 5])
 
-# 创建子图
 fig, ax = plt.subplots(2, 2)
-
 # 设置子图数据并绘图
-ax[0, 0].plot(x, x)
 ax[0, 1].plot(x, x*2)
-ax[1, 0].plot(x, x*x)
 ax[1, 1].plot(x, x*x*x)
-
 # 为子图设置标题
-ax[0, 0].set_title("线性")
 ax[0, 1].set_title("双倍")
-ax[1, 0].set_title("平方")
 ax[1, 1].set_title("立方")
-
 # 设置间距
-fig.tight_layout()
 plt.show()
-```
 
-### 示例2：（使用`title.set_text()`方法）
 
-我们也可以使用`title.set_text()`方法为Matplotlib中的子图添加标题，其方式与`set_title()`方法类似。
 
-- Python3
 
-```python
 # 导入包
-
 import numpy as np
-
 import matplotlib.pyplot as plt
-
 # 创建数据
-x = np.array([1, 2, 3, 4, 5])
 
-# 创建子图
 fig, ax = plt.subplots(2, 2)
-
 # 设置子图数据并绘图
-ax[0, 0].plot(x, x)
 ax[0, 1].plot(x, x*2)
-ax[1, 0].plot(x, x*x)
 ax[1, 1].plot(x, x*x*x)
-
 # 为子图设置标题
-ax[0, 0].title.set_text("线性")
 ax[0, 1].title.set_text("双倍")
-ax[1, 0].title.set_text("平方")
 ax[1, 1].title.set_text("立方")
-
 # 设置间距
-fig.tight_layout()
 plt.show()
-```
 
-### 示例3：（使用`plt.gca().set_title()`方法）
 
-如果你在交互式绘图中使用类似Matlab的风格，那么你可以使用`plt.gca()`获取子图当前坐标轴的引用，并结合`set_title()`方法为Matplotlib中的子图设置标题。
 
-- Python3
 
-```python
 # 导入包
-
 import numpy as np
-
 import matplotlib.pyplot as plt
-
 # 创建数据
-x = np.array([1, 2, 3, 4, 5])
 
-# 创建子图
 fig, ax = plt.subplots(2, 2)
-
 # 设置子图数据并绘图
-title = ["线性", "双倍", "平方", "立方"]
 y = [x, x*2, x*x, x*x*x]
-
 for i in range(4):
-    # 子图
     plt.subplot(2, 2, i+1)
-    # 绘图 (x,y)
     plt.plot(x, y[i])
-    # 为子图设置标题
     plt.gca().set_title(title[i])
-
 # 设置间距
-fig.tight_layout()
 plt.show()
-```
 
-### 示例4：（使用`plt.gca().title.set_text()`方法）
 
-如果你在交互式绘图中使用类似Matlab的风格，那么你可以使用`plt.gca()`获取子图当前坐标轴的引用，并结合`title.set_text()`方法为Matplotlib中的子图设置标题。
 
-- Python3
 
-```python
 # 导入包
-
 import numpy as np
-
 import matplotlib.pyplot as plt
-
 # 创建数据
-x = np.array([1, 2, 3, 4, 5])
 
-# 创建子图
 fig, ax = plt.subplots(2, 2)
-
 # 设置子图数据并绘图
-title = ["线性", "双倍", "平方", "立方"]
 y = [x, x*2, x*x, x*x*x]
-
 for i in range(4):
-    # 子图
     plt.subplot(2, 2, i+1)
-    # 绘图 (x,y)
     plt.plot(x, y[i])
-    # 为子图设置标题
     plt.gca().title.set_text(title[i])
-
 # 设置间距
-fig.tight_layout()
 plt.show()
-```
 
-## 第四章：在Matplotlib中为所有子图设置一个主标题
 
-Matplotlib库中的标题描述了绘制图形的主要主题。使用`title()`方法可以轻松地为单个图形设置标题。通过此函数只能设置各个图形的标题，而不能为所有子图设置一个统一的标题。因此，要为所有子图设置一个主标题，需要使用`suptitle()`方法。
 
-**语法：** `suptitle(self, t, **kwargs)`
 
-**参数：** 此方法接受以下参数，下面将进行讨论：
 
-- t：此参数是标题文本。
 - x：此参数是文本在图形坐标中的x位置。
-- y：此参数是文本在图形坐标中的y位置。
 - horizontalalignment, ha：此参数是文本相对于(x, y)的水平对齐方式。
-- verticalalignment, va：此参数是文本相对于(x, y)的垂直对齐方式。
 - fontsize, size：此参数是文本的字体大小。
-- fontweight, weight：此参数是文本的字体粗细。
 
-**返回值：** 此方法返回标题的Text实例。
 
-### 为所有子图设置一个统一标题
 
-#### 示例1：
 
-在此示例中，我们将导入所需的库并创建一个2*2的图形。我们使用`random.randint`创建随机数据来绘制图形，然后为所有子图设置一个统一的标题。
 
-### Python3
 
-```python
 # 导入包
-
 import matplotlib.pyplot as plt
-
 import numpy as np
-
 # 创建子图对象
-fig, ax = plt.subplots(2, 2)
 
-# 绘制图形
 ax[0][0].plot(np.random.randint(0, 5, 5), np.random.randint(0, 5, 5))
-ax[0][1].plot(np.random.randint(0, 5, 5), np.random.randint(0, 5, 5))
 ax[1][0].plot(np.random.randint(0, 5, 5), np.random.randint(0, 5, 5))
-ax[1][1].plot(np.random.randint(0, 5, 5), np.random.randint(0, 5, 5))
 
-fig.suptitle(' 为所有子图设置一个主标题 ', fontsize=30)
 
-plt.show()
 ```
-
 #### 示例2：
-
 在此示例中，我们创建数据来绘制图形并使用标记。
-
 ### Python3
-
 ```python
-import matplotlib.pyplot as plt
 
-import numpy as np
 
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5))
 
-x1 = [1, 2, 3, 4, 5, 6]
 y1 = [45, 34, 30, 45, 50, 38]
-y2 = [36, 28, 30, 40, 38, 48]
 labels = ["学生1", "学生2"]
-
 # 为子图添加标题
-fig.suptitle(' 学生在不同科目的成绩 ', fontsize=30)
 
-# 创建子图。
 l1 = ax1.plot(x1, y1, 'o-', color='g')
-l2 = ax2.plot(x1, y2, 'o-')
 
-fig.legend([l1, l2], labels=labels,
            loc="upper right")
-plt.subplots_adjust(right=0.9)
 
-plt.show()
 ```
-
 ## 第五章：在Matplotlib中创建不同大小的子图
-
 在本文中，我们将学习使用Matplotlib创建不同大小子图的不同方法。它提供了3种不同的方法，我们可以用它们来创建不同大小的子图。
-
 **可用于创建子图的方法：**
-
 - Gridspec
-- gridspec_kw
 - subplot2grid
-
 ### 使用Gridspec在Matplotlib中创建不同大小的子图
-
 来自gridspec模块的`GridSpec`用于调整子图网格的几何结构。我们可以使用不同的参数来调整形状、大小以及列数和行数。
-
 `gridspec.GridSpec(ncols=2, nrows=2, width_ratios=[2, 1], wspace=0.5, hspace=0.5, height_ratios=[1,2])`
-
 - Python3
-
 ```python
-# 导入所需库
 
-import matplotlib.pyplot as plt
 
-from matplotlib import gridspec
 ```
-
 import numpy as np
-
 # 创建一个图形
-fig = plt.figure()
 
-# 要更改子图的大小
 # 将每个子图的高度设置为8
-fig.set_figheight(8)
 
-# 将每个子图的宽度设置为8
 fig.set_figwidth(8)
-
 # 为不同的子图创建网格
-spec = gridspec.GridSpec(ncols=2, nrows=2,
                         width_ratios=[2, 1], wspace=0.5,
-                        hspace=0.5, height_ratios=[1, 2])
 
-# 初始化x、y轴的值
 x = np.arange(0, 10, 0.1)
-y = np.cos(x)
 
-# ax0将占据我们为子图创建的网格（几何布局）中的第0个位置，
 # 因为我们定义的位置是"spec[0]"
-ax0 = fig.add_subplot(spec[0])
 ax0.plot(x, y)
-
 # ax1将占据我们为子图创建的网格（几何布局）中的第0个位置，
-# 因为我们定义的位置是"spec[1]"
 ax1 = fig.add_subplot(spec[1])
-ax1.plot(x, y)
 
-# ax2将占据我们为子图创建的网格（几何布局）中的第0个位置，
 # 因为我们定义的位置是"spec[2]"
-ax2 = fig.add_subplot(spec[2])
 ax2.plot(x, y)
-
 # ax3将占据我们为子图创建的网格（几何布局）中的第0个位置，
-# 因为我们定义的位置是"spec[3]"
 ax3 = fig.add_subplot(spec[3])
-ax3.plot(x, y)
 
-# 显示绘图
 plt.show()
-
 ![](img/7a071099960b474dd80e469df5768915_85_0.png)
-
 ### 在 Matplotlib gridspec_kw 中创建不同大小的子图
-
 这是 Matplotlib 中 "**plt.subplots()**" 方法内可用的一个字典。通过向该字典传递不同的参数，我们可以调整每个子图的形状和大小。
-
 ```python
-plt.subplots(nrows=2, ncols=2, figsize=(7,7), gridspec_kw={'width_ratios': [3, 3], 'height_ratios': [3, 3], 'wspace': 0.4, 'hspace': 0.4})
 ```
-
 ### 代码：
-
 - Python3
-
 ```python
-# 导入所需的库
 import matplotlib.pyplot as plt
-import numpy as np
 
-# 设置不同的参数来调整每个网格
 fig, ax = plt.subplots(nrows=2, ncols=2, figsize=(7, 7),
-                       gridspec_kw={
                            'width_ratios': [3, 3],
-                           'height_ratios': [3, 3],
                            'wspace': 0.4,
-                           'hspace': 0.4})
 
-# 初始化x、y轴的值
 x = np.arange(0, 10, 0.1)
-y = np.tan(x)
 
-# ax[0][0]将占据我们为子图创建的网格（几何布局）中的第0个位置
 ax[0][0].plot(x, y)
-
 # ax[0][1]将占据我们为子图创建的网格（几何布局）中的第1个位置
-ax[0][1].plot(x, y)
 
-# ax[1][0]将占据我们为子图创建的网格（几何布局）中的第2个位置
 ax[1][0].plot(x, y)
-
 # ax[1][1]将占据我们为子图创建的网格（几何布局）中的第3个位置
-ax[1][1].plot(x, y)
 
-plt.show()
 ```
-
 ### 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_88_0.png)
-
 ![](img/7a071099960b474dd80e469df5768915_88_1.png)
-
 ![](img/7a071099960b474dd80e469df5768915_88_2.png)
-
 ![](img/7a071099960b474dd80e469df5768915_88_3.png)
-
 ### 在 Matplotlib subplot2grid 中创建不同大小的子图
-
 它提供了更大的灵活性，可以在任何位置创建网格。我们可以非常容易地水平和垂直扩展网格。这里的 shape 表示行数和列数，loc 表示网格的几何位置。而 ax1 中的 colspan = 3 意味着这个子图将覆盖该行所有列中的3列。如果我们给出不规则的输入，它会报错，因此我们为 colspan 和 rowspan 给出了合适的值。
-
 ```python
-plt.subplot2grid(shape=(3, 3), loc=(0, 0), colspan=3)
 ```
-
 - Python3
-
 ```python
-# 导入所需的库
 import matplotlib.pyplot as plt
-import numpy as np
 
-# 为子图创建网格
 fig = plt.figure()
-fig.set_figheight(6)
 fig.set_figwidth(6)
-
 ax1 = plt.subplot2grid(shape=(3, 3), loc=(0, 0), colspan=3)
-ax2 = plt.subplot2grid(shape=(3, 3), loc=(1, 0), colspan=1)
 ax3 = plt.subplot2grid(shape=(3, 3), loc=(1, 2), rowspan=2)
-ax4 = plt.subplot2grid((3, 3), (2, 0))
 ax5 = plt.subplot2grid((3, 3), (2, 1), colspan=1)
-
 # 初始化x、y轴的值
-x = np.arange(0, 10, 0.1)
 y = np.cos(x)
-
 # 绘制子图
-ax1.plot(x, y)
 ax1.set_title('ax1')
-ax2.plot(x, y)
 ax2.set_title('ax2')
-ax3.plot(x, y)
 ax3.set_title('ax3')
-ax4.plot(x, y)
 ax4.set_title('ax4')
-ax5.plot(x, y)
 ax5.set_title('ax5')
-
 # 自动调整水平和垂直方向的填充
-plt.tight_layout()
 
-# 显示绘图
 plt.show()
-```
 
-### 输出：
 
-![](img/7a071099960b474dd80e469df5768915_91_0.png)
 
-![](img/7a071099960b474dd80e469df5768915_91_1.png)
 
-![](img/7a071099960b474dd80e469df5768915_91_2.png)
 
-![](img/7a071099960b474dd80e469df5768915_91_3.png)
 
-![](img/7a071099960b474dd80e469df5768915_91_4.png)
 
-## 第6章：在 Python 的 Matplotlib 中设置子图之间的间距
 
-在本文中，我们将了解如何在 Python 的 Matplotlib 中设置子图之间的间距。让我们讨论一些概念：
 
-- **Matplotlib：** Matplotlib 是 Python 中一个令人惊叹的可视化库，用于数组的二维绘图。Matplotlib 是一个基于 NumPy 数组构建的多平台数据可视化库，旨在与更广泛的 SciPy 堆栈协同工作。它由 John Hunter 于 2002 年引入。
 - **子图：** matplotlib 库的 pyplot 模块中的 subplots() 函数用于创建一个图形和一组子图。当我们想在同一图形中显示两个或多个绘图时，就需要子图。
-
 在这里，我们首先将了解为什么需要设置间距。
-
 - Python3
-
 ```python
-# 导入包
 import numpy as np
-import matplotlib.pyplot as plt
 
-# 创建数据
 x=np.array([1, 2, 3, 4, 5])
-
 # 制作子图
-fig, ax = plt.subplots(2, 2)
 
-# 设置子图的数据并绘图
 ax[0, 0].plot(x, x)
-ax[0, 1].plot(x, x*2)
 ax[1, 0].plot(x, x*x)
-ax[1, 1].plot(x, x*x*x)
 plt.show()
-```
 
-### 输出：
 
-![](img/7a071099960b474dd80e469df5768915_93_0.png)
 
-过于拥挤且非常混乱
 
-### 设置子图之间的间距
 
-正如我们所看到的，上面图形的坐标轴值过于拥挤且非常混乱。为了解决这个问题，我们需要设置子图之间的间距。
 
-### 所需步骤
 
-1. 导入库
 2. 创建/加载数据
-3. 制作子图
 4. 绘制子图
-5. 设置子图之间的间距。
 
-#### 使用 tight_layout() 方法设置子图之间的间距
 
-tight_layout() 方法会自动维护子图之间的适当间距。
 
-##### 示例 1：不使用 pad
 
-- Python3
 
-```python
 ### 设置子图之间的间距
-fig.tight_layout()
 plt.show()
-```
 
-#### 输出：
 
-![](img/7a071099960b474dd80e469df5768915_95_0.png)
 
-在 Matplotlib 中设置子图之间的间距
 
-##### 示例 2：使用 pad
 
-- Python3
 
-```python
 # 使用填充
-fig.tight_layout(pad=5.0)
 plt.show()
-```
 
-#### 输出：
 
-![](img/7a071099960b474dd80e469df5768915_96_0.png)
 
-在 Matplotlib 中设置子图之间的间距
 
-#### 使用 subplots_adjust() 方法设置子图之间的间距
 
-我们可以使用 plt.subplots_adjust() 方法来更改 Matplotlib 子图之间的空间。参数 wspace 和 hspace 分别指定了 Matplotlib 子图之间保留的空间。它们分别是轴宽度和高度的分数。而参数 left、right、top 和 bottom 指定了子图位置的四边。它们是图形宽度和高度的分数。
 
-- Python3
 
-```python
 ### 设置子图之间的间距
-plt.subplots_adjust(left=0.1,
                     bottom=0.1,
-                    right=0.9,
                     top=0.9,
-                    wspace=0.4,
                     hspace=0.4)
-plt.show()
 ```
-
 #### 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_97_0.png)
-
 #### 使用 subplots_tool() 方法设置子图之间的间距
-
 此方法会为图形启动一个子图工具窗口。它为用户提供了一种交互式方法，可以在 subplot_tool 中拖动条形来更改子图的布局。
-
 - Python3
-
 ```python
-### 设置子图之间的间距
 plt.subplot_tool()
-plt.show()
 ```
-
 #### 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_99_0.png)
-
 #### 使用 constrained_layout() 设置子图之间的间距
-
 这里我们使用 `constrained_layout=True` 来设置 Matplotlib 中子图之间的间距。
-
 # 第三部分：折线图
-
 ## 第一章：Matplotlib 中的折线图
-
 **Matplotlib** 是 Python 中的一个数据可视化库。[pyplot](https://www.geeksforgeeks.org/pyplot-in-matplotlib/) 是 matplotlib 的一个子库，它是一组用于创建各种图表的函数集合。***折线图*** 用于表示两个数据 X 和 Y 在不同轴上的关系。下面我们来看一些 Python 中折线图的示例：
-
 ### 简单折线图
-
 首先导入用于绘图的 Matplotlib.pyplot 库。同时，根据需要导入 Numpy 库。然后定义数据值 x 和 y。
-
 ```python
-# importing the required libraries
 
-import matplotlib.pyplot as plt
-
-import numpy as np
 
 
 # define data values
-
 x = np.array([1, 2, 3, 4])  # X-axis points
-
 y = x*2  # Y-axis points
-
 plt.plot(x, y)  # Plot the chart
-
 plt.show()  # display
-```
 
-![](img/7a071099960b474dd80e469df5768915_104_0.png)
 
-我们可以从上面的输出图像中看到，x 轴和 y 轴上没有标签。由于标签对于理解图表维度是必要的。在下面的示例中，我们将看到如何在图表中添加标签和标题。
 
-```python
 import matplotlib.pyplot as plt
-
 import numpy as np
 
 
-# Define X and Y variable data
 
-x = np.array([1, 2, 3, 4])
 
-y = x*2
 
-plt.plot(x, y)
 
-plt.xlabel("X-axis")  # add X-axis label
 
-plt.ylabel("Y-axis")  # add Y-axis label
 
-plt.title("Any suitable title")  # add title
-
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_105_0.png)
-
 带有标签和标题的简单折线图
-
 ### 多个图表
-
 我们可以使用 pyplot.figure() 函数在同一个容器中显示多个图表。这将帮助我们比较不同的图表，并控制图表的外观。
-
 ```python
-import matplotlib.pyplot as plt
 
-import numpy as np
 
-x = np.array([1, 2, 3, 4])
-
-y = x*2
 
 
 plt.plot(x, y)
-plt.xlabel("X-axis")
 plt.ylabel("Y-axis")
-plt.title("Any suitable title")
 plt.show() # show first chart
 
-
-# The figure() function helps in creating a
 # new figure that can hold a new chart in it.
-plt.figure()
 
-x1 = [2, 4, 6, 8]
 
-y1 = [3, 5, 7, 9]
 plt.plot(x1, y1, '-.')
 
-
-# Show another chart with '-' dotted line
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_107_0.png)
 
-![](img/7a071099960b474dd80e469df5768915_107_1.png)
 
-### 在同一坐标轴上绘制多个图表
 
-这里我们将看到如何在同一个坐标轴内添加两个图表。
 
-```python
 import matplotlib.pyplot as plt
-
 import numpy as np
-
 x = np.array([1, 2, 3, 4])
-
 y = x*2
-
 # first plot with X and Y data
-plt.plot(x, y)
 
-x1 = [2, 4, 6, 8]
 y1 = [3, 5, 7, 9]
-
 # second plot with x1 and y1 data
-plt.plot(x1, y1, '-.')
 
-plt.xlabel("X-axis data")
 plt.ylabel("Y-axis data")
-plt.title('multiple plots')
 plt.show()
-```
 
-![](img/7a071099960b474dd80e469df5768915_108_0.png)
 
-### 填充两个图表之间的区域
 
-使用 pyplot.fill_between() 函数，我们可以在同一图表中填充两个折线图之间的区域。这将帮助我们理解基于特定条件的两个折线图之间的数据差异。
 
-```python
 import matplotlib.pyplot as plt
-
 import numpy as np
-
 x = np.array([1, 2, 3, 4])
-
 y = x*2
-
 plt.plot(x, y)
-
 x1 = [2, 4, 6, 8]
-
 y1 = [3, 5, 7, 9]
-
 plt.plot(x, y1, '-.')
-plt.xlabel("X-axis data")
 plt.ylabel("Y-axis data")
-plt.title('multiple plots')
 
-plt.fill_between(x, y, y1, color='green', alpha=0.5)
 
-plt.show()
 ```
-
 ![](img/7a071099960b474dd80e469df5768915_110_0.png)
-
 填充对应于 X 轴数据的 Y 和 Y1 数据之间的区域
-
 ## 第二章：Matplotlib 中的折线图样式
-
 Python 是一种高级、解释型、动态类型的语言，可用于管理海量数据集。Python 支持多种数据可视化库，如 Matplotlib、Seaborn、Bokeh、Geoplotlib、Ggplot 和 Plotly。在所有这些库中，Matplotlib 相对简单且易于实现。Python 的 Matplotlib 库因其丰富的图表类型和可调整以创建图表样式的属性而成为数据可视化的热门选择。matplotlib.pyplot.plot(*args, **kwargs) 方法用于绘制图表并指定图表样式，如颜色或线条样式。
-
 Matplotlib 中提供以下线条样式：
-
 | 字符 | 定义 |
-| :---: | :--- |
 | - | 实线 |
-| -- | 虚线 |
 | -. | 点划线 |
-
 Matplotlib 中提供以下标记样式：
-
 | 符号 | 描述 |
-| :--- | :--- |
 | : | 点线 |
-| . | 点标记 |
 | o | 圆形标记 |
-| , | 像素标记 |
 | v | 向下三角标记 |
-| ^ | 向上三角标记 |
 | < | 向左三角标记 |
-| > | 向右三角标记 |
 | 1 | 向下三叉标记 |
-| 2 | 向上三叉标记 |
 | 3 | 向左三叉标记 |
-| 4 | 向右三叉标记 |
 | s | 方形标记 |
-
 Matplotlib 中提供以下标记样式：
-
 | 符号 | 描述 |
-| :---: | :--- |
 | **p** | 五边形标记 |
-| **\*** | 星形标记 |
 | **h** | 六边形1标记 |
-| **H** | 六边形2标记 |
 | **+** | 加号标记 |
-| **x** | X 标记 |
 | **D** | 菱形标记 |
-| **d** | 细菱形标记 |
 | **\|** | 垂直线标记 |
-| **_** | 水平线标记 |
 
-可与线条样式一起使用的颜色代码缩写：
 
-| 代码 | 描述 |
 | :--- | :--- |
-| **b** | 蓝色 |
 | **g** | 绿色 |
-| **r** | 红色 |
 | **c** | 青色 |
-| **m** | 品红色 |
 | **y** | 黄色 |
-| **k** | 黑色 |
 | **w** | 白色 |
-
 以下示例演示了绘制具有不同线条样式的图表：
-
 #### 示例 1：
-
 在此示例中，导入了 matplotlib.pyplot 库。学生姓名被添加到学生列表中，分数列表通过 random.randint() 方法创建。接下来，为 X 轴和 Y 轴添加标签，并为图表添加标题。最后，使用 matplotlib.pyplot 的 plot() 方法绘制图表。这里使用了颜色和线条样式的缩写形式。选择的颜色缩写是 'm'，即品红色，选择的线条样式是 '--'，即虚线样式。
-
 以下是实现代码：
-
 ```python
-import matplotlib.pyplot as plt
 
-import random as random
 
-students = ["Jane","Joe","Beck","Tom",
             "Sam","Eva","Samuel","Jack",
-            "Dana","Ester","Carla","Steve",
             "Fallon","Liam","Culhane","Candance",
-            "Ana","Mari","Steffi","Adam"]
 
-marks=[]
 for i in range(0,len(students)):
-    marks.append(random.randint(0, 101))
 
-plt.xlabel("Students")
 plt.ylabel("Marks")
-plt.title("CLASS RECORDS")
 plt.plot(students,marks,'m--')
-```
 
-![](img/7a071099960b474dd80e469df5768915_116_0.png)
 
-### 示例 2：
 
-在此示例中，导入了 matplotlib.pyplot 库。学生姓名被添加到学生列表中，分数列表通过 random.randint() 方法创建。接下来，为 X 轴和 Y 轴添加标签，并为图表添加标题。最后，使用 matplotlib.pyplot 的 plot() 方法绘制图表。这里没有使用缩写格式，而是使用关键字参数来控制线条属性。关键字被赋予所需的值。使用的颜色是绿色，线条样式是实线，标记是圆形标记，标记颜色是红色，标记大小是 12px。
 
-以下是实现代码：
 
-```python
 import matplotlib.pyplot as plt
-```
 
-import random as random
 
-students = ["Jane","Joe","Beck","Tom","Sam",
            "Eva","Samuel","Jack","Dana","Ester",
-           "Carla","Steve","Fallon","Liam","Culhane",
            "Candance","Ana","Mari","Steffi","Adam"]
-
 marks=[]
-for i in range(0,len(students)):
     marks.append(random.randint(0, 101))
-
 plt.xlabel("学生")
-plt.ylabel("分数")
 plt.title("班级记录")
-plt.plot(students, marks, color = 'green',
          linestyle = 'solid', marker = 'o',
-         markerfacecolor = 'red', markersize = 12)
 
-# 输出：
 
-# 班级记录
 
-![](img/7a071099960b474dd80e469df5768915_118_0.png)
 
-## 第三章：在 Matplotlib 中绘制多条线
 
-在本文中，我们将学习如何在 Python 中使用 matplotlib 绘制多条线。让我们讨论一些概念：
 
-- **Matplotlib：** Matplotlib 是 Python 中一个令人惊叹的可视化库，用于绘制数组的二维图形。Matplotlib 是一个基于 NumPy 数组构建的多平台数据可视化库，旨在与更广泛的 SciPy 堆栈协同工作。它由 John Hunter 于 2002 年引入。
 - **线图：** 线图可以使用 Matplotlib 的 pyplot 库在 Python 中创建。要构建线图，首先导入 Matplotlib。将 Matplotlib 的 pyplot 库导入为 plt 是标准惯例。plt 别名对于其他 Python 程序员来说会很熟悉。
-
 在这里，我们将讨论一些示例，以绘制具有不同特征的单条或多条线。要完成此类工作，我们必须遵循以下步骤：
-
 - 导入库。
-- 创建数据。
 - 在数据上绘制线条。
-
 ### 绘制单条水平线
-
 在这个示例中，我们将学习如何借助 matplotlib 绘制一条水平线。这里我们将使用两个列表作为两个维度（x 和 y）的数据，最后绘制线条。要制作水平线，我们必须以 y 轴为常量，连续改变 x 轴的值。
-
 - Python3
-
 ```python
-# 导入包
-
-import matplotlib.pyplot as plt
 
 
 # 创建数据
-
 x = [10,20,30,40,50]
-
 y = [30,30,30,30,30]
 
 
-# 绘制线条
 
-plt.plot(x, y)
-
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_120_0.png)
-
 ### 绘制单条垂直线
-
 在这个示例中，我们将学习如何借助 matplotlib 绘制一条垂直线。这里我们将使用两个列表作为两个维度（x 和 y）的数据，最后绘制线条。要制作垂直线，我们必须以 x 轴为常量，连续改变 y 轴的值。因此，我们交换坐标轴以获得垂直线。
-
 - Python3
-
 ```python
+import matplotlib.pyplot as plt
+# 创建数据
+y = [30,30,30,30,30]
+# 绘制线条
+plt.show()
+
+
+
+
+
+
 # 导入包
 import matplotlib.pyplot as plt
 
-# 创建数据
-x = [10,20,30,40,50]
-y = [30,30,30,30,30]
 
-# 绘制线条
-plt.plot(y,x)
-plt.show()
+
+
+
+
+
+
 ```
-
 # 输出：
-
-![](img/7a071099960b474dd80e469df5768915_122_0.png)
-
-### 绘制一条水平线和一条垂直线
-
-在这个示例中，我们将学习如何借助 matplotlib 在一个图中同时绘制一条水平线和一条垂直线。这里我们将使用两个列表作为两个维度（x 和 y）的数据，最后根据维度绘制线条。因此，在这个示例中，我们将上述两个图合并，使两条线一起出现在一个图中。
-
-- Python3
-
-```python
-# 导入包
-
-import matplotlib.pyplot as plt
-
-
-# 创建数据
-
-x = [10,20,30,40,50]
-
-y = [30,30,30,30,30]
-
-# 绘制线条
-
-plt.plot(x, y, label = "线 1")
-
-plt.plot(y, x, label = "线 2")
-
-plt.legend()
-
-plt.show()
-```
-
-# 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_123_0.png)
-
 ### 绘制多条线
-
 在这个示例中，我们将学习如何借助 matplotlib 绘制多条线。这里我们将使用两个列表作为两个维度（x 和 y）的数据，最后将线条作为不同的维度和函数绘制在同一数据上。
-
 要绘制多条线，我们将使用不同的函数，如下所示：
-
 - y = x
-- x = y
 - y = sin(x)
-- y = cos(x)
 
-- Python3
 
-```python
 # 导入包
-
 import matplotlib.pyplot as plt
-
 import numpy as np
 
 
-# 创建数据
-
-x = [1,2,3,4,5]
-
-y = [3,3,3,3,3]
 
 
 # 绘制线条
-
 plt.plot(x, y, label = "线 1")
-
 plt.plot(y, x, label = "线 2")
-
 plt.plot(x, np.sin(x), label = "曲线 1")
-
 plt.plot(x, np.cos(x), label = "曲线 2")
-
 plt.legend()
-
 plt.show()
-```
 
-# 输出：
 
-![](img/7a071099960b474dd80e469df5768915_125_0.png)
 
-### 使用不同线型绘制多条线
 
-这个示例与上面的示例类似，增强之处在于使用了不同的线型。这有助于改进可视化效果。
 
-这里我们将使用不同的线型，如下所示：
 
-- `--` : 虚线
 - `--` : 双虚线
-- `-.` : 点划线
 - `:` : 点线
-
 - Python3
-
 ```python
-# 导入包
-
-import matplotlib.pyplot as plt
-
-import numpy as np
 
 
 
-# 创建数据
-
-x = [1,2,3,4,5]
-
-y = [3,3,3,3,3]
 
 
 
-# 绘制线条
 
-plt.plot(x, y, label = "线 1", linestyle="-")
 
-plt.plot(y, x, label = "线 2", linestyle="--")
 
-plt.plot(x, np.sin(x), label = "曲线 1", linestyle="-.")
 
-plt.plot(x, np.cos(x), label = "曲线 2", linestyle=":")
 
-plt.legend()
 
-plt.show()
+
+
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_127_0.png)
-
 ## 第四章：从 NumPy 数组绘制折线图
-
 为了在 Python 中绘制图形，我们将使用 Matplotlib 库。Matplotlib 与 NumPy 数据一起用于绘制任何类型的图形。从 matplotlib 中，我们使用特定的函数，即 **pyplot()**，它用于绘制二维数据。下面解释了使用的不同函数：
-
 - **np.arange(start, end)**：此函数返回从区间 [start, end) 中等间距的值。
-- **plt.title()**：用于为图形添加标题。标题作为参数传递给此函数。
 - **plt.xlabel()**：设置 X 轴的标签名称。X 轴的名称作为参数传递给此函数。
-- **plt.ylabel()**：设置 Y 轴的标签名称。Y 轴的名称作为参数传递给此函数。
 - **plt.plot()**：将传递给它的参数值一起绘制。
-- **plt.show()**：在控制台显示所有图形。
 
-### 示例 1 : Python3
 
-```python
 # 导入模块
-
 import numpy as np
-
 import matplotlib.pyplot as plt
-
 # 要绘制的数据
-
 x = np.arange(1, 11)
-
 y = x * x
-
 # 绘图
-plt.title("折线图")
 plt.xlabel("X 轴")
-plt.ylabel("Y 轴")
 plt.plot(x, y, color ="red")
-plt.show()
 ```
-
 # 输出 :
-
 ![](img/7a071099960b474dd80e469df5768915_129_0.png)
-
 ### 示例 2 : Python3
-
 ```python
-# 导入库
 
-import numpy as np
 
-import matplotlib.pyplot as plt
 
-# 要绘制的数据
 
-x = np.arange(1, 11)
 
-y = np.array([100, 10, 300, 20, 500, 60, 700, 80, 900, 100])
 
-# 绘图
 
-plt.title("折线图")
 
-plt.xlabel("X 轴")
 
-plt.ylabel("Y 轴")
 
-plt.plot(x, y, color ="green")
 
-plt.show()
 ```
-
 # 输出 :
-
 ### 折线图
-
 ![](img/7a071099960b474dd80e469df5768915_131_0.png)
-
 # 第四部分：条形图
-
 ## 第一章：Matplotlib 中的条形图
-
 条形图或柱状图是一种用矩形条表示数据类别的图形，其长度和高度与它们所代表的值成比例。条形图可以水平或垂直绘制。条形图描述了离散类别之间的比较。图的一个轴表示正在比较的特定类别，而另一个轴表示与这些类别对应的测量值。
-
 ### 创建条形图
-
 Python 中的 **matplotlib** API 提供了 bar() 函数，该函数可用于 MATLAB 风格的使用或作为面向对象的 API。要与坐标轴一起使用的 bar() 函数的语法如下：-
-plt.bar(x, height, width, bottom, align)
 该函数根据给定的参数创建一个由矩形限定的条形图。以下是条形图的一个简单示例，表示某学院不同课程注册的学生人数。
-
 - Python3
-
 ```python
-import numpy as np
 import matplotlib.pyplot as plt
-```
 
-#### 创建数据集
 data = {'C':20, 'C++':15, 'Java':30,
-        'Python':35}
 
-courses = list(data.keys())
 
-values = list(data.values())
 
-fig = plt.figure(figsize = (10, 5))
 
-#### 创建柱状图
 plt.bar(courses, values, color ='maroon',
-        width = 0.4)
 
-plt.xlabel("提供的课程")
 plt.ylabel("注册学生人数")
-plt.title("不同课程的注册学生人数")
 plt.show()
-
 # 输出-
-
 ![](img/7a071099960b474dd80e469df5768915_135_0.png)
-
 此处 `plt.bar(courses, values, color='maroon')` 用于指定柱状图使用 `courses` 列作为 X 轴，`values` 作为 Y 轴进行绘制。`color` 属性用于设置柱子的颜色（此处为栗色）。`plt.xlabel("Courses offered")` 和 `plt.ylabel("students enrolled")` 用于为相应的坐标轴添加标签。`plt.title()` 用于为图表添加标题。`plt.show()` 用于使用之前的命令将图表作为输出显示。
-
 ### 自定义柱状图
-
 - Python3
-
 ```python
-import pandas as pd
 
-from matplotlib import pyplot as plt
 
-# 将 CSV 读入 pandas
 data = pd.read_csv(r"cars.csv")
-
 data.head()
-
 df = pd.DataFrame(data)
-
 name = df['car'].head(12)
-
 price = df['price'].head(12)
-
 # 图表尺寸
-
 fig = plt.figure(figsize =(10, 7))
-
 # 水平柱状图
-
 plt.bar(name[0:10], price[0:10])
-
 # 显示图表
-
 plt.show()
-```
 
-# 输出：
 
-![](img/7a071099960b474dd80e469df5768915_137_0.png)
 
-从上面的柱状图中可以观察到，X 轴的刻度相互重叠，因此无法清晰地看到。因此，通过旋转 X 轴刻度，可以使其清晰可见。这就是为什么柱状图需要自定义的原因。
 
-- Python3
 
-```python
 import pandas as pd
-
 from matplotlib import pyplot as plt
 
 
-# 将 CSV 读入 pandas
 
-data = pd.read_csv(r"cars.csv")
-
-data.head()
-
-df = pd.DataFrame(data)
 
 
 name = df['car'].head(12)
-
 price = df['price'].head(12)
-
 # 图表尺寸
-fig, ax = plt.subplots(figsize =(16, 9))
 
-# 水平柱状图
 ax.barh(name, price)
-
 # 移除坐标轴边框
-for s in ['top', 'bottom', 'left', 'right']:
     ax.spines[s].set_visible(False)
-
 # 移除 x, y 刻度
-ax.xaxis.set_ticks_position('none')
 ax.yaxis.set_ticks_position('none')
-
 # 在坐标轴和标签之间添加内边距
-ax.xaxis.set_tick_params(pad = 5)
 ax.yaxis.set_tick_params(pad = 10)
-
 # 添加 x, y 网格线
-ax.grid(b = True, color ='grey',
         linestyle ='-', linewidth = 0.5,
-        alpha = 0.2)
 
-# 显示顶部的值
 ax.invert_yaxis()
-
 # 为柱子添加注释
-for i in ax.patches:
     plt.text(i.get_width()+0.2, i.get_y()+0.5,
-             str(round((i.get_width()), 2)),
              fontsize = 10, fontweight ='bold',
-             color ='grey')
 
-# 添加图表标题
 ax.set_title('Sports car and their price in crore',
-             loc ='left', )
 
-# 添加文本水印
 fig.text(0.9, 0.15, 'Jeeteshgavande30', fontsize = 12,
-         color ='grey', ha ='right', va ='bottom',
          alpha = 0.7)
-
 # 显示图表
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_140_0.png)
-
 柱状图还有更多可用的自定义选项。
-
 ### 多重柱状图
-
 当需要在一个变量变化时比较数据集时，可以使用多重柱状图。我们可以轻松地将其转换为堆积面积柱状图，其中每个子组通过一个显示在另一个之上。它可以通过改变柱子的粗细和位置来绘制。下面的柱状图显示了工程系通过的学生人数：
-
 - Python3
-
 ```python
-import numpy as np
 
-import matplotlib.pyplot as plt
 
-# 设置柱子的宽度
 
-barWidth = 0.25
 
-fig = plt.subplots(figsize =(12, 8))
 
-# 设置柱子的高度
 
-IT = [12, 30, 1, 8, 22]
 
-ECE = [28, 6, 16, 5, 10]
 
-CSE = [29, 3, 24, 25, 17]
 
-# 在 X 轴上设置柱子的位置
 
-br1 = np.arange(len(IT))
 
-br2 = [x + barWidth for x in br1]
 
-br3 = [x + barWidth for x in br2]
 
-# 绘制图表
 
-plt.bar(br1, IT, color ='r', width = barWidth,
         edgecolor ='grey', label ='IT')
-
 plt.bar(br2, ECE, color ='g', width = barWidth,
-        edgecolor ='grey', label ='ECE')
 
-plt.bar(br3, CSE, color ='b', width = barWidth,
         edgecolor ='grey', label ='CSE')
-
 # 添加 X 轴刻度
-
 plt.xlabel('Branch', fontweight ='bold', fontsize = 15)
-
 plt.ylabel('Students passed', fontweight ='bold', fontsize = 15)
-
 plt.xticks([r + barWidth for r in range(len(IT))],
-           ['2015', '2016', '2017', '2018', '2019'])
 
-plt.legend()
 
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_143_0.png)
-
 ### 堆积柱状图
-
 堆积柱状图将不同的组堆叠在一起。柱子的高度取决于各组结果组合后的最终高度。它从底部延伸到该值，而不是从零开始。下面的柱状图表示了团队中男生和女生的贡献。
-
 - Python3
-
 ```python
-import numpy as np
 
-import matplotlib.pyplot as plt
 
-N = 5
 
-boys = (20, 35, 30, 35, 27)
 
-girls = (25, 32, 34, 20, 25)
 
-boyStd = (2, 3, 4, 1, 2)
 
-girlStd = (3, 5, 2, 3, 3)
 
-ind = np.arange(N)
-
-width = 0.35
 
 
 fig = plt.subplots(figsize =(10, 7))
-
 p1 = plt.bar(ind, boys, width, yerr = boyStd)
-
 p2 = plt.bar(ind, girls, width,
-             bottom = boys, yerr = girlStd)
-
 
 plt.ylabel('Contribution')
-
 plt.title('Contribution by the teams')
-
 plt.xticks(ind, ('T1', 'T2', 'T3', 'T4', 'T5'))
-
 plt.yticks(np.arange(0, 81, 10))
-
 plt.legend((p1[0], p2[0]), ('boys', 'girls'))
-
 plt.show()
-```
 
-# 输出-
 
-![](img/7a071099960b474dd80e469df5768915_145_0.png)
 
-## 第 2 章：在 Matplotlib 中创建堆积柱状图
 
-在本文中，我们将学习如何在 [Matplotlib](https://matplotlib.org/) 中创建堆积柱状图。让我们讨论一些概念：
 
-- Matplotlib 是 Python 中一个强大的可视化库，用于绘制数组的二维图形。Matplotlib 是一个基于 [NumPy](https://numpy.org/) 数组构建的多平台数据可视化库，旨在与更广泛的 SciPy 堆栈协同工作。
 - 柱状图或条形图是一种用矩形条表示数据类别的图表，其长度和高度与它们所代表的值成正比。柱状图可以水平或垂直绘制。
-- 堆积柱状图将不同的组堆叠在一起。柱子的高度取决于各组结果组合后的最终高度。它从底部延伸到该值，而不是从零开始。
 
-### 方法：
 
-1. 导入库 (Matplotlib)
 2. 导入/创建数据。
-3. 以堆叠方式绘制柱子。
 
-### 示例 1：（简单的堆积柱状图）
 
-- Python3
 
-```python
 # 导入包
-import matplotlib.pyplot as plt
 
-# 创建数据
 x = ['A', 'B', 'C', 'D']
-y1 = [10, 20, 10, 30]
 y2 = [20, 25, 15, 25]
-
 # 以堆叠方式绘制柱子
-plt.bar(x, y1, color='r')
 plt.bar(x, y2, bottom=y1, color='b')
-plt.show()
 ```
-
 # 输出 :
-
 ![](img/7a071099960b474dd80e469df5768915_148_0.png)
-
 ### 示例 2：（包含超过 2 组数据的堆积柱状图）
-
 - Python3
-
 ```python
-# 导入包
 
-import matplotlib.pyplot as plt
-
-import numpy as np
 
 
 # 创建数据
-
 x = ['A', 'B', 'C', 'D']
-
 y1 = np.array([10, 20, 10, 30])
-
 y2 = np.array([20, 25, 15, 25])
-
 y3 = np.array([12, 15, 19, 6])
-
 y4 = np.array([10, 29, 13, 19])
-
 # 以堆叠方式绘制柱子
-plt.bar(x, y1, color='r')
 plt.bar(x, y2, bottom=y1, color='b')
-plt.bar(x, y3, bottom=y1+y2, color='y')
 plt.bar(x, y4, bottom=y1+y2+y3, color='g')
-plt.xlabel("Teams")
 plt.ylabel("Score")
-plt.legend(["Round 1", "Round 2", "Round 3", "Round 4"])
 plt.title("Scores by Teams in 4 Rounds")
-plt.show()
 ```
-
 # 输出 :
-
 ![](img/7a071099960b474dd80e469df5768915_150_0.png)
-
 ### 示例 3：（使用 dataframe plot 绘制堆积柱状图）
-
 - Python3
-
 ```python
-# 导入包
 
-import matplotlib.pyplot as plt
 
-import numpy as np
 
-import pandas as pd
 
-# 创建数据
 df = pd.DataFrame([['A', 10, 20, 10, 26], ['B', 20, 25, 15, 21], ['C', 12, 15, 19, 6],
-                   ['D', 10, 18, 11, 19]],
                   columns=['Team', 'Round 1', 'Round 2', 'Round 3', 'Round 4'])
-```
 
-## 第三章：Matplotlib中的堆叠百分比条形图
 
-**堆叠百分比条形图**是一种简单的条形图，采用堆叠形式，并显示每个组中各子组的百分比。堆叠条形图将不同的组彼此堆叠显示。条形的高度取决于各组结果组合后的最终高度。它从底部延伸到该值，而不是从零开始。百分比堆叠条形图与[堆叠条形图](https://www.geeksforgeeks.org/stacked-bar-chart-using-matplotlib/)几乎相同。子组彼此堆叠显示，但数据经过归一化处理，使得每个子组的总和与每个组的总和相同。
 
-以下示例中使用的数据集如下所示：
 
-| | 姓名 | 学习 | 睡觉 | 其他 |
 |---|---|---|---|---|
-| 0 | Ram | 4.855064 | 9.639962 | 9.504974 |
 | 1 | Yash | 8.625440 | 0.058927 | 15.315634 |
-| 2 | Alpha | 3.828192 | 0.723199 | 19.448609 |
 | 3 | Deep | 7.150955 | 3.899420 | 12.949625 |
-| 4 | Alex | 6.477900 | 8.198181 | 9.323919 |
 | 5 | Jack | 1.922270 | 1.331427 | 20.746303 |
-| 6 | Sufia | 8.978216 | 0.993438 | 14.028347 |
 
-数据集可以从[此处](https://www.geeksforgeeks.org/stacked-bar-chart-using-matplotlib/)下载。
 
-**步骤：** 绘制堆叠百分比条形图的步骤如下，并通过示例进行说明：
 
-### 1. 使用数据（数据集、字典等）绘制堆叠条形图。
 
-- Python3
 
-```python
 # importing packages
-import pandas as pd
 import matplotlib.pyplot as plt
-
 # load dataset
-df = pd.read_excel("Hours.xlsx")
 
-# view dataset
 print(df)
-
 # plot a Stacked Bar Chart using matplotlib
-df.plot(
     x = 'Name',
-    kind = 'barh',
     stacked = True,
-    title = 'Stacked Bar Graph',
     mark_right = True)
-```
 
-**输出：**
 
-| 姓名 | 学习 | 睡觉 | 其他 |
 |---|---|---|---|
-| 0 Ram | 4.855064 | 9.639962 | 9.504974 |
 | 1 Yash | 8.625440 | 0.058927 | 15.315634 |
-| 2 Alpha | 3.828192 | 0.723199 | 19.448609 |
 | 3 Deep | 7.150955 | 3.899420 | 12.949625 |
-| 4 Alex | 6.477900 | 8.198181 | 9.323919 |
 | 5 Jack | 1.922270 | 1.331427 | 20.746303 |
-| 6 Sufia | 8.978216 | 0.993438 | 14.028347 |
 
-![](img/7a071099960b474dd80e469df5768915_154_0.png)
 
-### 2. 在每个组的子组上添加百分比。
 
-- Python3
 
-```python
 # importing packages
-import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 
-# load dataset
 df = pd.read_excel("Hours.xlsx")
-
 # view dataset
-print(df)
 
-# plot a Stacked Bar Chart using matplotlib
 df.plot(
-    x = 'Name',
     kind = 'barh',
-    stacked = True,
     title = 'Percentage Stacked Bar Graph',
-    mark_right = True)
 
-df_total = df["Studied"] + df["Slept"] + df["Other"]
 df_rel = df[df.columns[1:]].div(df_total, 0)*100
-
 for n in df_rel:
-    for i, (cs, ab, pc) in enumerate(zip(df.iloc[:, 1:].cumsum(1)[n],
                                          df[n], df_rel[n])):
-        plt.text(cs - ab / 2, i, str(np.round(pc, 1)) + '%',
                  va = 'center', ha = 'center')
-```
 
-**输出：**
 
-| 姓名 | 学习 | 睡觉 | 其他 |
 |---|---|---|---|
-| 0 Ram | 4.855064 | 9.639962 | 9.504974 |
 | 1 Yash | 8.625440 | 0.058927 | 15.315634 |
-| 2 Alpha | 3.828192 | 0.723199 | 19.448609 |
 | 3 Deep | 7.150955 | 3.899420 | 12.949625 |
-| 4 Alex | 6.477900 | 8.198181 | 9.323919 |
 | 5 Jack | 1.922270 | 1.331427 | 20.746303 |
-| 6 Sufia | 8.978216 | 0.993438 | 14.028347 |
 
-![](img/7a071099960b474dd80e469df5768915_156_0.png)
 
-### 3. 使用一些特性编辑图表（可选）。
 
-- Python3
 
-```python
 # importing packages
-import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 
-# load dataset
 df = pd.read_excel("Hours.xlsx")
-
 # view dataset
-print(df)
 
-# plot a Stacked Bar Chart using matplotlib
 df.plot(
-    x = 'Name',
     kind = 'barh',
-    stacked = True,
     title = 'Percentage Stacked Bar Graph',
-    mark_right = True)
 
-df_total = df["Studied"] + df["Slept"] + df["Other"]
 df_rel = df[df.columns[1:]].div(df_total, 0) * 100
-
 for n in df_rel:
-    for i, (cs, ab, pc) in enumerate(zip(df.iloc[:, 1:].cumsum(1)[n],
                                          df[n], df_rel[n])):
-        plt.text(cs - ab / 2, i, str(np.round(pc, 1)) + '%',
                  va = 'center', ha = 'center', rotation = 20, fontsize = 8)
-```
 
-**输出：**
 
-| 姓名 | 学习 | 睡觉 | 其他 |
 |---|---|---|---|
-| 0 Ram | 4.855064 | 9.639962 | 9.504974 |
 | 1 Yash | 8.625440 | 0.058927 | 15.315634 |
-| 2 Alpha | 3.828192 | 0.723199 | 19.448609 |
 | 3 Deep | 7.150955 | 3.899420 | 12.949625 |
-| 4 Alex | 6.477900 | 8.198181 | 9.323919 |
 | 5 Jack | 1.922270 | 1.331427 | 20.746303 |
-| 6 Sufia | 8.978216 | 0.993438 | 14.028347 |
 
-### 百分比堆叠条形图
 
-![](img/7a071099960b474dd80e469df5768915_159_0.png)
 
-## 第四章：Matplotlib中绘制背靠背条形图
 
-在本文中，我们将学习如何在Python的matplotlib中绘制背靠背条形图。让我们讨论一些概念：
 
-**Matplotlib：** Matplotlib是Python中一个令人惊叹的可视化库，用于绘制数组的二维图形。Matplotlib是一个基于NumPy数组构建的多平台数据可视化库，旨在与更广泛的SciPy生态系统协同工作。它由John Hunter于2002年引入。
 
-**条形图：** 条形图或条形图是一种图形，它使用矩形条表示数据类别，条的长度和高度与其所代表的值成正比。条形图可以水平或垂直绘制。
 
-**背靠背条形图：** 背靠背条形图只是相对于一个轴绘制的两个条形图的组合。
 
-### 所需步骤
 
-1. 导入库（matplotlib）
 2. 导入/加载/创建数据
-3. 在数据上绘制背靠背条形图。
 
-这里，我们逐步讨论一些示例，以便更好地理解这个概念。
 
-**示例1：** 简单的背靠背条形图
 
-- Python3
 
-```python
 # import packages
-import numpy as np
 import matplotlib.pyplot as plt
-
 # create data
-A = np.array([3,6,9,4,2,5])
 X = np.arange(6)
-
 # plot the bars
-plt.bar(X, A, color = 'r')
 plt.bar(X, -A, color = 'b')
-plt.title("Back-to-Back Bar Chart")
 plt.show()
-```
 
-**输出：**
 
-![](img/7a071099960b474dd80e469df5768915_162_0.png)
 
-**示例2：** 水平背靠背条形图。
 
-- Python3
 
-```python
 # import packages
-import numpy as np
 import matplotlib.pyplot as plt
-
 # create data
-A = np.array([3,6,9,4,2,5])
 B = np.array([2,8,1,9,7,3])
-X = np.arange(6)
 
-# plot the bars
 plt.barh(X, A, color = 'r')
-plt.barh(X, -B, color = 'b')
 plt.title("Back-to-Back Bar Chart")
-plt.show()
 ```
-
 **输出：**
-
 ![](img/7a071099960b474dd80e469df5768915_163_0.png)
-
 **示例3：** 在matplotlib中带有一些样式的完整背靠背条形图。
-
 - Python3
-
 ```python
-# import packages
 import numpy as np
-import matplotlib.pyplot as plt
 
-# create data
 A = np.array([3,6,9,4,2,5])
-B = np.array([2,8,1,9,7,3])
 X = np.arange(6)
-
 # plot the bars
-plt.barh(X, A, align='center',
          alpha=0.9, color = 'y')
-plt.barh(X, -B, align='center',
          alpha=0.6, color = 'c')
-plt.grid()
 plt.title("Back-to-Back Bar Chart")
-plt.ylabel("Indexes")
 plt.xlabel("Values")
-plt.show()
 ```
-
 **输出：**
-
 ### 背靠背条形图
-
 ![](img/7a071099960b474dd80e469df5768915_165_0.png)
-
 # 第五部分：直方图
-
 ## 第一章：使用Matplotlib在Python中绘制直方图
-
 直方图基本上用于表示以某些组形式提供的数据。它是数值数据分布的图形表示的精确方法。它是一种条形图，其中X轴表示分箱范围，而Y轴提供有关频率的信息。
-
 ### 创建直方图
-
 要创建直方图，第一步是创建范围的分箱，然后将整个值范围分布到一系列区间中，并计算落入每个区间的值数量。分箱被明确定义为变量的连续、不重叠的区间。matplotlib.pyplot.hist()函数用于计算和创建x的直方图。
-
 下表显示了matplotlib.pyplot.hist()函数接受的参数：
-
 | 属性 | 参数 |
-|---|---|
 | x | 数组或数组序列 |
-| bins | 可选参数，包含整数或序列或字符串 |
 | density | 可选参数，包含布尔值 |
-
 #### 属性 | 参数
-:--- | :---
 range | 可选参数，表示分箱的上下范围
-histtype | 可选参数，用于创建直方图的类型 [bar, barstacked, step, stepfilled]，默认为 "bar"
 align | 可选参数，控制直方图的绘制方式 [left, right, mid]
-weights | 可选参数，包含与 x 维度相同的权重数组
 bottom | 每个分箱基线的位置
-rwidth | 可选参数，表示条形相对于分箱宽度的相对宽度
 color | 可选参数，用于设置颜色或颜色规格序列
-label | 可选参数，字符串或字符串序列，用于匹配多个数据集
 log | 可选参数，用于将直方图轴设置为对数刻度
-
 让我们创建一些随机值的基本直方图。以下代码创建了一些随机值的简单直方图：
-
 - Python3
-
 ```python
-from matplotlib import pyplot as plt
-
-import numpy as np
 
 
 #### 创建数据集
-a = np.array([22, 87, 5, 43, 56,
               73, 55, 54, 11,
-              20, 51, 5, 79, 31,
               27])
 
-
-### 创建直方图
 fig, ax = plt.subplots(figsize =(10, 7))
-ax.hist(a, bins = [0, 25, 50, 75, 100])
-
 
 # 显示绘图
-plt.show()
 ```
-
 # 输出：
-
 ![](img/7a071099960b474dd80e469df5768915_170_0.png)
-
 ### 直方图的自定义
-
 Matplotlib 提供了一系列不同的方法来自定义直方图。
-`matplotlib.pyplot.hist()` 函数本身提供了许多属性，借助这些属性我们可以修改直方图。`hist()` 函数提供了一个 `patches` 对象，该对象允许访问所创建对象的属性，使用此对象我们可以根据自己的意愿修改绘图。
 
-#### 示例 1：
 
-- Python3
 
-```python
 import matplotlib.pyplot as plt
-
 import numpy as np
-
 from matplotlib import colors
-
 from matplotlib.ticker import PercentFormatter
 
-
-#### 创建数据集
 np.random.seed(23685752)
-
 N_points = 10000
-
 n_bins = 20
 
 

@@ -1,51 +1,7 @@
-
-![](img/image_rsrc31S.jpg)
-
-# Python 赋能 Excel：打造一级方程式赛车般的公式体验
-
-Hayden Van Der Post
-
-Reactive 出版社
-
-![](img/image_rsrc31T.jpg)
+# Python 高级 Excel 用户指南：Python 驱动的一级方程式赛车
 
 献给我的女儿，愿她知晓一切皆有可能。
 
-## 目录
-
-扉页
-
-献词
-
-第 1 章：Python 与 Excel 集成简介
-
-第 2 章：面向 Excel 用户的 Python 编程基础
-
-第 3 章：使用 Python 和 Excel 进行数据处理与清洗
-
-第 4 章：使用 Python 实现高级 Excel 函数与宏
-
-第 5 章：使用 Python 和 Excel 进行统计分析与金融建模
-
-第 6 章：将 Python 机器学习与 Excel 集成
-
-第 7 章：使用 Python 和 Excel 进行高级可视化与报告
-
-第 8 章：使用 Python 优化 Excel 性能与效率
-
-第 9 章：使用 Python 进行网络爬虫与 API 集成
-
-第 10 章：为 Excel 构建自定义 Python 工具
-
-第 11 章：案例研究与实际应用
-
-第 12 章：高效集成的最佳实践
-
-第 13 章：安全与合规
-
-第 14 章：未来趋势与新兴技术
-
-第 15 章：结论与最终思考
 
 ## 第 1 章：Python 与 Excel 集成简介
 

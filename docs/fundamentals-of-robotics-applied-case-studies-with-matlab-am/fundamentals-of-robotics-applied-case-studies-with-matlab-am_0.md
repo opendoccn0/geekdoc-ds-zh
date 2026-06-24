@@ -1,53 +1,5 @@
+# 机器人学基础：MATLAB® 与 Python 应用案例
 
-![](img/cover.jpg)
-
-![封面：《机器人学基础：基于 MATLAB 与 Python 的应用案例研究》，作者：哈米德·D·塔吉拉德，由纽约和伦敦的 Routledge，Taylor and Francis Group 出版。](img/cover.jpg)
-
-第一版于 2025 年出版
-
-由 CRC Press 出版
-
-地址：2385 NW Executive Center Drive, Suite 320, Boca Raton FL 33431
-
-以及由 CRC Press 出版
-
-地址：4 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN
-
-*CRC Press 是 Taylor & Francis Group, LLC 的商标*
-
-© 2025 Hamid D. Taghirad
-
-我们已尽合理努力确保所发布数据和信息的可靠性，但作者和出版商无法对所有材料的有效性或其使用后果承担责任。作者和出版商已尽力追溯本出版物中所有复制材料的版权持有者，如果未获得以本形式出版的许可，我们向版权持有者致歉。如有任何版权材料未被确认，请来信告知，以便我们在任何未来的重印中予以更正。
-
-除非美国版权法允许，否则本书的任何部分不得以任何形式（无论是电子、机械或其他方式，无论是现在已知或未来发明的，包括影印、缩微胶片和录音）或任何信息存储或检索系统进行重印、复制、传播或利用，除非获得出版商的书面许可。
-
-如需影印或以电子方式使用本作品中的材料，请访问[www.copyright.com](https://www.copyright.com)或联系版权结算中心（CCC），地址：222 Rosewood Drive, Danvers, MA 01923，电话：978-750-8400。对于 CCC 上未提供的作品，请联系 mpkbookspermissions@tandf.co.uk
-
-*商标声明*：产品或公司名称可能是商标或注册商标，仅用于识别和解释，无意侵权。
-
-`MATLAB`^®是 The MathWorks, Inc.的商标，并经许可使用。The MathWorks 不保证本书文本或练习的准确性。本书对`MATLAB`^®软件或相关产品的使用或讨论不构成 The MathWorks 对特定教学方法或`MATLAB`^®软件特定使用的认可或赞助。
-
-ISBN: 978-1-032-79305-4 (精装)
-
-ISBN: 978-1-032-79300-9 (平装)
-
-ISBN: 978-1-003-49141-5 (电子书)
-
-DOI: [10.1201/9781003491415](https://doi.org/10.1201/9781003491415)
-
-使用 Latin Modern 字体排版
-
-由 KnowledgeWorks Global Ltd.制作
-
-*出版者注：*本书由作者提供的付印稿准备而成。
-
-访问教师和学生资源/支持材料：[www.routledge.com/9781032793054](http://www.routledge.com/9781032793054)
-
-*献给我亲爱的妻子 Azam*
-
-*以及*
-
-*我亲爱的女儿 Matineh*。
 
 # 前言
 

@@ -1,42 +1,4 @@
-
-![](img/cover.png)
-
-# 面向现代数据科学家的 Python 与 R
-
-作者：Rick J. Scavetta 与 Boyan Angelov
-
-版权所有 © 2021 Boyan Angelov 与 Rick J. Scavetta。保留所有权利。
-
-印刷于美国。
-
-由 O’Reilly Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O’Reilly 图书可用于教育、商业或销售推广。大多数图书也提供在线版本（[`oreilly.com`](http://oreilly.com)）。如需更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 `corporate@oreilly.com`。
-
-*   组稿编辑：Michelle Smith
-*   开发编辑：Angela Rufino
-*   制作编辑：Katherine Tozer
-*   文字编辑：Tom Sullivan
-*   校对：Piper Editorial Consulting, LLC
-*   索引编制：Sam Arnold-Boyd
-*   内页设计：David Futato
-*   封面设计：Karen Montgomery
-*   插图：Kate Dullea
-*   2021 年 7 月：第一版
-
-# 第一版修订历史
-
-*   2021-06-22：首次发布
-
-发布详情请参见 [`oreilly.com/catalog/errata.csp?isbn=9781492093404`](http://oreilly.com/catalog/errata.csp?isbn=9781492093404)。
-
-O’Reilly 标志是 O’Reilly Media, Inc. 的注册商标。*面向现代数据科学家的 Python 与 R*、封面图片及相关商业外观是 O’Reilly Media, Inc. 的商标。
-
-本书所表达的观点均为作者个人观点，不代表出版商的观点。虽然出版商和作者已尽最大努力确保本书所含信息和说明的准确性，但出版商和作者对任何错误或遗漏概不负责，包括但不限于因使用或依赖本书而造成的任何损害。使用本书所含信息和说明的风险由您自行承担。如果本书包含或描述的任何代码示例或其他技术受开源许可或他人知识产权的约束，您有责任确保您的使用符合此类许可和/或权利。
-
-978-1-492-09340-4
-
-[LSI]
+# 现代数据科学家的 Python 与 R：两全其美
 
 # 献词
 

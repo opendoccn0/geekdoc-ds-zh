@@ -1,17 +1,4 @@
-
-![](img/title_page.jpg)
-
-![Pillow：使用 Python 进行图像处理](img/title_page.jpg)
-
-# Pillow：使用 Python 进行图像处理
-
-#### Michael Driscoll
-
-本书可在 [`leanpub.com/pillow`](http://leanpub.com/pillow) 购买
-
-本版本发布于 2021-03-18
-
-![出版商标志](img/leanpub-logo.png)
+# Python 图像处理秘籍
 
 *   *   *   *   *
 
@@ -19,9 +6,7 @@
 
 *   *   *   *   *
 
-© 2020 - 2021 Michael Driscoll
 
-## 目录
 
 ## 指南
 
