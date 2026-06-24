@@ -1,31 +1,6 @@
- 
- ![](img/image_rsrc7N8.jpg)
+# Excel 与 Python 金融回归分析：预测成功的回归分析精通指南
 
-# 回归分析
 
-Hayden Van Der Post
-
-Reactive Publishing
-
-![](img/image_rsrc7N9.jpg)
-
-## 目录
-
-扉页
-
-第 1 章：金融数据准备
-
-第 2 章：金融数据收集
-
-第 3 章：简单线性回归
-
-第 4 章：多元线性回归
-
-第 5 章：逻辑回归
-
-第 6 章：股票估值模型
-
-第 7 章：利用 Excel 进行初步数据探索
 
 # 第 1 章：金融数据准备
 

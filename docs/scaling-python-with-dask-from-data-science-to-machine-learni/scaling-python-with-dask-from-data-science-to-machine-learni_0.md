@@ -1,44 +1,11 @@
+# Dask Python 可扩展计算：从数据科学到机器学习
+
  
  ![](img/cover.png)
 
 ![](img/cover.png)
 
-# 使用 Dask 扩展 Python
 
-作者：Holden Karau 和 Mika Kimmins
-
-版权所有 © 2023 Holden Karau 和 Mika Kimmins。保留所有权利。
-
-在美国印刷出版。
-
-由 O'Reilly Media, Inc. 出版，地址：1005 Gravenstein Highway North, Sebastopol, CA 95472。
-
-O'Reilly 图书可用于教育、商业或销售推广用途。大多数图书还提供在线版本（[*https://oreilly.com*](https://oreilly.com)）。更多信息，请联系我们的企业/机构销售部门：800-998-9938 或 *corporate@oreilly.com*。
-
-* 策划编辑：Nicole Butterfield
-* 开发编辑：Virginia Wilson
-* 生产编辑：Gregory Hyman
-* 文字编辑：JM Olejarz
-* 校对：Arthur Johnson
-* 索引编制：nSight, Inc.
-* 内页设计：David Futato
-* 封面设计：Karen Montgomery
-* 插图：Kate Dullea
-* 2023 年 7 月：第一版
-
-## 第一版修订历史
-
-* 2023-07-19：首次发布
-
-详情请参见 [*https://oreilly.com/catalog/errata.csp?isbn=9781098119874*](https://oreilly.com/catalog/errata.csp?isbn=9781098119874)。
-
-O'Reilly 标志是 O'Reilly Media, Inc. 的注册商标。*Scaling Python with Dask*、封面图片以及相关商业外观均为 O'Reilly Media, Inc. 的商标。
-
-本作品中表达的观点仅代表作者个人观点，不代表出版商观点。尽管出版商和作者已本着善意努力确保本作品中的信息和说明准确无误，但出版商和作者对任何错误或遗漏不承担任何责任，包括但不限于因使用或依赖本作品而导致的损害责任。使用本作品中的信息和说明的风险由您自行承担。如果本作品包含或描述的任何代码示例或其他技术受开源许可证或他人的知识产权约束，您有责任确保您的使用符合此类许可证和/或权利。
-
-978-1-098-11987-4
-
-[LSI]
 
 ## 前言
 

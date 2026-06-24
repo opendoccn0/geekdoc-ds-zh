@@ -1,6 +1,5 @@
-光线追踪之一周末的指南
+# 光线追踪之一周末的指南
 
-一个周末的光线追踪[彼得·雪莉](https://github.com/petershirley), [特雷弗·大卫·布莱克](https://github.com/trevordblack), [史蒂夫·霍拉斯](https://github.com/hollasch)版本 4.0.2, 2025-04-25 版权所有 2018-2024 彼得·雪莉。保留所有权利。
 
 # 概述
 
