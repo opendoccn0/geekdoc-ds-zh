@@ -1,0 +1,2 @@
++   [Python 数据科学：新手数据科学家最新指南。学习 Python 语言原理以分析和管理数据。包含机器学习和 Scikit-learn 部分。](README.md)
++   [Python 数据科学：新手数据科学家最新指南。学习 Python 语言原理以分析和管理数据。包含机器学习和 Scikit-learn 部分。](python-for-data-science-the-latest-guide-for-the-novice-data_0.md)
