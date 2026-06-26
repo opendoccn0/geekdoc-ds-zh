@@ -1,0 +1,2981 @@
+name: Python Data Analysis, Third Edition
+name_cn: Python 数据分析（第三版）
+slug: python-data-analysis-third-edition
+toc:
+- - '#'
+  - Python 数据分析（第三版）
+- - '#'
+  - 为何订阅？
+- - '#'
+  - 关于作者
+- - '#'
+  - 关于审稿人
+- - '#'
+  - Packt 正在寻找像您这样的作者
+- - '#'
+  - 充分利用本书
+- - '##'
+  - 下载示例代码文件
+- - '##'
+  - 下载彩色图片
+- - '##'
+  - 使用的约定
+- - '#'
+  - Creating an array
+- - '#'
+  - 联系我们
+- - '##'
+  - 评论
+- - '#'
+  - 第 1 节：数据分析基础
+- - '##'
+  - Python 库入门
+- - '###'
+  - 理解数据分析
+- - '###'
+  - 数据分析的标准流程
+- - '###'
+  - KDD 流程
+- - '#'
+  - SEMMA
+- - '#'
+  - CRISP-DM
+- - '#'
+  - 比较数据分析和数据科学
+- - '##'
+  - 数据分析师和数据科学家的角色
+- - '#'
+  - 数据分析师和数据科学家的技能集
+- - '#'
+  - 安装 Python 3
+- - '##'
+  - 在 Windows 上安装和设置 Python
+- - '##'
+  - 在 Linux 上安装和设置 Python
+- - '##'
+  - 使用 GUI 安装程序在 Mac OS X 上安装和设置 Python
+- - '##'
+  - 使用 brew 在 Mac OS X 上安装和设置 Python
+- - '#'
+  - 本书使用的软件
+- - '#'
+  - 将 IPython 用作 shell
+- - '##'
+  - 阅读手册页
+- - '##'
+  - 在哪里可以找到 Python 数据分析库的帮助和参考
+- - '#'
+  - 使用 JupyterLab
+- - '#'
+  - 使用 Jupyter Notebooks
+- - '#'
+  - For Python 2.7
+- - '#'
+  - For Python 3.5
+- - '#'
+  - Jupyter Notebook 的高级功能
+- - '##'
+  - 键盘快捷键
+- - '##'
+  - 安装其他内核
+- - '##'
+  - 运行 shell 命令
+- - '##'
+  - Notebook 的扩展
+- - '#'
+  - 总结
+- - '##'
+  - NumPy 和 pandas
+- - '##'
+  - 技术要求
+- - '##'
+  - 理解 NumPy 数组
+- - '#'
+  - 创建一个数组
+- - '#'
+  - 使用 arange()创建数组
+- - '#'
+  - 创建一个全零数组
+- - '#'
+  - 创建一个全一数组
+- - '#'
+  - 创建一个常量数组
+- - '#'
+  - 创建一个 2x2 单位矩阵
+- - '#'
+  - 创建一个填充随机值的数组
+- - '###'
+  - 数组特性
+- - '#'
+  - 使用 arange()创建数组
+- - '###'
+  - 选择数组元素
+- - '#'
+  - NumPy 数组数值数据类型
+- - '##'
+  - dtype 对象
+- - '#'
+  - Creating an array
+- - '##'
+  - 数据类型字符代码
+- - '#'
+  - Create numpy array using arange() function
+- - '##'
+  - dtype 构造函数
+- - '##'
+  - dtype 属性
+- - '#'
+  - 'Create numpy array '
+- - '#'
+  - 操作数组形状
+- - '#'
+  - Create an array
+- - '#'
+  - Reshape the array dimension
+- - '#'
+  - Reshape the array dimension
+- - '#'
+  - NumPy 数组操作
+- - '##'
+  - 数组重塑与展平
+- - '#'
+  - Create an array
+- - '#'
+  - Transpose the matrix
+- - '#'
+  - resize the matrix
+- - '##'
+  - NumPy 数组的堆叠
+- - '#'
+  - Horizontal Stacking
+- - '#'
+  - Horizontal stacking using concatenate() function
+- - '#'
+  - Vertical stacking
+- - '#'
+  - Create 1-D array
+- - '#'
+  - Create 1-D array
+- - '#'
+  - Create column stack
+- - '#'
+  - Create row stack
+- - '##'
+  - NumPy 数组的分区
+- - '#'
+  - Create an array
+- - '#'
+  - Peroform horizontal splitting
+- - '#'
+  - vertical split
+- - '#'
+  - split with axis=0
+- - '#'
+  - split with axis=1
+- - '##'
+  - 更改 NumPy 数组的数据类型
+- - '#'
+  - Create an array
+- - '#'
+  - Change datatype of array
+- - '#'
+  - print array
+- - '#'
+  - Check new data type of array
+- - '#'
+  - 更改数组的数据类型
+- - '#'
+  - 检查数组的新数据类型
+- - '#'
+  - 创建一个数组
+- - '#'
+  - 将 NumPy 数组转换为 Python 列表
+- - '#'
+  - 创建 NumPy 视图和副本
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 创建无副本，仅赋值
+- - '#'
+  - 创建深拷贝
+- - '#'
+  - 使用视图创建浅拷贝
+- - '#'
+  - 更新原始数组的值
+- - '#'
+  - 检查数组视图的值
+- - '#'
+  - 检查数组副本的值
+- - '#'
+  - 切片 NumPy 数组
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 布尔索引和花式索引
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 布尔索引
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 选择第 2 行和第 3 行
+- - '#'
+  - 选择第 3 行和第 4 行
+- - '#'
+  - 创建行和列索引
+- - '#'
+  - 广播数组
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 创建另一个 NumPy 数组
+- - '#'
+  - 将两个矩阵相加
+- - '#'
+  - 将两个矩阵相乘
+- - '#'
+  - 加上一个标量值
+- - '#'
+  - 乘以一个标量值
+- - '#'
+  - 创建 pandas DataFrame
+- - '#'
+  - 导入 pandas 库
+- - '#'
+  - 创建空的 DataFrame
+- - '#'
+  - DataFrame 的头部信息
+- - '#'
+  - 创建字典列表
+- - '#'
+  - 创建 pandas DataFrame
+- - '#'
+  - DataFrame 的头部信息
+- - '#'
+  - 通过字典列表创建 Pandas DataFrame。
+- - '#'
+  - 将数据初始化为列表。
+- - '#'
+  - 创建 DataFrame。
+- - '#'
+  - 打印 DataFrame 头部信息
+- - '#'
+  - 使用元组列表创建 DataFrame。
+- - '#'
+  - 创建 DataFrame
+- - '#'
+  - 打印 DataFrame 头部信息
+- - '#'
+  - 理解 pandas Series
+- - '#'
+  - 使用字典创建 Pandas Series
+- - '#'
+  - 创建 Pandas Series
+- - '#'
+  - 显示 series
+- - '#'
+  - 加载 Pandas 和 NumPy 库
+- - '#'
+  - 创建 NumPy 数组
+- - '#'
+  - 创建 Pandas Series
+- - '#'
+  - 加载 Pandas 和 NumPy
+- - '#'
+  - 创建 Pandas Series
+- - '#'
+  - 导入 pandas
+- - '#'
+  - 使用 read_csv() 加载数据
+- - '#'
+  - 显示前 5 条记录
+- - '#'
+  - 选择一个 series
+- - '#'
+  - 检查 series 的数据类型
+- - '#'
+  - 显示 DataFrame 的形状
+- - '#'
+  - 检查 DataFrame 的列列表
+- - '#'
+  - 显示列的数据类型
+- - '#'
+  - Pandas Series 切片
+- - '#'
+  - 读取和查询 Quandl 数据
+- - '#'
+  - 选择列
+- - '#'
+  - 显示前 5 条记录
+- - '#'
+  - 使用索引选择行
+- - '#'
+  - 布尔筛选
+- - '#'
+  - 描述 pandas DataFrame
+- - '#'
+  - 描述数据集
+- - '#'
+  - 计算观测值数量
+- - '#'
+  - 计算所有列的中位数
+- - '#'
+  - 计算所有列的标准差
+- - '#'
+  - 分组和连接 pandas DataFrame
+- - '#'
+  - 基于 Continent 列对 DataFrame 进行分组
+- - '#'
+  - 基于 continent 对 DataFrame 进行分组并选择成人识字率(%)
+- - '#'
+  - Import pandas
+- - '#'
+  - Load data using read_csv()
+- - '#'
+  - Show DataFrame
+- - '#'
+  - Load data using read_csv()
+- - '#'
+  - Show DataFrame
+- - '#'
+  - Join DataFrames using Inner Join
+- - '#'
+  - Join DataFrames using Outer Join
+- - '#'
+  - Join DataFrames using Right Outer Join
+- - '#'
+  - Join DataFrames using Left Outer Join
+- - '##'
+  - 处理缺失值
+- - '#'
+  - Count missing values in DataFrame
+- - '#'
+  - Drop all the missing values
+- - '#'
+  - Fill missing values with 0
+- - '##'
+  - 创建数据透视表
+- - '#'
+  - Import pandas
+- - '#'
+  - Load data using read_csv()
+- - '#'
+  - Show initial 10 records
+- - '#'
+  - Summarise dataframe using pivot table
+- - '##'
+  - 处理日期
+- - '#'
+  - 总结
+- - '#'
+  - 参考文献
+- - '#'
+  - 统计学
+- - '#'
+  - 技术要求
+- - '#'
+  - 理解属性及其类型
+- - '##'
+  - 属性的类型
+- - '#'
+  - Date range function
+- - '#'
+  - Convert argument to datetime
+- - '#'
+  - Convert argument to datetime in specified format
+- - '#'
+  - Value Error
+- - '#'
+  - Handle value error
+- - '##'
+  - 属性类型
+- - '###'
+  - 名义属性
+- - '###'
+  - 有序属性
+- - '###'
+  - 数值属性
+- - '##'
+  - 离散和连续属性
+- - '#'
+  - 测量集中趋势
+- - '##'
+  - 平均值
+- - '#'
+  - Import pandas library
+- - '#'
+  - Create dataframe
+- - '#'
+  - 'find mean of communication_skill_score column '
+- - '##'
+  - 众数
+- - '#'
+  - find mode of communication_skill_score column
+- - '##'
+  - 中位数
+- - '#'
+  - find median of communication_skill_score column
+- - '#'
+  - 测量离散度
+- - '#'
+  - 第一四分位数
+- - '#'
+  - 第三四分位数
+- - '#'
+  - 四分位距
+- - '#'
+  - communication_skill_score 的方差
+- - '#'
+  - communication_skill_score 的标准差
+- - '#'
+  - 描述数据框
+- - '#'
+  - 偏度与峰度
+- - '#'
+  - communication_skill_score 列的偏度
+- - '#'
+  - communication_skill_score 列的峰度
+- - '#'
+  - 使用协方差和相关系数理解变量间的关系
+- - '#'
+  - 数据框各列之间的协方差
+- - '##'
+  - Pearson 相关系数
+- - '#'
+  - Correlation between columns of dataframe
+- - '##'
+  - Spearman 等级相关系数
+- - '##'
+  - Kendall 等级相关系数
+- - '#'
+  - 中心极限定理
+- - '#'
+  - 收集样本
+- - '#'
+  - 执行参数检验
+- - '#'
+  - 参数检验与假设检验
+- - '##'
+  - t 检验
+- - '#'
+  - Create data
+- - '#'
+  - Find mean
+- - '#'
+  - Perform one-sample t-test
+- - '#'
+  - 0.05 or 5% is significance level or alpha.
+- - '##'
+  - 双样本 t 检验
+- - '#'
+  - Create numpy arrays
+- - '#'
+  - Compare samples
+- - '#'
+  - 0.05 or 5% is significance level or alpha.
+- - '##'
+  - 配对样本 t 检验
+- - '#'
+  - paired test
+- - '#'
+  - Weights before treatment
+- - '#'
+  - Weights after treatment
+- - '#'
+  - Compare weights
+- - '#'
+  - 0.05 or 5% is the significance level or alpha.
+- - '##'
+  - 方差分析
+- - '###'
+  - 单因素方差分析
+- - '#'
+  - Performance scores of Mumbai location
+- - '#'
+  - Performance scores of Chicago location
+- - '#'
+  - Performance scores of London location
+- - '#'
+  - Compare results using Oneway ANOVA
+- - '#'
+  - 执行非参数检验
+- - '#'
+  - Average performing employees
+- - '#'
+  - Outstanding performing employees
+- - '#'
+  - contingency table
+- - '#'
+  - Apply Test
+- - '#'
+  - Sample1
+- - '#'
+  - Sample2
+- - '#'
+  - Apply Test
+- - '#'
+  - 0.01 or 1% is significance level or alpha.
+- - '#'
+  - Sample-1
+- - '#'
+  - 'Sample-2 after treatement '
+- - '#'
+  - 'Apply '
+- - '#'
+  - 0.01 or 1% is significance level or alpha.
+- - '#'
+  - Data sample-1
+- - '#'
+  - Data sample-2
+- - '#'
+  - Data sample-3
+- - '#'
+  - 应用 kruskal-wallis 检验
+- - '#'
+  - 0.01 或 1% 是显著性水平或 alpha。
+- - '#'
+  - 总结
+- - '#'
+  - 线性代数
+- - '#'
+  - 技术要求
+- - '#'
+  - 使用 NumPy 进行多项式拟合
+- - '#'
+  - 导入所需的库 NumPy、polynomial 和 matplotlib
+- - '#'
+  - 生成两个随机向量
+- - '#'
+  - 创建一个等间隔的值序列
+- - '#'
+  - 将数据拟合到 4 次多项式
+- - '#'
+  - 在给定序列上计算多项式
+- - '#'
+  - 绘制多项式曲线
+- - '#'
+  - 显示绘图
+- - '#'
+  - 行列式
+- - '#'
+  - Import numpy
+- - '#'
+  - Create matrix using NumPy
+- - '#'
+  - Calculate determinant
+- - '##'
+  - 求矩阵的秩
+- - '#'
+  - import required libraries
+- - '#'
+  - Create a matrix
+- - '#'
+  - Compute rank of matrix
+- - '##'
+  - 使用 NumPy 求矩阵的逆
+- - '#'
+  - Import numpy
+- - '#'
+  - Create matrix using NumPy
+- - '#'
+  - Find matrix inverse
+- - '##'
+  - 使用 NumPy 解线性方程组
+- - '#'
+  - Create matrix A and Vector B using NumPy
+- - '#'
+  - Solve linear equations
+- - '#'
+  - Check the solution
+- - '##'
+  - 使用 SVD 分解矩阵
+- - '#'
+  - import required libraries
+- - '#'
+  - Create a matrix
+- - '#'
+  - Perform matrix decomposition using SVD
+- - '##'
+  - 使用 NumPy 求特征向量和特征值
+- - '#'
+  - Import numpy
+- - '#'
+  - Create matrix using NumPy
+- - '#'
+  - Calculate the eigenvalues and eigenvectors
+- - '#'
+  - Compute eigenvalues
+- - '#'
+  - 生成随机数
+- - '#'
+  - Import numpy
+- - '#'
+  - Create an array with random values
+- - '#'
+  - 二项分布
+- - '#'
+  - Import required libraries
+- - '#'
+  - Create an numpy vector of size 5000 with value 0
+- - '#'
+  - Generate random numbers using Binomial
+- - '#'
+  - Update the cash balance
+- - '#'
+  - Plot the updated cash balance
+- - '#'
+  - 正态分布
+- - '#'
+  - Import required library
+- - '#'
+  - Generate random values sample using normal distribution
+- - '#'
+  - Create Histogram
+- - '#'
+  - Set parameters
+- - '#'
+  - Plot line plot(or bell curve)
+- - '#'
+  - 使用 SciPy 测试数据的正态性
+- - '#'
+  - 导入所需库
+- - '#'
+  - 为正态性检验创建小、中、大样本
+- - '##'
+  - 1. 使用直方图
+- - '#'
+  - 小样本直方图
+- - '#'
+  - 创建分布图
+- - '#'
+  - 中等样本直方图
+- - '#'
+  - 创建分布图
+- - '#'
+  - 大样本直方图
+- - '#'
+  - 创建分布图
+- - '##'
+  - 2. Shapiro-Wilk 检验
+- - '#'
+  - 导入 shapiro 函数
+- - '#'
+  - 应用 Shapiro-Wilk 检验
+- - '#'
+  - 使用 numpy.ma 子包创建掩码数组
+- - '#'
+  - 导入所需库
+- - '#'
+  - 显示原始图像
+- - '#'
+  - 显示掩码数组
+- - '#'
+  - 对原始图像进行对数运算
+- - '#'
+  - 对掩码数组进行对数运算
+- - '#'
+  - 显示子图
+- - '#'
+  - 总结
+- - '#'
+  - 第 2 节：探索性数据分析和数据清洗
+- - '#'
+  - 技术要求
+- - '#'
+  - 使用 Matplotlib 进行可视化
+- - '#'
+  - Add the essential library matplotlib
+- - '#'
+  - create the data
+- - '#'
+  - Draw the plot
+- - '#'
+  - Display the chart
+- - '##'
+  - 图表的配件
+- - '#'
+  - Add the required libraries
+- - '#'
+  - Create the data
+- - '#'
+  - Let's plot the data
+- - '#'
+  - Create the data
+- - '#'
+  - Plot the data
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Append the title to graph
+- - '#'
+  - Add legend to graph
+- - '#'
+  - Display the plot
+- - '##'
+  - 散点图
+- - '#'
+  - Add the essential library matplotlib
+- - '#'
+  - create the data
+- - '#'
+  - Draw the scatter chart
+- - '#'
+  - Append the label on X-axis
+- - '#'
+  - Append the label on X-axis
+- - '#'
+  - Add the title to graph
+- - '#'
+  - Display the chart
+- - '##'
+  - 折线图
+- - '#'
+  - Add the essential library matplotlib
+- - '#'
+  - create the data
+- - '#'
+  - Draw the line chart
+- - '#'
+  - Append the label on X-axis
+- - '#'
+  - Append the label on X-axis
+- - '#'
+  - Append the title to chart
+- - '#'
+  - Display the chart
+- - '##'
+  - 饼图
+- - '#'
+  - Add the essential library matplotlib
+- - '#'
+  - create the data
+- - '#'
+  - Plot the pie plot
+- - '#'
+  - Add title to graph
+- - '#'
+  - Draw the chart
+- - '##'
+  - 条形图
+- - '#'
+  - Add the essential library matplotlib
+- - '#'
+  - create the data
+- - '#'
+  - Plot the data
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add a title to graph
+- - '#'
+  - Show the plot
+- - '##'
+  - 直方图
+- - '#'
+  - Add the essential library
+- - '#'
+  - Create the data
+- - '#'
+  - Create bins for histogram
+- - '#'
+  - Plot the histogram
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add title to graph
+- - '#'
+  - Show the plot
+- - '##'
+  - 气泡图
+- - '#'
+  - Import the required modules
+- - '#'
+  - Set figure size
+- - '#'
+  - Create the data
+- - '#'
+  - scale GDP per capita income to shoot the bubbles in the graph
+- - '#'
+  - Draw the scatter diagram
+- - '#'
+  - Add X Label on X-axis
+- - '#'
+  - Add Y Label on X-axis
+- - '#'
+  - Add title to graph
+- - '#'
+  - rotate x label for clear visualization
+- - '#'
+  - Show the plot
+- - '##'
+  - pandas 绘图
+- - '#'
+  - Import the required modules
+- - '#'
+  - Let's create a Dataframe
+- - '#'
+  - Create a scatter plot
+- - '#'
+  - Show figure
+- - '#'
+  - 使用 Seaborn 包进行高级可视化
+- - '##'
+  - lm 图
+- - '#'
+  - Import the required libraries
+- - '#'
+  - Create DataFrame
+- - '#'
+  - Create lmplot
+- - '#'
+  - Show figure
+- - '#'
+  - Create lmplot
+- - '#'
+  - Show figure
+- - '#'
+  - Load the dataset
+- - '#'
+  - Create lmplot
+- - '#'
+  - Show figure
+- - '##'
+  - 条形图
+- - '#'
+  - Import the required libraries
+- - '#'
+  - Create DataFrame
+- - '#'
+  - Create lmplot
+- - '#'
+  - Show figure
+- - '##'
+  - 分布图
+- - '#'
+  - Create a distribution plot (also known as Histogram)
+- - '#'
+  - Show figure
+- - '##'
+  - 箱线图
+- - '#'
+  - Create boxplot
+- - '#'
+  - Show figure
+- - '##'
+  - KDE 图
+- - '#'
+  - Create density plot
+- - '#'
+  - Show figure
+- - '##'
+  - 小提琴图
+- - '#'
+  - Create violin plot
+- - '#'
+  - Show figure
+- - '##'
+  - 计数图
+- - '#'
+  - 创建计数图（也称为直方图）
+- - '#'
+  - 显示图形
+- - '#'
+  - 创建计数图（也称为直方图）
+- - '#'
+  - 显示图形
+- - '##'
+  - 联合图
+- - '#'
+  - 使用核密度估计(kde)创建联合图
+- - '#'
+  - 显示图形
+- - '##'
+  - 热力图
+- - '#'
+  - 导入所需库
+- - '#'
+  - 使用 load_dataset() 函数读取鸢尾花数据
+- - '#'
+  - 计算相关性
+- - '#'
+  - 创建热力图
+- - '#'
+  - 显示图形
+- - '#'
+  - 创建热力图
+- - '#'
+  - 显示图形
+- - '##'
+  - 配对图
+- - '#'
+  - 使用 load_dataset() 函数加载鸢尾花数据
+- - '#'
+  - 创建配对图
+- - '#'
+  - 显示图形
+- - '#'
+  - 使用 Bokeh 进行交互式可视化
+- - '##'
+  - 绘制简单图形
+- - '#'
+  - 导入所需模块
+- - '#'
+  - 创建数据
+- - '#'
+  - 输出到笔记本
+- - '#'
+  - 实例化一个 figure 对象
+- - '#'
+  - 通过渲染圆形创建散点圆形标记图
+- - '#'
+  - 显示图表
+- - '##'
+  - 图形元素
+- - '#'
+  - 导入所需模块
+- - '#'
+  - 导入所需模块
+- - '#'
+  - 创建数据
+- - '#'
+  - 输出到笔记本
+- - '#'
+  - 实例化一个 figure 对象
+- - '#'
+  - 创建折线图
+- - '#'
+  - 显示图表
+- - '##'
+  - 布局
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - Output to notebook
+- - '#'
+  - Instantiate a figure
+- - '#'
+  - Create scatter marker plot by render the circles
+- - '#'
+  - Create row layout
+- - '#'
+  - Show the plot
+- - '#'
+  - Create column layout
+- - '#'
+  - Show the plot
+- - '###'
+  - 使用行和列布局的嵌套布局
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - Output to notebook
+- - '#'
+  - Instantiate a figure
+- - '#'
+  - Create scatter marker plot by render the circles
+- - '#'
+  - Create nested layout
+- - '#'
+  - Show the plot
+- - '##'
+  - 多图
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - Output to notebook
+- - '#'
+  - Instantiate a figure
+- - '#'
+  - Create scatter marker plot by render the circles
+- - '#'
+  - Create a grid layout
+- - '#'
+  - Show the plot
+- - '##'
+  - 交互
+- - '###'
+  - 隐藏点击策略
+- - '#'
+  - Bokeh 可视化工具与交互功能
+- - '##'
+  - 图例点击策略
+- - '###'
+  - 隐藏点击策略
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - 'Output to notebook '
+- - '#'
+  - 'Instantiate a figure object '
+- - '#'
+  - 'Create scatter marker plot by render the circles '
+- - '#'
+  - Set the legend location and click policy
+- - '#'
+  - Show the plot
+- - '###'
+  - 静音点击策略
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - 'Output to notebook '
+- - '#'
+  - 'Instantiate a figure object '
+- - '#'
+  - 'Create scatter marker plot by render the circles '
+- - '#'
+  - Set the legend location and click policy
+- - '#'
+  - Show the plot
+- - '##'
+  - 注解
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - 'Output to notebook '
+- - '#'
+  - 'Create color mapper for categorical column '
+- - '#'
+  - 'Instantiate a figure object '
+- - '#'
+  - 'Create scatter marker plot by render the circles '
+- - '#'
+  - Set the legend location
+- - '#'
+  - Show the plot
+- - '##'
+  - 悬停工具
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - 'Output to notebook '
+- - '#'
+  - 'Create color mapper for categorical column '
+- - '#'
+  - Create hovertool and specify the hovering information
+- - '#'
+  - Instantiate a figure object
+- - '#'
+  - 'Create scatter marker plot by render the circles '
+- - '#'
+  - Set the legend location
+- - '#'
+  - Show the plot
+- - '##'
+  - 小部件
+- - '###'
+  - 标签面板
+- - '#'
+  - Import the required modules
+- - '#'
+  - Import iris flower dataset as pandas DataFrame
+- - '#'
+  - Output to notebook
+- - '#'
+  - Instantiate a figure
+- - '#'
+  - Create scatter marker plot by render the circles
+- - '#'
+  - Create panels
+- - '#'
+  - Create tab by putting panels into it
+- - '#'
+  - Show the plot
+- - '###'
+  - 滑块
+- - '#'
+  - Import the required modules
+- - '#'
+  - 'Show output in notebook '
+- - '#'
+  - Create list of data
+- - '#'
+  - Create a DataFrame
+- - '#'
+  - 'Instantiate the Figure object '
+- - '#'
+  - 'Create a line plot '
+- - '#'
+  - Create a callback using CustomJS
+- - '#'
+  - Create layout
+- - '#'
+  - Display the layout
+- - '#'
+  - 总结
+- - '#'
+  - 检索、处理和存储数据
+- - '#'
+  - 技术要求
+- - '#'
+  - 使用 NumPy 读写 CSV 文件
+- - '#'
+  - import genfromtxt function
+- - '#'
+  - Read comma separated file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - import numpy
+- - '#'
+  - Create a sample array
+- - '#'
+  - Write sample array to CSV file
+- - '#'
+  - 使用 pandas 读写 CSV 文件
+- - '#'
+  - import pandas
+- - '#'
+  - Read CSV file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - Save DataFrame to CSV file
+- - '#'
+  - 从 Excel 读写数据
+- - '#'
+  - Read excel file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - Read excel file
+- - '#'
+  - write multiple dataframes to single excel file
+- - '#'
+  - 从 JSON 读写数据
+- - '#'
+  - Reading JSON file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - Writing DataFrame to JSON file
+- - '#'
+  - 从 HDF5 读写数据
+- - '#'
+  - Write DataFrame to hdf5
+- - '#'
+  - Read a hdf5 file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - 从 HTML 表格读取和写入数据
+- - '#'
+  - Reading HTML table from given URL
+- - '#'
+  - Check first DataFrame
+- - '#'
+  - Write DataFrame to raw HTML
+- - '#'
+  - 从 Parquet 读取和写入数据
+- - '#'
+  - Write to a parquet file.
+- - '#'
+  - Read parquet file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - 从 pickle pandas 对象读取和写入数据
+- - '#'
+  - import pandas
+- - '#'
+  - Read CSV file
+- - '#'
+  - Save DataFrame object in pickle file
+- - '#'
+  - display initial 5 records
+- - '#'
+  - 使用 sqllite3 进行轻量级访问
+- - '#'
+  - Import sqlite3
+- - '#'
+  - Create connection. This will create the connection with employee database. If
+    the database does not exist it will create the database
+- - '#'
+  - Create cursor
+- - '#'
+  - Execute SQL query and create the database table
+- - '#'
+  - Execute SQL query and Write the data into database
+- - '#'
+  - commit the transaction
+- - '#'
+  - Execute SQL query and Read the data from the database
+- - '#'
+  - Fetch records
+- - '#'
+  - Close the Database connection
+- - '#'
+  - 从 MySQL 读取和写入数据
+- - '#'
+  - import pymysql connector module
+- - '#'
+  - 'Create a connection object using connect() method '
+- - '#'
+  - Import the required connector
+- - '#'
+  - Establish a database connection to mysql
+- - '#'
+  - Create a cursor
+- - '#'
+  - Running sql query
+- - '#'
+  - Fetch all the records and print it one by one
+- - '#'
+  - Create a DataFrame from fetched records.
+- - '#'
+  - Assign column names to DataFrame
+- - '#'
+  - close the connection
+- - '##'
+  - 将整个 DataFrame 插入数据库
+- - '#'
+  - Import the sqlalchemy engine
+- - '#'
+  - Instantiate engine object
+- - '#'
+  - Insert the whole dataframe into the database
+- - '#'
+  - 从 MongoDB 读取和写入数据
+- - '#'
+  - Import pymongo
+- - '#'
+  - Create mongo client
+- - '#'
+  - Get database
+- - '#'
+  - Get the collection from database
+- - '#'
+  - Write the data using insert_one() method
+- - '#'
+  - Create a dataframe with fetched data
+- - '#'
+  - 从 Cassandra 读写数据
+- - '#'
+  - Import the cluster
+- - '#'
+  - Creating a cluster object
+- - '#'
+  - 'Create connections by calling Cluster.connect():'
+- - '#'
+  - Execute the insert query
+- - '#'
+  - Execute the select query
+- - '#'
+  - Print the results
+- - '#'
+  - Create a dataframe with fetched data
+- - '#'
+  - 从 Redis 读写数据
+- - '#'
+  - Import module
+- - '#'
+  - Create connection
+- - '#'
+  - Setting key-value pair
+- - '#'
+  - Get value for given key
+- - '#'
+  - Print the value
+- - '#'
+  - PonyORM
+- - '#'
+  - Import pony module
+- - '#'
+  - Create database
+- - '#'
+  - Define entities
+- - '#'
+  - Check entity definition
+- - '#'
+  - Bind entities to MySQL database
+- - '#'
+  - Generate required mappings for entities
+- - '#'
+  - turn on the debug mode
+- - '#'
+  - Select the records from Emp entities or emp table
+- - '#'
+  - Show the values of all the attribute
+- - '#'
+  - 总结
+- - '#'
+  - 数据清洗与预处理
+- - '#'
+  - 技术要求
+- - '#'
+  - 探索数据
+- - '#'
+  - import pandas
+- - '#'
+  - Read the data using csv
+- - '#'
+  - See initial 5 records
+- - '#'
+  - See last 5 records
+- - '#'
+  - Print list of columns in the data
+- - '#'
+  - Print the shape of a DataFrame
+- - '#'
+  - Check the information of DataFrame
+- - '#'
+  - Check the descriptive statistics
+- - '#'
+  - 过滤数据以剔除噪声
+- - '##'
+  - 按列过滤
+- - '#'
+  - Filter columns
+- - '#'
+  - 筛选 "name" 列
+- - '#'
+  - 筛选 "name" 列
+- - '#'
+  - 筛选两列：name 和 department
+- - '##'
+  - 按行筛选
+- - '#'
+  - 选择特定索引的行
+- - '#'
+  - 使用切片筛选数据
+- - '#'
+  - 筛选特定值的数据
+- - '#'
+  - 选择多个值的数据
+- - '#'
+  - 筛选绩效分数大于 700 的员工
+- - '#'
+  - 筛选绩效分数大于 500 且小于 700 的员工
+- - '#'
+  - 筛选绩效分数小于 500 的员工
+- - '#'
+  - 处理缺失值
+- - '##'
+  - 删除缺失值
+- - '#'
+  - 使用 dropna() 函数删除缺失值行
+- - '#'
+  - 读取数据
+- - '###'
+  - 填充缺失值
+- - '#'
+  - 读取数据
+- - '#'
+  - 使用 age 列的均值填充 age 列中的所有缺失值
+- - '#'
+  - 使用 income 列的中位数填充 income 列中的所有缺失值
+- - '#'
+  - 使用 gender 列（分类列）的众数填充 gender 列中的所有缺失值
+- - '#'
+  - 处理异常值
+- - '#'
+  - 使用标准差删除异常值
+- - '#'
+  - 读取数据
+- - '#'
+  - 使用标准差删除异常值
+- - '#'
+  - 读取数据
+- - '#'
+  - 使用百分位数删除异常观测值
+- - '#'
+  - 特征编码技术
+- - '##'
+  - 独热编码
+- - '#'
+  - 读取数据
+- - '#'
+  - 虚拟编码
+- - '#'
+  - 将编码后的数据与原始数据框连接
+- - '#'
+  - 检查数据框的前 5 条记录
+- - '#'
+  - 导入独热编码器
+- - '#'
+  - 初始化独热编码器对象
+- - '#'
+  - 用年龄列（类别列）的众数填充收入列中的所有缺失值
+- - '#'
+  - 拟合并转换性别列
+- - '##'
+  - 标签编码
+- - '#'
+  - 导入 pandas
+- - '#'
+  - 读取数据
+- - '#'
+  - 导入 LabelEncoder
+- - '#'
+  - 实例化标签编码器对象
+- - '#'
+  - 拟合并转换该列
+- - '#'
+  - 打印编码结果
+- - '#'
+  - 执行逆编码
+- - '#'
+  - 打印逆编码结果
+- - '##'
+  - 序数编码器
+- - '#'
+  - Import pandas and OrdinalEncoder
+- - '#'
+  - Load the data
+- - '#'
+  - Initialize OrdinalEncoder with order
+- - '#'
+  - fit and transform the grade
+- - '#'
+  - Check top-5 records of the dataframe
+- - '##'
+  - 特征缩放
+- - '###'
+  - 特征缩放的方法
+- - '##'
+  - 特征转换
+- - '#'
+  - 读取数据
+- - '#'
+  - 创建绩效等级函数
+- - '#'
+  - 使用 apply()函数在整个 DataFrame 上应用绩效等级函数
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - 特征拆分
+- - '#'
+  - 将姓名列拆分为名和姓
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - 总结
+- - '#'
+  - 信号处理与时间序列
+- - '#'
+  - 技术要求
+- - '#'
+  - statsmodels 模块
+- - '#'
+  - 移动平均
+- - '#'
+  - 导入必要的库
+- - '#'
+  - 读取数据集
+- - '#'
+  - 设置图形大小
+- - '#'
+  - 绘制原始销售数据
+- - '#'
+  - 旋转 x 轴标签
+- - '#'
+  - 添加图例
+- - '#'
+  - 显示图形
+- - '#'
+  - 窗口为 3 的移动平均
+- - '#'
+  - 窗口为 5 的移动平均
+- - '#'
+  - 设置图表尺寸
+- - '#'
+  - 绘制原始销售数据
+- - '#'
+  - 绘制销售数据的 3 期移动平均
+- - '#'
+  - 绘制销售数据的 5 期移动平均
+- - '#'
+  - 旋转 x 轴标签
+- - '#'
+  - 添加图例
+- - '#'
+  - 显示图表
+- - '#'
+  - 窗口函数
+- - '#'
+  - 导入必要的库
+- - '#'
+  - 读取数据集
+- - '#'
+  - 对给定的 DataFrame 应用所有窗口
+- - '#'
+  - 绘制所有窗口的滚动平均
+- - '#'
+  - 定义协整
+- - '#'
+  - 导入所需的库
+- - '#'
+  - 计算 ADF 函数
+- - '#'
+  - 读取数据集
+- - '#'
+  - 创建正弦波并应用 ADF 检验
+- - '#'
+  - 对正弦波和带噪声的正弦波应用 ADF 检验
+- - '#'
+  - 对正弦波和带噪声的余弦波应用 ADF 检验
+- - '#'
+  - STL 分解
+- - '#'
+  - import needful libraries
+- - '#'
+  - Read the dataset
+- - '#'
+  - Change datatype to pandas datetime
+- - '#'
+  - Decompose the data
+- - '#'
+  - Plot decomposed data
+- - '#'
+  - Display the plot
+- - '#'
+  - 自相关
+- - '#'
+  - import needful libraries
+- - '#'
+  - Read the dataset
+- - '#'
+  - Calculate autocorrelation using numpy
+- - '#'
+  - Cross-correlation
+- - '#'
+  - Diplay the Chart
+- - '#'
+  - Display grid
+- - '#'
+  - Add labels
+- - '#'
+  - Display the chart
+- - '#'
+  - Plot using pandas function
+- - '#'
+  - 自回归模型
+- - '#'
+  - import needful libraries
+- - '#'
+  - Read the dataset
+- - '#'
+  - Split data into train and test set
+- - '#'
+  - AutoRegression Model training
+- - '#'
+  - print lags and
+- - '#'
+  - make predictions
+- - '#'
+  - Calculate errors
+- - '#'
+  - Setting figure size
+- - '#'
+  - Plot test data
+- - '#'
+  - Plot predictions
+- - '#'
+  - Add legends
+- - '#'
+  - Display the plot
+- - '#'
+  - ARMA 模型
+- - '#'
+  - 导入必要的库
+- - '#'
+  - 读取数据集
+- - '##'
+  - 2. 将太阳黑子数据划分为训练集和测试集
+- - '##'
+  - 3. 训练并拟合自回归模型
+- - '##'
+  - 4. 进行预测并评估模型
+- - '##'
+  - 5. 绘制预测序列和原始序列
+- - '#'
+  - 生成周期性信号
+- - '##'
+  - 1. 创建模型、误差和拟合函数
+- - '##'
+  - 2. 加载数据集
+- - '##'
+  - 3. 应用并拟合模型
+- - '##'
+  - 4. 打印结果
+- - '##'
+  - 5. 绘制原始序列和预测序列
+- - '#'
+  - 傅里叶分析
+- - '##'
+  - 1. 导入库并读取数据集
+- - '##'
+  - 2. 计算正弦波和太阳黑子的 FFT
+- - '##'
+  - 3. 创建子图
+- - '#'
+  - 创建子图
+- - '#'
+  - 显示图表
+- - '#'
+  - 频谱分析滤波
+- - '#'
+  - 导入所需库
+- - '#'
+  - 读取数据集
+- - '#'
+  - 计算 FFT
+- - '#'
+  - 计算功率谱
+- - '#'
+  - 计算相位
+- - '#'
+  - 创建子图
+- - '#'
+  - 显示图表
+- - '#'
+  - 总结
+- - '#'
+  - 第 3 节：深入机器学习
+- - '##'
+  - 监督学习 - 回归分析
+- - '#'
+  - 技术要求
+- - '#'
+  - 线性回归
+- - '##'
+  - 多元线性回归
+- - '#'
+  - 理解多重共线性
+- - '##'
+  - 消除多重共线性
+- - '#'
+  - Import pandas
+- - '#'
+  - Read the blood pressure dataset
+- - '#'
+  - See the top records in the data
+- - '#'
+  - Import seaborn and matplotlib
+- - '#'
+  - Correlation matrix
+- - '#'
+  - 'Plot Heatmap on correlation matrix '
+- - '#'
+  - display the plot
+- - '#'
+  - 虚拟变量
+- - '#'
+  - Import pandas module
+- - '#'
+  - Create pandas DataFrame
+- - '#'
+  - Check the top-5 records
+- - '#'
+  - Dummy encoding
+- - '#'
+  - Check the top-5 records of the dataframe
+- - '#'
+  - 虚拟编码
+- - '#'
+  - 开发线性回归模型
+- - '#'
+  - 评估回归模型性能
+- - '##'
+  - R 平方
+- - '##'
+  - MSE
+- - '##'
+  - MAE
+- - '##'
+  - RMSE
+- - '#'
+  - 拟合多项式回归
+- - '#'
+  - import libraries
+- - '#'
+  - Create X and Y lists
+- - '#'
+  - Plot scatter diagram
+- - '#'
+  - import libraries
+- - '#'
+  - 'Prepare dataset '
+- - '#'
+  - 'Apply Polynomial Features '
+- - '#'
+  - 'Apply Linear Regression Model '
+- - '#'
+  - 'Plot the results '
+- - '#'
+  - 用于分类的回归模型
+- - '#'
+  - 逻辑回归
+- - '##'
+  - 逻辑回归模型的特征
+- - '##'
+  - 逻辑回归算法的类型
+- - '##'
+  - 逻辑回归的优缺点
+- - '#'
+  - 使用 scikit-learn 实现逻辑回归
+- - '#'
+  - Import libraries
+- - '#'
+  - read the dataset
+- - '#'
+  - Show top 5-records
+- - '#'
+  - 'Split dataset in two parts: feature set and target label'
+- - '#'
+  - Partition data into training and testing set
+- - '#'
+  - import logistic regression scikit-learn model
+- - '#'
+  - instantiate the model
+- - '#'
+  - fit the model with data
+- - '#'
+  - Forecast the target variable for given test dataset
+- - '#'
+  - Assess model performance using accuracy measure
+- - '#'
+  - 总结
+- - '#'
+  - 监督学习 - 分类技术
+- - '#'
+  - 技术要求
+- - '#'
+  - 分类
+- - '#'
+  - 朴素贝叶斯分类
+- - '#'
+  - Import libraries
+- - '#'
+  - read the dataset
+- - '#'
+  - Show top 5-records
+- - '#'
+  - 'split dataset in two parts: feature set and target label'
+- - '#'
+  - partition data into training and testing set
+- - '#'
+  - 导入高斯朴素贝叶斯模型
+- - '#'
+  - 创建高斯分类器
+- - '#'
+  - 使用训练集训练模型
+- - '#'
+  - 对给定测试数据集预测目标变量
+- - '#'
+  - 导入用于性能评估的指标模块
+- - '#'
+  - 计算模型准确率
+- - '#'
+  - 计算模型精确率
+- - '#'
+  - 计算模型召回率
+- - '#'
+  - 计算模型 F1 分数
+- - '#'
+  - 决策树分类
+- - '#'
+  - 导入决策树模型
+- - '#'
+  - 创建决策树分类器对象
+- - '#'
+  - 使用训练数据集训练模型
+- - '#'
+  - 预测测试数据集的响应
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - Calculate model accuracy
+- - '#'
+  - Calculate model precision
+- - '#'
+  - Calculate model recall
+- - '#'
+  - Calculate model f1 score
+- - '#'
+  - KNN 分类
+- - '#'
+  - Import KNN model
+- - '#'
+  - 'Create a KNN classifier object '
+- - '#'
+  - 'Train the model using the training dataset '
+- - '#'
+  - 'Predict the target variable for test dataset '
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - 'Calculate model accuracy '
+- - '#'
+  - 'Calculate model precision '
+- - '#'
+  - 'Calculate model recall '
+- - '#'
+  - 'Calculate model f1 score '
+- - '#'
+  - SVM 分类
+- - '##'
+  - 术语
+- - '#'
+  - Import SVM model
+- - '#'
+  - Create a SVM classifier object
+- - '#'
+  - Train the model using the training sets
+- - '#'
+  - Predict the target variable for test dataset
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - Calculate model accuracy
+- - '#'
+  - Calculate model precision
+- - '#'
+  - Calculate model recall
+- - '#'
+  - Calculate model f1 score
+- - '#'
+  - 划分训练集和测试集
+- - '##'
+  - 留出法
+- - '#'
+  - partition data into training and testing set
+- - '#'
+  - split train and test set
+- - '##'
+  - K 折交叉验证
+- - '##'
+  - 自助法
+- - '#'
+  - 评估分类模型性能
+- - '##'
+  - 混淆矩阵
+- - '#'
+  - Import libraries
+- - '#'
+  - read the dataset
+- - '#'
+  - 'split dataset in two parts: feature set and target label'
+- - '#'
+  - partition data into training and testing set
+- - '#'
+  - import logistic regression scikit-learn model
+- - '#'
+  - instantiate the model
+- - '#'
+  - fit the model with data
+- - '#'
+  - Forecast the target variable for given test dataset
+- - '#'
+  - 'Get prediction probability '
+- - '#'
+  - Import the confusion matrix
+- - '#'
+  - Plot Confusion matrix
+- - '##'
+  - 准确率
+- - '##'
+  - 精确率
+- - '##'
+  - 召回率
+- - '##'
+  - F1 值
+- - '#'
+  - import classification report
+- - '#'
+  - Create classification report
+- - '#'
+  - ROC 曲线和 AUC
+- - '#'
+  - import plot_roc_curve
+- - '#'
+  - import ROC AUC score
+- - '#'
+  - Compute the area under ROC curve
+- - '#'
+  - Print auc value
+- - '#'
+  - 总结
+- - '#'
+  - 技术要求
+- - '#'
+  - 无监督学习
+- - '#'
+  - 降低数据维度
+- - '##'
+  - PCA
+- - '###'
+  - 执行 PCA
+- - '#'
+  - 主成分分析（PCA）
+- - '##'
+  - 手动实现 PCA
+- - '###'
+  - 1. 导入库并创建数据集
+- - '#'
+  - Import numpy
+- - '#'
+  - Import linear algebra module
+- - '#'
+  - Create dataset
+- - '###'
+  - 2. 计算协方差矩阵
+- - '#'
+  - Calculate the covariance matrix
+- - '#'
+  - Center your data
+- - '###'
+  - 3. 计算协方差矩阵的特征值和特征向量
+- - '#'
+  - Calculate eigenvalues and eigenvector of the covariance matrix
+- - '###'
+  - 4. 将原始数据矩阵乘以特征向量矩阵
+- - '#'
+  - Multiply the original data matrix with Eigenvector matrix.
+- - '#'
+  - Sort the Eigen values and vector and select components
+- - '#'
+  - Multiply original data and Eigen vector
+- - '##'
+  - 使用 scikit-learn 实现 PCA
+- - '#'
+  - Import pandas and PCA
+- - '#'
+  - Import principal component analysis
+- - '#'
+  - Create dataset
+- - '#'
+  - Create and fit_transformed PCA Model
+- - '#'
+  - 聚类
+- - '##'
+  - 寻找簇的数量
+- - '###'
+  - 肘部法则
+- - '#'
+  - 导入 pandas
+- - '#'
+  - 导入 matplotlib
+- - '#'
+  - 导入 K-means
+- - '#'
+  - 创建一个 DataFrame
+- - '#'
+  - 循环遍历不同的聚类数量值
+- - '#'
+  - 绘制惯性(WCSS)与聚类数量的关系图
+- - '#'
+  - 设置图表标题
+- - '#'
+  - 设置 x 轴标签
+- - '#'
+  - 设置 y 轴标签
+- - '#'
+  - 显示图表
+- - '###'
+  - 轮廓系数法
+- - '#'
+  - 导入 pandas
+- - '#'
+  - 导入 matplotlib 用于数据可视化
+- - '#'
+  - 导入 k-means 用于执行聚类
+- - '#'
+  - 导入轮廓系数
+- - '#'
+  - 创建一个 DataFrame
+- - '#'
+  - 循环遍历不同的聚类数量值
+- - '#'
+  - 绘制轮廓系数与聚类数量的关系图
+- - '#'
+  - 设置图表标题
+- - '#'
+  - 设置 x 轴标签
+- - '#'
+  - 设置 y 轴标签
+- - '#'
+  - 显示图表
+- - '#'
+  - 使用 k-means 聚类对数据进行划分
+- - '#'
+  - 导入 pandas
+- - '#'
+  - 导入 matplotlib 用于数据可视化
+- - '#'
+  - 导入 K-means
+- - '#'
+  - 创建一个 DataFrame
+- - '#'
+  - 定义聚类数量
+- - '#'
+  - 创建并拟合 KMeans 模型
+- - '#'
+  - 预测目标变量
+- - '#'
+  - 绘制聚类结果
+- - '#'
+  - 设置图表标题
+- - '#'
+  - 设置 x 轴标签
+- - '#'
+  - 设置 y 轴标签
+- - '#'
+  - 显示图表
+- - '#'
+  - 层次聚类
+- - '#'
+  - 层次聚类
+- - '#'
+  - import pandas
+- - '#'
+  - import matplotlib for data visualization
+- - '#'
+  - Import dendrogram
+- - '#'
+  - Create a DataFrame
+- - '#'
+  - create dendrogram using ward linkage
+- - '#'
+  - Set title of the plot
+- - '#'
+  - Set x-axis label
+- - '#'
+  - Set y-axis label
+- - '#'
+  - Display the plot
+- - '#'
+  - import pandas
+- - '#'
+  - import matplotlib for data visualization
+- - '#'
+  - Import Agglomerative Clustering
+- - '#'
+  - Create a DataFrame
+- - '#'
+  - Specify number of clusters
+- - '#'
+  - Create agglomerative clustering model
+- - '#'
+  - Fit the Agglomerative Clustering model
+- - '#'
+  - Predict the target variable
+- - '#'
+  - Plot the Clusters
+- - '#'
+  - Set title of the plot
+- - '#'
+  - Set x-axis label
+- - '#'
+  - Set y-axis label
+- - '#'
+  - Display the plot
+- - '#'
+  - DBSCAN 聚类
+- - '#'
+  - import pandas
+- - '#'
+  - import matplotlib for data visualization
+- - '#'
+  - Import DBSCAN clustering model
+- - '#'
+  - import make_moons dataset
+- - '#'
+  - Generate some random moon data
+- - '#'
+  - Create DBSCAN clustering model
+- - '#'
+  - Fit the Spectral Clustering model
+- - '#'
+  - Predict the target variable
+- - '#'
+  - Plot the Clusters
+- - '#'
+  - Set title of the plot
+- - '#'
+  - Set x-axis label
+- - '#'
+  - Set y-axis label
+- - '#'
+  - Display the plot
+- - '#'
+  - 谱聚类
+- - '#'
+  - import pandas
+- - '#'
+  - import matplotlib for data visualization
+- - '#'
+  - Import Spectral Clustering
+- - '#'
+  - Create a DataFrame
+- - '#'
+  - Specify number of clusters
+- - '#'
+  - Create Spectral Clustering model
+- - '#'
+  - Fit the Spectral Clustering model
+- - '#'
+  - Predict the target variable
+- - '#'
+  - Plot the Clusters
+- - '#'
+  - Set title of the plot
+- - '#'
+  - Set x-axis label
+- - '#'
+  - Set y-axis label
+- - '#'
+  - Display the plot
+- - '#'
+  - 评估聚类性能
+- - '##'
+  - 内部性能评估
+- - '###'
+  - 戴维森-鲍丁指数
+- - '###'
+  - 轮廓系数
+- - '##'
+  - 外部性能评估
+- - '###'
+  - 兰德指数
+- - '###'
+  - Jaccard 指数
+- - '###'
+  - F-度量或 F1 分数
+- - '###'
+  - Fowlkes-Mallows 分数
+- - '#'
+  - Import libraries
+- - '#'
+  - 'read the dataset '
+- - '#'
+  - Show top 5-records
+- - '#'
+  - 'split dataset in two parts: feature set and target label'
+- - '#'
+  - partition data into training and testing set
+- - '#'
+  - Import K-means Clustering
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - Specify the number of clusters
+- - '#'
+  - Create and fit the KMeans model
+- - '#'
+  - Predict the target variable
+- - '#'
+  - Calculate internal performance evaluation measures
+- - '#'
+  - Calculate External performance evaluation measures
+- - '#'
+  - 总结
+- - '#'
+  - 第 4 部分：NLP、图像分析与并行计算
+- - '##'
+  - 分析文本数据
+- - '#'
+  - 技术要求
+- - '#'
+  - 安装 NLTK 和 SpaCy
+- - '#'
+  - 文本规范化
+- - '#'
+  - 输入文本
+- - '#'
+  - 将段落转换为小写
+- - '#'
+  - 分词
+- - '#'
+  - 加载 NLTK 模块
+- - '#'
+  - 下载 punkt
+- - '#'
+  - 下载 stopwords
+- - '#'
+  - 下载 wordnet
+- - '#'
+  - 下载 average_perception_tagger
+- - '#'
+  - 句子分词
+- - '#'
+  - 导入 spacy
+- - '#'
+  - 加载英语语言模型
+- - '#'
+  - 使用'sentencizer'构建 nlp 管道
+- - '#'
+  - 将 sentencizer 管道附加到 nlp 管道
+- - '#'
+  - 创建 nlp 对象以处理文档中的语言注释。
+- - '#'
+  - 生成分词句子列表
+- - '#'
+  - Import nltk word_tokenize method
+- - '#'
+  - Split paragraph into words
+- - '#'
+  - Import spacy
+- - '#'
+  - 'Loading english language model '
+- - '#'
+  - Create nlp Object to handle linguistic annotations in a documents.
+- - '#'
+  - tokenize paragraph into words
+- - '#'
+  - Import frequency distribution
+- - '#'
+  - Find frequency distribution of paragraph
+- - '#'
+  - Check top 5 common words
+- - '#'
+  - Import matplotlib
+- - '#'
+  - Plot Frequency Distribution
+- - '#'
+  - 移除停用词
+- - '#'
+  - import the nltk stopwords
+- - '#'
+  - Load english stopwords list
+- - '#'
+  - Removing stopwords from text
+- - '#'
+  - print tokenized words
+- - '#'
+  - print filtered words
+- - '#'
+  - Import spacy
+- - '#'
+  - 'Loading english language model '
+- - '#'
+  - text paragraph
+- - '#'
+  - Create nlp Object to handle linguistic annotations in a documents.
+- - '#'
+  - Removing stopwords from text
+- - '#'
+  - 词干提取和词形还原
+- - '#'
+  - Import Lemmatizer
+- - '#'
+  - Import Porter Stemmer
+- - '#'
+  - Create lemmatizer object
+- - '#'
+  - Create stemmer object
+- - '#'
+  - take a sample word
+- - '#'
+  - 导入英文语言模型
+- - '#'
+  - 加载英文语言模型
+- - '#'
+  - 创建 nlp 对象以处理文档中的语言注释。
+- - '#'
+  - 查找词形还原后的单词
+- - '#'
+  - 词性标注
+- - '#'
+  - 导入分词器和词性标注器
+- - '#'
+  - 示例句子
+- - '#'
+  - 对句子进行分词
+- - '#'
+  - 创建词性标签
+- - '#'
+  - 打印带有词性的分词结果
+- - '#'
+  - 导入 spacy
+- - '#'
+  - 加载小型英文语言模型
+- - '#'
+  - 创建 nlp 对象以处理文档中的语言注释。
+- - '#'
+  - 识别实体
+- - '#'
+  - 导入 spacy
+- - '#'
+  - 加载用于分词、标注、解析和命名实体识别的英文模型
+- - '#'
+  - 示例段落
+- - '#'
+  - 创建 nlp 对象以处理文档中的语言注释。
+- - '#'
+  - 导入用于可视化实体的 displacy
+- - '#'
+  - 使用 render 函数可视化实体
+- - '#'
+  - 依存句法分析
+- - '#'
+  - 导入 spacy
+- - '#'
+  - 加载用于分词、标注、解析和命名实体识别的英文模型
+- - '#'
+  - 创建 nlp 对象以处理文档中的语言注释。
+- - '#'
+  - 使用 render 函数进行可视化
+- - '#'
+  - 创建词云
+- - '#'
+  - 导入所有必要的模块
+- - '#'
+  - 设置词云图尺寸
+- - '#'
+  - 显示图像
+- - '#'
+  - 移除坐标轴
+- - '#'
+  - 显示图表
+- - '#'
+  - 词袋模型
+- - '#'
+  - TF-IDF
+- - '#'
+  - 使用文本分类进行情感分析
+- - '##'
+  - 使用 BoW 进行分类
+- - '#'
+  - Import libraries
+- - '#'
+  - read the dataset
+- - '#'
+  - Show top 5-records
+- - '#'
+  - Import seaborn
+- - '#'
+  - Count plot
+- - '#'
+  - Set X-axis and Y-axis labels
+- - '#'
+  - Show the plot using show() function
+- - '#'
+  - Import CountVectorizer and RegexTokenizer
+- - '#'
+  - Create Regex tokenizer for removing special symbols and numeric values
+- - '#'
+  - Initialize CountVectorizer object
+- - '#'
+  - Fit and transform the dataset
+- - '#'
+  - Import train_test_split
+- - '#'
+  - Partition data into training and testing set
+- - '#'
+  - import logistic regression scikit-learn model
+- - '#'
+  - Create logistic regression model object
+- - '#'
+  - fit the model with data
+- - '#'
+  - Forecast the target variable for given test dataset
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - Assess model performance using accuracy measure
+- - '#'
+  - Calculate model precision
+- - '#'
+  - Calculate model recall
+- - '#'
+  - Calculate model f1 score
+- - '##'
+  - 使用 TF-IDF 进行分类
+- - '#'
+  - Import libraries
+- - '#'
+  - read the dataset
+- - '#'
+  - Show top 5-records
+- - '#'
+  - Import TfidfVectorizer and RegexTokenizer
+- - '#'
+  - Create Regex tokenizer for removing special symbols and numeric values
+- - '#'
+  - Initialize TfidfVectorizer object
+- - '#'
+  - Fit and transform the dataset
+- - '#'
+  - Import train_test_split
+- - '#'
+  - Partition data into training and testing set
+- - '#'
+  - import logistic regression scikit-learn model
+- - '#'
+  - instantiate the model
+- - '#'
+  - fit the model with data
+- - '#'
+  - Forecast the target variable for given test dataset
+- - '#'
+  - Import metrics module for performance evaluation
+- - '#'
+  - Assess model performance using accuracy measure
+- - '#'
+  - Calculate model precision
+- - '#'
+  - Calculate model recall
+- - '#'
+  - Calculate model f1 score
+- - '#'
+  - 文本相似性
+- - '#'
+  - Import spacy
+- - '#'
+  - Load English model for tokenizer, tagger, parser, and NER
+- - '#'
+  - Create documents
+- - '#'
+  - Find similarity
+- - '##'
+  - Jaccard 相似性
+- - '##'
+  - 余弦相似性
+- - '#'
+  - Let's import text feature extraction TfidfVectorizer
+- - '#'
+  - Initialize TfidfVectorizer object
+- - '#'
+  - Fit and transform the given data
+- - '#'
+  - Import cosine_similarity metrics
+- - '#'
+  - compute similarity using cosine similarity
+- - '#'
+  - 总结
+- - '#'
+  - 技术要求
+- - '#'
+  - 安装 OpenCV
+- - '#'
+  - 理解图像数据
+- - '##'
+  - 二值图像
+- - '##'
+  - 灰度图像
+- - '##'
+  - 彩色图像
+- - '#'
+  - 颜色模型
+- - '#'
+  - 'Import cv2 latest version of OpenCV library '
+- - '#'
+  - Import numeric python (NumPy) library
+- - '#'
+  - 'Import matplotlib for showing the image '
+- - '#'
+  - 'magic function to render the figure in a notebook '
+- - '#'
+  - Read image using imread() function
+- - '#'
+  - Let's check image data type
+- - '#'
+  - 'Let''s check dimension of image '
+- - '#'
+  - 'Let''s show the image '
+- - '#'
+  - 将图像颜色空间从 BGR 转换为 RGB
+- - '#'
+  - 显示图像
+- - '#'
+  - 使用 imwrite() 写入图像
+- - '#'
+  - 在图像上绘制
+- - '#'
+  - 导入最新版本的 OpenCV 库 cv2
+- - '#'
+  - 导入数值 Python (NumPy) 库
+- - '#'
+  - 导入 matplotlib 以显示图像
+- - '#'
+  - 在笔记本中渲染图形的魔法函数
+- - '#'
+  - 让我们创建一个黑色图像
+- - '#'
+  - 显示图像
+- - '#'
+  - 创建一个白色图像
+- - '#'
+  - 将图像的每个像素设置为 255
+- - '#'
+  - 显示图像
+- - '#'
+  - 在黑色图像上绘制一条直线
+- - '#'
+  - 显示图像
+- - '#'
+  - 让我们在白色图像上绘制一条蓝色直线
+- - '#'
+  - 显示图像
+- - '#'
+  - 让我们创建一个白色图像
+- - '#'
+  - 将图像的每个像素设置为 255
+- - '#'
+  - 在白色图像上绘制一个红色圆形
+- - '#'
+  - 显示图像
+- - '#'
+  - 让我们创建一个黑色图像
+- - '#'
+  - 在黑色图像上绘制一个绿色矩形
+- - '#'
+  - 显示图像
+- - '#'
+  - 让我们创建一个黑色图像
+- - '#'
+  - 在黑色图像上绘制一个绿色填充矩形
+- - '#'
+  - 显示图像
+- - '#'
+  - 在图像上书写
+- - '#'
+  - 让我们创建一个黑色图像
+- - '#'
+  - 在黑色图像上书写
+- - '#'
+  - 显示图像
+- - '#'
+  - 调整图像大小
+- - '#'
+  - 导入 cv2 模块
+- - '#'
+  - 导入 matplotlib 用于显示图像
+- - '#'
+  - 魔术函数，用于在 notebook 中渲染图形
+- - '#'
+  - 读取图像
+- - '#'
+  - 将图像颜色空间从 BGR 转换为 RGB
+- - '#'
+  - 显示图像
+- - '#'
+  - 调整图像大小
+- - '#'
+  - 显示图像
+- - '#'
+  - 翻转图像
+- - '#'
+  - 导入 OpenCV 模块
+- - '#'
+  - 导入 NumPy
+- - '#'
+  - 导入 matplotlib 用于显示图像
+- - '#'
+  - 魔术函数，用于在 notebook 中渲染图形
+- - '#'
+  - 读取图像
+- - '#'
+  - 将图像颜色空间从 BGR 转换为 RGB
+- - '#'
+  - 显示图像
+- - '#'
+  - 翻转图像（水平翻转）
+- - '#'
+  - 显示图像
+- - '#'
+  - 翻转图像（垂直翻转）
+- - '#'
+  - 显示图像
+- - '#'
+  - 翻转图像（水平和垂直翻转）
+- - '#'
+  - 显示图像
+- - '#'
+  - 改变亮度
+- - '#'
+  - 导入 cv2 OpenCV 库的最新版本
+- - '#'
+  - 导入 matplotlib 用于显示图像
+- - '#'
+  - 魔术函数，用于在 notebook 中渲染图形
+- - '#'
+  - 读取图像
+- - '#'
+  - 将图像颜色空间从 BGR 转换为 RGB
+- - '#'
+  - 显示图像
+- - '#'
+  - 设置 alpha 和 beta 两个矩阵的权重
+- - '#'
+  - 向原始图像添加权重以改变亮度
+- - '#'
+  - 显示图像
+- - '#'
+  - 模糊图像
+- - '#'
+  - 导入 OpenCV 模块
+- - '#'
+  - 导入 matplotlib 用于显示图像
+- - '#'
+  - 魔术函数，用于在 notebook 中渲染图形
+- - '#'
+  - 读取图像
+- - '#'
+  - 将图像颜色空间从 BGR 转换为 RGB
+- - '#'
+  - 显示图像
+- - '#'
+  - 使用 blur() 函数模糊图像
+- - '#'
+  - 显示图像
+- - '#'
+  - 图像处理与人脸检测
+- - '##'
+  - 图像模糊处理
+- - '###'
+  - 高斯模糊
+- - '#'
+  - Import cv2 module
+- - '#'
+  - Import matplotlib for showing the image
+- - '#'
+  - magic function to render the figure in a notebook
+- - '#'
+  - read image
+- - '#'
+  - Convert image color space BGR to RGB
+- - '#'
+  - Blurring the image using Gaussian Blur
+- - '#'
+  - Display the image
+- - '###'
+  - 中值模糊
+- - '#'
+  - Import cv2 module
+- - '#'
+  - Import matplotlib for showing the image
+- - '#'
+  - Convert image color space BGR to RGB
+- - '#'
+  - read image
+- - '#'
+  - Convert image color space BGR to RGB
+- - '#'
+  - Blurring the image using Median blurring
+- - '#'
+  - Display the image
+- - '##'
+  - 人脸检测
+- - '###'
+  - 步骤 1：读取图像并转换为灰度图
+- - '#'
+  - Import cv2 latest version of OpenCV library
+- - '#'
+  - Import numeric python (NumPy) library
+- - '#'
+  - Import matplotlib for showing the image
+- - '#'
+  - magic function to render the figure in a notebook
+- - '#'
+  - Read image
+- - '#'
+  - Convert image color space BGR to grayscale
+- - '#'
+  - Displaying the grayscale image
+- - '###'
+  - 步骤 2：加载 Haar 级联人脸分类器文件
+- - '#'
+  - Load the haar cascade face classifier file
+- - '###'
+  - 步骤 3：获取图像中所有人脸的坐标
+- - '#'
+  - Get the faces coordinates for all the faces in the image
+- - '###'
+  - 步骤 4：在检测到的人脸上绘制矩形
+- - '#'
+  - Draw rectangle on detected faces
+- - '###'
+  - 步骤 5：将图像颜色空间从 BGR 转换为 RGB 并显示图像
+- - '#'
+  - Convert image color space BGR to RGB
+- - '#'
+  - Display face detected image
+- - '#'
+  - Read the image
+- - '#'
+  - Convert image BGR to grayscale
+- - '#'
+  - Load the haar cascade face classifier file
+- - '#'
+  - Get the faces coordinates for all the faces in the image
+- - '#'
+  - Draw rectangle on detected faces
+- - '#'
+  - Convert image color space BGR to RGB
+- - '#'
+  - Display face detected the image
+- - '##'
+  - 总结
+- - '#'
+  - 使用 Dask 进行并行计算
+- - '#'
+  - Dask 数据类型
+- - '##'
+  - Dask Array
+- - '#'
+  - import Dask Array
+- - '#'
+  - Create Dask Array using arange() function and generate values from 0 to 17
+- - '#'
+  - Compute the array
+- - '#'
+  - Check the chunk size
+- - '##'
+  - Dask DataFrame
+- - '#'
+  - Read csv file using pandas
+- - '#'
+  - 使用 Dask 读取 csv 文件
+- - '###'
+  - DataFrame 索引
+- - '#'
+  - 导入 Dask 和 Pandas DataFrame
+- - '#'
+  - 创建 Pandas DataFrame
+- - '#'
+  - 创建 Dask DataFrame
+- - '#'
+  - 查看前几条记录
+- - '#'
+  - 单列选择
+- - '#'
+  - 多列选择
+- - '#'
+  - 导入 Dask 和 Pandas DataFrame
+- - '#'
+  - 创建 Pandas DataFrame
+- - '#'
+  - 创建 Dask DataFrame
+- - '#'
+  - 查看前几条记录
+- - '###'
+  - 过滤数据
+- - '#'
+  - 导入 Dask DataFrame
+- - '#'
+  - 读取 CSV 文件
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - 过滤低薪员工
+- - '###'
+  - Groupby
+- - '#'
+  - 查找所有列对于员工离职或留任的平均值
+- - '###'
+  - 将 pandas DataFrame 转换为 Dask DataFrame
+- - '#'
+  - 导入 Dask DataFrame
+- - '#'
+  - 将 pandas dataframe 转换为 dask dataframe
+- - '###'
+  - 将 Dask DataFrame 转换为 pandas DataFrame
+- - '#'
+  - 将 dask DataFrame 转换为 pandas DataFrame
+- - '##'
+  - Dask Bags
+- - '###'
+  - 使用 Python 可迭代项创建 Dask Bag
+- - '#'
+  - 导入 dask bag
+- - '#'
+  - 创建一个包含列表项的 bag
+- - '#'
+  - 获取前两个元素
+- - '#'
+  - 过滤列表项 bag
+- - '#'
+  - 计算结果
+- - '#'
+  - 对列表包中的元素进行平方
+- - '#'
+  - 计算结果
+- - '###'
+  - 使用文本文件创建 Dask Bag
+- - '#'
+  - 导入 dask bag
+- - '#'
+  - 创建一个文本文件包
+- - '#'
+  - 显示文本中的前 2 个项目
+- - '###'
+  - 将 Dask Bag 存储到文本文件中
+- - '#'
+  - 将 dask bag 对象转换为文本文件
+- - '###'
+  - 将 Dask Bag 存储到 DataFrame 中
+- - '#'
+  - 导入 dask bag
+- - '#'
+  - 创建一个字典项包
+- - '#'
+  - 将 bag 对象转换为 dataframe
+- - '#'
+  - 执行图结果
+- - '#'
+  - Dask Delayed
+- - '#'
+  - 导入 dask delayed 和 compute
+- - '#'
+  - 创建延迟函数
+- - '#'
+  - 创建延迟函数
+- - '#'
+  - 创建一个列表
+- - '#'
+  - 计算给定项目列表的立方
+- - '#'
+  - 计算 cube_list 的平均值
+- - '#'
+  - 计算结果
+- - '#'
+  - 计算结果
+- - '#'
+  - 大规模数据预处理
+- - '##'
+  - Dask 中的特征缩放
+- - '#'
+  - 导入 Dask DataFrame
+- - '#'
+  - 读取 CSV 文件
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - 导入 MinMaxScaler
+- - '#'
+  - 实例化 MinMaxScaler 对象
+- - '#'
+  - 在 Scaler 上拟合数据
+- - '#'
+  - 转换数据
+- - '#'
+  - 让我们看看缩放后的绩效分数
+- - '##'
+  - Dask 中的特征编码
+- - '#'
+  - 导入 Dask DataFrame
+- - '#'
+  - 读取 CSV 文件
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - Import Onehot Encoder
+- - '#'
+  - Create pipeline with Categorizer and OneHotEncoder
+- - '#'
+  - Fit and transform the Categorizer and OneHotEncoder
+- - '#'
+  - See top 5 records
+- - '#'
+  - Import Onehot Encoder
+- - '#'
+  - Create pipeline with Categorizer and OrdinalEncoder
+- - '#'
+  - Fit and transform the Categorizer and OneHotEncoder
+- - '#'
+  - Let's see encoded results
+- - '#'
+  - 大规模机器学习
+- - '##'
+  - 使用 scikit-learn 进行并行计算
+- - '#'
+  - Import Dask DataFrame
+- - '#'
+  - Read CSV file
+- - '#'
+  - See top 5 records
+- - '#'
+  - select the feature and target columns
+- - '#'
+  - Import client
+- - '#'
+  - Instantiate the Client
+- - '#'
+  - import dask_ml.joblib
+- - '##'
+  - 为 Dask 重新实现 ML 算法
+- - '###'
+  - 逻辑回归
+- - '#'
+  - Read CSV file using Dask
+- - '#'
+  - Read Human Resource Data
+- - '#'
+  - Let's see top 5 records
+- - '#'
+  - Import Dask based LogisticRegression
+- - '#'
+  - Import Dask based train_test_split
+- - '#'
+  - Split data into training and testing set
+- - '#'
+  - 创建逻辑回归模型
+- - '#'
+  - 拟合模型
+- - '#'
+  - 预测类别
+- - '#'
+  - 计算模型准确率
+- - '##'
+  - 聚类
+- - '#'
+  - 使用 Dask 读取 CSV 文件
+- - '#'
+  - 读取人力资源数据
+- - '#'
+  - 查看前 5 条记录
+- - '#'
+  - 导入基于 Dask 的 Kmeans
+- - '#'
+  - 创建 Kmeans 模型
+- - '#'
+  - 拟合模型
+- - '#'
+  - 预测类别
+- - '#'
+  - 计算结果
+- - '#'
+  - 导入 matplotlib.pyplot
+- - '#'
+  - 准备 x、y 和 cluster_labels
+- - '#'
+  - 绘制散点图
+- - '#'
+  - 在 X 轴上添加标签
+- - '#'
+  - 在 Y 轴上添加标签
+- - '#'
+  - 为图表添加标题
+- - '#'
+  - 显示图表
+- - '#'
+  - 总结
+- - '##'
+  - 你可能喜欢的其他书籍
+- - '##'
+  - 留下评论 - 让其他读者知道你的想法

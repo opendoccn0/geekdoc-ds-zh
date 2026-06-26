@@ -1,0 +1,186 @@
+name: Python Data Analysis for Newbies： Numpy／pandas／matplotlib／scikit-learn／keras
+name_cn: Python 数据分析初学者指南：Numpy／pandas／matplotlib／scikit-learn／keras
+slug: python-data-analysis-for-newbies-numpypandasmatplotlibscikit
+toc:
+- - '#'
+  - Python 数据分析初学者指南：Numpy／pandas／matplotlib／scikit-learn／keras
+- - '##'
+  - 1. 引言
+- - '##'
+  - 2. 免责声明
+- - '##'
+  - 3. 商标与注册商标
+- - '##'
+  - 4. 反馈
+- - '##'
+  - 5. Jupyter Notebook
+- - '##'
+  - 6. GPU 环境 —— Google Colaboratory
+- - '###'
+  - 如何设置 Colab
+- - '##'
+  - 7. 最小 MNIST 深度学习
+- - '###'
+  - Import the required library
+- - '###'
+  - Import TensorFlow
+- - '###'
+  - Load MNIST data
+- - '###'
+  - 构建深度学习模型
+- - '###'
+  - 编译并概览模型
+- - '###'
+  - MNIST 数据预处理（将 28 x 28 像素展平为 784 以供输入）
+- - '###'
+  - 转换为 float32 类型，以避免除以自身时出现真除错误
+- - '###'
+  - 将数据归一化到 0 到 1 之间的 float32 类型
+- - '###'
+  - 转换为分类数据（1 => [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]）
+- - '###'
+  - 深度学习环境与图像识别
+- - '##'
+  - 8. Python
+- - '###'
+  - Hello Pythonic World!
+- - '###'
+  - Python 列表与哲学
+- - '####'
+  - Python 列表基础
+- - '####'
+  - 格式化字符串
+- - '####'
+  - 迭代器类型
+- - '####'
+  - 列表的灵活性
+- - '####'
+  - 函数示例
+- - '##'
+  - 9. Pandas
+- - '###'
+  - Pandas 的意义
+- - '###'
+  - DataFrame 类型
+- - '###'
+  - 仅用 Pandas 进行可视化
+- - '###'
+  - 使用特定键进行表连接
+- - '###'
+  - Pandas 数据合并与文件操作
+- - '####'
+  - 左外连接与右外连接
+- - '####'
+  - CSV 文件输入/输出（Colab 兼容版本）
+- - '####'
+  - 获取单元格或单元格范围
+- - '####'
+  - 按条件检索单元格值
+- - '####'
+  - 通过 Pandas 看新冠疫情对股价的影响
+- - '##'
+  - 10. Numpy
+- - '###'
+  - Numpy 的意义
+- - '###'
+  - Numpy 数组生成函数
+- - '###'
+  - Numpy.linspace 示例
+- - '###'
+  - Jupyter Notebook 小技巧
+- - '###'
+  - Numpy.ndarray 的索引/切片
+- - '###'
+  - Numpy 中的图像处理 CIFAR10
+- - '###'
+  - NumPy 数组操作与图像处理
+- - '####'
+  - 数组切片与反转
+- - '####'
+  - 图像区域裁剪
+- - '####'
+  - 数组压缩（降采样）
+- - '####'
+  - 聚合函数
+- - '####'
+  - 条件表达式与布尔索引
+- - '###'
+  - RGBの各値が100を超えていたら255に変換, 100 以下は0に変換する。
+- - '####'
+  - 广播（Broadcast）
+- - '####'
+  - 内积计算
+- - '####'
+  - 转置（T）
+- - '##'
+  - 11. Matplotlib
+- - '###'
+  - 图例、标题、X 轴和 Y 轴标签
+- - '###'
+  - 条形图
+- - '###'
+  - 系列颜色指定
+- - '###'
+  - 直方图
+- - '###'
+  - 散点图
+- - '###'
+  - 堆叠图
+- - '###'
+  - 饼图
+- - '###'
+  - 3D 图
+- - '###'
+  - 3D Plot
+- - '###'
+  - Generates 256 elements equally spaced from -10 to 10
+- - '###'
+  - Grid Generation
+- - '###'
+  - Calling func_z1
+- - '###'
+  - 3D Plot
+- - '##'
+  - 12. Scikit-Learn
+- - '###'
+  - SVM：支持向量机
+- - '####'
+  - SVM 分类器
+- - '####'
+  - 训练模型
+- - '####'
+  - 预测任务
+- - '####'
+  - 可视化决策边界
+- - '####'
+  - 评估准确率
+- - '###'
+  - RandomForest
+- - '####'
+  - Training by RandomForest
+- - '####'
+  - Inference by RandomForest
+- - '###'
+  - XGBOOST（分类）
+- - '####'
+  - Training with the XgBoost Model
+- - '####'
+  - Inference by XgBoost Model
+- - '###'
+  - XGBOOST（回归）
+- - '####'
+  - 可视化结果
+- - '####'
+  - 评估回归任务
+- - '##'
+  - 13. Keras
+- - '###'
+  - LeNet
+- - '###'
+  - 模型训练与评估
+- - '###'
+  - VGG
+- - '###'
+  - 请从左侧文件夹标记上传任何文件，然后指定它。
+- - '###'
+  - 请从左侧文件夹标记上传任何文件，然后指定它。
