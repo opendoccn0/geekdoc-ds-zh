@@ -1,0 +1,31 @@
+name: Python for geospatial data analysis ： theory, tools, and practice for location
+  intelligence
+name_cn: 地理空间数据分析的 Python：位置智能的理论、工具与实践
+slug: python-for-geospatial-data-analysis-theory-tools-and-practic
+toc:
+- - '#'
+  - 地理空间数据分析的 Python：位置智能的理论、工具与实践
+- - '#'
+  - 第 1 章 地理空间分析导论
+- - '##'
+  - 致早期发布读者
+- - '##'
+  - 空间数据的概念框架
+- - '###'
+  - 科学
+- - '#'
+  - 第 2 章 空间分析的基本设施
+- - '##'
+  - 给早期发布读者的说明
+- - '##'
+  - 理解空间关系
+- - '##'
+  - 空间素养
+- - '###'
+  - 提示
+- - '##'
+  - 绘制不平等地图
+- - '##'
+  - 数据资源
+- - '##'
+  - 关于作者

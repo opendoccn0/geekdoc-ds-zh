@@ -1,0 +1,1820 @@
+<p><img src="Images/cover.png" /></p>
+<p><span id="cover.xhtml"></span></p>
+<div id="cover.xhtml_Cover">
+<img src="Images/cover.png" />
+</div>
+<p><span id="titlepage01.xhtml"></span></p>
+<div id="titlepage01.xhtml_sbo-rt-content">
+
+</div>
+<p><span id="copyright-page01.xhtml"></span></p>
+<div id="copyright-page01.xhtml_sbo-rt-content">
+<section class="copyright-page" data-type="copyright-page"
+data-pdf-bookmark="Python for Geospatial Data Analysis">
+<div id="copyright-page01.xhtml_idm45592166864640" class="preface">
+<h1>Python for Geospatial Data Analysis</h1>
+<p>by <span class="firstname">Bonny </span> <span
+class="othername mi">P. </span> <span class="surname">McClain</span></p>
+<p>Copyright © 2022 Grapheme Consulting, Inc. All rights reserved.</p>
+<p>Printed in the United States of America.</p>
+<p>Published by <span class="publishername">O’Reilly Media, Inc.</span>
+, 1005 Gravenstein Highway North, Sebastopol, CA 95472.</p>
+<p>O’Reilly books may be purchased for educational, business, or sales
+promotional use. Online editions are also available for most titles (<a
+href="http://oreilly.com">http://oreilly.com</a>). For more information,
+contact our corporate/institutional sales department: 800-998-9938 or
+<span data-type="email">corporate@oreilly.com</span> .</p>
+<ul>
+<li><span class="staffrole">Editors:</span> Michelle Smith and Sarah
+Grey</li>
+<li><span class="staffrole">Production Editor:</span> Kate Galloway</li>
+<li><span class="staffrole">Interior Designer:</span> David Futato</li>
+<li><span class="staffrole">Cover Designer:</span> Karen Montgomery</li>
+<li><span class="staffrole">Illustrator:</span> Kate Dullea</li>
+</ul>
+<ul>
+<li><span class="printedition">May 2022:</span> First Edition</li>
+</ul>
+<!--Add additional revdate spans below as needed.-->
+<h1 class="revisions">Revision History for the Early Release</h1>
+<ul>
+<li><span class="revdate">2021-08-25:</span> First Release</li>
+<li><span class="revdate">2021-11-11:</span> Second Release</li>
+</ul>
+<p>See <a
+href="http://oreilly.com/catalog/errata.csp?isbn=9781098104795">http://oreilly.com/catalog/errata.csp?isbn=9781098104795</a>
+for release details.</p>
+<div class="legal">
+<p>The O’Reilly logo is a registered trademark of O’Reilly Media, Inc.
+<em>Python for Geospatial Data Analysis</em>, the cover image, and
+related trade dress are trademarks of O’Reilly Media, Inc.</p>
+<p>The views expressed in this work are those of the author, and do not
+represent the publisher’s views. While the publisher and the author have
+used good faith efforts to ensure that the information and instructions
+contained in this work are accurate, the publisher and the author
+disclaim all responsibility for errors or omissions, including without
+limitation responsibility for damages resulting from the use of or
+reliance on this work. Use of the information and instructions contained
+in this work is at your own risk. If any code samples or other
+technology this work contains or describes is subject to open source
+licenses or the intellectual property rights of others, it is your
+responsibility to ensure that your use thereof complies with such
+licenses and/or rights.
+<!--PROD: Uncomment the following sentence if appropriate and add it to the 
+        above para:-->
+<!--This book is not intended as [legal/medical/financial; use the appropriate
+        reference] advice. Please consult a qualified professional if you 
+        require [legal/medical/financial] advice.--></p>
+</div>
+<div class="copyright-bottom">
+<p>978-1-098-10472-6</p>
+</div>
+</div>
+</section>
+</div>
+<p><span id="ch01.xhtml"></span></p>
+<div id="ch01.xhtml_sbo-rt-content">
+<div id="ch01.xhtml_introduction_to_geospatial_analytics"
+class="chapter">
+<h1><span class="label">Chapter 1. </span>Introduction to Geospatial
+Analytics</h1>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch01.xhtml_idm45592166822608" class="sidebar">
+<h5>A Note for Early Release Readers</h5>
+<p>With Early Release ebooks, you get books in their earliest form—the
+author’s raw and unedited content as they write—so you can take
+advantage of these technologies long before the official release of
+these titles.</p>
+<p>This will be the 1st chapter of the final book.</p>
+<p>If you have comments about how we might improve the content and/or
+examples in this book, or if you notice missing material within this
+chapter, please reach out to the author at bonny@dataanddonuts.org.</p>
+</section>
+</aside>
+<p>Are you a geographer, geologist, or computer scientist? Impressive if
+you answered yes, but I am a spatial data analyst. In a nutshell, I am
+interested in exploring data and integrating location. Now that access
+to location data and geospatial datasets is fairly ubiquitous, most of
+us are becoming data curious regardless of professional title or area of
+study. Appreciating the <em>where</em> in our analyses introduces a new
+dimension of comprehending the impact of a wider variety of features on
+a particular observation or outcome. I spend a lot of professional time
+examining public health data and large open source datasets in
+healthcare. Once you become familiar with geocoding and spatial files,
+not only can you curate insights across multiple domains but you will
+also be able to target areas where profound gaps exist.</p>
+<p>This is also the age of citizen scientists. The accessibility of open
+source tools and massive open online courses (MOOCs) empowers a broader
+range of not only professionals but also the data curious. Perhaps you
+have a hobby or interest in a certain species of bird and would like to
+access spatial data to learn about their habitats. Where are they
+nesting? Where are they traveling from and to? Which habitats support
+the most species and how is this changing over time? You might be able
+to create maps of your sightings or other variables of interest. We’ll
+explore this idea a little later when we generate a data question to
+explore.</p>
+<p>Meanwhile, if you are interested in a citizen scientist project look
+no further than the New York Public Library (NYPL) Map Warper project.
+As you might imagine, NYPL has a vast amount of historical maps. The
+challenge is to correct the errors in outdated survey technology by
+searching for modern matching <em>ground control points</em> (GCPs) and
+warp the image accordingly. This is known as <em>map
+rectification</em>.</p>
+<p>The <a href="http://maps.nypl.org/warper">NYPL Map Warper</a> (shown
+in <a href="#ch01.xhtml_fig_1_map_of_manhattan_from_1870"
+data-type="xref">Figure 1-1</a>) is a tool for <em>rectifying</em>
+(digitally aligning) historical maps from the NYPL’s collections to
+match today’s precise maps. Visitors can browse already rectified maps
+or assist the NYPL by aligning a map. Everyone is welcome to
+participate!</p>
+<figure>
+<div id="ch01.xhtml_fig_1_map_of_manhattan_from_1870" class="figure">
+<img src="Images/untitled_080275_01.png" width="760" height="549"
+alt="Map of Manhattan from 1870" />
+<h6><span class="label">Figure 1-1. </span>Map of Manhattan from
+1870</h6>
+</div>
+</figure>
+<p>I have used rectified maps to explore development over time in
+different cities or to accurately reimagine a historical location. How
+do investments in infrastructure and industrial development impact
+neighborhoods over time, for example? <a
+href="#ch01.xhtml_fig_2_rectified_contemporary_manhattan_map"
+data-type="xref">Figure 1-2</a> shows a rectified map.</p>
+<figure>
+<div id="ch01.xhtml_fig_2_rectified_contemporary_manhattan_map"
+class="figure">
+<img src="Images/untitled_080275_02.png" width="2500" height="1612"
+alt="Rectified contemporary Manhattan map" />
+<h6><span class="label">Figure 1-2. </span>Rectified contemporary
+Manhattan map</h6>
+</div>
+</figure>
+<p>There are many opportunities for professionals across multiple
+industries to include location intelligence in their analytics. Location
+intelligence describes actionable information derived from exploring
+geospatial relationships when formulating data questions and evaluating
+hypotheses. Open source tools are welcoming new end-users, and what we
+need is a lexicon applicable to a myriad of diverse interests,
+resources, and learning pedigrees. Yes, enterprise solutions are
+powerful, but many have limited access to subscription-based
+applications and tools. There are a variety of options in geographic
+information systems (GIS) software with pros and cons associated with
+all of them. I will mention a few when they come up, but although I have
+access to both ArcGIS also known as Aeronautical Reconnaissance Coverage
+Geographic Information System and QGIS, Quantum GIS I like to give QGIS
+the main stage. It is truly open source, meaning that you don’t need
+different levels of licensing for access to all of the available tools.
+Since this book is intended for a wide level of interests, I want you to
+be able to explore all of the tools. In my professional work, yes I will
+move between both ArcGIS and QGIS -- mainly for access to the abundant
+catalog of GIS datasets in ArcGIS online. I did have to learn the hard
+way when geocoding in ArcGIS. ArcGIS uses a credit system, and it was
+easy for me to unknowingly get on the wrong end of it. I didn’t realize
+that the paid service kicked in fairly automatically when I uploaded a
+CSV file with location data. QGIS, on the other hand, offers two options
+we will explore later -- both free.</p>
+<p>The polygons on the map in <a
+href="#ch01.xhtml_fig_3_race_and_diversity_arcgis"
+data-type="xref">Figure 1-3</a> are different colors corresponding to
+racial categories. What might we determine about these clusters if we
+also examine other attributes? Let’s sit with these questions for a
+while. I will give you a hint: the devil is in the details, or should I
+say, is in the <em>layers</em>. The polygons are shaded based on areas
+where a certain race is the majority population. This is a good place to
+introduce the expression <em>defaults should not be the endpoints</em>.
+A deeper understanding of GIS will allow you to move away from default
+settings and create unique and deeper insights.</p>
+<figure>
+<div id="ch01.xhtml_fig_3_race_and_diversity_arcgis" class="figure">
+<img src="Images/untitled_080275_03.png" width="1843" height="931"
+alt="Race and diversity ArcGIS " />
+<h6><span class="label">Figure 1-3. </span>Race and diversity
+(ArcGIS)</h6>
+</div>
+</figure>
+<p>Spatial Data Analysis 101 tells us that any analysis requires a
+defined question. Once you formulate the question you can discover
+whether there is data that will help you answer or address the
+hypothesis. I don’t mean cherry-picked data, but all of the data
+imperative to shape a hypothesis or generate an insight. Should race be
+treated like a poor biologic proxy for something else or as a social or
+political construct? We need to understand the variables we have
+gathered to be able to curate empathy, reveal policy gaps, or address
+unmet health needs. We may need to reformulate our question if faced
+with missing data or resources we are unable to access.</p>
+<p>When you become familiar with Census data you begin to understand the
+heavy lifting race has been asked to accomplish. The ability to now
+examine data on place (housing, employment, transportation, and
+education to name a few) illuminates the role of spatial data and
+launched my integration of geospatial applications like ArcGIS and QGIS
+into my talks about poverty, racial inequity, structural determinants of
+health, and a wide variety of new questions continuing to emerge. When
+you rely on spreadsheets or tables of data, I would argue in the absence
+of spatial considerations you might be missing out on critical insights.
+Static metrics like where a road might be located, or the coordinates of
+a specific event, or dynamic measures like the spread of an infectious
+disease become more powerful when integrated with location
+intelligence.</p>
+<p>A problem uniquely solved by spatial analysis examines the
+relationships between features identified within a geographic boundary.
+For example, non-geographic data describes how values are
+distributed--and we can rely on descriptive statistics. But what if we
+are curious about the impact spatial relationships might have on these
+values?</p>
+<p>At first glance we can appreciate county level race variables from
+the American Community Survey. We can see clusters of categorical
+variables, but do we know anything else? These are predominant
+categories in each region, but what else might we want to know? This is
+where geospatial data becomes so valuable.</p>
+<section class="note" data-type="note">
+<h6>Note</h6>
+<p>The annual <a
+href="https://www.census.gov/programs-surveys/acs">American Community
+Survey</a> (ACS) replaced the long form of the decennial census
+appearing in 2005 and contains a wide variety of questions to identify
+shifting demographics for gathering information about local
+communities.</p>
+</section>
+<p>What if we think a little more outside the box? This map you see in
+<a href="#ch01.xhtml_fig_4_risk_index_summer_meals_arcgis"
+data-type="xref">Figure 1-4</a> was created as an exploration of
+populations where an unexpected emergency would exceed the financial
+wherewithal of a family. The red squares now tell us that these are the
+families at the most risk, and bigger squares reflect a larger number of
+households. To demonstrate the value of geospatial analysis, the green
+squares are the sites for the summer meal sites in 2020 during the
+global pandemic. The summer meal sites are part of the Summer Food
+Service Program (SFSP) serving free meals to low-income children when
+school is not in session at approved locations.</p>
+<figure>
+<div id="ch01.xhtml_fig_4_risk_index_summer_meals_arcgis"
+class="figure">
+<img src="Images/untitled_080275_04.png" width="1852" height="931"
+alt="Risk Index Summer Meals ArcGIS " />
+<h6><span class="label">Figure 1-4. </span>Risk Index Summer Meals
+(ArcGIS)</h6>
+</div>
+</figure>
+<p>Open source resources like the Census API yield demographic data
+accessible for retrieval with a few lines of code in Python. If you
+aren’t familiar with API, it stands for <em>application programming
+interface</em>, a computer interface enabling data transmission between
+software products. The beauty is in the interface part. The Census API
+is a wrapper for the United States Census. You can now pull specific
+data from the annual ACS and the census without downloading entire
+humongous files of data. Geographies are also captured in census data
+either at the census website or downloadable from <a
+href="http://www.ipums.org">IPUMS</a>, formally known as Integrated
+Public Use Microdata Series. The beauty of IPUMS includes person-level
+data, the harmonization of variables across surveys and the ability to
+easily download raw data files.</p>
+<section class="note" data-type="note">
+<h6>Note</h6>
+<p>From the IPUMS website:</p>
+<p><em>IPUMS provides census and survey data from around the world
+integrated across time and space. IPUMS integration and documentation
+makes it easy to study change, conduct comparative research, merge
+information across data types, and analyze individuals within family and
+community context. Data and services are available free of
+charge.</em></p>
+</section>
+<p>In my evolution as a data analyst, I began to realize I had bigger
+and more complex questions to consider, and I needed more resources.
+With an eye towards working with Census data, I enrolled in an online
+executive education course in applied analytics sponsored by Columbia
+School of Engineering. I had worked in the R programming language, so
+was a bit nervous when I realized the entire course would be taught in
+Python. I made it through but remember feeling a little whiplashed.
+After months of completing assignments and a capstone project, I wasn’t
+sure how to apply these facts to emerging tasks at hand. I learned a lot
+in the following months that I wish I had been taught in parallel to
+learning how to code. What are some real-world examples of recursive
+iteration? Which functions will simplify my work as I wrestle with large
+datasets? I work independently and was hoping for a solid workflow to
+guide me through my tasks. My data analytics company is small -- an
+<em>n</em> of 1 to be accurate. The buck starts and stops on my
+desk.</p>
+<p>What I hope to share here is not the complete coding paradigm of
+Python. But by learning how to write actionable code either within a
+notebook or a console within QGIS, we can learn by doing. The book
+contains simple examples, and we will be exploring these concepts in
+more detail as we move through the chapters. Graphics in earlier
+chapters are included to familiarize you with how these maps or
+relationships may be rendered. Later chapters explore the code and
+platforms empowering Python as a resource for answering geospatial
+questions.</p>
+<p>When formulating a data question, I like to refer to Tobler’s First
+Law of Geography. For example, examining access to public transportation
+at the community level, understanding how transportation and commute
+times impact neighborhood home values outside of New York City are
+important considerations.</p>
+<blockquote>
+<p>Everything is related to everything else, but near things are more
+related than distant things.</p>
+<p>Waldo Tobler’s First Law of Geography</p>
+</blockquote>
+<p>The homes within a certain buffer region of Manhattan are likely to
+share a wider variety of attributes when compared to outer more distant
+regions. The ability to map the areas and focus on home values within a
+certain radius might be confirmatory.</p>
+<p>Geospatial data is being collected everywhere. Dynamic sensors with
+temporal metrics are generating massive amounts of data often being made
+available to the public. Using open source solutions optimized for
+geospatial projects is my primary goal. Python is the missing piece for
+flexibility in manipulating data in both open source and proprietary
+systems. It is fairly easy to learn, and has a variety of libraries to
+pivot and reshape tables, merge data, and generate plots either inside
+or outside of a desktop environment.</p>
+<p>Integrating Python into spatial analysis, whether running code in
+Jupyter notebooks or relying on open source tools like QGIS with the
+hosted python plug-in, is the focus of this book.</p>
+<p>As data visualization continues to become more relevant, think about
+the most familiar graphics: Maps. Our level of comfort in viewing maps
+belies the complexity of layers of information, interactivity of
+multiple datasets, and even how we communicate findings. Accessibility
+to open source data and platforms extends spatial data science to not
+only professionals but to hobbyists and individual analysts. But we also
+need to exercise caution. Familiarity isn’t the same as accuracy or
+competency.</p>
+<p>Open source platforms like <a
+href="http://openstreetmap.org">OpenStreetMap</a> allow us to zoom into
+a level of detail, revealing structures in the landscape, and add
+attributes to our analysis. There are Python packages like OSMnx that
+allow OpenStreetMap downloads into a Jupyter Notebook independent of a
+specific application or tool (see nearby Note for more).</p>
+<p><a href="https://github.com/gboeing/osmnx">OSMnx</a> is a Python
+package that lets you download spatial data from OpenStreetMap and
+model, project, visualize, and analyze real-world street networks. You
+can download and model walkable, drivable, or bikeable urban networks
+with a single line of Python code, and then easily analyze and visualize
+them. You can just as easily download and work with other infrastructure
+types, amenities/points of interest, building footprints, elevation
+data, street bearings/orientations, and speed/travel time.</p>
+<section data-type="sect1"
+data-pdf-bookmark="Conceptual Framework for Spatial Data Science">
+<section id="ch01.xhtml_conceptual_framework_for_spatial_data_science"
+class="sect1">
+<h1>Conceptual Framework for Spatial Data Science</h1>
+<p>Planet earth is not perfectly spherical. That makes sense when you
+think of the chemical nature of the planet, and how the centrifugal
+force caused by spinning in space would tend to push out the middle,
+resulting in an oblate spheroid shape. Technically the shape of the
+earth is an ellipsoid, the circumference around the poles is shorter
+than the circumference around the equator, almost like the planet has
+been squished from top to bottom. When we attempt to map the surface, we
+take a geographic coordinate system and translate it into a projected
+coordinate system -- for a flat map. The establishment of a
+<em>graticule</em>, the latitude and longitude lines framework of a map,
+is expedited by QGIS and other GIS applications. Coordinate systems
+attempt to render the location data in meaningful ways that are close to
+a single source of truth. These different projections are called
+<em>conic</em>, <em>azimuthal</em>, and <em>cylindrical</em>. Each one
+leaves a distortion that must be dealt with. Depending on the chosen
+coordinate system, we might have distortions in area, distance,
+direction, and size. You will be glad to know that we don’t need to
+wrestle with these compromises alone -- software manages much of the
+complicated math. <a
+href="#ch01.xhtml_fig_5_geographic_coordinate_system"
+data-type="xref">Figure 1-5</a> shows a geographic coordinate
+system.</p>
+<figure>
+<div id="ch01.xhtml_fig_5_geographic_coordinate_system" class="figure">
+<img src="Images/untitled_080275_05.png" width="1000" height="1068"
+alt="Geographic coordinate system." />
+<h6><span class="label">Figure 1-5. </span>Geographic coordinate
+system.</h6>
+</div>
+</figure>
+<p>If you use OpenStreetMap or Google Maps you will be familiar with the
+Web Mercator coordinate system. Familiarity with variations of these
+maps will allow you to select the optimal projection as compromises will
+need to be made. For example, in my work in population health, it is
+critical that area is maintained on projections. If I’m mapping
+percentages or raw numbers on a map, and I want to be as impartial as
+possible, making a small place look too large compared to other places,
+there’s an inherent bias there that affects my interpretation of that
+map. I’m going to do my best to look at the projection’s weaknesses and
+its strengths and say, “I’m going to choose one that maintains
+area.”</p>
+<p>Maps that maintain area are called <em>equal area projections</em>.
+Later chapters discuss this in more detail. I will review QGIS and
+ArcMap and show how they convert projections for the best cartographic
+results. Because the earth is not a perfect sphere, we do have to make
+compromises and accept a little bit of distortion. But if we ensure that
+the measures most relevant to our visualization are captured in the
+coordinate system we select, we are most of the way there. Naturally we
+would like our values to closely match the actual values in the real
+world. The reality of a “where” question in an interesting dataset is
+often the impetus for visual communication. For example, spatial
+phenomena are often iterative instead of linear. Perhaps you are
+intrigued by an extent or scale of a systematic geography. Where do you
+begin? The whole world won’t fit on a piece of paper or a computer
+screen--at least not in a visibly available manner for
+interpretation.</p>
+<p>The error or deviation from the accuracy of a globe (remember we are
+trying to represent the ellipsoid geometry on a flat surface) is
+typically measured by the Goldberg-Gott error score. The most recent
+attempt at minimizing the error was researched by J. RIchard Gott and
+colleagues. For reference the popular Mercator projection (<a
+href="#ch01.xhtml_fig_7_mercator_projection"
+data-type="xref">Figure 1-7</a>) has an error score of 8.296 while the
+Winkel Tripel comes in at 4.563. The lower score reflects fewer errors
+or compromises in the rendering of the flat map. The new J.Richard Gott
+map (0.881) has the lowest error score to date when compared to a globe
+(0.0).</p>
+<figure>
+<div id="ch01.xhtml_fig_6_equal_area_projections" class="figure">
+<img src="Images/untitled_080275_06.png" width="1144" height="1102"
+alt="Equal area projections" />
+<h6><span class="label">Figure 1-6. </span>Equal area projections</h6>
+</div>
+</figure>
+<p><a href="#ch01.xhtml_fig_6_equal_area_projections"
+data-type="xref">Figure 1-6</a> shows a few projections, and you can see
+the impact on our visualization. If you view Greenland in all of these
+equal-area projections, you can see that it remains the appropriate
+scale.</p>
+<p>Mercator projection maps, on the other hand, like the one shown in <a
+href="#ch01.xhtml_fig_7_mercator_projection"
+data-type="xref">Figure 1-7</a>, distort in the area near the poles. We
+can demonstrate the differences in the maps we create based on which
+projection we select. This will be evident when we make our selection of
+coordinate systems in later chapters.</p>
+<figure>
+<div id="ch01.xhtml_fig_7_mercator_projection" class="figure">
+<img src="Images/untitled_080275_07.png" width="700" height="433"
+alt="Mercator projection." />
+<h6><span class="label">Figure 1-7. </span>Mercator projection</h6>
+</div>
+</figure>
+<p>Now that you have been introduced to broad objectives of spatial data
+analysis, consider challenges facing local communities all the way up to
+the societal and global level. Think environment, healthcare, biology,
+geography, economics, history, engineering, local government, urban
+planning, and supply chain management, for example. Even issues such as
+access to healthcare, environmental regulation, community planning, and
+transportation that seem local or regional cross physical and political
+boundaries, ecological regions, municipalities, and watersheds and
+possess a spatial component. Since maps are one of the first
+appreciations we have of data visualization, it makes sense that after
+interrogating our data we might become curious about location.</p>
+<p>Geographic Information Systems (GIS) continuously analyze data and
+provide real-time insights across a wide variety of industries. Although
+there may be similarities between spatial and non-spatial analyses,
+spatial statistics are developed specifically for use with geographic
+data. Both are associated with geographic features but spatial
+statistics look specifically at geocoded geographical spatial data. For
+example, when imagining airport data there are non-spatial statistics
+for variables such as region or use (military, civilian/public) or
+on-time arrivals and departures as well as spatial components for
+analysis (elevation and geographical coordinates). Unlike traditional
+non-spatial statistical methods, they incorporate space (proximity,
+area, connectivity, and/or other spatial relationships) directly into
+their mathematics. Additionally, for those tools written with Python,
+the source code is available to encourage you to learn from, modify,
+extend, and/or share these and other analysis tools with others.These
+complex problems are spatial. Where are these problems occurring and how
+can we plan for better outcomes in the future?</p>
+<section class="note" data-type="note">
+<h6>Note</h6>
+<p>As already mentioned, I prefer describing what I do as <em>location
+intelligence</em>. It makes sense and is much clearer than saying you
+work in GIS. Why identify an analysis by the tools? Much better to focus
+on the outcomes.</p>
+</section>
+<p>The idea of <em>spatial thinking</em>, in terms of proximity, overlap
+containment, adjacency, and the ways of measuring geographic space and
+the relationship of features and phenomena to one another. This is what
+we can learn with an introduction to spatial literacy. <em>Spatial
+literacy</em> begins with content knowledge and an understanding of
+systems and how they interact with the sphere of human influence. The
+Aspen Global Change Institute (AGCI) identifies six systems of the
+earth:</p>
+<ol>
+<li><p>Atmosphere</p></li>
+<li><p>Cryosphere</p></li>
+<li><p>Hydrosphere</p></li>
+<li><p>Biosphere</p></li>
+<li><p>Geosphere</p></li>
+<li><p>Anthroposphere</p></li>
+</ol>
+<p>The anthroposphere refers to human presence on earth. Geospatial data
+allows us to comprehend the interconnectivity of all of these systems,
+and we have <em>big data</em> -- lots of data -- accessible for
+well-formulated data questions.</p>
+<p>You don’t have to become an expert to retain important skills for
+bigger questions. If you understand at a fundamental level how things
+work in geospatial data and technology, you are already on your way to
+more complex ideas. You will learn to formulate a data question and be
+ready to determine actionable steps to move toward developing your novel
+application or solution.</p>
+<p>Geospatial problems are complex and change over space and over time
+and increasingly affect our everyday lives. Look no further than current
+headlines to find examples of challenges we face in the years to come:
+racial inequity, climate change, structural determinants of health,
+criminal justice, safe drinking water, sustainable agriculture
+practices, ocean acidification, poverty, species endangerment and
+extinction, and economic strife -- to name a few. How does an
+individual’s location influence their health, well being, or economic
+opportunity? Questions like these can be examined utilizing GIS by
+showing patterns between diffusion rates of disease, distance to nearest
+hospital, roadways, waterways, tree cover and city walkability.</p>
+</section>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Places as Objects (Points, Lines, and Polygons)">
+<section id="ch01.xhtml_places_as_objects_points_lines_and_polygons"
+class="sect1">
+<h1>Places as Objects (Points, Lines, and Polygons)</h1>
+<p>We will dig deeper into how to explore vector data in Python, but
+first I need to introduce a few concepts that will be useful as we move
+through the book. <em>Vector</em> data is explained by points, lines,
+and polygons. We will use Python scripts and QGIS integrations to load
+datasets into a map and examine the structure of vector data. Later
+chapters will also teach how to customize maps with colors and symbols
+to improve clarity and accuracy.</p>
+<p>In the ArcGIS rendering of Central Park and surrounding buildings we
+can see the geometry represented as polygons. Additional information
+about the features might reveal the type of structure, year built,
+architectural dimensions, and other attributes accessible in an
+attribute table. The geometry of a feature determines how it is rendered
+-- either as a point, line, or polygon.</p>
+<p>Coverage, shapefiles, and geodatabases are an evolution of ESRI
+products denoting different generations of their file formats. I won’t
+spend a lot of time discussing the different formats but you may see
+data files designated as shapefiles (<em>.shp</em>) or geodatabase
+(<em>.gdb</em>), so it is good to know their advantages and
+disadvantages. Compare the file formats of word-processing programs like
+Microsoft Word to a simple text file. The content (the words on the
+page) may be the same but the complexity and sophistication is certainly
+less in the text file. Same thing with the different GIS file formats.
+Although the content is the same, the elements of functionality are
+different. If you wanted to share a piece of writing, why would you
+choose a text file? What if you wanted the document to be read by
+everyone regardless of software, or what if you wanted ease of
+portability or a smaller storage format? GIS format files vary in
+functionality -- shape files do not have a topological or spatial layer,
+whereas with a geodatabase such a layer is optional. They also vary in
+simplicity, redundancy, error detection, and storage size. You may not
+have a choice when working with a dataset that has location data, so it
+is important to know what is available and what you can say
+geographically.</p>
+<p><a href="#ch01.xhtml_fig_8_building_types_in_nyc"
+data-type="xref">Figure 1-8</a> shows types of buildings in New York
+City. If you have worked with Census geographic data you are likely
+familiar with TIGER/Line extracts, or shapefiles. They are grouped as a
+set with digital files (vector coordinates with a <em>.shp</em>
+extension), an index (<em>.shx</em> extension), and dBASE attribute data
+(<em>.dbf</em> extension). There is always talk of their slow
+disappearance, but because they are prevalent in open source and
+proprietary systems, they aren’t going away any time soon.</p>
+<figure>
+<div id="ch01.xhtml_fig_8_building_types_in_nyc" class="figure">
+<img src="Images/untitled_080275_08.png" width="1987" height="1125"
+alt="Building types in NYC" />
+<h6><span class="label">Figure 1-8. </span>Building types in NYC</h6>
+</div>
+</figure>
+<p>Geographical systems can work with many types of data. Vector data is
+what we are referring to when we think of points, lines, or polygons
+(like a shapefile, for example) and LIDAR (light detection and ranging)
+surveys. When examining a GIS environment like a landscape, for example,
+everything within the range of your vision is a feature when rendered in
+an application like QGIS. Details about the features are captured as
+attributes.</p>
+<p>When location data appears in a spreadsheet, the columns for latitude
+and longitude create a point. The air quality spreadsheet shown in <a
+href="#ch01.xhtml_fig_9_" data-type="xref">Figure 1-9</a> has geographic
+(<em>latitude</em> and <em>longitude</em>) and non-geographic data (air
+quality measurement in the <em>value</em> column), allowing a GIS
+application to add information associated with a particular geographic
+location. A point feature has an X, Y, and (optionally) Z value. The
+most familiar coordinate projection system is longitude and latitude.
+You can be dropped anywhere in the world, and if you provide your
+longitude (X) and latitude (Y), your location is known -- that’s
+precisely what we mean by a <em>point</em> attribute. This coordinate
+accurately describes where a particular place is on the earth’s surface.
+Point attributes can be quantitative or qualitative descriptions.</p>
+<figure>
+<div id="ch01.xhtml_fig_9_" class="figure">
+<img src="Images/untitled_080275_09.png" width="740" height="404" />
+<h6><span class="label">Figure 1-9. </span> </h6>
+</div>
+</figure>
+<p><em>Raster</em> data, such as that shown in <a
+href="#ch01.xhtml_fig_10_example_of_raster_data_qgis"
+data-type="xref">Figure 1-10</a>, is digital data displayed as a
+pixelated image, with each pixel corresponding to a specific
+geographical location. In vector data, instead of a matrix of pixelated
+data we have points and lines. Both of these types of data will be
+easier to visualize once we being working with actual data.</p>
+<figure>
+<div id="ch01.xhtml_fig_10_example_of_raster_data_qgis" class="figure">
+<img src="Images/untitled_080275_10.png" width="1844" height="1030"
+alt="Example of raster data QGIS " />
+<h6><span class="label">Figure 1-10. </span>Example of raster data
+(QGIS)</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect1"
+data-pdf-bookmark="Evaluating and Selecting Data">
+<section id="ch01.xhtml_evaluating_and_selecting_data" class="sect1">
+<h1>Evaluating and Selecting Data</h1>
+<p>There are many datasets to explore for use in tutorials for learning
+a new skill, following along in a new application, or even for launching
+your own independent geospatial project. Most of the datasets you will
+see in this book have been vetted and found workable on a wide variety
+of applications and workflows.</p>
+<p>Before selecting your dataset, you need to evaluate the data. The
+information about your dataset is called <em>metadata</em>. You can
+learn a lot by looking through the metadata, but the most important
+information about your data includes geographic area, attributes, map
+projection, scale, and whether there is a fee to use it. You can think
+of metadata as the label on a can of soup. You want to know what the
+ingredients might be, and more importantly, whether the soup is good for
+you. <a href="#ch01.xhtml_fig_11_example_of_metadata"
+data-type="xref">Figure 1-11</a> shows an example of metadata.</p>
+<p>Often there is also a supplemental data file that describes
+attributes like field headings. This is typically called a <em>data
+dictionary</em>.</p>
+<figure>
+<div id="ch01.xhtml_fig_11_example_of_metadata" class="figure">
+<img src="Images/untitled_080275_11.png" width="855" height="681"
+alt="Example of metadata" />
+<h6><span class="label">Figure 1-11. </span>Example of metadata</h6>
+</div>
+</figure>
+<p>Although it can be tempting to explore your own interests and data, I
+suggest first attempting to follow along with the following suggested
+data resources. Once you feel confident, then explore and see what you
+can discover:</p>
+<ul>
+<li><p><a
+href="https://www.usgs.gov/core-science-systems/national-geospatial-program/data-tools">National
+Geospatial Program</a></p></li>
+<li><p><a href="https://grass.osgeo.org">Geographic Resources Analysis
+Support System (GRASS)</a></p></li>
+<li><p><a href="http://opengeoportal.io">OpenGeoportal</a></p></li>
+<li><p><a
+href="https://www.servirglobal.net/#data%5C&amp;maps">ServirGlobal</a></p></li>
+<li><p><a href="http://www.diva-gis.org/Data">DIVA-GIS</a></p></li>
+<li><p><a href="https://www.naturalearthdata.com">Natural
+Earth</a></p></li>
+<li><p><a
+href="https://www.openstreetmap.org">OpenStreetMap</a></p></li>
+<li><p><a href="http://www.ngda.org/home.html">The National Geospatial
+DIgital Archive</a></p></li>
+<li><p><a href="https://www.nhgis.org">National Historical Geographic
+Information System (NHGIS)</a></p></li>
+<li><p><a
+href="https://www.census.gov/programs-surveys/acs/geography-acs.html">Geography
+and American Community Survey (US Census)</a></p></li>
+<li><p><a
+href="https://www.usgs.gov/core-science-systems/ngp/cegis">Center of
+Excellence for Geospatial Information Science (CEGIS)</a></p></li>
+</ul>
+</section>
+</section>
+</div>
+</div>
+<p><span id="ch02.xhtml"></span></p>
+<div id="ch02.xhtml_sbo-rt-content">
+<div id="ch02.xhtml_essential_facilities_for_spatial_analysis"
+class="chapter">
+<h1><span class="label">Chapter 2. </span>Essential Facilities for
+Spatial Analysis</h1>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch02.xhtml_idm45592166694640" class="sidebar">
+<h5>A Note for Early Release Readers</h5>
+<p>With Early Release ebooks, you get books in their earliest form—the
+author’s raw and unedited content as they write—so you can take
+advantage of these technologies long before the official release of
+these titles.</p>
+<p>This will be the 2nd chapter of the final book.</p>
+<p>If you have comments about how we might improve the content and/or
+examples in this book, or if you notice missing material within this
+chapter, please reach out to the author at bonny@dataanddonuts.org.</p>
+</section>
+</aside>
+<p><a href="#ch01.xhtml_introduction_to_geospatial_analytics"
+data-type="xref">Chapter 1</a> covered the complexity of mapping a
+three-dimensional (3D) globe to a two-dimensional (2D) coordinate
+system. This often requires an understanding of how to select an
+appropriate map projection depending on the area you are interested in
+viewing or analyzing. In detail, you studied how 3D coordinates on the
+surface of the Earth can be converted to 2D coordinates. For that, the
+concepts of <em>geoid</em> and <em>ellipsoid</em> were introduced.</p>
+<p>What happens to topographical features that are below or above the
+earth’s surface? Geospatial tools are able to analyze these features
+spatially as well, in addition to time-series data, often described as a
+fourth dimension. You also saw a variety of map projections in Chapter
+1, and I discussed how to choose an appropriate one for a given area --
+for example, selecting a projection that minimizes distortion over the
+area you are viewing.</p>
+<p>You might notice the term <em>GIS</em> doing a lot of the heavy
+lifting when learning about spatial literacy, but in reality there are
+multiple integrated concepts contributing at the systems level. I have
+discussed the <em>spatial data framework,</em> where spatial locations
+are identified on the earth’s surface. This is fundamental for building
+a comprehensive (and reliable) reference system for geocoding and
+mapping data.</p>
+<section data-type="sect1"
+data-pdf-bookmark="Understanding Spatial Relationships">
+<section id="ch02.xhtml_understanding_spatial_relationships"
+class="sect1">
+<h1>Understanding Spatial Relationships</h1>
+<p><em>Spatial referenced data</em> is defined as either <em>discrete
+objects</em> or continuous (<em>scalar fields</em>). An <em>objective
+view</em> focuses on what is visible in a particular location. There are
+specific boundaries or areas on a map where data or objects are either
+present or absent. You wouldn’t expect a building or even a polygonal
+object representing a city to exist in every location within a specific
+boundary.</p>
+<p>A <em>field view</em> represents continuous data lacking specific
+boundaries but present across the entire map view. Perhaps slightly more
+intuitive, consider surface elevation, precipitation, or surface
+temperature. You can record these measures at each location included
+within your study location regardless of your study view.</p>
+<p>So far, I am simply describing the distribution of points, polygons,
+or lines within our research location. Rasters, as you may recall,
+represent imagery, surface temperatures, and digital elevations as an
+array of values divided into a grid of cells. <em>Cells</em> or
+<em>pixels</em> describe spatial resolution. The two terms are often
+referred to interchangeably and describe the dimension of the cell or
+pixel representing the area being covered. <em>Spatial data models</em>
+take these abstract representations of real-world objective and/or field
+views and explore mathematical relationships to model or predict
+relationships.</p>
+<p>The big differentiator between photos and raster images arises from
+the expanded bands of wavelengths in the latter. This enhanced data
+beyond simply red, green, and blue wavelengths allows machine learning
+models to distinguish between a wide variety of objects. The ability to
+reflect infrared light is object specific and yields additional
+information in a multi-spectral image. There are hundreds of earth
+observation satellites in space continuously capturing images of the
+earth. Many space agencies around the world make this data available
+freely. These datasets are immensely valuable to scientists,
+researchers, governments, and businesses.</p>
+<p>A hillshade raster as seen in <a
+href="#ch02.xhtml_fig_1_san_francisco_depicted_as_a_raster_qgis"
+data-type="xref">Figure 2-1</a> uses light and shadow to create the 3D
+effect of the area in view.</p>
+<figure>
+<div id="ch02.xhtml_fig_1_san_francisco_depicted_as_a_raster_qgis"
+class="figure">
+<img src="Images/untitled_128888_01.png" width="1391" height="865"
+alt="San Francisco depicted as a raster QGIS " />
+<h6><span class="label">Figure 2-1. </span>San Francisco depicted as a
+raster (QGIS)</h6>
+</div>
+</figure>
+<p>It is necessary to consider multiple concepts simultaneously when
+reviewing a systems level approach to GIS. The smaller components
+working within a larger system reinforce better engagement revealing
+patterns in the system through dynamic interactions. Geometric
+visualization is one example and includes calculating distances between
+features, calculating buffer regions (how far away one feature is from
+another, for example), and identifying areas or perimeters. It will
+simplify our discussion if we think of these topics as parts to a whole.
+I will be digging a little deeper into these topics as we continue our
+journey.</p>
+<p>Understanding these introductory concepts will simplify your learning
+in the following chapters. It is important to begin with a baseline of
+spatial literacy.</p>
+<blockquote>
+<p>Without explicit attention to [spatial literacy], we cannot meet our
+responsibility for equipping the next generation of students for life
+and work in the 21st century.</p>
+<p><a
+href="http://www.nap.edu/catalog.php?record_id=11019#toc"><em>Learning
+to Think Spatially</em></a>, the National Research Council</p>
+</blockquote>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Spatial Literacy">
+<section id="ch02.xhtml_spatial_literacy" class="sect1">
+<h1>Spatial Literacy</h1>
+<p>Spatial literacy requires an interplay of the concepts necessary for
+understanding spatial relationships. You will build on this knowledge of
+how geographic space is represented in order to reason and make key
+decisions about spatial concepts. The popular Python programming
+language is a powerful tool in achieving more advanced analytic tools
+beyond simple map projections, geoprocessing, and geo-visualization.
+QGIS has a powerful programming interface that allows you to extend the
+core functionality of the software as well as write scripts to automate
+your tasks, and QGIS supports the Python scripting language. Even if you
+are new to programming and or QGIS, learning a little bit of Python and
+navigating the QGIS programming interface will allow you to be much more
+productive in your work.</p>
+<section data-type="tip">
+<h6>Tip</h6>
+<p>Chapter 6 provides details on working with QGIS, but you may want to
+download it and start exploring on your own. I suggest reviewing the
+steps there or visiting the <a href="https://qgis.org/en/site/">QGIS
+website</a> and downloading the long term release (LTR) for your
+operating system.</p>
+</section>
+<p>Spatial or relational database management systems are designed to
+store and query spatial data. This has always been confusing to
+me--PostGIS and PostgreSQL, what in the world is the difference? Here is
+how it makes sense to me. If you are working with large datasets it
+makes sense to store the data in a database. Relational databases have
+schemas where data is stored in columns and rows. When you want to
+access the data, you query the relational database. Structured Query
+Language (SQL) executes queries allowing seamless integration as the
+native language of relational databases.</p>
+<p>PostgreSQL Database Management System (DBMS) is a database, and
+PostGIS is packaged with it as an extender that adds spatial functions
+to PostgreSQL. For example, a spatial database will often have a column
+to identify coordinate systems defined by a spatial reference identifier
+(SRID). SQL Server Spatial and ESRI ArcSDE are other examples of spatial
+databases.</p>
+<p>For this book I am mainly using data resources I first used in my
+training or projects, updated to the latest reported data. I want to be
+certain that independent of your operating system you can access the
+different data sets. QGIS has a wide variety of tools that will make
+this straightforward. I also use ArcGIS professionally, but since ArcGIS
+Pro only works on Microsoft Windows, it would be too limited. If you are
+an advanced user and would like to replace the data with local data or
+data that is more reflective of your personal or professional interest,
+here are a few suggestions:</p>
+<ol>
+<li><p>You will want a healthy mix of urban and rural locations with
+different types of roads, boundaries, water features, and
+topographies.</p></li>
+<li><p>When given a choice, I prefer recent data but for instructional
+purposes, but I will defer to sources with the widest variety of
+attributes.</p></li>
+<li><p>Don’t forget to save your data in the GeoPackage file format so
+you will be able to continue exploring.</p></li>
+<li><p>If you are creating a raster file of your region, locate the
+extent coordinates of your largest layer.</p></li>
+</ol>
+<p>You can see how geography is represented in QGIS in <a
+href="#ch02.xhtml_fig_2_population_data_qgis"
+data-type="xref">Figure 2-2</a>. <a
+href="https://www.naturalearthdata.com">Natural Earth</a> is a public
+domain dataset available through collaboration and support from
+volunteers and the North American Cartographic Information Society
+(NACIS).</p>
+<p>In the left panel you see the browser window. Once you download the
+dataset it can be uploaded from the browser window and brought directly
+onto the canvas (in the right panel). Dragging the shape file
+(<em>.shp</em>) into view, the dots represent the populated places in
+the world.</p>
+<figure>
+<div id="ch02.xhtml_fig_2_population_data_qgis" class="figure">
+<img src="Images/untitled_128888_02.png" width="1280" height="586"
+alt="Population data QGIS " />
+<h6><span class="label">Figure 2-2. </span>Population data (QGIS)</h6>
+</div>
+</figure>
+<p>If you click around the map after selecting the Identify features
+icon (the small “i” inside a blue circle) and select a point on the map
+a list of features is displayed (<a
+href="#ch02.xhtml_fig_3_population_data_by_population_expression_window_q"
+data-type="xref">Figure 2-3</a>). In the right panel in <a
+href="#ch02.xhtml_fig_3_population_data_by_population_expression_window_q"
+data-type="xref">Figure 2-3</a> you are viewing attributes.</p>
+<p>You will explore many of these geospatial and non-geospatial features
+a little later on when we begin working in the Python console.</p>
+<figure>
+<div
+id="ch02.xhtml_fig_3_population_data_by_population_expression_window_q"
+class="figure">
+<img src="Images/untitled_128888_03.png" width="1430" height="865"
+alt="Population Data by Population Expression window QGIS " />
+<h6><span class="label">Figure 2-3. </span>Population Data by Population
+Expression window (QGIS)</h6>
+</div>
+</figure>
+<p>Describing different types of attributes might be helpful as you
+explore the attribute table. We will do this in detail when we build
+maps together in Chapter 5. Does the measure we hope to map depend on
+the size of the unit? For reference, I selected pop_max as an attribute,
+which is an example of a <em>spatially extensive attribute</em>.
+Population counts are associated with an area, but if we divide the
+population into smaller areas, the counts would not necessarily be
+proportional, since population is rarely uniformly distributed. Because
+we are summarizing a specific area, population counts, for example, are
+only accurate if they represent the area as a whole. These attributes
+apply to length, area, or volume, for example. If you change the length,
+or increase or decrease the area or the volume, you are changing the
+size of the unit, so the measures will change.</p>
+<p>A <em>spatially intensive attribute</em> like population density is
+not dependent on the size of the area. If the unit is assumed to be
+homogenous, then these values can describe any part of it, whereas
+spatially <em>extensive</em> variables, such as population count, are
+spatially dependent.</p>
+<p><a href="#ch02.xhtml_fig_4_select_by_expression_window_qgis"
+data-type="xref">Figure 2-4</a> displays the expression window where you
+are able to select populations that are larger than 1,000,000. Selecting
+pop_max and writing a simple SQL expression including the “adm0cap”
+field from the attribute table selects cities larger than 1,000,000 that
+are also capital cities. If you are interested in examining specific
+parts of the population you can filter the values to represent specific
+attributes.</p>
+<figure>
+<div id="ch02.xhtml_fig_4_select_by_expression_window_qgis"
+class="figure">
+<img src="Images/untitled_128888_04.png" width="902" height="625"
+alt="Select by Expression Window QGIS " />
+<h6><span class="label">Figure 2-4. </span>Select by Expression Window
+(QGIS)</h6>
+</div>
+</figure>
+<p>In <a
+href="#ch02.xhtml_fig_5_population_data_by_population_expression_window_q"
+data-type="xref">Figure 2-5</a> you see the yellow subset of values that
+meet the criteria displayed in <a
+href="#ch02.xhtml_fig_4_select_by_expression_window_qgis"
+data-type="xref">Figure 2-4</a>, populations over 1 million and also a
+capital city (yellow).</p>
+<figure>
+<div
+id="ch02.xhtml_fig_5_population_data_by_population_expression_window_q"
+class="figure">
+<img src="Images/untitled_128888_05.png" width="1892" height="1019"
+alt="Population Data by Population Expression window QGIS " />
+<h6><span class="label">Figure 2-5. </span>Population Data by Population
+Expression window (QGIS)</h6>
+</div>
+</figure>
+<p><a href="#ch02.xhtml_fig_6_travel_times_uber_data"
+data-type="xref">Figure 2-6</a> is an example of spatial big data. A
+visual approach to spatial analysis integrated with urban motility data
+from Uber demonstrates efficiencies and gaps in existing infrastructure
+allowing targeted investment at the city level. <a
+href="https://movement.uber.com/?lang=en-US">Uber Movement</a> dataset
+captures zone to zone travel times across a city. Depending on the city
+you select (I explored NYC, San Francisco, and Paris), there might be
+additional measures such as mobility density or how many vehicles are
+within a certain area (heatmap) or how fast vehicles are traveling
+(speed). The legend indicates purple areas on the map as having the most
+traffic density.</p>
+<figure>
+<div id="ch02.xhtml_fig_6_travel_times_uber_data" class="figure">
+<img src="Images/untitled_128888_06.png" width="2500" height="1420"
+alt="Travel times Uber data " />
+<h6><span class="label">Figure 2-6. </span>Travel times Uber data</h6>
+</div>
+</figure>
+<p>On Uber Data website, you can view several options for looking at
+data within the website interface, such as adding bike lanes to the
+visualization, examining traffic density by viewing the mobility
+heatmap, and if you click the Product Type dropdown menu you can choose
+to view travel times or speeds.</p>
+<p>All of this is available within the interface. You are also able to
+download the data and import into QGIS and begin to explore on your own.
+I will introduce you to QGIS and provide guidance for interactive in
+later chapters but if you are anything like me--you might want to
+practice downloading data and accessing within QGIS. Be certain to
+download all the files including the GEO Boundaries, <a
+href="#ch02.xhtml_fig_7_downloading_data_from_uber_movement"
+data-type="xref">Figure 2-7</a> red outline.</p>
+<p>This is the interface you will see when you opt to download data for
+a more detailed analysis of the Uber data.</p>
+<figure>
+<div id="ch02.xhtml_fig_7_downloading_data_from_uber_movement"
+class="figure">
+<img src="Images/untitled_128888_07.png" width="2500" height="1397"
+alt="Downloading data from Uber Movement" />
+<h6><span class="label">Figure 2-7. </span>Downloading data from Uber
+Movement</h6>
+</div>
+</figure>
+<p>By way of an example, let’s observe distances within 30 minutes of
+the Civic Center in San Francisco in <a
+href="#ch02.xhtml_fig_8_uber_travel_times_in_san_francisco"
+data-type="xref">Figure 2-8</a>. These types of maps are known as
+<em>isochrone maps</em>. Isochrone maps depict areas accessible within a
+specific time threshold and are an example of a resource for making key
+decisions about spatial concepts.</p>
+<p>Simply by writing Python code it is possible to visualize the
+geographic areas within a 30-minute travel distance of a location in San
+Francisco. Downloading data on the Uber Movement website it is possible
+to ask bigger questions within the QGIS platform.</p>
+<figure>
+<div id="ch02.xhtml_fig_8_uber_travel_times_in_san_francisco"
+class="figure">
+<img src="Images/untitled_128888_08.png" width="1685" height="1032" />
+<h6><span class="label">Figure 2-8. </span>Uber travel times in San
+Francisco</h6>
+</div>
+</figure>
+<p>We will delve more into the “how to” of creating visualizations and
+maps after a brief introduction to Python. You don’t need prior
+knowledge to be able to follow along, and my goal is to give you a nice
+starting point to begin coding beyond the Python console in QGIS. So
+far, there has been no need to write any Python code, and the maps
+presented are easily generated without integrating any additional
+frameworks.</p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Mapping Inequalities">
+<section id="ch02.xhtml_mapping_inequalities" class="sect1">
+<h1>Mapping Inequalities</h1>
+<p>Before we launch into integrating Python with QGIS and other
+platforms, I wanted to end this chapter with a powerful visualization
+that demonstrates the value of place and location when considering a
+data question.</p>
+<p><a
+href="https://dsl.richmond.edu/panorama/redlining/#loc=14/36.112/-79.837&amp;city=greensboro-nc&amp;text=intro">Mapping
+Inequality Redlining in New Deal America</a> presents data from the Home
+Owners’ Loan Corporation (HOLC). Here’s how the site introduces the
+project:</p>
+<p>Among the thousands of area descriptions created by agents of the
+federal government’s Home Owners’ Loan Corporation between 1935 and
+1940, the one that was written for what is now called the Carver Heights
+neighborhood in Savannah, Georgia, stands out. HOLC staff members, using
+data and evaluations organized by local real estate
+professionals--lenders, developers, and real estate appraisers--in each
+city, assigned grades to residential neighborhoods that reflected their
+“mortgage security” that would then be visualized on color-coded maps.
+Neighborhoods receiving the highest grade of “A"--colored green on the
+maps--were deemed minimal risks for banks and other mortgage lenders
+when they were determining who should receive loans and which areas in
+the city were safe investments. Those receiving the lowest grade of “D,”
+colored red, were considered “hazardous.”</p>
+<p>The interactive website allows selection of specific cities of
+interest. I selected NYC to see historical areas where I spend a lot of
+time. I have walked the neighborhoods of NYC for many years, watching
+economic investments into neighborhoods once too dangerous to roam. The
+1930s redlining highlighted park hugging neighborhoods as “still
+desirable” and “best” as long as distance was kept from Harlem and
+primarily black neighborhoods.</p>
+<p>The power of “place” extends to the modern era whereby mortgage
+security redlining is no longer a “formal” practice, but many of these
+areas have locked- in land-use systems.</p>
+<figure>
+<div id="ch02.xhtml_fig_9_holc_grades_in_nyc_redlining_map_of_the_1930s"
+class="figure">
+<img src="Images/untitled_128888_09.png" width="1360" height="876"
+alt="HOLC grades in NYC Redlining Map of the 1930s" />
+<h6><span class="label">Figure 2-9. </span>HOLC grades in NYC Redlining
+Map of the 1930s</h6>
+</div>
+</figure>
+<p><em>Redlining</em> locks in place land-use systems so that certain
+areas outside of the best classifications (green or blue) will likely
+have more flooding (more asphalt), fewer parks, limited treeline, closer
+proximity to waste disposal, and closer proximity to interstate freeways
+(pollution), and likely have experience higher surface temperatures
+adding the additional risk of adverse climate effects.</p>
+<p>Urban heat islands are man-made or natural locations with higher
+temperatures. Neighborhoods with more greenery, less impervious surfaces
+or less industrial or buildings are yellow with the warmer areas
+indicated by orange to red hues. The incredible evolution of NYC since
+redlining of neighborhoods perceived as dangerous to its current overall
+low urban heat seem the exception to these land-use trends. If you
+explore the cluster of urban heat islands (marked by arrows) and revisit
+<a
+href="#ch02.xhtml_fig_9_holc_grades_in_nyc_redlining_map_of_the_1930s"
+data-type="xref">Figure 2-9</a> these might be areas for deeper
+investigation.</p>
+<figure>
+<div id="ch02.xhtml_fig_10_urban_heat_islands_arcgis" class="figure">
+<img src="Images/untitled_128888_10.png" width="1476" height="845" />
+<h6><span class="label">Figure 2-10. </span>Urban heat islands,
+ArcGIS</h6>
+</div>
+</figure>
+<p>The historic map shown in <a
+href="#ch02.xhtml_fig_11_holc_grades_in_nyc_redlining_map_of_the_1930s_qgis"
+data-type="xref">Figure 2-11</a> was generated in QGIS using
+downloadable data from the Mapping Inequality website. We could rectify
+the map with modern maps and add population demographic data and climate
+information to tell a complete story, a story impossible to tell without
+thinking spatially.</p>
+<figure>
+<div
+id="ch02.xhtml_fig_11_holc_grades_in_nyc_redlining_map_of_the_1930s_qgis"
+class="figure">
+<img src="Images/untitled_128888_11.png" width="1025" height="824"
+alt="HOLC grades in NYC Redlining Map of the 1930s QGIS" />
+<h6><span class="label">Figure 2-11. </span>HOLC grades in NYC Redlining
+Map of the 1930s QGIS</h6>
+</div>
+</figure>
+<p>I was curious to see how cleanly the historic map might be recreated
+within QGIS. I manually updated the legend but otherwise, the spatial
+elements were pulled into the map fairly seamlessly.</p>
+<p><a
+href="#ch02.xhtml_fig_12_attribute_table_holc_grades_in_nyc_redlining_map"
+data-type="xref">Figure 2-12</a> includes the attributes
+<code>“state”</code>, <code>"city"</code>, <code>"holc_grade"</code>,
+<code>neighborhood</code> and <code>area</code> descriptions available
+as additional information to create a narrative. Attribute tables are
+resources for geographic and non-geographic data.</p>
+<figure>
+<div
+id="ch02.xhtml_fig_12_attribute_table_holc_grades_in_nyc_redlining_map"
+class="figure">
+<img src="Images/untitled_128888_12.png" width="1053" height="591"
+alt="Attribute table HOLC grades in NYC Redlining Map of the 1930s" />
+<h6><span class="label">Figure 2-12. </span>Attribute table--HOLC grades
+in NYC Redlining Map of the 1930s</h6>
+</div>
+</figure>
+<p>In Chapter 3 you will begin to interact with actual data and expand
+your ability to integrate geospatial thinking and location intelligence
+into your data workflows.</p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Data Resources">
+<section id="ch02.xhtml_data_resources" class="sect1">
+<h1>Data Resources</h1>
+<p>Here are the relevant links to resources discussed in this
+chapter:</p>
+<ul>
+<li><p><a
+href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/">Natural
+Earth: Populated Places</a></p></li>
+<li><p><a href="https://movement.uber.com/?lang=en-US">Uber
+Movement</a></p></li>
+<li><p><a href="https://ncrc.org/holc/">HOLC “Redlining” Maps: The
+Persistent Structure Of Segregation And Economic Inequality</a></p></li>
+</ul>
+</section>
+</section>
+</div>
+</div>
+<p><span id="ch03.xhtml"></span></p>
+<div id="ch03.xhtml_sbo-rt-content">
+<div id="ch03.xhtml_qgis_python_for_spatial_analytics" class="chapter">
+<h1><span class="label">Chapter 3. </span>QGIS: Python for Spatial
+Analytics</h1>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch03.xhtml_idm45592166586544" class="sidebar">
+<h5>A Note for Early Release Readers</h5>
+<p>With Early Release ebooks, you get books in their earliest form—the
+author’s raw and unedited content as they write—so you can take
+advantage of these technologies long before the official release of
+these titles.</p>
+<p>This will be the 3rd chapter of the final book.</p>
+<p>If you have comments about how we might improve the content and/or
+examples in this book, or if you notice missing material within this
+chapter, please reach out to the author at bonny@dataanddonuts.org.</p>
+</section>
+</aside>
+<p>Why explore geospatial data analysis with Python programming? Python
+has been embraced by the geospatial community and can be found
+integrated with a wide variety of commercial products such as ESRI,
+backend for other software packages such as <a
+href="https://qgis.org/">QGIS</a> and Geographic Resources Analysis
+Support System (<a href="https://grass.osgeo.org/about/">GRASS</a>), and
+<a href="https://earth.google.com/web/">Google Earth</a>.</p>
+<p>In this chapter we will focus on QGIS and introduce other platforms
+in later chapters in the book. The QGIS integration of Python is called
+<em>PyQGIS</em>, a Python application programming interface (API) using
+defined protocols and customization to automate workflows. Automation is
+important when running large scripts or building applications. The
+integration with an API allows access to a large variety of datasets for
+exploration and analysis. You will be able to create, modify, and query
+digital objects of interest that represent features in the real
+world.</p>
+<p>PyQGIS is a wrapper around the underlying C++ library. All the
+methods, class variables, implemented by the C++ version of
+<em>QgisInterface</em> are made available through the Python wrapper.
+PyQGIS <em>classes</em> target functionality within QGIS. You do not
+need a separate installation of Python because it is installed with QGIS
+directly into your system.</p>
+<p>We will explore PyQGIS using sample data but first, let’s review a
+brief background so you can understand how PyQGIS interacts with our
+data. Python is an object-oriented programming language. You could think
+of objects as chunks of data (variables) and methods (attributes). In
+Python, objects also include functions. A Python <em>class</em>
+describes instructions for how to change the state of an object and the
+attributes of the object. Attributes can be either data or
+functions.</p>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch03.xhtml_idm45592166572256" class="sidebar">
+<h5>Python Classes</h5>
+<p>Classes provide a means of bundling data and functionality together.
+Creating a new class creates a new type of object, allowing new
+instances of that type to be made. Each class instance can have
+attributes attached to it for maintaining its state. Class instances can
+also have methods (defined by its class) for modifying its state.</p>
+</section>
+</aside>
+<p>We will revisit these concepts when we briefly explore Python
+scripting templates later in the chapter but I will also highlight them
+when we use methods or functions that are defined for us by the
+QgisInterface class.</p>
+<p>My goal here isn’t to make you an expert in Python. I will share a
+bit of Python’s background and syntax to clarify as we move through the
+chapters, and I will list a few resources if you have a deeper interest
+in Python programming, but for the most part you won’t need any prior
+Python programming skills.</p>
+<p>Throughout the chapters you’ll get an opportunity to begin scripting
+in the QGIS Python console, Jupyter notebooks, familiarity with cloud
+computing exploring <a href="https://earthengine.google.com">Google
+Earth Engine</a>, a variety of open-source GIS tools and a brief
+introduction to ArcGIS API for Python. My focus here and throughout the
+book is on open source resources and platforms.</p>
+<p>There are a wide variety of questions answered more readily with
+visualization. <a
+href="#ch03.xhtml_fig_1_urban_heat_islands_in_san_francisco_arcgis_online"
+data-type="xref">Figure 3-1</a> is a map with 4 layers of data
+superimposed. Understanding how to either work in the Python console or
+upload data into the Browser we can begin asking questions. The purple
+boundaries represent a summary Feature class outlining boundaries in San
+Francisco described as <a
+href="https://data.sfgov.org/Transportation/Equity-Strategy-Neighborhoods/f8bh-m8ez">Muni
+Service Equity Strategy Neighborhoods</a>. They were created from census
+tracts selected from low income neighborhoods, non-white race, lack of
+vehicle ownership and a concentration of affordable and public housing
+developments.</p>
+<p>Adding a layer that labels the different neighborhoods, one that
+provides data about tree cover in SF, and an Open Street Map for
+location context we can think about where areas of adequate tree cover
+are located compared to neighborhoods of different income levels and
+race.</p>
+<p>It is known that neighborhoods with less tree cover can be hotter,
+often lead to increased health risks and are associated with low-income,
+non-white populations, as shown in <a
+href="#ch03.xhtml_fig_1_urban_heat_islands_in_san_francisco_arcgis_online"
+data-type="xref">Figure 3-1</a>.</p>
+<figure>
+<div
+id="ch03.xhtml_fig_1_urban_heat_islands_in_san_francisco_arcgis_online"
+class="figure">
+<img src="Images/untitled_498834_01.png" width="980" height="833" />
+<h6><span class="label">Figure 3-1. </span>Urban heat islands in San
+Francisco, ArcGIS Online</h6>
+</div>
+</figure>
+<p>Looking at this sample data from San Francisco -- <a
+href="https://datasf.org/opendata/">DataSF</a>-- you can download the
+shape files (.shp) from these 3 data resources.</p>
+<p><a
+href="https://data.sfgov.org/Transportation/Equity-Strategy-Neighborhoods/f8bh-m8ez">Equity
+Strategy Neighborhoods</a>, <a
+href="https://data.sfgov.org/Energy-and-Environment/SF-Urban-Tree-Canopy/55pv-5zcc">SF
+Urban Tree Canopy</a>, and <a
+href="https://data.sfgov.org/Geographic-Locations-and-Boundaries/Analysis-Neighborhoods/p5b7-5n3h">SF_neighborhoods</a>--you
+will return to these files as soon as you set up your workspace.</p>
+<figure>
+<div id="ch03.xhtml_fig_2_sample_data_visible_in_map_canvas_qgis"
+class="figure">
+<img src="Images/untitled_498834_02.png" width="1502" height="851" />
+<h6><span class="label">Figure 3-2. </span>Sample data visible in map
+canvas QGIS</h6>
+</div>
+</figure>
+<p>First, let’s get familiarized with the workspace and console. You
+will need to learn a few basics before adding layers to the map
+canvas.</p>
+<section data-type="sect1"
+data-pdf-bookmark="Exploring the QGIS workspace ">
+<section id="ch03.xhtml_exploring_the_qgis_workspace" class="sect1">
+<h1>Exploring the QGIS workspace</h1>
+<p>QGIS is a Geographic Information System (GIS) application that runs
+in a system agnostic manner and supports a wide variety of vector and
+raster formats in addition to databases. Once you download <a
+href="https://qgis.org/en/site/about/index.html">QGIS</a>, you will also
+have a working Python installation on your system.</p>
+<section data-type="sect2" data-pdf-bookmark="The Python plugin">
+<section id="ch03.xhtml_the_python_plugin" class="sect2">
+<h2>The Python plugin</h2>
+<p>We will begin by using PyQGIS to navigate a sample project. You will
+upload data layers and learn how to interact with them using the Python
+console. Open the Python console by either selecting the icon in the
+toolbar at the top of your window or go to Plugins &gt;&gt; Python
+Console from the menu bar. Although we aren’t engaging with the
+Processing Toolbox yet, you can also see a Python icon for accessing
+scripting functions and templates visible on the docked panel on the
+right of the window.</p>
+<figure>
+<div id="ch03.xhtml_fig_3_installing_python_plug_in" class="figure">
+<img src="Images/untitled_498834_03.png" width="1556" height="1047" />
+<h6><span class="label">Figure 3-3. </span>Installing Python
+Plug-in</h6>
+</div>
+</figure>
+<p>The Python console is where you can enter a few line by line commands
+or click the Show Editor button on the menu to enter Python scripts or
+snippets of code. The code snippets are run from the editor. The Python
+code editor has a save option if you are writing longer scripts. This
+feature is the reason you might decide to run code in the editor vs.
+other methods like simply dragging layers onto canvas.</p>
+<p>The QgisInterface class provides methods for interaction with the
+QGIS environment. When QGIS is running, a variable called iface is set
+up to provide an object of the QgisInterface class to interact with the
+running QGIS environment. This interface allows access to the map
+canvas, menus, toolbars, and other parts of the QGIS application. Both
+Python Console and Plugins can use iface to access various parts of the
+QGIS interface.</p>
+<p>In the QGIS desktop application, iface.activeLayer() gives access to
+the currently selected layer in the legend. The most common use of the
+iface class is to get a reference to the canvas where maps are
+displayed.</p>
+<p>Type into the console at the &gt;&gt;&gt; prompt and hit enter:</p>
+<pre data-type="programlisting"><code>print(&#39;Hello World!&#39;)
+Hello World</code></pre>
+<p>It seems every coding guide begins with Hello World but I also want
+to point out the syntax highlighting. You might not realize if you made
+any typing mistakes and the different color makes this easier, Your
+brackets will also be highlighted because it is a common mistake to
+accidentally leave out a required opening or closing bracket. Okay now
+that we got the whole “Hello World” out of the way, we can get
+started.</p>
+<p>The prompt is where you will enter your short code snippets, see <a
+href="#ch03.xhtml_fig_2_sample_data_visible_in_map_canvas_qgis"
+data-type="xref">Figure 3-2</a>. The results of your query will appear
+above in the upper console. The code editor is where you can accommodate
+longer lines of code and you can work with it a bit before you run
+it.</p>
+<figure>
+<div
+id="ch03.xhtml_fig_4_python_console_on_left_and_a_python_code_editor"
+class="figure">
+<img src="Images/untitled_498834_04.png" width="1193" height="227" />
+<h6><span class="label">Figure 3-4. </span>Python Console (on left) and
+a Python code editor (on the right)</h6>
+</div>
+</figure>
+<p>Reading the toolbar icons from left to right you will see the Clear
+console (removes contents in console), Run command, Show editor,
+Options, and the Help window.</p>
+<p>Selecting Options in the toolbar provides access to the options
+available for setting a font and additional customization. <a
+href="#ch03.xhtml_fig_4_python_console_on_left_and_a_python_code_editor"
+data-type="xref">Figure 3-4</a> displays the options in the dialogue
+box.</p>
+<p>The code editor also lists icons for functions when creating scripts
+directly in the editor window. Continuing left to right the Open Script
+is where you can open an existing Python script, Open in External Editor
+allows you to access your default editor like <a
+href="https://www.jetbrains.com/pycharm/">PyCharm</a> or something
+similar, Save, Save As, Run script, Find Text, Cut, Copy, Paste, Comment
+(#in front of a line allows you to include text without confusing it as
+code), Uncomment, Object Inspector (active in an active script, provides
+information about classes, methods, and functions).</p>
+<p>You can open a vector layer by selecting it in the browser window,
+clicking on it in the Data Source Manager or dragging it directly onto
+the canvas.</p>
+<p>Before we explore a multilayer example, let’s load a vector layer
+using Python. This is the neighborhood layer from <a
+href="#ch03.xhtml_fig_1_urban_heat_islands_in_san_francisco_arcgis_online"
+data-type="xref">Figure 3-1</a>. The ‘Path to your shape file.shp’ is
+the URL of where you downloaded your files. If you go to the Browser
+panel and locate the downloaded file, the URL is retrievable from Layer
+Properties as displayed in <a
+href="#ch03.xhtml_fig_5_5_loading_data_from_the_browser"
+data-type="xref">Figure 3-5</a>.</p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Accessing the data">
+<section id="ch03.xhtml_accessing_the_data" class="sect2">
+<h2>Accessing the data</h2>
+<figure>
+<div id="ch03.xhtml_fig_5_5_loading_data_from_the_browser"
+class="figure">
+<img src="Images/untitled_498834_05.png" width="718" height="370" />
+<h6><span class="label">Figure 3-5. </span>Loading data from the
+Browser</h6>
+</div>
+</figure>
+<p>We have to request that iface adds the vector layer. In the code
+below ‘ogr’ is the provider name. You will work with another provider
+key Web Feature Service (WFS) toward the end of the chapter. Other
+provider keys include <em>postgres</em> or <em>delimitedtext</em>.</p>
+<p>We created a variable SF and now we can store the location
+information and refer to it later without having to reenter the string.
+The code here is obtaining the neighborhoods in the Layer,
+<strong>SF_neighborhoods</strong>. If the vector is valid, it will add
+the layer to the canvas.</p>
+<pre data-type="programlisting"><code>for layer in QgsProject.instance().mapLayers().values():
+    print(layer.name())
+SF = iface.addVectorLayer(&#39;Path to your shape file.shp&#39;,&#39;SF_neighborhoods&#39;,&#39;ogr&#39;)
+QgsProject.instance().addMapLayer(SF)
+if SF.isValid():
+    QgsProject.instance().addMapLayer(SF)</code></pre>
+<p>You have loaded a layer onto the canvas from the console. The color
+of the vector layer is random but we can modify the attributes.</p>
+<pre data-type="programlisting"><code>renderer = SF.renderer()
+renderer
+symbol = renderer.symbol()
+symbol.setColor(QColor(&#39;pink&#39;))</code></pre>
+<p>Select the Layer Properties and format the Labels to update the map
+to include the name of the neighborhoods. In <a
+href="#ch03.xhtml_fig_6_6_layer_properties_adding_labels_to_map"
+data-type="xref">Figure 3-6</a> you can see how to adjust the Font,
+Style (bold), Size, Color and Opacity.</p>
+<figure>
+<div id="ch03.xhtml_fig_6_6_layer_properties_adding_labels_to_map"
+class="figure">
+<img src="Images/untitled_498834_06.png" width="821" height="600" />
+<h6><span class="label">Figure 3-6. </span>Layer properties: adding
+Labels to map</h6>
+</div>
+</figure>
+<p><span>Although you obtained the polygons of the neighborhoods now you
+also generated labels.</span></p>
+<figure>
+<div id="ch03.xhtml_fig_7_7_sf_neighborhood_layer_from_qgis"
+class="figure">
+<img src="Images/untitled_498834_07.png" width="1161" height="856" />
+<h6><span class="label">Figure 3-7. </span>SF neighborhood layer from
+QGIS</h6>
+</div>
+</figure>
+<p>Load in the remaining layers. The quickest way is to use
+addVectorLayer() method.</p>
+<pre data-type="programlisting"><code>vlayer = iface.addVectorLayer(&#39;Path to SF Urban Tree Canopy.shp&#39;, &quot;SF_TREES&quot;, &quot;ogr&quot;)
+if not vlayer:
+  print(&quot;Layer failed to load!&quot;)
+
+vlayer = iface.addVectorLayer(&#39;Path to Equity Strategy Neighborhoods.shp&#39;, &quot;ESN layer&quot;, &quot;ogr&quot;)
+if not vlayer:
+  print(&quot;Layer failed to load!&quot;)</code></pre>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Working with layer panels">
+<section id="ch03.xhtml_working_with_layer_panels" class="sect2">
+<h2>Working with layer panels</h2>
+<p>Before we view the final map I want to rewind a little to show you
+how we got here. On your canvas you will have the 3 vector layers.</p>
+<p>The Panels are a type of widget for you to provide inputs and engage
+with them to provide visibility, tools for digitizing coordinates,
+perform statistical analysis and add data sources for example.</p>
+<p><a href="#ch03.xhtml_fig_8_8_types_of_panels_available_qgis"
+data-type="xref">Figure 3-8</a> shows the list of all of the available
+Panels. <a
+href="https://docs.qgis.org/3.16/en/docs/user_manual/index.html">The
+QGIS User Guide</a> can provide details for the different options. I
+will walk you through the Panels I use in almost all of the map projects
+I create.</p>
+<figure>
+<div id="ch03.xhtml_fig_8_8_types_of_panels_available_qgis"
+class="figure">
+<img src="Images/untitled_498834_08.png" width="1675" height="1058" />
+<h6><span class="label">Figure 3-8. </span>Types of panels available
+QGIS</h6>
+</div>
+</figure>
+<p>Click on View in the menu bar and scroll down to Panels. As seen in
+<a
+href="#ch03.xhtml_fig_10_10_adding_open_street_map_as_a_background_layer"
+data-type="xref">Figure 3-10</a> in the lower left corner, Panel options
+are now visible and you can dock them onto your canvas to be accessible
+while you are building a visualization (map) and interacting with the
+features and underlying data. I suggest docking Layers &gt;&gt; Layer
+Styling &gt;&gt; Browser &gt;&gt; Processing Toolbox. As you begin
+working, you can remove or add Panels simply by returning to this window
+or deleting them directly from the canvas.</p>
+<p>In the example you can see the Layers at the upper left window have
+been moved into a hierarchy that allows each to be visible. For example,
+the labels for the neighborhoods need to be at the highest level so they
+aren’t buried beneath the other features or polygons.</p>
+<figure>
+<div id="ch03.xhtml_fig_9_9_editing_the_layers_on_the_map_canvas"
+class="figure">
+<img src="Images/untitled_498834_09.png" width="1637" height="1058" />
+<h6><span class="label">Figure 3-9. </span>Editing the layers on the map
+canvas</h6>
+</div>
+</figure>
+<p>In the Layers Panel you can also adjust opacity and colors. You want
+to be certain that the Equity Strategy Neighborhoods are visible but
+aren’t masking the SF Urban Tree Canopy beneath.</p>
+<p>To dock them you can drag them on top of one another to save space
+and move between them as needed by selecting the panel. If you decide
+you prefer to undock them click the stacked image as seen in <a
+href="#ch03.xhtml_fig_9_9_editing_the_layers_on_the_map_canvas"
+data-type="xref">Figure 3-9</a>, and one by one they will undock.</p>
+<p>Select the Panels and arrange them on the canvas. One final step is
+to add the <strong>Open Street Map</strong> layer. Select Data Source
+Manager from the toolbar and click <strong>XYZ</strong>. QGIS natively
+supports XYZ tiles as background layers such as <strong>Open Street
+Map</strong>. The connection is actually a png file,
+https://tile.openstreetmap.org/{z}/{x}/{y}.png</p>
+<figure>
+<div
+id="ch03.xhtml_fig_10_10_adding_open_street_map_as_a_background_layer"
+class="figure">
+<img src="Images/untitled_498834_10.png" width="1243" height="824" />
+<h6><span class="label">Figure 3-10. </span>Adding Open Street Map as a
+background layer</h6>
+</div>
+</figure>
+</section>
+</section>
+<section data-type="sect2"
+data-pdf-bookmark="Web Feature Service (WFS)">
+<section id="ch03.xhtml_web_feature_service_wfs" class="sect2">
+<h2>Web Feature Service (WFS)</h2>
+<p>The SF open data is downloadable in several different formats once we
+download and connect by URL in the Python console. Let’s explore another
+open data set from Massachusetts. There are many ways to connect to data
+in QGIS and Web Feature Service (WFS) specification is a type of
+provider key that allows access to geographic features with the geometry
+and attributes available for your queries and analyses.</p>
+<p>Connect to the data by selecting Layer &gt;&gt; Data Source Manager
+or by clicking the icon in the toolbar.</p>
+<p>The sample data is from the state of Massachusetts. <a
+href="https://www.mass.gov/info-details/special-topic-web-maps#environmental-maps-">MassGIS
+Bureau of Geographic Information</a> offers a variety of maps.</p>
+<p>Open Data Source Manager and Select WFS/OGC API - Features</p>
+<img src="Images/untitled_498834_11.png" width="1075" height="175" />
+<p>Connect to the service by entering the URL as <a
+href="http://giswebservices.massgis.state.ma.us/geoserver/wfs?version=1.0.0">http://giswebservices.massgis.state.ma.us/geoserver/wfs</a>
+into the dialogue field, creating a Name for the connection MASS_Sample
+and clicking okay. The defaults are fine.</p>
+<figure>
+<div
+id="ch03.xhtml_fig_11_11_web_feature_service_wfs_connection_details"
+class="figure">
+<img src="Images/untitled_498834_12.png" width="1676" height="1080" />
+<h6><span class="label">Figure 3-11. </span>Web Feature Service (WFS)
+connection details</h6>
+</div>
+</figure>
+<p>The new connection appears in Server Connections. Click Connect and
+you will see the list of available layers:</p>
+<figure>
+<div id="ch03.xhtml_fig_12_13_data_source_manager_wfs_connection"
+class="figure">
+<img src="Images/untitled_498834_13.png" width="1243" height="825" />
+<h6><span class="label">Figure 3-12. </span>Data Source Manager WFS
+connection</h6>
+</div>
+</figure>
+<p>Scroll down and find the layers selected for this introduction to the
+interface.</p>
+<p>GISDATA.AIRPORTS_PT</p>
+<p>GISDATA.BM2_CH_BIOMAP2_WETLANDS</p>
+<p>GISDATA.ACECS_POLY</p>
+<p>GISDATA.CENSUS2010TIGERROADS_ARC</p>
+<p>Once you find the layer (you can also use Filter box) select and
+click Add.Although I picked these layers to be somewhat exploratory you
+can see that there is a potential story developing. When I accessed the
+scope of the data I noticed the <a
+href="http://maps.massgis.state.ma.us/map_ol/acecs.php">Areas of
+Critical Environmental Concern (ACECS)</a> layer. This layer is
+developed and maintained by the Department of Conservation and
+Recreation (DCR). We can build a map and see how these areas might be
+impacted by local features such as density of roadways, airports, and
+proximity to wetlands.</p>
+<aside data-type="sidebar" epub:type="sidebar">
+<section id="ch03.xhtml_idm45592166481296" class="sidebar">
+<h5>What is an ACEC?</h5>
+<p>The Areas of Critical Environmental Concern (ACEC) datalayers provide
+digital polygon and line boundaries for areas that have been designated
+ACECs by the Secretary of Energy and Environmental Affairs (EEA).</p>
+<p>ACECs are places in Massachusetts that receive special recognition
+because of the quality, uniqueness and significance of their natural and
+cultural resources. These areas are identified and nominated at the
+community level and are reviewed and designated by the state’s EEA
+Secretary. ACEC designation creates a framework for local and regional
+stewardship of these critical resource areas and ecosystems.</p>
+</section>
+</aside>
+<p>Write the code below into the console and hit run (the green arrow).
+This is creating a reference to the active layer. In the example, the
+active layer selected is GISDATA.AIRPORTS_PT. Once it is referenced you
+are now able to access the properties of the layer.</p>
+<p>Once you select the layer of interest you can explore a few of the
+options or you can access them directly in the console. First, select
+Open Attribute Table. Now you can view the attributes associated with
+the layer. Any of these layers can be explored by writing the code below
+into the Python console.</p>
+<pre data-type="programlisting"><code>active_layer = iface.activeLayer()
+iface.showAttributeTable(active_layer)
+iface.showLayerProperties(active_layer)</code></pre>
+<p>As you type code into the console you may have noticed suggestions
+appear. Let’s look at the snippet that appears when opening the
+attribute table.</p>
+<p>The yellow box contains the arguments we can supply to the
+showAttributeTable method and what will be delivered. Here you are
+calling the QgsVectorLayer object and a string that represents a
+filterExpression. The filterExpression is not required as indicated by
+the =’’. If left empty it simply provides the default which is in this
+case, an empty string but it can be used to filter the data by
+identifying a specific field as displayed in <a
+href="#ch03.xhtml_fig_13_14_layers_and_attribute_table"
+data-type="xref">Figure 3-13</a>. The output QDIalog constructs the
+actual AttributeTable.</p>
+<img src="Images/untitled_498834_15.png" width="685" height="44" />
+<p>The documentation describing the <a
+href="https://qgis.org/pyqgis/master/gui/QgisInterface.html">QgisInterface</a>
+lists the full functionalities of this particular class. We are only
+exploring a sample during this quick overview of the console.</p>
+</section>
+</section>
+<section data-type="sect2" data-pdf-bookmark="Discovering attributes">
+<section id="ch03.xhtml_discovering_attributes" class="sect2">
+<h2>Discovering attributes</h2>
+<figure>
+<div id="ch03.xhtml_fig_13_14_layers_and_attribute_table"
+class="figure">
+<img src="Images/untitled_498834_16.png" width="1021" height="980" />
+<h6><span class="label">Figure 3-13. </span>Layers and attribute
+table</h6>
+</div>
+</figure>
+<p>Writing code directly into the console identifies the Layer and
+feature count of the towns where the airports are located. Notice the
+[1] will identify the second column as the index begins with [0].</p>
+<pre data-type="programlisting"><code>layer = iface.activeLayer()
+print(type(layer))
+&lt;class &#39;qgis._core.QgsVectorLayer&#39;&gt;
+print(layer.sourceName())
+massgis:GISDATA.AIRPORTS_PT
+print(layer.featureCount()[1])
+42</code></pre>
+<p>They all will appear in this list as I am only showing a snippet.</p>
+<pre data-type="programlisting"><code>BEDFORD
+BEVERLY
+BOSTON
+HANSON
+HOPEDALE
+...</code></pre>
+<p>An <em>Iterator</em> is a type of Python object that contains items
+that can be iterated upon. Basically the iterator contains a countable
+amount of values. They are similar to other objects, like <em>lists</em>
+- but with a key difference. When you create an iterator, you don’t
+store all the items in memory. The iterator loads a single item at a
+time and then fetches the next item when asked for it. This makes it
+very efficient for reading large amounts of data without having to read
+the entire dataset. QGIS implements iterators for many different object
+types. Find out more about lists below:</p>
+<section class="note" data-type="note">
+<h6>Note</h6>
+<p>Lists are mutable. You can add, delete, or change elements within a
+list. In Python, lists are defined with comma-separated values between
+square brackets []. You can access each item by its position, or index.
+In programming, the counting starts from 0, not 1. So the first item has
+an index of 0, the second item an index of 1, and so on.</p>
+</section>
+<p>Lists are <em>mutable</em>. You can add, delete, or change elements
+within a list. In Python, lists are defined with comma-separated values
+between square brackets []. You can access each item by its position, or
+<em>index</em>. In programming, the counting starts from 0, not 1. So
+the first item has an index of 0, the second item an index of 1, and so
+on.</p>
+<p>In the example below, the result of calling layer.getFeatures() is an
+iterator. You can call the next() function to fetch the next item from
+the iterator.</p>
+<pre data-type="programlisting"><code>layer = iface.activeLayer()
+features = layer.getFeatures()
+f = next(features)
+print(f.attributes())
+f = next(features)
+print(f.attributes())
+
+[&#39;BED&#39;, &#39;BEDFORD&#39;, &#39;HANSCOM FIELD&#39;, &#39;MassPort&#39;, &#39;PUBLIC OWNED AP&#39;, &#39;TRAN&#39;, 2, &#39;42 28 12&#39;, &#39;71 17 22&#39;, 133, 7001.0, 5106, 150, 150, &#39;ASPHALT-GROOVED&#39;, &#39;ASPHALT&#39;, &#39;HIRLS&#39;, &#39;MIRLS&#39;, &#39;FAA&#39;, &#39;N&#39;, &#39; &#39;, &#39;RELIEVER W/ COMMERCIAL SERVICE&#39;, &#39;Y&#39;]
+[&#39;BVY&#39;, &#39;BEVERLY&#39;, &#39;BEVERLY MUNICIPAL AIRPORT&#39;, &#39;MAC&#39;, &#39;PUBLIC OWNED AP&#39;, &#39;GU-2&#39;, 2, &#39;42 35 03&#39;, &#39;70 55 03&#39;, 108, 5001.0, 4637, 150, 100, &#39;ASPHALT&#39;, &#39;ASPHALT&#39;, &#39;MIRLS&#39;, &#39;MIRLS&#39;, &#39;CONTRACT&#39;, &#39;Y&#39;, &#39; &#39;, &#39;RELIEVER GA&#39;, &#39;N&#39;]</code></pre>
+<p>If you want a list of all the Layers in your map:</p>
+<pre data-type="programlisting"><code>for layer in QgsProject.instance().mapLayers().values():
+    print(layer.name())
+OpenStreetMap
+
+massgis:GISDATA.ACECS_POLY
+massgis:GISDATA.AIRPORTS_PT
+massgis:GISDATA.BM2_CH_BIOMAP2_WETLANDS
+massgis:GISDATA.CENSUS2010TIGERROADS_ARC</code></pre>
+<p>Selecting the Layers Properties will also open up tables as shown in
+<a
+href="#ch03.xhtml_fig_14_15_attributes_and_properties_of_selected_layer_gi"
+data-type="xref">Figure 3-14</a>. There are 42 Features Total or
+airports (since this is the active layer you selected), and 23 Fields or
+columns listed in the LayerProperties panel.</p>
+<figure>
+<div
+id="ch03.xhtml_fig_14_15_attributes_and_properties_of_selected_layer_gi"
+class="figure">
+<img src="Images/untitled_498834_17.png" width="1188" height="972" />
+<h6><span class="label">Figure 3-14. </span>Attributes and properties of
+selected Layer, GISDATA.AIRPORTS_PT.</h6>
+</div>
+</figure>
+<p>Adding sample code to the Python console will also generate the
+information for the map layer. Running the code in the editor instead of
+the console will allow you to save the code. We have been using
+exercises for exploratory and learning purposes but often you will want
+to save the script for analytic functions. We will explore scripting in
+a later chapter when we examine statistical capabilities in GIS.</p>
+<img src="Images/untitled_498834_14.png" width="1081" height="262" />
+<p>The Layers are now able to be modified to make features visible and
+clearly understood. For example, since the colors generated are often
+random, I customized the Layer Styling so wetlands are blue and the
+ACECS polygons are green.</p>
+<figure>
+<div id="ch03.xhtml_fig_15_16_layers_and_attribute_table"
+class="figure">
+<img src="Images/untitled_498834_18.png" width="1556" height="1047" />
+<h6><span class="label">Figure 3-15. </span>Layers and attribute
+table</h6>
+</div>
+</figure>
+<p>We are now able to view the map and explore airport locations,
+roadways, wetlands and potential impacts on ACECS areas. In later
+chapters we will analyze relationships between layers.</p>
+<figure>
+<div id="ch03.xhtml_fig_16_17_map_of_massachusetts_acecs_areas"
+class="figure">
+<img src="Images/untitled_498834_20.png" width="1382" height="841" />
+<h6><span class="label">Figure 3-16. </span>Map of Massachusetts ACECS
+areas</h6>
+</div>
+</figure>
+</section>
+</section>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Summary">
+<section id="ch03.xhtml_summary_idVhHPFJ" class="sect1">
+<h1>Summary</h1>
+<p>This chapter provided foundational concepts to level-set skills as we
+move on to geospatial topics like spatial algorithms, data engineering,
+prediction modeling and forecasting, and machine learning.</p>
+<p>You learned how to download QGIS and customize your workspace to be
+able to upload data from different provider keys both within the console
+and directly from the browser. We also customized our maps to increase
+legibility becoming familiar with the canvas and Layer styling.</p>
+<p>In coming chapters you will continue to build your Python skills with
+examples, interacting with additional tools like Google Earth Engine and
+ArcGIS.</p>
+</section>
+</section>
+<section data-type="sect1" data-pdf-bookmark="Resources">
+<section id="ch03.xhtml_resources_idOx8mmz" class="sect1">
+<h1>Resources</h1>
+<p>Python resources:</p>
+<ul>
+<li><p><a
+href="https://courses.spatialthoughts.com/python-foundation.html#introduction">Python
+Foundation for Spatial Analysis (Full Course Material)</a>--Ujaval
+Gandhi</p></li>
+<li><p><a href="https://www.dunderdata.com">Become an Expert, Master
+Data Science with Python</a>--Ted Petrou</p></li>
+</ul>
+<p>Data resources:</p>
+<ul>
+<li><p><a href="https://datasf.org/opendata/">DataSF</a></p></li>
+<li><p><a
+href="https://www.ny.gov/programs/open-ny">Data.ny.gov</a></p></li>
+</ul>
+<p>Python libraries for geospatial analysis:</p>
+<ul>
+<li><p><a
+href="https://pro.arcgis.com/en/pro-app/latest/arcpy/get-started/what-is-arcpy-.htm">Arcpy</a></p></li>
+<li><p><a href="https://geopandas.org">Geopandas</a></p></li>
+<li><p><a href="https://gdal.org">GDAL</a></p></li>
+<li><p><a href="https://www.rsgislib.org">RSGISLib</a></p></li>
+<li><p><a href="https://pypi.org/project/pyproj/">PyProj</a></p></li>
+<li><p><a href="https://geemap.org">Geemap</a></p></li>
+<li><p><a href="https://pypi.org/project/lidar/">Lidar</a></p></li>
+<li><p><a href="https://pysal.org/packages/">PySAL</a></p></li>
+<li><p><a href="https://matplotlib.org">Matplotlib</a> (built on <a
+href="https://numpy.org">Numpy</a>)</p></li>
+<li><p><a href="https://pypi.org/project/geopy/">Geopy</a></p></li>
+</ul>
+</section>
+</section>
+</div>
+</div>
+<p><span id="colophon01.xhtml"></span></p>
+<div id="colophon01.xhtml_sbo-rt-content">
+<section class="abouttheauthor colophon" data-type="colophon"
+data-pdf-bookmark="About the Author">
+<section id="colophon01.xhtml_idm45592166587824" class="colophon">
+<h1>About the Author</h1>
+<p><strong>Dr. Bonny P. McClain</strong> is a member of the National
+Press Club, 500 Women Scientists, and Investigational Reporters and
+Editors allowing access to a wide variety of health policy and health
+economic discussions.</p>
+<p>Bonny applies advanced data analytics including data engineering and
+geoenrichment to discussions of poverty, race, and gender. Her research
+targets judgementsabout social determinants, racial equity, and elements
+of intersectionality to illuminate the confluence of metrics
+contributing to poverty. Moving beyond zipcodes to explore apportioned
+socioeconomic data based on underlying population data leads to
+discovering novel variables based on location to build more context to
+complex data questions.</p>
+<p>In order to influence change or pathways to mitigate factors
+contributing to “poverty” we need to evaluate the measures that
+influence the social context. Core themes of racism, class exploitation,
+sexism and nationalism and heterosexism all contribute to social
+inequality. Professionally and personally she redefines how we measure
+these attributes and how we can more accurately identify factors
+amenable to intervention. Spatial data hosts a variety of physical and
+cultural features to reveal distribution patterns helping analysts and
+data professionals understand underlying causes of these patterns. The
+ability to query these relationships can inform policy and identify
+solutions.</p>
+<p>Bonny is a Tableau User Group Leader, Tableau Speaker’s Bureau member
+and Data Analytics Professional. Her professional goals include working
+to improve data literacy through education, Tableau skill integration,
+as well as R, Python, and Tableau Prep tools, exploring large datasets
+and curating empathetic answers to larger questions--making a big world
+seem smaller.</p>
+</section>
+</section>
+</div>
