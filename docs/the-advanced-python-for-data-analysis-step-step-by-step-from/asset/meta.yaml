@@ -1,0 +1,92 @@
+name: THE ADVANCED PYTHON FOR DATA ANALYSIS： Step Step By Step From Intermediate to
+  Advanced Guide for Python Coding, NumPy, Pandas for Data Analysis. Improve Your
+  Skills Quickly
+name_cn: Python 数据分析高级指南：从中级到高级的 Python 编码、NumPy、Pandas 数据分析分步指南。快速提升技能
+slug: the-advanced-python-for-data-analysis-step-step-by-step-from
+toc:
+- - '#'
+  - Python 数据分析高级指南：从中级到高级的 Python 编码、NumPy、Pandas 数据分析分步指南。快速提升技能
+- - '##'
+  - 引言
+- - '##'
+  - 初级 Python 项目创意
+- - '##'
+  - 中级 Python 项目
+- - '##'
+  - 高级项目创意
+- - '##'
+  - 为何选择 Python 进行数据分析？
+- - '##'
+  - Python 作为粘合剂
+- - '##'
+  - 解决“两种语言”问题
+- - '##'
+  - 为何不选择 Python？
+- - '##'
+  - 核心 Python 库
+- - '###'
+  - NumPy
+- - '###'
+  - Pandas
+- - '###'
+  - Matplotlib
+- - '###'
+  - IPython
+- - '###'
+  - SciPy
+- - '##'
+  - 安装与设置
+- - '###'
+  - Windows
+- - '###'
+  - Apple OS X
+- - '###'
+  - Setting PATH for EPD_free-7.3-1
+- - '###'
+  - GNU/Linux
+- - '###'
+  - Python 2 和 Python 3
+- - '###'
+  - 集成开发环境（IDE）
+- - '###'
+  - 社区与会议
+- - '##'
+  - 导航本书
+- - '###'
+  - 代码示例
+- - '###'
+  - 示例数据
+- - '###'
+  - 导入约定
+- - '###'
+  - 术语
+- - '##'
+  - 绘图与可视化
+- - '##'
+  - matplotlib API 简明指南
+- - '###'
+  - 图表与子图
+- - '###'
+  - 颜色、标记和线条样式
+- - '###'
+  - 刻度、标签和图例
+- - '###'
+  - 在子图上添加注释和绘图
+- - '###'
+  - 将图表保存到文件
+- - '###'
+  - Matplotlib 配置
+- - '##'
+  - pandas 中的绘图函数
+- - '###'
+  - 折线图
+- - '###'
+  - 直方图与密度图
+- - '###'
+  - 散点图
+- - '###'
+  - 绘制地图：可视化海地地震危机数据
+- - '##'
+  - Python 可视化工具生态系统
+- - '##'
+  - 结论

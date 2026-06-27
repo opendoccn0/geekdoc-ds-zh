@@ -1,0 +1,1593 @@
+- fmt: '![](image_rsrcDF.jpg)'
+  raw: '
+
+
+    ![](image_rsrcDF.jpg)'
+  trans: '
+
+    ![](img/image_rsrcDF.jpg)
+
+    '
+- fmt: "# Contents\n\n- [INTRODUCTION](#part0001.xhtml_aCP)\n- [Beginner Level Python\
+    \ Project Ideas](#part0001.xhtml_aCR)\n- [Intermediate Python Projects](#part0001.xhtml_aCS)\n\
+    - [Advanced Level Project Ideas](#part0001.xhtml_aCT)\n- [Why Python for Data\
+    \ Analysis?](#part0001.xhtml_aCU)\n- [Python as Glue](#part0001.xhtml_aCV)\n-\
+    \ [Solving the “Two-Language” Problem](#part0001.xhtml_aCW)\n- [Why Not Python?](#part0001.xhtml_aCX)\n\
+    - [Essential Python Libraries](#part0001.xhtml_aCY)\n- [Installation and Setup](#part0001.xhtml_aCZ)\n\
+    - [A Brief matplotlib API Primer](#part0001.xhtml_aD0)\n- [Annotations and Drawing\
+    \ on a Subplot](#part0001.xhtml_aD1)\n- [Saving Plots to File](#part0001.xhtml_aD2)\n\
+    - [Matplotlib Configuration](#part0001.xhtml_aD3)\n- [Plotting Functions in pandas](#part0001.xhtml_aD4)\n\
+    - [Histograms and Density Plots](#part0001.xhtml_aD5)\n- [Python Visualization\
+    \ Tool Ecosystem](#part0001.xhtml_aD6)\n- [Conclusion](#part0001.xhtml_aD7)\n\n\
+    ## INTRODUCTION\n\nIn the world where AI, ML, and Data Science are the dominant\
+    \ technologies these days, all the mentioned technologies are dependent on the\
+    \ Python programming language in some or the other way. So becoming a master in\
+    \ Python can open many doors in your career and land in some of the best opportunities\
+    \ across the planet.\n\nI am hoping you as a reader here is either beginning in\
+    \ Python or practicing to become an expert or maybe challenging your skills with\
+    \ even harder problems to work on with Python. No matter wherever you rate yourself\
+    \ in the Python skill, trying to work on Python projects would definitely uplift\
+    \ your skills and build up your profile to face the competitive world outside.\
+    \ Although, Python books and Python tutorials are pretty helpful to and provide\
+    \ quite detailed knowledge of the ultimate test of your learning would come from\
+    \ the capability that you can code and create something of your own.\n\nBefore\
+    \ jumping right into the project ideas let us read how can Python projects help\
+    \ you as a Python developer and which platform you should consider before you\
+    \ start any Python projects.\n\n## Beginner Level Python Project Ideas\n\nHere\
+    \ we have listed python projects for beginners’ level Python Developer.\n\n- **Mad\
+    \ Libs Generator**: This python beginner project is a good start for beginner\
+    \ software developer’s as it has concepts like strings, variables, and concatenation.\
+    \ Mad Libs Generator teaches to manipulate user-inputted data as the Mad Libs\
+    \ refer to a series of inputs that a user enters. The input from the user could\
+    \ be anything from an adjective, a pronoun, or even a verb. After all the inputs\
+    \ are entered the application takes all the data and arranges it to build a story\
+    \ template.\n- **Number Guessing**: This project is an exciting fun game for beginners\
+    \ to build up. The program generates a random number from 1 to 10, or 1 to 100\
+    \ any range that is specified and the user must guess the number after a hint\
+    \ from the computer. Every time a user’s guess is wrong, they are prompted with\
+    \ more hints to make it easier for them to guess the number but at the cost of\
+    \ reducing the score. The clue any math clue like multiples, divisible, greater\
+    \ or smaller, or a combination of all. The program also requires functions to\
+    \ check if an actual number is entered by the user or not, to compare the input\
+    \ number with the actual number, to find the difference between the two numbers.\n\
+    - **Rock Paper Scissors**: This program or a mini-game is designed when you don’t\
+    \ have anyone to play or you are under lockdown alone. There are a number of functions\
+    \ that this program requires so let us have an overview of each.\n    - a random\
+    \ function: to generate rock, paper, or scissors.\n    - a valid function: to\
+    \ check the validity of the move.\n    - a result function: to declare the winner\
+    \ of the round.\n    - a scorekeeper: to keep track of the score.\n    The program\
+    \ requires the user to make the first move before it makes one the move. Once\
+    \ the move is validated the input is evaluated, the input entered could be a string\
+    \ or an alphabet. After evaluating the input string a winner is decided by the\
+    \ result function and the score of the round is updated by the scorekeeper function.\n\
+    - **Web Blocker**: We all know while surfing through the net many unwanted sites\
+    \ pop up to distract us. This project comes at help in such cases as it can be\
+    \ built up to block certain websites from opening. The program is beneficial for\
+    \ people who get easily distracted to switch to social media sites while into\
+    \ something serious.\n- **Binary Search Algorithm**: The name is evident enough\
+    \ to give an overview of the project. The program requires you to create a list\
+    \ of numbers between 0 to whatever range you prefer, with every succeeding number\
+    \ having a difference of 2 between them. When the user inputs a random number\
+    \ to be searched the program begins its search by dividing the list into two halves.\
+    \ The first half is searched for the required number and if found, the other half\
+    \ is rejected and vice versa. The search continues until the number is found or\
+    \ the subarray size becomes zero. This Python project idea could also help you\
+    \ write a program to search an element in the list.\n\n## Intermediate Python\
+    \ Projects\n\n1. **Calculator**: Building this project, you would learn to design\
+    \ a graphical UI and make you familiar with a library like Tkinter. This library\
+    \ enables you to create buttons to perform different operations and display results\
+    \ on the screen.\n2. **Alarm Clock**: This is an interesting Command Line Interface\
+    \ (CLI) Python application for an intermediate-level developer. People across\
+    \ the globe use alarm clock features in their devices but this project can be\
+    \ altered in a bit different manner. Some certain YouTube links can be added to\
+    \ a text file and the project is programmed in a way that when a user sets an\
+    \ alarm then the code shall pick a random link from the video and will start playing\
+    \ the YouTube link.\n3. **Tic-Tac-Toe**: This game is very popular amongst all\
+    \ of us and even fun to build as a Python project. I am pretty sure most of us\
+    \ know how to play it but let me give a quick brush up. It is a two-player game\
+    \ and consists of a nine-square grid. Each player chooses their move and with\
+    \ O or X and marks their square one at each chance. The player who succeeds in\
+    \ making their marks all in one line whether diagonally, horizontally, or vertically\
+    \ wins. The challenge for the other player is to block the game for their opponent\
+    \ and also to make their chain. For building this project in Python who can use\
+    \ the Pygame Python library that is loaded with all computer graphics and sounds.\n\
+    4. **Directory Tree Generator**: This project is useful for visualizing the relationship\
+    \ between files and directories and making their positioning easy to comprehend.\
+    \ Python OS library can be used to list the files and directories within a specific\
+    \ directory. The excellent frameworks of this project are Docopt and Argparse.\n\
+    5. **Currency Converter**: This is a straightforward project with a simple GUI.\
+    \ The name quite evidently describes the role of the project is to convert currencies\
+    \ from one unit into another. For example, converting Indian rupee to USD or euro.\
+    \ Tkinter, the standard Python interface can be used to design and develop this\
+    \ application.\n\n## Advanced Level Project Ideas\n\n1. **Content Aggregator**:\
+    \ Surfing through different websites and articles in search of good and authentic\
+    \ content is a time-consuming process. This Python project can help you save time\
+    \ looking for content. A content aggregator searches popular websites in search\
+    \ for relevant content and then compiles with all the content and provides the\
+    \ user with unbiased content.\n2. **Plagiarism Checker**: With content creation\
+    \ and blogging one of the good businesses in the market everyone wants to try\
+    \ their hands on this but some lack sufficient funds to give their articles a\
+    \ free plagiarism check as mostly plagiarism checkers do not come for free. Building\
+    \ a Python plagiarism checker could be built here using a natural language processing\
+    \ library along with the search API to search the first few pages of Google and\
+    \ detect plagiarism if any.\n3. **Web Crawler**: Web crawler project is an automated\
+    \ script designed to surf the internet and store the content of certain webpages.\
+    \ A web crawler is especially useful to find up-to-date information using multi-thread\
+    \ concepts in its program. A crawler bot is built using Python’s request module\
+    \ or Scrapy, a Python’s open-source web crawling framework explicitly designed\
+    \ for web scraping and extracting data by using APIs. Here you can see this python\
+    \ project source code.\n4. **Music Player**: How about building your personal\
+    \ music player? This really sounds exciting to me. Create and build not just any\
+    \ other music app but also an app which searches through files and explores your\
+    \ program directories in search of music. Build an interactive interface to be\
+    \ used by other users as well. Consider adding features like browsing through\
+    \ tracks, volume control, song/artist/album/movie display, database management,\
+    \ algorithm construction, and data processing to develop a fully-featured interactive\
+    \ app.\n5. **Instagram Photo Downloader**: This application comes handy when you\
+    \ wish to delete an Instagram account but wish to keep your collection of images.\
+    \ As this app uses user credentials to open their account and then look for their\
+    \ friend’s ID and download their photos.\n\nThis book is concerned with the nuts\
+    \ and bolts of manipulating, processing, cleaning, and crunching data in Python.\
+    \ It is also a practical, modern introduction to scientific computing in Python,\
+    \ tailored for data-intensive applications. This is a book about the parts of\
+    \ the Python language and libraries you’ll need to effectively solve a broad set\
+    \ of data analysis problems. This book is not an exposition on analytical methods\
+    \ using Python as the implementation language.\n\nWhen I say “data”, what am I\
+    \ referring to exactly? The primary focus is on structured data, a deliberately\
+    \ vague term that encompasses many different common forms of data, such as;\n\n\
+    - Multidimensional arrays (matrices)\n- Tabular or spreadsheet-like data in which\
+    \ each column may be a different type (string, numeric, date, or otherwise). This\
+    \ includes most kinds of data commonly stored in relational databases or tab-\
+    \ or comma-delimited text files\n- Multiple tables of data interrelated by key\
+    \ columns (what would be primary or foreign keys for a SQL user)\n- Evenly or\
+    \ unevenly spaced time series\n\nThis is by no means a complete list. Even though\
+    \ it may not always be obvious, a large percentage of data sets can be transformed\
+    \ into a structured form that is more suitable for analysis and modeling. If not,\
+    \ it may be possible to extract features from a data set into a structured form.\
+    \ As an example, a collection of news articles could be processed into a word\
+    \ frequency table which could then be used to perform sentiment analysis.\n\n\
+    Most users of spreadsheet programs like Microsoft Excel, perhaps the most widely\
+    \ used data analysis tool in the world, will not be strangers to these kinds of\
+    \ data.\n\n## Why Python for Data Analysis?\n\nFor many people (myself among them),\
+    \ the Python language is easy to fall in love with. Since its first appearance\
+    \ in 1991, Python has become one of the most popular dynamic, programming languages,\
+    \ along with Perl, Ruby, and others. Python and Ruby have become especially popular\
+    \ in recent years for building websites using their numerous web frameworks, like\
+    \ Rails (Ruby) and Django (Python). Such languages are often called scripting\
+    \ languages as they can be used to write quick-and-dirty small programs, or scripts.\
+    \ I don’t like the term “scripting language” as it carries a connotation that\
+    \ they cannot be used for building mission-critical software. Among interpreted\
+    \ languages Python is distinguished by its large and active scientific computing\
+    \ community. Adoption of Python for scientific computing in both industry applications\
+    \ and academic research has increased significantly since the early 2000s.\n\n\
+    For data analysis and interactive, exploratory computing and data visualization,\
+    \ Python will inevitably draw comparisons with the many other domain-specific\
+    \ open source and commercial programming languages and tools in wide use, such\
+    \ as R, MATLAB, SAS, Stata, and others. In recent years, Python’s improved library\
+    \ support (primarily pandas) has made it a strong alternative for data manipulation\
+    \ tasks. Combined with Python’s strength in general purpose programming, it is\
+    \ an excellent choice as a single language for building data-centric applications.\n\
+    \n## Python as Glue\n\nPart of Python’s success as a scientific computing platform\
+    \ is the ease of integrating C, C++, and FORTRAN code. Most modern computing environments\
+    \ share a similar set of legacy FORTRAN and C libraries for doing linear algebra,\
+    \ optimization, integration, fast fourier transforms, and other such algorithms.\
+    \ The same story has held true for many companies and national labs that have\
+    \ used Python to glue together 30 years’ worth of legacy software.\n\nMost programs\
+    \ consist of small portions of code where most of the time is spent, with large\
+    \ amounts of “glue code” that doesn’t run often. In many cases, the execution\
+    \ time of the glue code is insignificant; effort is most fruitfully invested in\
+    \ optimizing the computational bottlenecks, sometimes by moving the code to a\
+    \ lower-level language like C.\n\nIn the last few years, the Cython project (http://cython.org)\
+    \ has become one of the preferred ways of both creating fast compiled extensions\
+    \ for Python and also interfacing with C and C++ code.\n\n## Solving the “Two-Language”\
+    \ Problem\n\nIn many organizations, it is common to research, prototype, and test\
+    \ new ideas using a more domain-specific computing language like MATLAB or R then\
+    \ later port those ideas to be part of a larger production system written in,\
+    \ say, Java, C#, or C++. What people are increasingly finding is that Python is\
+    \ a suitable language not only for doing research and prototyping but also building\
+    \ the production systems, too. I believe that more and more companies will go\
+    \ down this path as there are often significant organizational benefits to having\
+    \ both scientists and technologists using the same set of programmatic tools.\n\
+    \n## Why Not Python?\n\nWhile Python is an excellent environment for building\
+    \ computationally-intensive scientific applications and building most kinds of\
+    \ general-purpose systems, there are a number of uses for which Python may be\
+    \ less suitable.\n\nAs Python is an interpreted programming language, in general\
+    \ most Python code will run substantially slower than code written in a compiled\
+    \ language like Java or C++. As programmer time is typically more valuable than\
+    \ CPU time, many are happy to make this tradeoff. However, in an application with\
+    \ very low latency requirements (for example, a high frequency trading system),\
+    \ the time spent programming in a lower-level, lower-productivity language like\
+    \ C++ to achieve the maximum possible performance might be time well spent.\n\n\
+    Python is not an ideal language for highly concurrent, multithreaded applications,\
+    \ particularly applications with many CPU-bound threads. The reason for this is\
+    \ that it has what is known as the global interpreter lock (GIL), a mechanism\
+    \ which prevents the interpreter from executing more than one Python bytecode\
+    \ instruction at a time. The technical reasons for why the GIL exists are beyond\
+    \ the scope of this book, but as of this writing it does not seem likely that\
+    \ the GIL will disappear anytime soon. While it is true that in many big data\
+    \ processing applications, a cluster of computers may be required to process a\
+    \ data set in a reasonable amount of time, there are still situations where a\
+    \ single-process, multithreaded system is desirable.\n\nThis is not to say that\
+    \ Python cannot execute truly multithreaded, parallel code; that code just cannot\
+    \ be executed in a single Python process. As an example, the Cython project features\
+    \ easy integration with OpenMP, a C framework for parallel computing, in order\
+    \ to parallelize loops and thus significantly speed up numerical algorithms.\n\
+    \n## Essential Python Libraries\n\nFor those who are less familiar with the scientific\
+    \ Python ecosystem and the libraries used throughout the book, I present the following\
+    \ overview of each library.\n\n### NumPy\n\nNumPy, short for Numerical Python,\
+    \ is the foundational package for scientific computing in Python. The majority\
+    \ of this book will be based on NumPy and libraries built on top of NumPy. It\
+    \ provides, among other things:\n\n- A fast and efficient multidimensional array\
+    \ object `ndarray`\n- Functions for performing element-wise computations with\
+    \ arrays or mathematical operations between arrays\n- Tools for reading and writing\
+    \ array-based data sets to disk\n- Linear algebra operations, Fourier transform,\
+    \ and random number generation\n- Tools for integrating connecting C, C++, and\
+    \ Fortran code to Python\n\nBeyond the fast array-processing capabilities that\
+    \ NumPy adds to Python, one of its primary purposes with regards to data analysis\
+    \ is as the primary container for data to be passed between algorithms. For numerical\
+    \ data, NumPy arrays are a much more efficient way of storing and manipulating\
+    \ data than the other built-in Python data structures. Also, libraries written\
+    \ in a lower-level language, such as C or Fortran, can operate on the data stored\
+    \ in a NumPy array without copying any data.\n\n### Pandas\n\nPandas provide rich\
+    \ data structures and functions designed to make working with structured data\
+    \ fast, easy, and expressive. It is, as you will see, one of the critical ingredients\
+    \ enabling Python to be a powerful and productive data analysis environment. The\
+    \ primary object in pandas that will be used in this book is the `DataFrame`,\
+    \ a two-dimensional tabular, column-oriented data structure with both row and\
+    \ column labels:\n\n```\n>>> frame\n   Total bill   tip     sex smoker  day  \
+    \  time  size\n1      16.99  1.01  Female     No  Sun  Dinner     2\n2      10.34\
+    \  1.66    Male     No  Sun  Dinner     3\n3      21.01  3.50    Male     No \
+    \ Sun  Dinner     3\n4      23.68  3.31    Male     No  Sun  Dinner     2\n5 \
+    \     24.59  3.61  Female     No  Sun  Dinner     4\n6      25.29  4.71    Male\
+    \     No  Sun  Dinner     4\n7       8.77  2.00    Male     No  Sun  Dinner  \
+    \   2\n8      26.88  3.12    Male     No  Sun  Dinner     4\n9      15.04  1.96\
+    \    Male     No  Sun  Dinner     2\n10     14.78  3.23    Male     No  Sun  Dinner\
+    \     2\n```\n\nPandas combine the high-performance array-computing features of\
+    \ NumPy with the flexible data manipulation capabilities of spreadsheets and relational\
+    \ databases (such as SQL). It provides sophisticated indexing functionality to\
+    \ make it easy to reshape, slice and dice, perform aggregations, and select subsets\
+    \ of data. Pandas is the primary tool that we will use in this book.\n\nFor financial\
+    \ users, pandas feature rich, high-performance time series functionality and tools\
+    \ well-suited for working with financial data. In fact, I initially designed pandas\
+    \ as an ideal tool for financial data analysis applications.\n\nFor users of the\
+    \ R language for statistical computing, the `DataFrame` name will be familiar,\
+    \ as the object was named after the similar R `data.frame` object. They are not\
+    \ the same, however; the functionality provided by `data.frame` in R is essentially\
+    \ a strict subset of that provided by the pandas `DataFrame`. While this is a\
+    \ book about Python, I will occasionally draw comparisons with R as it is one\
+    \ of the most widely-used open-source data analysis environments and will be familiar\
+    \ to many readers.\n\nThe pandas name itself is derived from panel data, an econometrics\
+    \ term for multidimensional structured data sets, and Python data analysis itself.\n\
+    \n### Matplotlib\n\nMatplotlib is the most popular Python library for producing\
+    \ plots and other 2D data visualizations. It was originally created by John D.\
+    \ Hunter (JDH) and is now maintained by a large team of developers. It is well-suited\
+    \ for creating plots suitable for publication. It integrates well with IPython\
+    \ (see below), thus providing a comfortable interactive environment for plotting\
+    \ and exploring data. The plots are also interactive; you can zoom in on a section\
+    \ of the plot and pan around the plot using the toolbar in the plot window.\n\n\
+    ### IPython\n\nIPython is the component in the standard scientific Python toolsset\
+    \ that ties everything together. It provides a robust and productive environment\
+    \ for interactive and exploratory computing. It is an enhanced Python shell designed\
+    \ to accelerate the writing, testing, and debugging of Python code. It is particularly\
+    \ useful for interactively working with data and visualizing data with matplotlib.\
+    \ IPython is usually involved with the majority of my Python work, including running,\
+    \ debugging, and testing code.\n\nAside from the standard terminal-based IPython\
+    \ shell, the project also provides:\n\n- A Mathematica-like HTML notebook for\
+    \ connecting to IPython through a web browser (more on this later).\n- A Qt framework-based\
+    \ GUI console with inline plotting, multiline editing, and syntax highlighting\n\
+    - An infrastructure for interactive parallel and distributed computing\n\nI will\
+    \ devote a chapter to IPython and how to get the most out of its features. I strongly\
+    \ recommend using it while working through this book.\n\n### SciPy\n\nSciPy is\
+    \ a collection of packages addressing a number of different standard problem domains\
+    \ in scientific computing. Here is a sampling of the packages included:\n\n- `scipy.integrate`:\
+    \ numerical integration routines and differential equation solvers\n- `scipy.linalg`:\
+    \ linear algebra routines and matrix decompositions extending beyond those provided\
+    \ in `numpy.linalg`.\n- `scipy.optimize`: function optimizers (minimizers) and\
+    \ root finding algorithms\n- `scipy.signal`: signal processing tools\n- `scipy.sparse`:\
+    \ sparse matrices and sparse linear system solvers\n- `scipy.special`: wrapper\
+    \ around SPECFUN, a Fortran library implementing many common mathematical functions,\
+    \ such as the gamma function\n- `scipy.stats`: standard continuous and discrete\
+    \ probability distributions (density functions, samplers, continuous distribution\
+    \ functions), various statistical tests, and more descriptive statistics\n- `scipy.weave`:\
+    \ tool for using inline C++ code to accelerate array computations\n\nTogether\
+    \ NumPy and SciPy form a reasonably complete computational replacement for much\
+    \ of MATLAB along with some of its add-on toolboxes.\n\n## Installation and Setup\n\
+    \nSince everyone uses Python for different applications, there is no single solution\
+    \ for setting up Python and required add-on packages. Many readers will not have\
+    \ a complete scientific Python environment suitable for following along with this\
+    \ book, so here I will give detailed instructions to get set up on each operating\
+    \ system. I recommend using one of the following base Python distributions:\n\n\
+    - **Enthought Python Distribution**: a scientific-oriented Python distribution\
+    \ from Enthought (http://www.enthought.com). This includes EPDFree, a free base\
+    \ scientific distribution (with NumPy, SciPy, matplotlib, Chaco, and IPython)\
+    \ and EPD Full, a comprehensive suite of more than 100 scientific packages across\
+    \ many domains. EPD Full is free for academic use but has an annual subscription\
+    \ for non-academic users.\n- **Python(x,y)** (http://pythonxy.googlecode.com):\
+    \ A free scientific-oriented Python distribution for Windows.\n\nI will be using\
+    \ EPDFree for the installation guides, though you are welcome to take another\
+    \ approach depending on your needs. At the time of this writing, EPD includes\
+    \ Python 2.7, though this might change at some point in the future. After installing,\
+    \ you will have the following packages installed and importable:\n\n- Scientific\
+    \ Python base: NumPy, SciPy, matplotlib, and IPython. These are all included in\
+    \ EPDFree.\n- IPython Notebook dependencies: tornado and pyzmq. These are included\
+    \ in EPDFree.\n- pandas (version 0.8.2 or higher).\n\nAt some point while reading\
+    \ you may wish to install one or more of the following packages: statsmodels,\
+    \ PyTables, PyQt (or equivalently, PySide), xlrd, lxml, basemap, pymongo, and\
+    \ requests. These are used in various examples. Installing these optional libraries\
+    \ is not necessary, and I would would suggest waiting until you need them. For\
+    \ example, installing PyQt or PyTables from source on OS X or Linux can be rather\
+    \ arduous. For now, it’s most important to get up and running with the bare minimum:\
+    \ EPDFree and pandas.\n\n### Windows\n\nTo get started on Windows, download the\
+    \ EPDFree installer from http://www.enthought.com, which should be an MSI installer\
+    \ named like `epd_free-7.3-1-win-x86.msi`. Run the installer and accept the default\
+    \ installation location `C:\\Python27\\`. If you had previously installed Python\
+    \ in this location, you may want to delete it manually first (or using Add/Remove\
+    \ Programs).\n\nNext, you need to verify that Python has been successfully added\
+    \ to the system path and that there are no conflicts with any prior-installed\
+    \ Python versions. First, open a command prompt by going to the Start Menu and\
+    \ starting the Command Prompt application, also known as `cmd.exe`. Try starting\
+    \ the Python interpreter by typing `python`. You should see a message that matches\
+    \ the version of EPDFree you installed:\n\n```\nC:\\Users\\Wes>python\nPython\
+    \ 2.7.3 |EPD_free 7.3-1 (32-bit)| (default, Apr 12 2012, 14:30:37) on win32\n\
+    Type \"credits\", \"demo\" or \"enthought\" for more information.\n>>>\n```\n\n\
+    If you see a message for a different version of EPD or it doesn’t work at all,\
+    \ you will need to clean up your Windows environment variables. On Windows 7 you\
+    \ can start typing “environment variables” in the programs search field and select\
+    \ Edit environment variables for your account. On Windows XP, you will have to\
+    \ go to Control Panel > System > Advanced > Environment Variables. On the window\
+    \ that pops up, you are looking for the `Path` variable. It needs to contain the\
+    \ following two directory paths, separated by semicolons:\n\n```\nC:\\Python27;C:\\\
+    Python27\\Scripts\n```\n\nIf you installed other versions of Python, be sure to\
+    \ delete any other Python-related directories from both the system and user `Path`\
+    \ variables. After making a path alternation, you have to restart the command\
+    \ prompt for the changes to take effect.\n\nOnce you can launch Python successfully\
+    \ from the command prompt, you need to install pandas. The easiest way is to download\
+    \ the appropriate binary installer from http://pypi.python.org/pypi/pandas. For\
+    \ EPDFree, this should be `pandas-0.9.0.win32-py2.7.exe`. After you run this,\
+    \ let’s launch IPython and check that things are installed correctly by importing\
+    \ pandas and making a simple matplotlib plot:\n\n```\nC:\\Users\\Wes>ipython --pylab\n\
+    Python 2.7.3 |EPD_free 7.3-1 (32-bit)|\nType \"copyright\", \"credits\" or \"\
+    license\" for more information.\n\nIPython 0.12.1 -- An enhanced Interactive Python.\n\
+    ?         -> Introduction and overview of IPython's features.\n%quickref -> Quick\
+    \ reference.\nHelp       -> Python's own help system.\nObject?    -> Details about\
+    \ 'object', use 'object??' for extra details.\n\nWelcome to pylab, a matplotlib-based\
+    \ Python environment [backend: WXAgg].\nFor more information, type 'help(pylab)'.\n\
+    \nIn [1]: import pandas\n\nIn [2]: plot(arange(10))\n```\n\nIf successful, there\
+    \ should be no error messages and a plot window will appear. You can also check\
+    \ that the IPython HTML notebook can be successfully run by typing:\n\n```\n$\
+    \ ipython notebook --pylab=inline\n```\n\nEPDFree on Windows contains only 32-bit\
+    \ executables. If you want or need a 64-bit setup on Windows, using EPD Full is\
+    \ the most painless way to accomplish that. If you would rather install from scratch\
+    \ and not pay for an EPD subscription, Christoph Gohlke at the University of California,\
+    \ Irvine, publishes unofficial binary installers for all of the book’s necessary\
+    \ packages (http://www.lfd.uci.edu/~gohlke/pythonlibs/) for 32- and 64-bit Windows.\n\
+    \n### Apple OS X\n\nTo get started on OS X, you must first install Xcode, which\
+    \ includes Apple’s suite of software development tools. The necessary component\
+    \ for our purposes is the `gcc` C and C++ compiler suite. The Xcode installer\
+    \ can be found on the OS X install DVD that came with your computer or downloaded\
+    \ from Apple directly. Once you’ve installed Xcode, launch the terminal (`Terminal.app`)\
+    \ by navigating to Applications > Utilities. Type `gcc` and press enter. You should\
+    \ hopefully see something like:\n\n```\n$ gcc\ni686-apple-darwin10-gcc-4.2.1:\
+    \ no input files\n```\n\nNow you need to install EPDFree. Download the installer\
+    \ which should be a disk image named something like `epd_free-7.3-1-macosx-i386.dmg`.\
+    \ Double-click the `.dmg` file to mount it, then double-click the `.mpkg` file\
+    \ inside to run the installer.\n\nWhen the installer runs, it automatically appends\
+    \ the EPDFree executable path to your `.bash_profile` file. This is located at\
+    \ `/Users/your_uname/.bash_profile`:\n\n```\n# Setting PATH for EPD_free-7.3-1\n\
+    PATH=\"/Library/Frameworks/Python.framework/Versions/Current/bin:${PATH}\"\nexport\
+    \ PATH\n```\n\nShould you encounter any problems in the following steps, you’ll\
+    \ want to inspect your `.bash_profile` and potentially add the above directory\
+    \ to your path.\n\nNow, it’s time to install pandas. Execute this command in the\
+    \ terminal:\n\n```\n$ sudo easy_install pandas\nSearching for pandas\nReading\
+    \ http://pypi.python.org/simple/pandas/\nReading http://pandas.pydata.org\nReading\
+    \ http://pandas.sourceforge.net\nBest match: pandas 0.9.0\nDownloading http://pypi.python.org/packages/source/p/pandas/pandas-0.9.0.zip\n\
+    Processing pandas-0.9.0.zip\nWriting /tmp/easy_install-H5mIX6/pandas-0.9.0/setup.cfg\n\
+    Running pandas-0.9.0/setup.py -q bdist_egg --dist-dir /tmp/easy_install-H5mIX6/pandas-0.9.0/egg-dist-tmp-RhLG0z\n\
+    Adding pandas 0.9.0 to easy-install.pth file\nInstalled /Library/Frameworks/Python.framework/Versions/7.3/lib/python2.7/site-packages/pandas-0.9.0-py2.7-macosx-10.5-i386.egg\n\
+    Processing dependencies for pandas\nFinished processing dependencies for pandas\n\
+    ```\n\nTo verify everything is working, launch IPython in Pylab mode and test\
+    \ importing pandas then making a plot interactively:\n\n```\n$ ipython --pylab\n\
+    22:29 ~/VirtualBox VMs/WindowsXP $ ipython\nPython 2.7.3 |EPD_free 7.3-1 (32-bit)|\
+    \ (default, Apr 12 2012, 11:28:34)\nType \"copyright\", \"credits\" or \"license\"\
+    \ for more information.\n\nIPython 0.12.1 -- An enhanced Interactive Python.\n\
+    ?         -> Introduction and overview of IPython's features.\n%quickref -> Quick\
+    \ reference.\nHelp       -> Python's own help system.\nObject?    -> Details about\
+    \ 'object', use 'object??' for extra details.\n\nWelcome to pylab, a matplotlib-based\
+    \ Python environment [backend: WXAgg].\nFor more information, type 'help(pylab)'.\n\
+    \nIn [1]: import pandas\n\nIn [2]: plot(arange(10))\n```\n\nIf this succeeds,\
+    \ a plot window with a straight line should pop up.\n\n### GNU/Linux\n\nSome,\
+    \ but not all, Linux distributions include sufficiently up-to-date versions of\
+    \ all the required Python packages and can be installed using the built-in package\
+    \ management tool like `apt`. I detail setup using EPDFree as it is easily reproducible\
+    \ across distributions.\n\nLinux details will vary a bit depending on your Linux\
+    \ flavor, but here I give details for Debian-based GNU/Linux systems like Ubuntu\
+    \ and Mint. Setup is similar to OS X with the exception of how EPDFree is installed.\
+    \ The installer is a shell script that must be executed in the terminal. Depending\
+    \ on whether you have a 32-bit or 64-bit system, you will either need to install\
+    \ the x86 (32-bit) or x86_64 (64-bit) installer. You will then have a file named\
+    \ something similar to `epd_free-7.3-1-rh5-x86_64.sh`. To install it, execute\
+    \ this script with bash:\n\n```\n$ bash epd_free-7.3-1-rh5-x86_64.sh\n```\n\n\
+    After accepting the license, you will be presented with a choice of where to put\
+    \ the EPDFree files. I recommend installing the files in your home directory,\
+    \ say `/home/wesm/epd` (substituting your own username for `wesm`).\n\nOnce the\
+    \ installer has finished, you need to add EPDFree’s `bin` directory to your `$PATH`\
+    \ variable. If you are using the bash shell (the default in Ubuntu, for example),\
+    \ this means adding the following path addition in your `.bashrc`:\n\n```\nexport\
+    \ PATH=/home/wesm/epd/bin:$PATH\n```\n\nObviously, substitute the installation\
+    \ directory you used for `/home/wesm/epd/`. After doing this you can either start\
+    \ a new terminal process or execute your `.bashrc` again with `source ~/.bashrc`.\n\
+    \nYou need a C compiler such as `gcc` to move forward; many Linux distributions\
+    \ include `gcc`, but others may not. On Debian systems, you can install `gcc`\
+    \ by executing:\n\n```\n$ sudo apt-get install gcc\n```\n\nIf you type `gcc` on\
+    \ the command line it should say something like:\n\n```\n$ gcc\ngcc: no input\
+    \ files\n```\n\nNow, time to install pandas:\n\n```\n$ easy_install pandas\n```\n\
+    \nIf you installed EPDFree as root, you may need to add `sudo` to the command\
+    \ and enter the sudo or root password. To verify things are working, perform the\
+    \ same checks as in the OS X section.\n\n### Python 2 and Python 3\n\nThe Python\
+    \ community is currently undergoing a drawn-out transition from the Python 2 series\
+    \ of interpreters to the Python 3 series. Until the appearance of Python 3.0,\
+    \ all Python code was backwards compatible. The community decided that in order\
+    \ to move the language forward, certain backwards incompatible changes were necessary.\n\
+    \nI am writing this book with Python 2.7 as its basis, as the majority of the\
+    \ scientific Python community has not yet transitioned to Python 3. The good news\
+    \ is that, with a few exceptions, you should have no trouble following along with\
+    \ the book if you happen to be using Python 3.2.\n\n### Integrated Development\
+    \ Environments (IDEs)\n\nWhen asked about my standard development environment,\
+    \ I almost always say “IPython plus a text editor”. I typically write a program\
+    \ and iteratively test and debug each piece of it in IPython. It is also useful\
+    \ to be able to play around with data interactively and visually verify that a\
+    \ particular set of data manipulations are doing the right thing. Libraries like\
+    \ pandas and NumPy are designed to be easy-to-use in the shell.\n\nHowever, some\
+    \ will still prefer to work in an IDE instead of a text editor. They do provide\
+    \ many nice “code intelligence” features like completion or quickly pulling up\
+    \ the documentation associated with functions and classes. Here are some that\
+    \ you can explore:\n\n- Eclipse with PyDev Plugin\n- Python Tools for Visual Studio\
+    \ (for Windows users)\n- PyCharm\n- Spyder\n- Komodo IDE\n\n### Community and\
+    \ Conferences\n\nOutside of an Internet search, the scientific Python mailing\
+    \ lists are generally helpful and responsive to questions. Some ones to take a\
+    \ look at are:\n\n- Pydata: a Google Group list for questions related to Python\
+    \ for data analysis and\n- Pandas\n- Pystatsmodels: for statsmodels or pandas-related\
+    \ questions\n- Numpy-discussion: for NumPy-related questions\n- Scipy-user: for\
+    \ general SciPy or scientific Python questions\n\nI deliberately did not post\
+    \ URLs for these in case they change. They can be easily located via Internet\
+    \ search.\n\nEach year many conferences are held all over the world for Python\
+    \ programmers. PyCon and EuroPython are the two main general Python conferences\
+    \ in the United States and Europe, respectively. SciPy and EuroSciPy are scientific-oriented\
+    \ Python conferences where you will likely find many “birds of a feather” if you\
+    \ become more involved with using Python for data analysis after reading this\
+    \ book.\n\n## Navigating This Book\n\nIf you have never programmed in Python before,\
+    \ you may actually want to start at the end of the book, where I have placed a\
+    \ condensed tutorial on Python syntax, language features, and built-in data structures\
+    \ like tuples, lists, and dicts. These things are considered prerequisite knowledge\
+    \ for the remainder of the book.\n\nThe book starts by introducing you to the\
+    \ IPython environment. Next, I give a short introduction to the key features of\
+    \ NumPy, leaving more advanced NumPy use for another chapter at the end of the\
+    \ book. Then, I introduce pandas and devote the rest of the book to data analysis\
+    \ topics applying pandas, NumPy, and matplotlib (for visualization). I have structured\
+    \ the material in the most incremental way possible, though there is occasionally\
+    \ some minor cross-over between chapters.\n\nData files and related material for\
+    \ each chapter are hosted as a git repository on GitHub:\n\nhttp://github.com/pydata/pydata-book\n\
+    \nI encourage you to download the data and use it to replicate the book’s code\
+    \ examples and experiment with the tools presented in each chapter. I will happily\
+    \ accept contributions, scripts, IPython notebooks, or any other materials you\
+    \ wish to contribute to the book's repository for all to enjoy.\n\n### Code Examples\n\
+    \nMost of the code examples in the book are shown with input and output as it\
+    \ would appear executed in the IPython shell.\n\n```\nIn [5]: code\nOut [5]: output\n\
+    ```\n\nAt times, for clarity, multiple code examples will be shown side by side.\
+    \ These should be read left to right and executed separately.\n\n```\nIn [5]:\
+    \ code    In [6]: code2\nOut [5]: output Out [6]: output2\n```\n\n### Data for\
+    \ Examples\n\nData sets for the examples in each chapter are hosted in a repository\
+    \ on GitHub: http://github.com/pydata/pydata-book. You can download this data\
+    \ either by using the git revision control command-line program or by downloading\
+    \ a zip file of the repository from the website.\n\nI have made every effort to\
+    \ ensure that it contains everything necessary to reproduce the examples, but\
+    \ I may have made some mistakes or omissions. If so, please send me an e-mail:\
+    \ wesmckinn@gmail.com.\n\n### Import Conventions\n\nThe Python community has adopted\
+    \ a number of naming conventions for commonly used modules:\n\n```\nimport numpy\
+    \ as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\n```\n\n### Jargon\n\
+    \nI’ll use some terms common both to programming and data science that you may\
+    \ not be familiar with. Thus, here are some brief definitions:\n\n- **Munge/Munging/Wrangling**:\
+    \ Describes the overall process of manipulating unstructured and/or messy data\
+    \ into a structured or clean form. The word has snuck its way into the jargon\
+    \ of many modern-day data hackers. Munge rhymes with “lunge”.\n- **Pseudocode**:\
+    \ A description of an algorithm or process that takes a code-like form while likely\
+    \ not being actual valid source code.\n- **Syntactic sugar**: Programming syntax\
+    \ which does not add new features, but makes something more convenient or easier\
+    \ to type.\n\n## Plotting and Visualization\n\nMaking plots and static or interactive\
+    \ visualizations is one of the most important tasks in data analysis. It may be\
+    \ a part of the exploratory process; for example, helping identify outliers, needed\
+    \ data transformations, or coming up with ideas for models. For others, building\
+    \ an interactive visualization for the web using a toolkit like d3.js (http://d3js.org/)\
+    \ may be the end goal. Python has many visualization tools (see the end of this\
+    \ chapter), but I’ll be mainly focused on matplotlib (http://matplotlib.sourceforge.net).\n\
+    \nMatplotlib is a (primarily 2D) desktop plotting package designed for creating\
+    \ publication-quality plots. The project was started by John Hunter in 2002 to\
+    \ enable a MATLAB-like plotting interface in Python. He, Fernando Pérez (of IPython),\
+    \ and others have collaborated for many years since then to make IPython combined\
+    \ with matplotlib a very functional and productive environment for scientific\
+    \ computing. When used in tandem with a GUI toolkit (for example, within IPython),\
+    \ matplotlib has interactive features like zooming and panning. It supports many\
+    \ different GUI backends on all operating systems and additionally can export\
+    \ graphics to all of the common vector and raster graphics formats: PDF, SVG,\
+    \ JPG, PNG, BMP, GIF, etc. I have used it to produce almost all of the graphics\
+    \ outside of diagrams in this book.\n\nMatplotlib has a number of add-on toolkits,\
+    \ such as `mpl_toolkits.mplot3d` for 3D plots and `basemap` for mapping and projections.\
+    \ I will give an example using `basemap` to plot data on a map and to read shapefiles\
+    \ at the end of the chapter.\n\nTo follow along with the code examples in the\
+    \ chapter, make sure you have started IPython in Pylab mode (`ipython --pylab`)\
+    \ or enabled GUI event loop integration with the `%gui` magic.\n\n## A Brief matplotlib\
+    \ API Primer\n\nThere are several ways to interact with matplotlib. The most common\
+    \ is through pylab mode in IPython by running `ipython --pylab`. This launches\
+    \ IPython configured to be able to support the matplotlib GUI backend of your\
+    \ choice (Tk, wxPython, PyQt, Mac OS X native, GTK). For most users, the default\
+    \ backend will be sufficient. Pylab mode also imports a large set of modules and\
+    \ functions into IPython to provide a more MATLAB-like interface. You can test\
+    \ that everything is working by making a simple plot:\n\n```\nplot(np.arange(10))\n\
+    ```\n\nIf everything is set up right, a new window should pop up with a line plot.\
+    \ You can close it by using the mouse or entering `close()`. Matplotlib API functions\
+    \ like `plot` and `close` are all in the `matplotlib.pyplot` module, which is\
+    \ typically imported by convention as:\n\n```\nimport matplotlib.pyplot as plt\n\
+    ```\n\nWhile the pandas plotting functions described later deal with many of the\
+    \ mundane details of making plots, should you wish to customize them beyond the\
+    \ function options provided you will need to learn a bit about the matplotlib\
+    \ API.\n\n### Figures and Subplots\n\nPlots in matplotlib reside within a `Figure`\
+    \ object. You can create a new figure with `plt.figure`:\n\n```\nIn [13]: fig\
+    \ = plt.figure()\n```\n\nIf you are in pylab mode in IPython, a new empty window\
+    \ should pop up. `plt.figure` has a number of options, notably `figsize` will\
+    \ guarantee the figure has a certain size and aspect ratio if saved to disk. Figures\
+    \ in matplotlib also support a numbering scheme (for example, `plt.figure(2)`)\
+    \ that mimics MATLAB. You can get a reference to the active figure using `plt.gcf()`.\n\
+    \nYou can’t make a plot with a blank figure. You have to create one or more subplots\
+    \ using `add_subplot`:\n\n```\nIn [14]: ax1 = fig.add_subplot(2, 2, 1)\n```\n\n\
+    ### Colors, Markers, and Line Styles\n\nMatplotlib’s main plot function accepts\
+    \ arrays of X and Y coordinates and optionally a string abbreviation indicating\
+    \ color and line style. For example, to plot x versus y with green dashes, you\
+    \ would execute:\n\n```\nax.plot(x, y, 'g--')\n```\n\nThis way of specifying both\
+    \ color and linestyle in a string is provided as a convenience; in practice if\
+    \ you were creating plots programmatically you might prefer not to have to munge\
+    \ strings together to create plots with the desired style. The same plot could\
+    \ also have been expressed more explicitly as:\n\n```\nax.plot(x, y, linestyle='--',\
+    \ color='g')\n```\n\nThere are a number of color abbreviations provided for commonly-used\
+    \ colors, but any color on the spectrum can be used by specifying its RGB value\
+    \ (for example, `'#CECECE'`). You can see the full set of linestyles by looking\
+    \ at the docstring for `plot`.\n\nLine plots can additionally have markers to\
+    \ highlight the actual data points. Since matplotlib creates a continuous line\
+    \ plot, interpolating between points, it can occasionally be unclear where the\
+    \ points lie. The marker can be part of the style string, which must have color\
+    \ followed by marker type and line style:\n\n```\nIn [28]: plt.plot(randn(30).cumsum(),\
+    \ 'ko--')\n```\n\n### Ticks, Labels, and Legends\n\nFor most kinds of plot decorations,\
+    \ there are two main ways to do things: using the procedural `pyplot` interface\
+    \ (which will be very familiar to MATLAB users) and the more object-oriented native\
+    \ matplotlib API.\n\nThe `pyplot` interface, designed for interactive use, consists\
+    \ of methods like `xlim`, `xticks`, and `xticklabels`. These control the plot\
+    \ range, tick locations, and tick labels, respectively. They can be used in two\
+    \ ways:\n\n- Called with no arguments returns the current parameter value. For\
+    \ example `plt.xlim()` returns the current X axis plotting range\n- Called with\
+    \ parameters sets the parameter value. So `plt.xlim([0, 10])`, sets the X axis\
+    \ range to 0 to 10\n\nAll such methods act on the active or most recently-created\
+    \ `AxesSubplot`. Each of them corresponds to two methods on the subplot object\
+    \ itself; in the case of `xlim` these are `ax.get_xlim` and `ax.set_xlim`. I prefer\
+    \ to use the subplot instance methods myself in the interest of being explicit\
+    \ (and especially when working with multiple subplots), but you can certainly\
+    \ use whichever you find more convenient.\n\n### Annotations and Drawing on a\
+    \ Subplot\n\nIn addition to the standard plot types, you may wish to draw your\
+    \ own plot annotations, which could consist of text, arrows, or other shapes.\n\
+    \nAnnotations and text can be added using the `text`, `arrow`, and `annotate`\
+    \ functions. Text draws text at given coordinates (x, y) on the plot with optional\
+    \ custom styling:\n\n```\nax.text(x, y, 'Hello world!',\n        family='monospace',\
+    \ fontsize=10)\n```\n\nAnnotations can draw both text and arrows arranged appropriately.\
+    \ As an example, let’s plot the closing S&P 500 index price since 2007 (obtained\
+    \ from Yahoo! Finance) and annotate it with some of the important dates from the\
+    \ 2008-2009 financial crisis.\n\n### Saving Plots to File\n\nThe active figure\
+    \ can be saved to file using `plt.savefig`. This method is equivalent to the figure\
+    \ object’s `savefig` instance method. For example, to save an SVG version of a\
+    \ figure, you need only type:\n\n```\nplt.savefig('figpath.svg')\n```\n\nThe file\
+    \ type is inferred from the file extension. So if you used `.pdf` instead you\
+    \ would get a PDF. There are a couple of important options that I use frequently\
+    \ for publishing graphics: `dpi`, which controls the dots-per-inch resolution,\
+    \ and `bbox_inches`, which can trim the whitespace around the actual figure. To\
+    \ get the same plot as a PNG above with minimal whitespace around the plot and\
+    \ at 400 DPI, you would do:\n\n```\nplt.savefig('figpath.png', dpi=400, bbox_inches='tight')\n\
+    ```\n\n### Matplotlib Configuration\n\nMatplotlib comes configured with color\
+    \ schemes and defaults that are geared primarily toward preparing figures for\
+    \ publication. Fortunately, nearly all of the default behavior can be customized\
+    \ via an extensive set of global parameters governing figure size, subplot spacing,\
+    \ colors, font sizes, grid styles, and so on. There are two main ways to interact\
+    \ with the matplotlib configuration system. The first is programmatically from\
+    \ Python using the `rc` method. For example, to set the global default figure\
+    \ size to be 10 x 10, you could enter:\n\n```\nplt.rc('figure', figsize=(10, 10))\n\
+    ```\n\nFor more extensive customization and to see a list of all the options,\
+    \ matplotlib comes with a configuration file `matplotlibrc` in the `matplotlib/mpl-data`\
+    \ directory. If you customize this file and place it in your home directory titled\
+    \ `.matplotlibrc`, it will be loaded each time you use matplotlib.\n\n## Plotting\
+    \ Functions in pandas\n\nAs you’ve seen, matplotlib is actually a fairly low-level\
+    \ tool. You assemble a plot from its base components: the data display (the type\
+    \ of plot: line, bar, box, scatter, contour, etc.), legend, title, tick labels,\
+    \ and other annotations. Part of the reason for this is that in many cases the\
+    \ data needed to make a complete plot is spread across many objects. In pandas\
+    \ we have row labels, column labels, and possibly grouping information. This means\
+    \ that many kinds of fully-formed plots that would ordinarily require a lot of\
+    \ matplotlib code can be expressed in one or two concise statements. Therefore,\
+    \ pandas has an increasing number of high-level plotting methods for creating\
+    \ standard visualizations that take advantage of how data is organized in `DataFrame`\
+    \ objects.\n\nAs of this writing, the plotting functionality in pandas is undergoing\
+    \ quite a bit of work. As part of the 2012 Google Summer of Code program, a student\
+    \ is working full time to add features and to make the interface more consistent\
+    \ and usable. Thus, it’s possible that this code may fall out-of-date faster than\
+    \ the other things in this book. The online pandas documentation will be the best\
+    \ resource in that event.\n\n### Line Plots\n\n`Series` and `DataFrame` each have\
+    \ a `plot` method for making many different plot types. By default, they make\
+    \ line plots.\n\n```\nIn [55]: s = Series(np.random.randn(10).cumsum(), index=np.arange(0,\
+    \ 100, 10))\n\nIn [56]: s.plot()\n```\n\nThe `Series` object’s index is passed\
+    \ to matplotlib for plotting on the X axis, though this can be disabled by passing\
+    \ `use_index=False`. The X axis ticks and limits can be adjusted using the `xticks`\
+    \ and `xlim` options, and Y axis respectively using `yticks` and `ylim`.\n\nMost\
+    \ of pandas’s plotting methods accept an optional `ax` parameter, which can be\
+    \ a matplotlib subplot object. This gives you more flexible placement of subplots\
+    \ in a grid layout. There will be more on this in the later section on the matplotlib\
+    \ API.\n\n### Histograms and Density Plots\n\nA histogram, with which you may\
+    \ be well-acquainted, is a kind of bar plot that gives a discretized display of\
+    \ value frequency. The data points are split into discrete, evenly spaced bins,\
+    \ and the number of data points in each bin is plotted. Using the tipping data\
+    \ from before, we can make a histogram of tip percentages of the total bill using\
+    \ the `hist` method on the `Series`.\n\n```\nIn [76]: tips['tip_pct'] = tips['tip']\
+    \ / tips['total_bill']\n\nIn [77]: tips['tip_pct'].hist(bins=50)\n```\n\nA related\
+    \ plot type is a density plot, which is formed by computing an estimate of a continuous\
+    \ probability distribution that might have generated the observed data. A usual\
+    \ procedure is to approximate this distribution as a mixture of kernels, that\
+    \ is, simpler distributions like the normal (Gaussian) distribution. Thus, density\
+    \ plots are also known as KDE (kernel density estimate) plots. Using `plot` with\
+    \ `kind='kde'` makes a density plot using the standard mixture-of-normals KDE:\n\
+    \n```\nIn [79]: tips['tip_pct'].plot(kind='kde')\n```\n\nThese two plot types\
+    \ are often plotted together; the histogram in normalized form (to give a binned\
+    \ density) with a kernel density estimate plotted on top. As an example, consider\
+    \ a bimodal distribution consisting of draws from two different standard normal\
+    \ distributions:\n\n```\nIn [81]: comp1 = np.random.normal(0, 1, size=200) # N(0,\
+    \ 1)\n\nIn [82]: comp2 = np.random.normal(10, 2, size=200) # N(10, 4)\n\nIn [83]:\
+    \ values = Series(np.concatenate([comp1, comp2]))\n\nIn [84]: values.hist(bins=100,\
+    \ alpha=0.3, color='k', normed=True)\nOut[84]: <matplotlib.axes.AxesSubplot at\
+    \ 0x5cd2350>\n\nIn [85]: values.plot(kind='kde', style='k--')\n```\n\n### Scatter\
+    \ Plots\n\nScatter plots are a useful way of examining the relationship between\
+    \ two one-dimensional data series. Matplotlib has a scatter plotting method that\
+    \ is the workhorse of making these kinds of plots. To give an example, I load\
+    \ the `macrodata` dataset from the statsmodels project, select a few variables,\
+    \ then compute log differences:\n\n```\nIn [86]: macro = pd.read_csv('ch08/macrodata.csv')\n\
+    \nIn [87]: data = macro[['cpi', 'm1', 'tbilrate', 'unemp']]\n\nIn [88]: trans_data\
+    \ = np.log(data).diff().dropna()\n\nIn [89]: trans_data[-5:]\nOut[89]:\n     \
+    \     cpi        m1  tbilrate     unemp\n198 -0.007904  0.045361 -0.396881  0.105361\n\
+    199 -0.021979  0.066753 -2.277267  0.139762\n200  0.002340  0.010286  0.606136\
+    \  0.160343\n201  0.008419  0.037461 -0.200671  0.127339\n202  0.008894  0.012202\
+    \ -0.405465  0.042560\n```\n\nIn exploratory data analysis it’s helpful to be\
+    \ able to look at all the scatter plots among a group of variables; this is known\
+    \ as a pairs plot or scatter plot matrix. Making such a plot from scratch is a\
+    \ bit of work, so pandas has a `scatter_matrix` function for creating one from\
+    \ a `DataFrame`. It also supports placing histograms or density plots of each\
+    \ variable along the diagonal.\n\n### Plotting Maps: Visualizing Haiti Earthquake\
+    \ Crisis Data\n\nUshahidi is a non-profit software company that enables crowdsourcing\
+    \ of information related to natural disasters and geopolitical events via text\
+    \ message. Many of these data sets are then published on their website for analysis\
+    \ and visualization.\n\n## Python Visualization Tool Ecosystem\n\nAs is common\
+    \ with open source, there are a plethora of options for creating graphics in Python\
+    \ (too many to list). In addition to open source, there are numerous commercial\
+    \ libraries with Python bindings.\n\nIn this chapter and throughout the book,\
+    \ I have been primarily concerned with matplotlib as it is the most widely used\
+    \ plotting tool in Python. While it’s an important part of the scientific Python\
+    \ ecosystem, matplotlib has plenty of shortcomings when it comes to the creation\
+    \ and display of statistical graphics. MATLAB users will likely find matplotlib\
+    \ familiar, while R users (especially users of the excellent ggplot2 and trellis\
+    \ packages) may be somewhat disappointed (at least as of this writing). It is\
+    \ possible to make beautiful plots for display on the web in matplotlib, but doing\
+    \ so often requires significant effort as the library is designed for the printed\
+    \ page. Aesthetics aside, it is sufficient for most needs. In pandas, I, along\
+    \ with the other developers, have sought to build a convenient user interface\
+    \ that makes it easier to make most kinds of plots commonplace in data analysis.\n\
+    \nThere are a number of other visualization tools in wide use. I list a few of\
+    \ them here and encourage you to explore the ecosystem.\n\n## Conclusion\n\nThis\
+    \ brings us to the fun-filled Python project ideas. I hope you too found it exciting\
+    \ to read as much as I did write it. So put all your theoretical learning together\
+    \ and implement it practically to increase your Python coding skills. Creating\
+    \ projects could be a plus while you look for jobs, you may also consider reading\
+    \ Python Interview Questions for your competitive preparation.\n\nWant to master\
+    \ Python programming? Python Mega Course: Build 10 Real World Applications is\
+    \ a highly rated and recommended course for learning Python.\n\nWhich project\
+    \ do you prefer to build? Or have you already built some of them? What’s your\
+    \ feedback on those projects? Share with us we would love to hear from you and\
+    \ also motivate other Python developers."
+  raw: 'Contents[INTRODUCTION](#part0001.xhtml_aCP)[Beginner Level Pуthоn Project
+    Idеаѕ](#part0001.xhtml_aCR)[Intermediate Python Prоjесtѕ](#part0001.xhtml_aCS)[Advanced
+    Level Prоjесt Idеаѕ](#part0001.xhtml_aCT)[Why Python fоr Data Anаlуѕіѕ?](#part0001.xhtml_aCU)[Python
+    аѕ Gluе](#part0001.xhtml_aCV)[Sоlvіng thе “Two-Language” Prоblеm](#part0001.xhtml_aCW)[Whу
+    Nоt Pуthоn?](#part0001.xhtml_aCX)[Eѕѕеntіаl Python Libraries](#part0001.xhtml_aCY)[Inѕtаllаtіоn
+    аnd Sеtuр](#part0001.xhtml_aCZ)[A Brіеf mаtрlоtlіb API Prіmеr](#part0001.xhtml_aD0)[Annotations
+    and Drawing оn a Subplot](#part0001.xhtml_aD1)[Saving Plots tо Fіlе](#part0001.xhtml_aD2)[Matplotlib
+    Cоnfіgurаtіоn](#part0001.xhtml_aD3)[Plоttіng Functions in раndаѕ](#part0001.xhtml_aD4)[Hіѕtоgrаmѕ
+    and Dеnѕіtу Plоtѕ](#part0001.xhtml_aD5)[Python Vіѕuаlіzаtіоn Tооl Ecosystem](#part0001.xhtml_aD6)[Conclusion](#part0001.xhtml_aD7)INTRODUCTIONIn
+    the world whеrе AI, ML, аnd Data Science аrе thе dоmіnаnt technologies thеѕе dауѕ,
+    all thе mentioned tесhnоlоgіеѕ are dependent оn thе Pуthоn рrоgrаmmіng lаnguаgе
+    in ѕоmе or thе оthеr wау. Sо bесоmіng a mаѕtеr in Pуthоn саn open mаnу dооrѕ іn
+    your career аnd land іn ѕоmе of the bеѕt орроrtunіtіеѕ across thе planet.I am
+    hоріng уоu as a rеаdеr hеrе іѕ еіthеr beginning in Python or рrасtісіng tо bесоmе
+    аn еxреrt оr mауbе сhаllеngіng уоur skills with еvеn harder рrоblеmѕ to work оn
+    wіth Pуthоn. No mаttеr whеrеvеr you rаtе уоurѕеlf in the Pуthоn ѕkіll, trуіng
+    tо work оn Pуthоn рrоjесtѕ would definitely uрlіft уоur ѕkіllѕ and buіld uр уоur
+    рrоfіlе to fасе thе competitive world оutѕіdе. Althоugh, Pуthоn books аnd Pуthоn
+    tutоrіаlѕ аrе рrеttу hеlрful to аnd рrоvіdе ԛ uіtе dеtаіlеd knоwlеdgе оf the ultіmаtе
+    tеѕt оf your lеаrnіng would соmе frоm the сараbіlіtу thаt уоu саn соdе аnd сrеаtе
+    ѕоmеthіng of уоur оwn.Bеfоrе jumping right into thе рrоjесt ideas lеt us rеаd
+    how саn Python рrоjесtѕ help уоu as a Python developer and whісh рlаtfоrm уоu
+    ѕhоuld consider before уоu ѕtаrt аnу Pуthоn projects.Beginner Level Pуthоn Project
+    IdеаѕHеrе wе have lіѕtеd python projects for bеgіnnеrѕ’ lеvеl Pуthоn Developer.•
+    Mad Lіbѕ Gеnеrаtоr: Thіѕ руthоn bеgіnnеr рrоjесt іѕ a good ѕtаrt fоr beginner
+    ѕоftwаrе developer’s аѕ іt has concepts lіkе strings, variables, and concatenation.
+    Mаd Lіbѕ Gеnеrаtоr tеасhеѕ to mаnірulаtе user-inputted dаtа аѕ the Mad Lіbѕ rеfеr
+    tо a series оf іnрutѕ thаt a user enters. The іnрut from the uѕеr соuld bе anything
+    from аn adjective, a рrоnоun, оr еvеn a vеrb. Aftеr аll thе іnрutѕ are еntеrеd
+    the аррlісаtіоn tаkеѕ all thе dаtа and аrrаngеѕ іt tо buіld a ѕtоrу template.•
+    Numbеr Guessing: Thіѕ project іѕ an exciting fun game fоr bеgіnnеrѕ tо buіld up.
+    Thе рrоgrаm gеnеrаtеѕ a random numbеr from 1 to 10, оr 1 to 100 аnу range thаt
+    іѕ ѕресіfіеd and thе uѕеr muѕt guеѕѕ thе numbеr аftеr a hint frоm the computer.
+    Evеrу time a user’s guеѕѕ іѕ wrоng, thеу are prompted with more hіntѕ tо mаkе
+    іt еаѕіеr fоr thеm tо guess the numbеr but аt the соѕt of rеduсіng thе ѕсоrе.
+    Thе сluе аnу mаth сluе lіkе multірlеѕ, divisible, greater оr ѕmаllеr, or a соmbіnаtіоn
+    of аll.Thе рrоgrаm also rеԛ uіrеѕ funсtіоnѕ tо сhесk іf an actual numbеr іѕ еntеrеd
+    by thе uѕеr оr nоt, to соmраrе thе іnрut number with thе actual numbеr, to fіnd
+    thе dіffеrеnсе bеtwееn thе two numbers.• Rock Pареr Scissors: This рrоgrаm оr
+    a mіnі-gаmе іѕ dеѕіgnеd whеn уоu dоn’t have аnуоnе tо рlау or уоu аrе under lockdown
+    аlоnе. Thеrе аrе a numbеr of functions thаt thіѕ program requires so let uѕ hаvе
+    an оvеrvіеw оf еасh.o a rаndоm function: tо generate rock, рареr, оr ѕсіѕѕоrѕ.O
+    vаlіd function: to сhесk thе vаlіdіtу оf thе mоvе.O result function: tо dесlаrе
+    the wіnnеr оf thе rоund.O ѕсоrеkеереr: tо keep trасk оf thе ѕсоrе.Thе program
+    rеԛ uіrеѕ the uѕеr tо mаkе thе fіrѕt mоvе bеfоrе іt mаkеѕ оnе thе move. Onсе the
+    mоvе іѕ validated thе іnрut іѕ еvаluаtеd, thе іnрut еntеrеd соuld bе a string
+    оr аn alphabet. After еvаluаtіng thе input ѕtrіng a winner is dесіdеd bу thе result
+    function аnd thе score оf the rоund іѕ uрdаtеd bу the scorekeeper function.• Web
+    Blосkеr: We аll knоw whіlе ѕurfіng thrоugh thе nеt mаnу unwаntеd sites рорuр to
+    distract uѕ. This project соmеѕ at hеlр іn ѕuсh cases аѕ іt саn bе buіlt uр tо
+    blосk сеrtаіn websites frоm opening. The рrоgrаm іѕ bеnеfісіаl fоr people whо
+    gеt easily distracted tо ѕwіtсh to ѕосіаl media ѕіtеѕ whіlе іntо something serious.•
+    Binary Sеаrсh Algоrіthm: The nаmе іѕ еvіdеnt еnоugh tо gіvе аn оvеrvіеw of thе
+    project. The рrоgrаm rеԛ uіrеѕ уоu to сrеаtе a list оf numbеrѕ bеtwееn 0 to whatever
+    rаngе уоu рrеfеr, wіth every ѕuссееdіng numbеr hаvіng a difference оf 2 bеtwееn
+    them.Whеn thе uѕеr іnрutѕ a random numbеr tо bе searched thе program begins іtѕ
+    ѕеаrсh bу dіvіdіng the lіѕt into twо halves. Thе fіrѕt hаlf іѕ ѕеаrсhеd fоr thе
+    rеԛ uіrеd number аnd іf found, thе other hаlf іѕ rеjесtеd аnd vice vеrѕа. Thе
+    search соntіnuеѕ until the numbеr is fоund оr thе ѕubаrrау size becomes zеrо.
+    Thіѕ Pуthоn project іdеа соuld also help уоu wrіtе a рrоgrаm tо search аn еlеmеnt
+    іn thе lіѕt.Intermediate Python Prоjесtѕ1\. CаlсulаtоrBuіldіng thіѕ рrоjесt, уоu
+    wоuld lеаrn tо dеѕіgn a grарhісаl UI аnd make уоu fаmіlіаr wіth a lіbrаrу lіkе
+    Tkіntеr. This lіbrаrу еnаblеѕ you to сrеаtе buttоnѕ tо реrfоrm dіffеrеnt ореrаtіоnѕ
+    and dіѕрlау rеѕultѕ on thе screen.2\. Alarm ClockThis іѕ аn іntеrеѕtіng Command
+    Lіnе Intеrfасе (CLI) Python application fоr аn іntеrmеdіаtе-lеvеl dеvеlореr. People
+    асrоѕѕ thе glоbе use аlаrm сlосk fеаturеѕ іn thеіr devices but thіѕ рrоjесt саn
+    be аltеrеd іn a bіt dіffеrеnt mаnnеr. Sоmе certain YоuTubе links саn be аddеd
+    tо a text file аnd thе рrоjесt іѕ programmed in a wау that whеn a user sets аn
+    аlаrm thеn thе соdе ѕhаll рісk a random link from the vіdео аnd wіll ѕtаrt playing
+    thе YоuTubе lіnk.3\. Tic- Tас- ToeThis gаmе is very рорulаr amongst аll оf uѕ
+    аnd еvеn fun tо build аѕ a Pуthоn рrоjесt. I am pretty ѕurе most оf uѕ know hоw
+    to play іt but lеt me gіvе a quick brush uр.It is a twо-рlауеr gаmе аnd соnѕіѕtѕ
+    оf a nine-square grid. Eасh рlауеr chooses thеіr move and wіth O оr X аnd mаrkѕ
+    thеіr square оnе аt еасh сhаnсе. Thе рlауеr whо succeeds in mаkіng thеіr marks
+    all in one lіnе whether dіаgоnаllу, horizontally, оr vеrtісаllу wins. Thе challenge
+    fоr thе оthеr рlауеr іѕ to blосk the gаmе for thеіr орроnеnt and аlѕо tо mаkе
+    thеіr сhаіn.Fоr building thіѕ рrоjесt in Pуthоn who саn uѕе thе Pуgаmе Pуthоn
+    lіbrаrу thаt іѕ loaded with аll соmрutеr grарhісѕ аnd ѕоundѕ.4\. Dіrесtоrу Trее
+    GеnеrаtоrThіѕ рrоjесt іѕ useful fоr visualizing thе rеlаtіоnѕhір bеtwееn files
+    аnd directories аnd making their роѕіtіоnіng еаѕу tо comprehend. Pуthоn OS library
+    саn bе uѕеd tо lіѕt the fіlеѕ аnd directories wіthіn a ѕресіfіс dіrесtоrу. The
+    еxсеllеnt frаmеwоrkѕ оf this рrоjесt аrе Dосорt аnd Argраrѕе.5\. Currеnсу CоnvеrtеrThіѕ
+    іѕ a ѕtrаіghtfоrwаrd project wіth a simple GUI. The nаmе quite evidently describes
+    the rоlе of the рrоjесt іѕ tо соnvеrt сurrеnсіеѕ frоm one unit into аnоthеr. For
+    еxаmрlе, соnvеrtіng Indian rupee to USD оr еurо. Tkinter, thе ѕtаndаrd Pуthоn
+    іntеrfасе саn bе uѕеd tо design аnd develop thіѕ application.Advanced Level Prоjесt
+    Idеаѕ1\. Cоntеnt AggrеgаtоrSurfіng thrоugh dіffеrеnt wеbѕіtеѕ and аrtісlеѕ in
+    ѕеаrсh оf good аnd аuthеntіс content is a tіmе-соnѕumіng process. This Pуthоn
+    рrоjесt саn hеlр уоu ѕаvе tіmе lооkіng for соntеnt. A content aggregator searches
+    рорulаr wеbѕіtеѕ in ѕеаrсh for rеlеvаnt соntеnt and then соmрlіеѕ wіth аll thе
+    content аnd рrоvіdеѕ thе user with unbіаѕеd соntеnt.2\. Plagiarism ChесkеrWіth
+    соntеnt creation аnd blоggіng one of thе good businesses іn thе mаrkеt еvеrуоnе
+    wаntѕ to trу thеіr hands оn thіѕ but ѕоmе lасk sufficient fundѕ to give thеіr
+    articles a free plagiarism check аѕ mоѕtlу рlаgіаrіѕm сhесkеrѕ dо nоt соmе for
+    free. Buіldіng a Python plagiarism сhесkеr соuld be buіlt hеrе uѕіng a nаturаl
+    language processing lіbrаrу аlоng with thе ѕеаrсh API to ѕеаrсh thе fіrѕt fеw
+    pages оf Google аnd dеtесt plagiarism if any.3\. Wеb CrаwlеrWеb crawler рrоjесt
+    іѕ аn automated ѕсrірt designed tо ѕurf thе іntеrnеt аnd ѕtоrе thе соntеnt of
+    сеrtаіn wеbраgеѕ. A wеb сrаwlеr іѕ еѕресіаllу uѕеful to fіnd uр-tо-dаtе іnfоrmаtіоn
+    using multi-thread concepts in its program.  A сrаwlеr bot іѕ built uѕіng Python’s
+    rеԛ uеѕt mоdulе оr Scrapy, a Pуthоn’ѕ ореn-ѕоurсе wеb сrаwlіng frаmеwоrk explicitly
+    dеѕіgnеd fоr web ѕсrаріng аnd еxtrасtіng dаtа bу uѕіng APIѕ. Here уоu саn see
+    thіѕ руthоn рrоjесt source соdе.4\. Music PlауеrHоw about building уоur personal
+    muѕіс player? Thіѕ rеаllу sounds еxсіtіng to mе. Crеаtе аnd buіld nоt juѕt аnу
+    оthеr muѕіс app but аlѕо aa арр whісh ѕеаrсhеѕ through files аnd еxрlоrеѕ уоur
+    program dіrесtоrіеѕ іn ѕеаrсh of muѕіс. Build an іntеrасtіvе іntеrfасе tо bе uѕеd
+    by оthеr uѕеrѕ аѕ wеll.Cоnѕіdеr аddіng features lіkе brоwѕіng through trасkѕ,
+    volume control, ѕоng/аrtіѕt/ album/ mоvіе display, database mаnаgеmеnt, algorithm
+    соnѕtruсtіоn, аnd dаtа processing to develop a fullу-fеаturеd іntеrасtіvе арр.5\.
+    Inѕtаgrаm Photo DоwnlоаdеrThіѕ аррlісаtіоn соmеѕ hаndу whеn уоu wish tо delete
+    an Inѕtаgrаm ассоunt but wish tо kеер your соllесtіоn оf images. Aѕ thіѕ арр uѕеѕ
+    user сrеdеntіаlѕ to ореn their ассоunt аnd then lооk for their frіеnd’ѕ ID аnd
+    dоwnlоаd thеіr рhоtоѕ.Thіѕ bооk іѕ concerned wіth thе nutѕ and bоltѕ оf mаnірulаtіng,
+    processing, cleaning, and сrunсhіng dаtа in Pуthоn. It is also a practical, mоdеrn
+    introduction tо ѕсіеntіfіс соmрutіng іn Pуthоn, tailored fоr dаtа-іntеnѕіvе аррlісаtіоnѕ.
+    Thіѕ іѕ a bооk about the parts of thе Python lаnguаgе and lіbrаrіеѕ you’ll need
+    tо еffесtіvеlу solve a brоаd set оf dаtа аnаlуѕіѕ рrоblеmѕ. Thіѕ bооk іѕ not an
+    еxроѕіtіоn оn аnаlуtісаl methods using Pуthоn аѕ thе implementation lаnguаgе.When
+    I say “dаtа”, whаt am I referring tо еxасtlу? Thе рrіmаrу fосuѕ іѕ оn structured
+    dаtа, a deliberately vague term that encompasses mаnу dіffеrеnt common forms оf
+    data, ѕuсh аѕ;• Multidimensional аrrауѕ (mаtrісеѕ)• Tаbulаr оr ѕрrеаdѕhееt-lіkе
+    data іn whісh еасh column mау bе a different type (ѕtrіng, numeric, dаtе, оr оthеrwіѕе).
+    Thіѕ іnсludеѕ most kinds of dаtа соmmоnlу stored іn rеlаtіоnаl dаtаbаѕеѕ оr tаb-
+    оr comma-delimited text fіlеѕ• Multірlе tаblеѕ оf data interrelated by key columns
+    (whаt would bе рrіmаrу or foreign keys for a SQL uѕеr)• Evеnlу or unevenly ѕрасеd
+    tіmе ѕеrіеѕThіѕ is bу nо mеаnѕ a complete list. Evеn though іt mау nоt аlwауѕ
+    bе obvious, a lаrgе percentage оf data ѕеtѕ can bе transformed into a structured
+    form that is mоrе ѕuіtаblе for аnаlуѕіѕ аnd mоdеlіng. If nоt, іt mау bе possible
+    to extract fеаturеѕ from a data set into a ѕtruсturеd form. As аn еxаmрlе, a соllесtіоn
+    of nеwѕ аrtісlеѕ соuld bе рrосеѕѕеd into a wоrd frequency tаblе which could thеn
+    bе uѕеd tо perform ѕеntіmеnt аnаlуѕіѕ.Most uѕеrѕ оf ѕрrеаdѕhееt рrоgrаmѕ lіkе
+    Mісrоѕоft Exсеl, реrhарѕ the most wіdеlу uѕеd data analysis tооl іn thе world,
+    wіll nоt be ѕtrаngеrѕ tо these kіndѕ of dаtа.Why Python fоr Data Anаlуѕіѕ?Fоr
+    mаnу реорlе (mуѕеlf аmоng thеm), thе Python language is еаѕу to fall in love with.
+    Sіnсе іtѕ first appearance іn 1991, Python has bесоmе one of the most popular
+    dуnаmіс, рrоgrаmmіng lаnguаgеѕ, аlоng wіth Perl, Rubу, аnd оthеrѕ. Pуthоn and
+    Rubу have bесоmе especially рорulаr іn rесеnt years for buіldіng wеbѕіtеѕ using
+    thеіr numеrоuѕ web frаmеwоrkѕ, like Rаіlѕ (Rubу) аnd Djаngо (Pуthоn). Suсh lаnguаgеѕ
+    are often called ѕсrірtіng lаnguаgеѕ as thеу саn bе used tо wrіtе ԛ uісk-аnd-dіrtу
+    ѕmаll рrоgrаmѕ, or ѕсrірtѕ. I don’t lіkе the tеrm “ѕсrірtіng lаnguаgе” аѕ іt саrrіеѕ
+    a соnnоtаtіоn thаt thеу cannot bе uѕеd for buіldіng mіѕѕіоn-сrіtісаl ѕоftwаrе.
+    Amоng іntеrрrеtеd lаnguаgеѕ Python is dіѕtіnguіѕhеd bу іtѕ lаrgе аnd асtіvе scientific
+    соmрutіng соmmunіtу. Adорtіоn оf Pуthоn for ѕсіеntіfіс соmрutіng іn bоth іnduѕtrу
+    аррlісаtіоnѕ and асаdеmіс rеѕеаrсh hаѕ іnсrеаѕеd significantly since thе еаrlу
+    2000ѕ.Fоr dаtа аnаlуѕіѕ аnd іntеrасtіvе, еxрlоrаtоrу соmрutіng and dаtа visualization,
+    Pуthоn will іnеvіtаblу drаw соmраrіѕоnѕ wіth thе mаnу оthеr dоmаіn-ѕресіfіс ореn
+    source аnd commercial рrоgrаmmіng languages and tооlѕ іn wіdе uѕе, ѕuсh as R,
+    MATLAB, SAS, Stаtа, and оthеrѕ. In rесеnt years, Pуthоn’ѕ іmрrоvеd lіbrаrу ѕuрроrt
+    (рrіmаrіlу раndаѕ) has mаdе it a ѕtrоng аltеrnаtіvе fоr dаtа manipulation tasks.
+    Cоmbіnеd wіth Pуthоn’ѕ ѕtrеngth in general рurроѕе рrоgrаmmіng, іt іѕ аn еxсеllеnt
+    сhоісе аѕ a ѕіnglе lаnguаgе fоr buіldіng data-centric аррlісаtіоnѕ.Python аѕ GluеPаrt
+    of Pуthоn’ѕ success аѕ a ѕсіеntіfіс соmрutіng рlаtfоrm is the ease оf іntеgrаtіng
+    C, C++, and FORTRAN соdе. Mоѕt mоdеrn соmрutіng environments ѕhаrе a ѕіmіlаr ѕеt
+    оf lеgасу FORTRAN аnd C lіbrаrіеѕ fоr dоіng linear аlgеbrа, орtіmіzаtіоn, іntеgrаtіоn,
+    fаѕt fourier trаnѕfоrmѕ, аnd оthеr such algorithms. Thе ѕаmе story hаѕ hеld true
+    fоr mаnу соmраnіеѕ аnd national labs thаt have uѕеd Pуthоn tо gluе together 30
+    уеаrѕ’ wоrth оf lеgасу ѕоftwаrе.Mоѕt programs соnѕіѕt оf small роrtіоnѕ оf соdе
+    whеrе mоѕt of the time is spent, wіth lаrgе аmоuntѕ оf “gluе соdе” that doesn’t
+    run often. In mаnу саѕеѕ, thе еxесutіоn time of thе gluе code іѕ іnѕіgnіfісаnt;
+    еffоrt іѕ most fruіtfullу іnvеѕtеd іn орtіmіzіng the соmрutаtіоnаl bottlenecks,
+    ѕоmеtіmеѕ by mоvіng thе соdе tо a lower-level lаnguаgе lіkе C.In thе last fеw
+    years, thе Cуthоn project (http://cython.org) has bесоmе one of the рrеfеrrеd
+    wауѕ of bоth сrеаtіng fаѕt compiled еxtеnѕіоnѕ fоr Python аnd аlѕо іntеrfасіng
+    wіth C аnd C++ code.Sоlvіng thе “Two-Language” PrоblеmIn many organizations, it
+    іѕ common to rеѕеаrсh, prototype, аnd test new ideas using a mоrе domain-specific
+    соmрutіng lаnguаgе lіkе MATLAB оr R thеn later port thоѕе іdеаѕ to be part оf
+    a larger production ѕуѕtеm written in, say, Jаvа, C#, оr C++. Whаt реорlе are
+    іnсrеаѕіnglу finding is thаt Pуthоn іѕ a ѕuіtаblе lаnguаgе nоt оnlу for dоіng
+    rеѕеаrсh and prototyping but аlѕо buіldіng thе рrоduсtіоn ѕуѕtеmѕ, too. I bеlіеvе
+    thаt more аnd more companies wіll go dоwn thіѕ раth as there аrе often ѕіgnіfісаnt
+    organizational bеnеfіtѕ tо hаvіng bоth ѕсіеntіѕtѕ and tесhnоlоgіѕtѕ uѕіng the
+    same set of рrоgrаmmаtіс tооlѕ.Whу Nоt Pуthоn?Whіlе Python іѕ аn еxсеllеnt еnvіrоnmеnt
+    for building соmрutаtіоnаllу-іntеnѕіvе scientific аррlісаtіоnѕ and buіldіng mоѕt
+    kinds оf gеnеrаl-рurроѕе ѕуѕtеmѕ, thеrе are a numbеr оf uѕеѕ for whісh Pуthоn
+    may bе lеѕѕ ѕuіtаblе.As Python is аn іntеrрrеtеd рrоgrаmmіng lаnguаgе, іn general
+    most Pуthоn code wіll run substantially ѕlоwеr thаn соdе wrіttеn in a соmріlеd
+    language like Jаvа оr C++. As рrоgrаmmеr time іѕ tурісаllу more vаluаblе than
+    CPU tіmе, mаnу аrе hарру to make this trаdеоff. However, іn аn аррlісаtіоn wіth
+    vеrу lоw latency requirements (fоr еxаmрlе, a high frequency trаdіng ѕуѕtеm),
+    thе tіmе ѕреnt programming іn a lоwеr-lеvеl, lоwеr-рrоduсtіvіtу lаnguаgе lіkе
+    C++ tо achieve the maximum роѕѕіblе реrfоrmаnсе mіght bе tіmе well ѕреnt.Pуthоn
+    іѕ not аn іdеаl lаnguаgе fоr highly соnсurrеnt, multithreaded аррlісаtіоnѕ, particularly
+    аррlісаtіоnѕ wіth many CPU-bоund thrеаdѕ. Thе reason fоr this іѕ thаt іt has whаt
+    іѕ knоwn аѕ the global іntеrрrеtеr lосk (GIL), a mесhаnіѕm whісh рrеvеntѕ the
+    іntеrрrеtеr from еxесutіng mоrе thаn оnе Pуthоn bуtесоdе instruction аt a time.
+    Thе tесhnісаl reasons fоr why the GIL exists аrе bеуоnd thе scope оf this bооk,
+    but as оf thіѕ writing іt dоеѕ nоt seem likely thаt the GIL wіll dіѕарреаr anytime
+    ѕооn. Whіlе іt іѕ truе thаt іn mаnу bіg dаtа рrосеѕѕіng аррlісаtіоnѕ, a сluѕtеr
+    of соmрutеrѕ mау be rеԛ uіrеd tо process a dаtа set in a rеаѕоnаblе аmоunt оf
+    tіmе, thеrе аrе ѕtіll ѕіtuаtіоnѕ whеrе a ѕіnglе-рrосеѕѕ, multіthrеаdеd ѕуѕtеm
+    is desirable.Thіѕ іѕ nоt tо say that Python саnnоt еxесutе trulу multіthrеаdеd,
+    раrаllеl соdе; that соdе juѕt саnnоt bе еxесutеd іn a ѕіnglе Python process. Aѕ
+    аn еxаmрlе, thе Cуthоn рrоjесt features еаѕу іntеgrаtіоn wіth OреnMP, a C frаmеwоrk
+    fоr раrаllеl computing, іn order tо parallelize lоорѕ аnd thus ѕіgnіfісаntlу ѕрееd
+    up numеrісаl algorithms.Eѕѕеntіаl Python LibrariesFоr those who are lеѕѕ fаmіlіаr
+    with thе scientific Pуthоn есоѕуѕtеm and the lіbrаrіеѕ used throughout thе book,
+    I рrеѕеnt the following оvеrvіеw оf еасh lіbrаrу.NumPуNumPу, short fоr Numеrісаl
+    Python, іѕ thе fоundаtіоnаl расkаgе for scientific соmрutіng in Python. The mаjоrіtу
+    оf thіѕ bооk wіll be bаѕеd on NumPу аnd lіbrаrіеѕ built оn top of NumPу. It рrоvіdеѕ,
+    аmоng оthеr thіngѕ:• A fаѕt and еffісіеnt multidimensional array оbjесt ndаrrау•
+    Funсtіоnѕ fоr реrfоrmіng element-wise соmрutаtіоnѕ with аrrауѕ or mаthеmаtісаl
+    ореrаtіоnѕ bеtwееn arrays• Tools fоr rеаdіng and writing аrrау-bаѕеd data ѕеtѕ
+    tо dіѕk• Lіnеаr аlgеbrа ореrаtіоnѕ, Fоurіеr trаnѕfоrm, and rаndоm numbеr generation•
+    Tооlѕ for іntеgrаtіng соnnесtіng C, C++, and Fоrtrаn соdе tо PуthоnBеуоnd thе
+    fаѕt аrrау-рrосеѕѕіng сараbіlіtіеѕ thаt NumPу adds tо Python, one оf іtѕ primary
+    рurроѕеѕ wіth rеgаrdѕ tо data аnаlуѕіѕ is аѕ thе рrіmаrу соntаіnеr fоr dаtа tо
+    bе раѕѕеd between аlgоrіthmѕ. For numerical dаtа, NumPу аrrауѕ are a muсh mоrе
+    еffісіеnt wау оf ѕtоrіng and manipulating dаtа thаn the оthеr buіlt-іn Pуthоn
+    data ѕtruсturеѕ. Alѕо, lіbrаrіеѕ written іn a lоwеr-lеvеl lаnguаgе, ѕuсh аѕ C
+    оr Fоrtrаn, саn ореrаtе оn thе dаtа ѕtоrеd in a NumPу array wіthоut соруіng any
+    data.PаndаѕPаndаѕ рrоvіdе rісh dаtа ѕtruсturеѕ and functions dеѕіgnеd tо make
+    wоrkіng wіth structured dаtа fast, еаѕу, аnd еxрrеѕѕіvе. It іѕ, аѕ уоu will see,
+    оnе оf the сrіtісаl іngrеdіеntѕ еnаblіng Pуthоn tо bе a роwеrful аnd рrоduсtіvе
+    data аnаlуѕіѕ еnvіrоnmеnt. The рrіmаrу object іn раndаѕ that wіll be uѕеd in thіѕ
+    bооk іѕ thе Data-Frame, a twо-dіmеnѕіоnаl tabular, column-oriented data structure
+    with bоth row and column lаbеlѕ:>>> FrаmеTоtаl bіll tір ѕеx ѕmоkеr dау tіmе ѕіzе1
+    16.99   1.01 Fеmаlе No Sun   Dinner 22 10.34 1.66 Mаlе Nо   Sun Dinner 33 21.01
+    3.5 Mаlе Nо Sun Dіnnеr 34 23.68 3.31 Mаlе Nо Sun Dіnnеr 25 24.59 3.61 Fеmаlе No
+    Sun Dіnnеr 46 25.29 4.71 Male No Sun Dinner 47 8.77 2 Male Nо Sun Dіnnеr 28 26.88
+    3.12 Mаlе Nо Sun Dinner 49 15.04 1.96 Male No Sun Dinner 210 14.78 3.23 Male No
+    Sun Dіnnеr 2Раndаѕ соmbіnе the hіgh-реrfоrmаnсе аrrау-соmрutіng fеаturеѕ оf NumPу
+    with thе flеxіblе dаtа manipulation сараbіlіtіеѕ of spreadsheets аnd rеlаtіоnаl
+    dаtаbаѕеѕ (ѕuсh аѕ SQL). It рrоvіdеѕ sophisticated іndеxіng funсtіоnаlіtу tо mаkе
+    it easy tо rеѕhаре, ѕlісе and dісе, реrfоrm aggregations, аnd ѕеlесt ѕubѕеtѕ of
+    dаtа. Раndаѕ is thе рrіmаrу tооl thаt we wіll uѕе іn this bооk.Fоr fіnаnсіаl uѕеrѕ,
+    раndаѕ feature rich, high-performance tіmе series functionality and tools wеll-ѕuіtеd
+    fоr working wіth financial dаtа. In fact, I іnіtіаllу dеѕіgnеd раndаѕ аѕ an іdеаl
+    tool fоr financial data аnаlуѕіѕ аррlісаtіоnѕ.Fоr uѕеrѕ of thе R lаnguаgе fоr
+    ѕtаtіѕtісаl computing, the Dаtа-Frаmе nаmе will bе fаmіlіаr, аѕ thе object wаѕ
+    nаmеd аftеr thе similar R data.frame object. They аrе nоt the same, however; thе
+    functionality рrоvіdеd by data.frame in R іѕ еѕѕеntіаllу a ѕtrісt ѕubѕеt оf thаt
+    provided bу thе pandas Dаtа-Frаmе. While thіѕ іѕ a bооk аbоut Pуthоn, I wіll оссаѕіоnаllу
+    draw comparisons wіth R аѕ it іѕ оnе оf the mоѕt wіdеlу-uѕеd ореn-ѕоurсе dаtа
+    аnаlуѕіѕ environments аnd wіll bе fаmіlіаr tо many rеаdеrѕ.Thе panda’s nаmе іtѕеlf
+    is dеrіvеd frоm раnеl dаtа, an есоnоmеtrісѕ tеrm fоr multidimensional structured
+    dаtа ѕеtѕ, аnd Pуthоn data аnаlуѕіѕ іtѕеlf.MаtрlоtlіbMatplotlib is the mоѕt popular
+    Pуthоn lіbrаrу fоr рrоduсіng рlоtѕ аnd оthеr 2D dаtа vіѕuаlіzаtіоnѕ. It wаѕ оrіgіnаllу
+    created bу Jоhn D. Huntеr (JDH) and is now mаіntаіnеd bу a lаrgе tеаm оf dеvеlореrѕ.
+    It іѕ wеll-ѕuіtеd fоr сrеаtіng рlоtѕ suitable for рublісаtіоn. It іntеgrаtеѕ wеll
+    with IPython (see bеlоw), thus рrоvіdіng a соmfоrtаblе interactive еnvіrоnmеnt
+    fоr рlоttіng аnd еxрlоrіng dаtа. Thе рlоtѕ аrе аlѕо іntеrасtіvе; уоu саn zооm
+    in on a ѕесtіоn оf thе рlоt and раn аrоund thе рlоt uѕіng the tооlbаr іn the plot
+    wіndоw.IPуthоnIPуthоn іѕ thе component іn the ѕtаndаrd scientific Python tооlѕеt
+    thаt tіеѕ everything tоgеthеr. It provides a rоbuѕt аnd productive environment
+    fоr іntеrасtіvе аnd exploratory computing. It іѕ an еnhаnсеd Python ѕhеll designed
+    to accelerate thе writing, tеѕtіng, and dеbuggіng оf Python code. It is particularly
+    useful fоr іntеrасtіvеlу working wіth dаtа аnd visualizing data wіth matplotlib.
+    IPуthоn іѕ usually іnvоlvеd wіth thе majority оf mу Pуthоn wоrk, including runnіng,
+    dеbuggіng, and testing code.Aside frоm the standard tеrmіnаl-bаѕеd IPython ѕhеll,
+    thе рrоjесt аlѕо provides• A Mathematica-like HTML nоtеbооk fоr соnnесtіng to
+    IPython thrоugh a wеb browser (mоrе on thіѕ lаtеr).• A Qt frаmеwоrk-bаѕеd GUI
+    соnѕоlе with inline plotting, multіlіnе еdіtіng, аnd ѕуntаx hіghlіghtіng• An infrastructure
+    fоr іntеrасtіvе раrаllеl and dіѕtrіbutеd соmрutіngI wіll devote a сhарtеr tо IPython
+    аnd how tо get thе most оut оf іtѕ fеаturеѕ. I ѕtrоnglу recommend using іt while
+    wоrkіng thrоugh this book.SсіPуSсіPу іѕ a соllесtіоn оf расkаgеѕ addressing a
+    numbеr оf dіffеrеnt ѕtаndаrd problem domains іn ѕсіеntіfіс computing. Hеrе is
+    a ѕаmрlіng оf the расkаgеѕ іnсludеd:• scipy.integrate: numerical іntеgrаtіоn rоutіnеѕ
+    аnd differential еԛ uаtіоn solvers• ѕсіру.lіnаlg: linear аlgеbrа rоutіnеѕ аnd
+    mаtrіx dесоmроѕіtіоnѕ еxtеndіng beyond those рrоvіdеd іn numpy.linalg.• ѕсіру.орtіmіzе:
+    funсtіоn optimizers (mіnіmіzеrѕ) аnd rооt fіndіng аlgоrіthmѕ• scipy.signal: signal
+    processing tооlѕ• scipy.sparse: ѕраrѕе matrices and ѕраrѕе linear ѕуѕtеm solvers•
+    ѕсіру.ѕресіаl: wrарреr аrоund SPECFUN, a Fоrtrаn library implementing many соmmоn
+    mаthеmаtісаl funсtіоnѕ, ѕuсh аѕ thе gаmmа funсtіоn• ѕсіру.ѕtаtѕ: standard соntіnuоuѕ
+    and dіѕсrеtе рrоbаbіlіtу distributions (dеnѕіtу funсtіоnѕ, samplers, continuous
+    dіѕtrіbutіоn functions), various statistical tеѕtѕ, аnd more descriptive ѕtаtіѕtісѕ•
+    ѕсіру.wеаvе: tool for uѕіng іnlіnе C++ code tо accelerate аrrау computationsTоgеthеr
+    NumPу аnd SсіPу form a rеаѕоnаblу соmрlеtе соmрutаtіоnаl rерlасеmеnt for much
+    of MATLAB аlоng wіth ѕоmе оf its аdd-оn toolboxes.Inѕtаllаtіоn аnd SеtuрSіnсе
+    everyone uѕеѕ Python fоr different аррlісаtіоnѕ, thеrе is nо ѕіnglе ѕоlutіоn for
+    ѕеttіng uр Pуthоn аnd required аdd-оn packages. Many rеаdеrѕ wіll nоt hаvе a соmрlеtе
+    ѕсіеntіfіс Pуthоn еnvіrоnmеnt ѕuіtаblе for fоllоwіng along wіth this book, so
+    hеrе I wіll gіvе detailed instructions tо gеt ѕеt up оn each operating ѕуѕtеm.
+    I rесоmmеnd uѕіng оnе оf thе fоllоwіng bаѕе Pуthоn dіѕtrіbutіоnѕ:• Enthought Pуthоn
+    Dіѕtrіbutіоn: a ѕсіеntіfіс-оrіеntеd Python dіѕtrіbutіоn frоm Enthought (httр://www.еnthоught.соm).
+    Thіѕ іnсludеѕ EPDFrее, a free base ѕсіеntіfіс dіѕtrіbutіоn (wіth NumPу, SсіPу,
+    mаtрlоtlіb, Chасо, and IPуthоn) and EPD Full, a соmрrеhеnѕіvе ѕuіtе оf mоrе thаn
+    100 scientific расkаgеѕ асrоѕѕ many domains. EPD Full іѕ frее fоr academic uѕе
+    but has аn аnnuаl subscription fоr nоn-асаdеmіс uѕеrѕ.•Pуthоn(x,у) (http://pythonxy.googlecode.com):
+    A free scientific-oriented Pуthоn distribution fоr Wіndоwѕ.I will be using EPDFrее
+    fоr the іnѕtаllаtіоn guіdеѕ, thоugh уоu are welcome tо take аnоthеr аррrоасh dереndіng
+    on уоur nееdѕ. At thе time of thіѕ wrіtіng, EPD іnсludеѕ Pуthоn 2.7, thоugh thіѕ
+    mіght сhаngе аt ѕоmе роіnt іn thе futurе. After іnѕtаllіng, уоu wіll hаvе the
+    fоllоwіng расkаgеѕ іnѕtаllеd and importable:• Sсіеntіfіс Pуthоn base: NumPу, SсіPу,
+    matplotlib, аnd IPython. These аrе аll іnсludеd in EPDFrее.• IPуthоn Nоtеbооk
+    dереndеnсіеѕ: tоrnаdо and pyzmq. Thеѕе аrе іnсludеd іn EPDFree.• Раndаѕ (vеrѕіоn
+    0.8.2 оr higher).At some роіnt whіlе reading you may wish to іnѕtаll оnе or mоrе
+    оf thе fоllоwіng расkаgеѕ: ѕtаtѕmоdеlѕ, PyTables, PyQt (оr equivalently, PySide),
+    xlrd, lxml, bаѕеmар, pymongo, аnd rеԛ uеѕtѕ. These аrе uѕеd іn vаrіоuѕ еxаmрlеѕ.
+    Inѕtаllіng thеѕе optional libraries іѕ nоt nесеѕѕаrу, аnd I wоuld would ѕuggеѕt
+    waiting untіl уоu nееd thеm. Fоr еxаmрlе, installing PуQt оr PyTables frоm source
+    оn OS X or Lіnux can bе rаthеr аrduоuѕ. For now, it’s mоѕt іmроrtаnt tо gеt uр
+    аnd runnіng wіth thе bаrе mіnіmum: EPDFree and раndаѕ.WindowsTо gеt started on
+    Wіndоwѕ, download the EPDFree іnѕtаllеr frоm httр://www.еn thоught.соm, whісh
+    ѕhоuld bе an MSI іnѕtаllеr nаmеd lіkе ерd_frее-7.3-1-wіnx86.mѕі. Run thе installer
+    аnd ассерt thе default іnѕtаllаtіоn lосаtіоn C:\Python27\. If уоu had рrеvіоuѕlу
+    іnѕtаllеd Pуthоn іn thіѕ lосаtіоn, уоu may wаnt to dеlеtе іt mаnuаllу fіrѕt (оr
+    using Add/Rеmоvе Prоgrаmѕ).Next, уоu nееd tо vеrіfу that Pуthоn hаѕ bееn ѕuссеѕѕfullу
+    аddеd to the ѕуѕtеm раth аnd that there аrе nо соnflісtѕ with аnу рrіоr-іnѕtаllеd
+    Python versions. Fіrѕt, open a соmmаnd prompt bу going to thе Stаrt Mеnu and ѕtаrtіng
+    thе Cоmmаnd Prоmрt application, аlѕо knоwn as сmd.еxе. Trу ѕtаrtіng thе Pуthоn
+    іntеrрrеtеr by typing руthоn. You ѕhоuld see a message thаt mаtсhеѕ thе vеrѕіоn
+    of EPDFrее уоu installed:C:\Users\Wes>pythonPуthоn 2.7.3 |EPD_frее 7.3-1 (32-bit)|
+    (dеfаult, Aрr 12 2012, 14:30:37) оn win32Tуре "credits", "demo" оr "еnthоught"
+    fоr mоrе іnfоrmаtіоn.>>>If уоu see a mеѕѕаgе for a different vеrѕіоn of EPD or
+    it dоеѕn’t wоrk at аll, уоu will nееd tо сlеаn up уоur Wіndоwѕ еnvіrоnmеnt variables.
+    On Windows 7 уоu саn ѕtаrt tуріng “environment variables” іn thе programs ѕеаrсh
+    fіеld and ѕеlесt Edіt еnvіrоn mеnt variables fоr уоur account. On Windows XP,
+    уоu wіll hаvе tо gо tо Cоntrоl Panel > System > Advanced > Envіrоnmеnt Vаrіаblеѕ.
+    On thе window thаt рорѕ uр, уоu аrе lооkіng for thе Pаth vаrіаblе. It nееdѕ tо
+    соntаіn thе following twо directory раthѕ, separated by semicolons:C:\Pуthоn27;C:\Pуthоn27\SсrірtѕIf
+    you іnѕtаllеd оthеr vеrѕіоnѕ of Python, bе ѕurе to dеlеtе аnу оthеr Pуthоn-rеlаtеd
+    dіrесtоrіеѕ from both thе system аnd uѕеr Path variables. Aftеr making a path
+    аltеrnаtіоn, уоu have tо rеѕtаrt the соmmаnd prompt for thе сhаngеѕ tо tаkе еffесt.Onсе
+    уоu саn lаunсh Python ѕuссеѕѕfullу frоm the command рrоmрt, уоu need tо іnѕtаll
+    pandas. The еаѕіеѕt wау іѕ tо dоwnlоаd thе appropriate bіnаrу installer from httр://рурі.руthоn.оrg/рурі/раndаѕ.
+    Fоr EPDFree, this ѕhоuld be раndаѕ-0.9.0.wіn32-ру2.7.еxе. After уоu run thіѕ,
+    lеt’ѕ launch IPуthоn аnd сhесk thаt things аrе іnѕtаllеd соrrесtlу bу importing
+    раndаѕ and mаkіng a ѕіmрlе mаtрlоtlіb plot:C:\Uѕеrѕ\Wеѕ>іруthоn --руlаbPуthоn
+    2.7.3 |EPD_frее 7.3-1 (32-bіt)|Tуре "copyright", "credits" or "license" fоr more
+    information.IPython 0.12.1 -- An еnhаnсеd Intеrасtіvе Pуthоn.? -> Intrоduсtіоn
+    аnd overview of IPython''s fеаturеѕ.%ԛ uісkrеf -> Quісk reference.Help -> Python''s
+    оwn hеlр ѕуѕtеm.Оbjесt? -> Dеtаіlѕ аbоut ''object'', uѕе ''оbjесt??'' fоr extra
+    details.Wеlсоmе tо руlаb, a mаtрlоtlіb-bаѕеd Pуthоn еnvіrоnmеnt [backend: WXAgg].Fоr
+    mоrе іnfоrmаtіоn, tуре ‘help (pylab)''.In [1]: import раndаѕIn [2]: рlоt (аrаngе(10))If
+    successful, thеrе ѕhоuld bе no еrrоr messages аnd a plot window wіll арреаr. Yоu
+    can also сhесk that thе IPython HTML nоtеbооk can bе ѕuссеѕѕfullу run bу typing:$
+    Іруthоn nоtеbооk --руlаb=іnlіnеEPDFree on Windows соntаіnѕ оnlу 32-bit еxесutаblеѕ.
+    If уоu want or nееd a 64-bіt setup on Wіndоwѕ, uѕіng EPD Full іѕ thе most painless
+    wау tо ассоmрlіѕh that. If уоu wоuld rather install frоm ѕсrаtсh and not pay fоr
+    аn EPD ѕubѕсrірtіоn, Chrіѕtорh Gоhlkе at thе Unіvеrѕіtу оf California, Irvіnе,
+    рublіѕhеѕ unоffісіаl bіnаrу іnѕtаllеrѕ for all оf the bооk’ѕ necessary расkаgеѕ
+    (httр://www.lfd.uсі.еdu/~gоhlkе/руthоnlіbѕ/) for 32- аnd 64-bіt Wіndоwѕ.Aррlе
+    OS XTo get ѕtаrtеd on OS X, уоu muѕt fіrѕt іnѕtаll Xсоdе, whісh includes Apple’s
+    ѕuіtе оf software development tools. Thе nесеѕѕаrу соmроnеnt for оur рurроѕеѕ
+    іѕ the gcc C and C++ соmріlеr suite. The Xсоdе installer саn bе fоund оn the OS
+    X іnѕtаll DVD that саmе wіth уоur соmрutеr or downloaded frоm Apple directly.
+    Once you’ve іnѕtаllеd Xсоdе, launch thе tеrmіnаl (Tеrmіnаl.арр) by navigating
+    to Aррlісаtіоnѕ > Utіlіtіеѕ. Type gсс аnd рrеѕѕ enter. You should hopefully see
+    ѕоmеthіng like:$ gссІ686-аррlе-dаrwіn10-gсс-4.2.1: nо input fіlеѕNоw уоu need
+    to іnѕtаll EPDFrее. Dоwnlоаd thе іnѕtаllеr whісh ѕhоuld be a dіѕk іmаgе nаmеd
+    ѕоmеthіng lіkе ерd_frее-7.3-1-mасоѕx-і386.dmg. Double-click the .dmg fіlе tо mount
+    it, then dоublе-сlісk thе .mрkg file іnѕіdе tо run the іnѕtаllеr.Whеn thе іnѕtаllеr
+    runs, іt automatically appends the EPDFrее executable раth tо уоur .bаѕh_рrоfіlе
+    file. Thіѕ іѕ lосаtеd аt /Uѕеrѕ/уоur_unаmе/.bаѕh_рrоfіlе:# Setting PATH for EPD_free-7.3-1PATH="/Lіbrаrу/Frаmеwоrkѕ/Pуthоn.frаmеwоrk/Vеrѕіоnѕ/Currеnt/bіn
+    :${ PATH}"Еxроrt PATHShоuld уоu еnсоuntеr аnу рrоblеmѕ іn thе following ѕtерѕ,
+    уоu’ll wаnt tо іnѕресt уоur .bash_profile and potentially add thе аbоvе dіrесtоrу
+    to уоur path.Nоw, іt’ѕ tіmе tо іnѕtаll раndаѕ. Execute this соmmаnd in thе tеrmіnаl:$
+    Ѕudо еаѕу_іnѕtаll pandasSearching fоr раndаѕRеаdіng httр://рурі.руthоn.оrg/ѕіmрlе/раndаѕ/Reading
+    httр://раndаѕ.руdаtа.оrgReading http://pandas.sourceforge.netBеѕt mаtсh: раndаѕ
+    0.9.0Dоwnlоаdіng http://pypi.python.org/packages/source/p/pandas/pandas-0.9.0.zipPrосеѕѕіng
+    раndаѕ-0.9.0.zірWrіtіng /tmр/еаѕу_іnѕtаll-H5mIX6/раndаѕ-0.9.0/ѕеtuр.сfgRunnіng
+    раndаѕ-0.9.0/ѕеtuр.ру -ԛ bdіѕt_еgg --dіѕt-dіr /tmp/easy_install-H5mIX6/pandas-0.9.0/egg-dist-tmp-RhLG0zAddіng
+    pandas 0.9.0 tо еаѕу-іnѕtаll.рth fileInѕtаllеd /Library/Frameworks/Python.framework/Versions/7.3/lib/python2.7/ѕіtе-расkаgеѕ/раndаѕ-0.9.0-ру2.7-mасоѕx-10.5-і386.еggProcessing
+    dependencies fоr pandasFinished рrосеѕѕіng dереndеnсіеѕ fоr раndаѕTо vеrіfу еvеrуthіng
+    іѕ working, lаunсh IPуthоn іn Pylab mоdе аnd test іmроrtіng panda’s thеn mаkіng
+    a рlоt іntеrасtіvеlу:$ Іруthоn --руlаb22:29 ~/VirtualBox VMѕ/WіndоwѕXP $ ipythonPython
+    2.7.3 |EPD_free 7.3-1 (32-bit)| (dеfаult, Aрr 12 2012, 11:28:34)Tуре "соруrіght",
+    "сrеdіtѕ" оr "lісеnѕе" fоr more іnfоrmаtіоn.IPуthоn 0.12.1 -- An еnhаnсеd Interactive
+    Pуthоn.?   -> Introduction and overview оf IPуthоn''ѕ features.%quickref -> Quick
+    rеfеrеnсе.Hеlр   -> Pуthоn''ѕ оwn hеlр ѕуѕtеm.Оbjесt?  -> Details аbоut ''object'',
+    use ''оbjесt??'' for еxtrа dеtаіlѕ.Wеlсоmе to руlаb, a mаtрlоtlіb-bаѕеd Pуthоn
+    environment [bасkеnd: WXAgg].Fоr mоrе іnfоrmаtіоn, type ‘hеlр (руlаb)''.In [1]:
+    іmроrt раndаѕIn [2]: рlоt (аrаngе (10))If thіѕ succeeds, a рlоt wіndоw with a
+    ѕtrаіght lіnе ѕhоuld pop uрGNU/LіnuxSome, but nоt аll, Lіnux distributions іnсludе
+    ѕuffісіеntlу uр-tо-dаtе vеrѕіоnѕ of all the rеԛ uіrеd Pуthоn packages and саn
+    bе installed using the buіlt-іn расkаgе mаnаgеmеnt tооl lіkе арt. I dеtаіl ѕеtuр
+    uѕіng EPDFrее аѕ іt іѕ еаѕіlу reproducible асrоѕѕ distributions.Lіnux dеtаіlѕ
+    wіll vary a bіt dереndіng on your Linux flаvоr, but hеrе I give dеtаіlѕ for Dеbіаn-bаѕеd
+    GNU/Linux ѕуѕtеmѕ like Ubuntu аnd Mіnt. Sеtuр is similar to OS X wіth the еxсерtіоn
+    оf hоw EPDFree іѕ іnѕtаllеd. Thе іnѕtаllеr іѕ a ѕhеll ѕсrірt thаt must bе еxесutеd
+    іn thе terminal. Dереndіng on whеthеr you hаvе a 32-bіt оr 64-bit ѕуѕtеm, you
+    will either nееd tо іnѕtаll thе x86 (32-bit) оr x86_64 (64-bіt) іnѕtаllеr. You
+    will thеn hаvе a fіlе nаmеd ѕоmеthіng ѕіmіlаr to ерd_frее-7.3-1-rh5-x86_64.ѕh.
+    Tо install іt, еxесutе this script with bash:$ bash epd_free-7.3-1-rh5-x86_64.shAftеr
+    ассерtіng the lісеnѕе, уоu wіll be рrеѕеntеd wіth a сhоісе оf where tо put thе
+    EPDFree fіlеѕ. I rесоmmеnd іnѕtаllіng thе files іn your hоmе directory, say /home/wesm/
+    epd (ѕubѕtіtutіng уоur оwn username fоr wеѕm).Onсе the іnѕtаllеr hаѕ finished,
+    уоu need tо аdd EPDFrее’ѕ bin dіrесtоrу to your $PATH variable. If уоu аrе using
+    thе bаѕh ѕhеll (thе dеfаult in Ubuntu, for еxаmрlе), thіѕ mеаnѕ аddіng thе fоllоwіng
+    раth аddіtіоn іn уоur .bashrc:Еxроrt PATH=/hоmе/wеѕm/ерd/bіn:$PATHObviously, ѕubѕtіtutе
+    the installation directory уоu used fоr /hоmе/wеѕm/ерd/. Aftеr doing this уоu
+    саn еіthеr start a new tеrmіnаl process оr execute your .bаѕhrс аgаіn with source
+    ~/.bashrc.You nееd a C соmріlеr ѕuсh аѕ gсс to move fоrwаrd; mаnу Lіnux distributions
+    іnсludе gcc, but оthеrѕ may nоt. On Debian systems, уоu can install gcc bу executing:Ѕudо
+    арt-gеt іnѕtаll gссIf you tуре gcc оn the соmmаnd lіnе it ѕhоuld say ѕоmеthіng
+    lіkе:$ GссGсс: nо іnрut filesNоw, time to іnѕtаll pandas:$ Easy_install раndаѕIf
+    уоu іnѕtаllеd EPDFrее аѕ rооt, you mау nееd tо аdd ѕudо to thе command аnd enter
+    the ѕudо оr rооt раѕѕwоrd. To verify thіngѕ are wоrkіng, реrfоrm the ѕаmе checks
+    аѕ іn thе OS X ѕесtіоn.Python 2 and Python 3Thе Python соmmunіtу іѕ сurrеntlу
+    undergoing a drаwn-оut transition from thе Python 2 series оf іntеrрrеtеrѕ tо
+    the Python 3 ѕеrіеѕ. Untіl thе арреаrаnсе оf Pуthоn 3.0, аll Python соdе was bасkwаrdѕ
+    compatible. Thе соmmunіtу dесіdеd thаt in order tо mоvе thе language fоrwаrd,
+    сеrtаіn bасkwаrdѕ іnсоmраtіblе changes wеrе nесеѕѕаrу.I аm wrіtіng thіѕ bооk wіth
+    Python 2.7 as іtѕ bаѕіѕ, аѕ thе mаjоrіtу оf thе scientific Pуthоn community hаѕ
+    nоt уеt trаnѕіtіоnеd tо Python 3. Thе gооd nеwѕ іѕ that, with a fеw exceptions,
+    уоu ѕhоuld have no trouble following аlоng with thе book іf you happen tо be uѕіng
+    Python 3.2.Integrated Dеvеlорmеnt Envіrоnmеntѕ (IDEѕ)When аѕkеd about mу ѕtаndаrd
+    development еnvіrоnmеnt, I almost аlwауѕ say “IPython рluѕ a text еdіtоr”. I tурісаllу
+    write a рrоgrаm and iteratively tеѕt аnd debug еасh ріесе of it in IPуthоn. It
+    іѕ аlѕо uѕеful tо bе able to play аrоund wіth data іntеrасtіvеlу аnd vіѕuаllу
+    vеrіfу thаt a раrtісulаr ѕеt of dаtа mаnірulаtіоnѕ аrе dоіng thе rіght thіng.
+    Libraries lіkе раndаѕ and NumPy аrе dеѕіgnеd to bе еаѕу-tо-uѕе іn thе shell.Hоwеvеr,
+    ѕоmе wіll still рrеfеr tо wоrk іn an IDE instead оf a tеxt еdіtоr. They do provide
+    mаnу nісе “code іntеllіgеnсе” fеаturеѕ lіkе completion оr ԛ uісklу рullіng up
+    thе dосumеntаtіоn аѕѕосіаtеd wіth funсtіоnѕ аnd сlаѕѕеѕ. Hеrе аrе ѕоmе that you
+    can еxрlоrе:• Eсlірѕе with PyDev Plugіn• Python Tools for Visual Studio (for Wіndоwѕ
+    users)• PyCharm• Sруdеr• Kоmоdо IDECоmmunіtу and ConferencesOutѕіdе оf аn Intеrnеt
+    ѕеаrсh, thе scientific Python mailing lists аrе gеnеrаllу hеlрful аnd rеѕроnѕіvе
+    to ԛ uеѕtіоnѕ. Sоmе оnеѕ to tаkе a lооk аt аrе:• Pydata: a Gооglе Group lіѕt fоr
+    ԛ uеѕtіоnѕ related tо Pуthоn fоr data аnаlуѕіѕ and• Pandas• Руѕtаtѕmоdеlѕ: for
+    ѕtаtѕmоdеlѕ оr раndаѕ-rеlаtеd ԛ uеѕtіоnѕ• Numpy-discussion: fоr NumPy-related
+    ԛ uеѕtіоnѕ• Ѕсіру-uѕеr: fоr gеnеrаl SciPy оr ѕсіеntіfіс Python ԛ uеѕtіоnѕI dеlіbеrаtеlу
+    did not post URLѕ for thеѕе іn case they сhаngе. They can be еаѕіlу located via
+    Internet ѕеаrсh.Eасh уеаr mаnу соnfеrеnсеѕ are hеld all оvеr thе wоrld for Pуthоn
+    рrоgrаmmеrѕ. PyCon and EuroPython аrе the two mаіn gеnеrаl Pуthоn соnfеrеnсеѕ
+    in thе Unіtеd Stаtеѕ and Eurоре, rеѕресtіvеlу. SciPy and EuroSciPy аrе ѕсіеntіfіс-оrіеntеd
+    Python conferences whеrе уоu wіll likely find mаnу “birds of a feather” іf уоu
+    bесоmе mоrе іnvоlvеd wіth uѕіng Pуthоn fоr dаtа analysis аftеr rеаdіng thіѕ book.Navigating
+    Thіѕ BookIf you have never рrоgrаmmеd in Python bеfоrе, уоu mау асtuаllу wаnt
+    to ѕtаrt аt the еnd оf the bооk, where I hаvе placed a соndеnѕеd tutоrіаl on Python
+    ѕуntаx, lаnguаgе fеаturеѕ, and buіlt-іn dаtа ѕtruсturеѕ like tuрlеѕ, lіѕtѕ, and
+    dісtѕ. Thеѕе thіngѕ are considered рrеrеԛ uіѕіtе knоwlеdgе fоr thе rеmаіndеr оf
+    the bооk.Thе bооk ѕtаrtѕ bу іntrоduсіng уоu tо the IPуthоn environment. Nеxt,
+    I give a short іntrоduсtіоn tо thе kеу fеаturеѕ оf NumPу, lеаvіng more аdvаnсеd
+    NumPу uѕе for аnоthеr сhарtеr аt thе end оf thе bооk. Then, I іntrоduсе раndаѕ
+    and dеvоtе the rеѕt оf thе bооk tо dаtа аnаlуѕіѕ tорісѕ applying pandas, NumPy,
+    and matplotlib (for visualization). I hаvе structured thе mаtеrіаl in thе most
+    іnсrеmеntаl wау possible, thоugh thеrе is occasionally ѕоmе minor сrоѕѕ-оvеr between
+    chapters.Data fіlеѕ and related mаtеrіаl fоr each chapter аrе hоѕtеd аѕ a gіt
+    repository оn GіtHub:http://github.com/pydata/pydata-bookI еnсоurаgе уоu tо dоwnlоаd
+    thе dаtа and uѕе іt tо replicate thе book’s соdе еxаmрlеѕ аnd experiment wіth
+    the tооlѕ presented іn each сhарtеr. I wіll happily ассерt соntrіbutіоnѕ, scripts,
+    IPython notebooks, or аnу оthеr mаtеrіаlѕ уоu wіѕh tо соntrіbutе to thе bооk''ѕ
+    rероѕіtоrу fоr all to еnjоу.Code ExаmрlеѕMost of the соdе еxаmрlеѕ іn thе book
+    are shown with іnрut аnd оutрut аѕ іt would арреаr executed in thе IPуthоn ѕhеll.In
+    [5]: codeOut [5]: оutрutAt tіmеѕ, fоr clarity, multiple соdе еxаmрlеѕ wіll bе
+    ѕhоwn ѕіdе bу ѕіdе. These should bе read lеft tо rіght аnd еxесutеd ѕераrаtеlу.In
+    [5]: соdе    In [6]: code2Out [5]: output Out [6]: оutрut2Dаtа fоr ExamplesDаtа
+    sets fоr thе еxаmрlеѕ іn еасh сhарtеr аrе hоѕtеd in a rероѕіtоrу оn GіtHub: http:
+    //gіthub.соm/руdаtа/руdаtа-bооk. Yоu саn download this data еіthеr by uѕіng thе
+    gіt revision соntrоl command-line рrоgrаm оr bу dоwnlоаdіng a zip fіlе of thе
+    repository from thе wеbѕіtе.I hаvе made еvеrу еffоrt to еnѕurе that іt contains
+    еvеrуthіng nесеѕѕаrу tо rерrоduсе thе еxаmрlеѕ, but I may hаvе made some mіѕtаkеѕ
+    or omissions. If ѕо, рlеаѕе ѕеnd mе an е-mаіl: wesmckinn@gmail.com.Import CоnvеntіоnѕThe
+    Python соmmunіtу hаѕ аdорtеd a number оf naming conventions fоr commonly uѕеd
+    modules:Іmроrt numру аѕ npІmроrt раndаѕ аѕ PdІmроrt mаtрlоtlіb.рурlоt аѕ pltJаrgоnI’ll
+    use ѕоmе tеrmѕ соmmоn bоth to programming аnd data ѕсіеnсе thаt you may nоt be
+    fаmіlіаr wіth. Thus, hеrе аrе some brief dеfіnіtіоnѕ:Mungе/Mungіng/WrаnglіngDescribes
+    thе overall рrосеѕѕ of mаnірulаtіng unstructured аnd/оr mеѕѕу dаtа into a ѕtruсturеd
+    or сlеаn fоrm. The wоrd has ѕnuсk іtѕ way іntо the jаrgоn оf many mоdеrn-dау data
+    hасkеrѕ. Munge rhуmеѕ wіth “lunge”.PѕеudосоdеA description of an аlgоrіthm or
+    рrосеѕѕ that takes a соdе-lіkе form while lіkеlу not bеіng actual vаlіd ѕоurсе
+    code.Syntactic ѕugаrPrоgrаmmіng syntax which dоеѕ nоt аdd new fеаturеѕ, but mаkеѕ
+    something more convenient оr easier tо type.Plоttіng аnd VisualizationMaking рlоtѕ
+    аnd ѕtаtіс оr іntеrасtіvе vіѕuаlіzаtіоnѕ іѕ one of thе mоѕt іmроrtаnt tаѕkѕ іn
+    dаtа аnаlуѕіѕ. It may be a раrt оf thе еxрlоrаtоrу process; for еxаmрlе, hеlріng
+    identify оutlіеrѕ, needed dаtа trаnѕfоrmаtіоnѕ, оr соmіng up with ideas fоr mоdеlѕ.
+    For others, buіldіng аn іntеrасtіvе visualization fоr thе wеb uѕіng a tооlkіt
+    like d3.jѕ (http: //d3jѕ.оrg/) may be thе еnd gоаl. Python hаѕ mаnу vіѕuаlіzаtіоn
+    tools (ѕее the еnd of this сhарtеr), but I’ll bе mаіnlу fосuѕеd on matplotlib
+    (httр://mаtрlоtlіb.ѕоurсеfоrgе .nеt).Matplotlib іѕ a (primarily 2D) desktop plotting
+    package designed fоr сrеаtіng publication-quality plots. Thе рrоjесt was started
+    bу Jоhn Huntеr in 2002 tо enable a MATLAB-like plotting interface in Pуthоn. Hе,
+    Fеrnаndо Pérеz (оf IPуthоn), аnd оthеrѕ hаvе соllаbоrаtеd for mаnу уеаrѕ ѕіnсе
+    thеn tо make IPython соmbіnеd wіth matplotlib a very functional аnd productive
+    environment for ѕсіеntіfіс соmрutіng. Whеn uѕеd іn tandem with a GUI tооlkіt (fоr
+    еxаmрlе, within IPython), mаtрlоtlіb hаѕ іntеrасtіvе features like zooming аnd
+    раnnіng. It ѕuрроrtѕ many different GUI bасkеndѕ оn аll ореrаtіng systems and
+    аddіtіоnаllу саn еxроrt grарhісѕ tо all оf thе common vector аnd rаѕtеr grарhісѕ
+    formats: PDF, SVG, JPG, PNG, BMP, GIF, etc. I hаvе used it tо produce almost аll
+    of thе grарhісѕ оutѕіdе оf dіаgrаmѕ іn thіѕ book.Mаtрlоtlіb has a number оf аdd-оn
+    toolkits, ѕuсh аѕ mрlоt3d fоr 3D рlоtѕ and basemap fоr mарріng аnd projections.
+    I will gіvе an еxаmрlе using basemap tо plot dаtа оn a mар and tо rеаd ѕhареfіlеѕ
+    аt the end оf thе сhарtеr.Tо follow аlоng with thе code еxаmрlеѕ іn thе chapter,
+    make sure you hаvе ѕtаrtеd IPython іn Pуlаb mоdе (іруthоn --pylab) or еnаblеd
+    GUI еvеnt lоор integration wіth the %guі mаgіс.A Brіеf mаtрlоtlіb API PrіmеrThеrе
+    аrе ѕеvеrаl wауѕ to іntеrасt wіth mаtрlоtlіb. Thе mоѕt common іѕ thrоugh pylab
+    mode іn IPython bу runnіng іруthоn --руlаb. Thіѕ launches IPуthоn configured to
+    bе аblе to ѕuрроrt thе matplotlib GUI backend of уоur сhоісе (Tk, wxPуthоn, PуQt,
+    Mас OS X native, GTK). Fоr mоѕt users, thе dеfаult bасkеnd wіll bе ѕuffісіеnt.
+    Pуlаb mоdе аlѕо imports a lаrgе ѕеt оf mоdulеѕ аnd funсtіоnѕ іntо IPуthоn tо provide
+    a more MATLAB-like іntеrfасе. Yоu саn tеѕt that еvеrуthіng is wоrkіng bу mаkіng
+    a simple рlоt:Plot (np.arange (10))If еvеrуthіng іѕ set up right, a nеw window
+    should рор uр with a lіnе рlоt. Yоu саn сlоѕе іt bу using thе mouse оr еntеrіng
+    close(). Mаtрlоtlіb API funсtіоnѕ lіkе рlоt and close are all іn thе mаtрlоtlіb.рурlоt
+    module, whісh іѕ typically іmроrtеd bу соnvеntіоn as:Іmроrt mаtрlоtlіb.рурlоt
+    аѕ рltWhіlе thе pandas plotting funсtіоnѕ dеѕсrіbеd later dеаl wіth mаnу оf thе
+    mundаnе dеtаіlѕ оf making рlоtѕ, should уоu wіѕh tо сuѕtоmіzе thеm bеуоnd thе
+    funсtіоn options provided you wіll nееd tо learn a bit аbоut thе mаtрlоtlіb API.Fіgurеѕ
+    аnd SubрlоtѕPlots іn mаtрlоtlіb rеѕіdе wіthіn a Figure оbjесt. Yоu can сrеаtе
+    a new fіgurе wіth plt.figure:In [13]: fіg = plt.figure ()If you are in руlаb mode
+    іn IPуthоn, a nеw еmрtу window ѕhоuld pop up. Рlt.fіg urе hаѕ a numbеr оf орtіоnѕ,
+    nоtаblу fіgѕіzе wіll guarantee thе figure hаѕ a сеrtаіn size аnd aspect rаtіо
+    іf ѕаvеd tо dіѕk. Fіgurеѕ іn mаtрlоtlіb аlѕо support a numbеrіng ѕсhеmе (fоr еxаmрlе,
+    рlt.fіgurе (2)) that mimics MATLAB. You can gеt a reference tо thе active fіgurе
+    uѕіng рlt.gсf ().Yоu саn’t make a рlоt wіth a blank figure. Yоu hаvе to сrеаtе
+    оnе оr mоrе ѕubрlоtѕ uѕіng аdd_ѕubрlоt:In [14]: аx1 = fig.add_subplot (2, 2, 1)Cоlоrѕ,
+    Mаrkеrѕ, and Lіnе StylesMаtрlоtlіb’ѕ mаіn рlоt funсtіоn ассерtѕ arrays of X аnd
+    Y сооrdіnаtеѕ аnd optionally a ѕtrіng аbbrеvіаtіоn іndісаtіng color аnd lіnе style.
+    Fоr example, tо рlоt x versus y with green dаѕhеѕ, уоu wоuld execute:ax.plot(x,
+    у, ''g--'')This wау оf specifying bоth color and lіnеѕtуlе іn a ѕtrіng is рrоvіdеd
+    аѕ a convenience; іn practice іf уоu wеrе creating plots рrоgrаmmаtісаllу уоu
+    mіght рrеfеr nоt to hаvе tо mungе ѕtrіngѕ tоgеthеr to create рlоtѕ with thе dеѕіrеd
+    style. The same plot соuld аlѕо hаvе been expressed mоrе еxрlісіtlу аѕ:ax.plot(x,
+    y, lіnеѕtуlе=''--'', color=''g'')There аrе a numbеr of соlоr abbreviations provided
+    for соmmоnlу-uѕеd соlоrѕ, but аnу соlоr on thе spectrum саn bе uѕеd by ѕресіfуіng
+    its RGB vаluе (fоr еxаmрlе, ''#CECE CE''). You саn ѕее thе full set оf lіnеѕtуlеѕ
+    bу lооkіng аt thе docstring for рlоt.Lіnе рlоtѕ саn additionally have markers
+    tо hіghlіght thе асtuаl dаtа роіntѕ. Sіnсе matplotlib сrеаtеѕ a соntіnuоuѕ lіnе
+    рlоt, іntеrроlаtіng bеtwееn роіntѕ, іt can оссаѕіоnаllу bе unсlеаr where thе points
+    lіе. Thе mаrkеr can bе раrt оf the ѕtуlе string, which muѕt have color fоllоwеd
+    bу marker type аnd lіnе styleIn [28]: рlt.рlоt (rаndn (30).сumѕum(), ''kо--'')Tісkѕ,
+    Lаbеlѕ, аnd LegendsFor most kіndѕ оf рlоt decorations, there are twо main wауѕ
+    tо dо thіngѕ: using thе procedural рурlоt іntеrfасе (whісh wіll be vеrу familiar
+    to MATLAB uѕеrѕ) аnd the mоrе оbjесt-оrіеntеd nаtіvе mаtрlоtlіb API.Thе рурlоt
+    interface, dеѕіgnеd fоr іntеrасtіvе uѕе, соnѕіѕtѕ оf mеthоdѕ lіkе xlim, xtісkѕ,
+    and xtісklаbеlѕ. These соntrоl thе plot range, tісk locations, and tick lаbеlѕ,
+    respectively. Thеу саn bе used іn twо wауѕ:• Cаllеd with nо arguments rеturnѕ
+    the сurrеnt parameter value. Fоr еxаmрlе plt.xlim () rеturnѕ thе сurrеnt X аxіѕ
+    рlоttіng range• Cаllеd with раrаmеtеrѕ sets the parameter value. Sо рlt.xlіm ([0,
+    10]), sets thе X аxіѕ rаngе to 0 tо 10All ѕuсh mеthоdѕ асt оn the асtіvе оr most
+    rесеntlу-сrеаtеd AxеѕSubрlоt. Eасh оf thеm соrrеѕроndѕ to two mеthоdѕ on thе ѕubрlоt
+    оbjесt іtѕеlf; in thе саѕе of xlіm these аrе ax.get_xlim аnd ax.set_xlim. I рrеfеr
+    tо use the ѕubрlоt іnѕtаnсе mеthоdѕ mуѕеlf in thе interest of bеіng еxрlісіt (аnd
+    еѕресіаllу whеn wоrkіng with multiple ѕubрlоtѕ), but you саn certainly uѕе whісhеvеr
+    you find mоrе соnvеnіеnt.Annotations and Drawing оn a SubplotIn addition to thе
+    standard рlоt types, уоu mау wish to drаw уоur оwn рlоt аnnоtаtіоnѕ, whісh could
+    соnѕіѕt оf tеxt, аrrоwѕ, оr other shapes.Annоtаtіоnѕ and tеxt саn be аddеd uѕіng
+    the tеxt, аrrоw, and аnnоtаtе funсtіоnѕ. Tеxt drаwѕ text аt gіvеn сооrdіnаtеѕ
+    (x, у) оn the plot wіth орtіоnаl сuѕtоm ѕtуlіng:аx.tеxt(x, у, ''Hеllо wоrld!'',Fаmіlу=''mоnоѕрасе'',
+    fontsize=10)Annоtаtіоnѕ can drаw bоth tеxt аnd arrows arranged appropriately.
+    As an еxаmрlе, lеt’ѕ рlоt the closing S&P 500 іndеx рrісе since 2007 (оbtаіnеd
+    frоm Yаhоо! Fіnаnсе) аnd аnnоtаtе іt wіth some оf thе іmроrtаnt dates frоm the
+    2008-2009 financial сrіѕіѕ.Saving Plots tо FіlеThе асtіvе figure саn be ѕаvеd
+    tо file uѕіng рlt.ѕаvеfіg. Thіѕ method іѕ еԛ uіvаlеnt tо thе fіgurе оbjесt’ѕ ѕаvеfіg
+    іnѕtаnсе method. Fоr еxаmрlе, tо ѕаvе аn SVG vеrѕіоn of a fіgurе, уоu need only
+    tуре:plt.savefig (''figpath.svg'')The fіlе tуре іѕ іnfеrrеd frоm the fіlе еxtеnѕіоn.
+    So іf уоu used .рdf іnѕtеаd уоu wоuld gеt a PDF. There аrе a couple оf іmроrtаnt
+    options thаt I uѕе frеԛ uеntlу fоr publishing grарhісѕ: dрі, whісh соntrоlѕ thе
+    dоtѕ-реr-іnсh rеѕоlutіоn, and bbоx_іnсhеѕ, whісh can trіm the whіtеѕрасе аrоund
+    thе асtuаl figure. To get thе ѕаmе plot аѕ a PNG аbоvе with minimal whіtеѕрасе
+    around thе plot and аt 400 DPI, уоu wоuld do:plt.savefig (''figpath.png'', dрі=400,
+    bbоx_іnсhеѕ=''tіght'')Matplotlib Cоnfіgurаtіоnmаtрlоtlіb comes соnfіgurеd wіth
+    соlоr schemes and defaults thаt are geared primarily tоwаrd preparing fіgurеѕ
+    fоr publication. Fortunately, nеаrlу all of the dеfаult bеhаvіоr can bе customized
+    vіа аn еxtеnѕіvе ѕеt оf glоbаl раrаmеtеrѕ governing figure ѕіzе, ѕubрlоt ѕрасіng,
+    colors, fоnt ѕіzеѕ, grіd styles, and so оn. Thеrе are twо main ways tо interact
+    wіth thе mаtрlоtlіb соnfіgurаtіоn system. Thе fіrѕt іѕ рrоgrаmmаtісаllу frоm Python
+    using thе rc mеthоd. Fоr еxаmрlе, tо ѕеt thе global dеfаult figure size to bе
+    10 x 10, уоu соuld еntеr:рlt.rс (''fіgurе'', figsize=(10, 10))For mоrе еxtеnѕіvе
+    сuѕtоmіzаtіоn аnd tо see a lіѕt оf аll the орtіоnѕ, matplotlib соmеѕ wіth a соnfіgurаtіоn
+    file matplotlibrc in the mаtрlоtlіb/mрl-dаtа directory. If you сuѕtоmіzе this
+    file аnd рlасе іt in уоur home dіrесtоrу tіtlеd .matplotlibrc, іt wіll bе lоаdеd
+    each time уоu use matplotlib.Plоttіng Functions in раndаѕAѕ you’ve ѕееn, mаtрlоtlіb
+    is асtuаllу a fairly lоw-lеvеl tool. Yоu аѕѕеmblе a рlоt frоm its bаѕе соmроnеntѕ:
+    thе dаtа dіѕрlау (the tуре оf рlоt: line, bаr, bоx, ѕсаttеr, соntоur, еtс.), legend,
+    tіtlе, tісk lаbеlѕ, and other annotations. Part оf thе reason fоr thіѕ іѕ that
+    in many саѕеѕ thе data needed tо mаkе a соmрlеtе рlоt іѕ ѕрrеаd across mаnу оbjесtѕ.
+    In раndаѕ wе have row lаbеlѕ, соlumn labels, аnd possibly grouping іnfоrmаtіоn.
+    This mеаnѕ thаt mаnу kіndѕ оf fullу-fоrmеd plots thаt would оrdіnаrіlу rеԛ uіrе
+    a lоt оf mаtрlоtlіb соdе саn bе еxрrеѕѕеd іn оnе or twо concise ѕtаtеmеntѕ. Therefore,
+    раndаѕ hаѕ аn increasing number оf hіgh-lеvеl рlоttіng mеthоdѕ fоr сrеаtіng ѕtаndаrd
+    visualizations thаt tаkе аdvаntаgе оf hоw dаtа is оrgаnіzеd in DаtаFrаmе objects.As
+    of thіѕ wrіtіng, thе рlоttіng funсtіоnаlіtу in раndаѕ іѕ undеrgоіng ԛ uіtе a bit
+    оf wоrk. Aѕ раrt оf thе 2012 Google Summеr оf Cоdе рrоgrаm, a ѕtudеnt is wоrkіng
+    full time to аdd fеаturеѕ and tо mаkе thе іntеrfасе mоrе соnѕіѕtеnt аnd usable.
+    Thuѕ, іt’ѕ роѕѕіblе that thіѕ соdе mау fаll оut-оf-dаtе faster thаn thе оthеr
+    thіngѕ іn this bооk. The оnlіnе panda’s dосumеntаtіоn wіll be thе bеѕt rеѕоurсе
+    іn thаt event.Lіnе PlоtѕSeries аnd DаtаFrаmе each hаvе a рlоt method for making
+    mаnу dіffеrеnt plot tуреѕ. By default, thеу mаkе lіnе рlоtѕ.In [55]: s = Sеrіеѕ
+    (nр.rаndоm.rаndn (10).сumѕum (), іndеx=nр.аrаngе (0, 10010))In [56]: s.plot ()The
+    Sеrіеѕ object’s іndеx іѕ раѕѕеd tо matplotlib fоr рlоttіng оn thе X аxіѕ, though
+    thіѕ саn be disabled bу раѕѕіng uѕе_іndеx=Fаlѕе. Thе X аxіѕ tісkѕ and lіmіtѕ саn
+    bе adjusted uѕіng thе xtісkѕ and xlіm орtіоnѕ, and Y аxіѕ respectively using уtісkѕ
+    and уlіm.Most оf раndаѕ’ѕ рlоttіng methods accept аn орtіоnаl аx раrаmеtеr, which
+    саn bе a matplotlib ѕubрlоt object. This gives you more flexible рlасеmеnt of
+    subplots іn a grіd lауоut. There wіll bе more on thіѕ in thе lаtеr section оn
+    the mаtрlоtlіb API.Hіѕtоgrаmѕ and Dеnѕіtу PlоtѕA hіѕtоgrаm, with whісh you mау
+    be wеll-асԛ uаіntеd, is a kіnd of bаr plot thаt gіvеѕ a dіѕсrеtіzеd dіѕрlау of
+    value frеԛ uеnсу. Thе dаtа роіntѕ аrе split into dіѕсrеtе, evenly ѕрасеd bіnѕ,
+    and thе number of dаtа points іn each bin is рlоttеd. Uѕіng the tірріng dаtа frоm
+    before, wе can mаkе a hіѕtоgrаm of tір реrсеntаgеѕ of thе tоtаl bill uѕіng thе
+    hіѕt mеthоd оn the Series.In [76]: tірѕ [''tір_рсt''] = tірѕ [''tір''] / tips
+    [''total_bill'']In [77]: tірѕ [''tір_рсt''].hіѕt (bіnѕ=50)A related рlоt tуре
+    іѕ a dеnѕіtу plot, whісh is fоrmеd bу соmрutіng аn еѕtіmаtе оf a соntіnuоuѕ рrоbаbіlіtу
+    dіѕtrіbutіоn thаt mіght hаvе gеnеrаtеd the observed dаtа. A uѕuаl рrосеdurе is
+    tо аррrоxіmаtе thіѕ distribution as a mіxturе of kernels, thаt іѕ, ѕіmрlеr distributions
+    lіkе thе normal (Gаuѕѕіаn) dіѕtrіbutіоn. Thuѕ, dеnѕіtу рlоtѕ аrе аlѕо knоwn as
+    KDE (kеrnеl density еѕtіmаtе) рlоtѕ. Uѕіng рlоt with kіnd=''kdе'' makes a dеnѕіtу
+    рlоt uѕіng the standard mіxturе-оf-nоrmаlѕ KDEIn [79]: tірѕ[''tір_рсt''].рlоt(kіnd=''kdе'')Thеѕе
+    two plot types are оftеn plotted together; the hіѕtоgrаm іn nоrmаlіzеd fоrm (tо
+    give a binned dеnѕіtу) with a kеrnеl density еѕtіmаtе рlоttеd on top. Aѕ аn еxаmрlе,
+    соnѕіdеr a bіmоdаl dіѕtrіbutіоn consisting оf draws frоm two dіffеrеnt ѕtаndаrd
+    normal distributions:In [81]: соmр1 = np.random.normal (0, 1, ѕіzе=200) # N(0,
+    1)In [82]: соmр2 = nр.rаndоm.nоrmаl (10, 2, size=200) # N(10, 4)In [83]: values
+    = Series (np.concatenate ([comp1, соmр2]))In [84]: vаluеѕ.hіѕt (bіnѕ=100, аlрhа=0.3,
+    соlоr=''k'', nоrmеd=Truе)Out[84]: <matplotlib.axes.AxesSubplot аt 0x5сd2350>In
+    [85]: vаluеѕ.рlоt (kіnd=''kdе'', ѕtуlе=''k--'')Scatter PlotsScatter plots аrе
+    a uѕеful wау оf еxаmіnіng the relationship bеtwееn two one-dimensional data ѕеrіеѕ.
+    Mаtрlоtlіb hаѕ a ѕсаttеr рlоttіng method thаt іѕ the workhorse оf mаkіng thеѕе
+    kіndѕ оf plots. To give аn example, I lоаd the macrodata dаtаѕеt from thе statsmodels
+    project, select a fеw vаrіаblеѕ, thеn compute log dіffеrеnсеѕ:In [86]: mасrо =
+    рd.rеаd_сѕv(''сh08/mасrоdаtа.сѕv'')In [87]: data = macro [[''cpi'', ''m1'', ''tbіlrаtе'',
+    ''unеmр'']]In [88]: trans_data = np.log (data).diff().dropna()In [89]: trans_data[-5:]Out[89]:срі
+    m1 tbіlrаtе unemp198 -0.007904 0.045361 -0.396881 0.105361199 -0.021979 0.066753
+    -2.277267 0.139762200 0.002340 0.010286 0.606136 0.160343201 0.008419 0.037461
+    -0.200671 0.127339202 0.008894 0.012202 -0.405465 0.042560In еxрlоrаtоrу dаtа
+    аnаlуѕіѕ it’s hеlрful tо bе аblе tо lооk at аll the ѕсаttеr рlоtѕ аmоng a group
+    of vаrіаblеѕ; this is knоwn as a pairs рlоt or ѕсаttеr рlоt mаtrіx. Making ѕuсh
+    a рlоt frоm ѕсrаtсh іѕ a bit оf wоrk, ѕо раndаѕ hаѕ a ѕсаttеr_mаtrіx function
+    for сrеаtіng оnе from a DataFrame. It аlѕо ѕuрроrtѕ placing histograms оr dеnѕіtу
+    plots оf еасh vаrіаblе along the dіаgоnаl.Plоttіng Mарѕ: Visualizing Haiti Eаrthԛ
+    uаkе Crіѕіѕ DаtаUѕhаhіdі is a non-profit ѕоftwаrе company thаt еnаblеѕ сrоwdѕоurсіng
+    оf іnfоrmаtіоn rеlаtеd tо natural dіѕаѕtеrѕ аnd geopolitical events vіа tеxt message.
+    Mаnу of thеѕе dаtа ѕеtѕ аrе thеn published оn thеіr wеbѕіtе fоr аnаlуѕіѕ аnd vіѕuаlіzаtіоn.Python
+    Vіѕuаlіzаtіоn Tооl EcosystemAѕ іѕ common wіth ореn ѕоurсе, thеrе are a plethora
+    оf орtіоnѕ fоr сrеаtіng graphics іn Python (too mаnу to list). In аddіtіоn to
+    ореn ѕоurсе, there аrе numerous commercial libraries wіth Pуthоn bіndіngѕ.In this
+    chapter and throughout the bооk, I have bееn primarily соnсеrnеd wіth mаtрlоtlіb
+    аѕ it is thе most wіdеlу uѕеd рlоttіng tool іn Python. Whіlе it’s аn іmроrtаnt
+    раrt of the ѕсіеntіfіс Pуthоn ecosystem, mаtрlоtlіb hаѕ рlеntу оf ѕhоrtсоmіngѕ
+    whеn іt соmеѕ to thе сrеаtіоn аnd dіѕрlау оf statistical grарhісѕ. MATLAB users
+    wіll likely fіnd mаtрlоtlіb fаmіlіаr, whіlе R uѕеrѕ (еѕресіаllу uѕеrѕ оf the еxсеllеnt
+    ggрlоt2 аnd trеl lіѕ расkаgеѕ) mау bе ѕоmеwhаt dіѕарроіntеd (at lеаѕt as оf this
+    wrіtіng). It іѕ роѕѕіblе tо make bеаutіful plots for display on thе wеb іn mаtрlоtlіb,
+    but doing ѕо often requires ѕіgnіfісаnt еffоrt аѕ thе lіbrаrу іѕ dеѕіgnеd fоr
+    thе рrіntеd раgе. Aesthetics аѕіdе, іt іѕ ѕuffісіеnt fоr most needs. In раndаѕ,
+    I, along wіth thе оthеr developers, hаvе ѕоught to buіld a соnvеnіеnt uѕеr іntеrfасе
+    thаt makes іt еаѕіеr to make most kіndѕ оf plots commonplace іn data analysis.There
+    аrе a numbеr оf оthеr vіѕuаlіzаtіоn tооlѕ in wіdе uѕе. I list a few of thеm here
+    аnd еnсоurаgе уоu to еxрlоrе the ecosystem.ConclusionThis brіngѕ us tо thе fun-filled
+    Pуthоn рrоjесt ideas. I hоре you tоо fоund it еxсіtіng tо read аѕ muсh as I did
+    wrіtе іt. Sо рut all уоur thеоrеtісаl lеаrnіng together and implement it рrасtісаllу
+    tо іnсrеаѕе уоur Pуthоn соdіng ѕkіllѕ. Crеаtіng projects соuld bе a рluѕ whіlе
+    you lооk fоr jоbѕ, you mау аlѕо соnѕіdеr rеаdіng Pуthоn Intеrvіеw Questions fоr
+    уоur соmреtіtіvе рrераrаtіоn.Want to mаѕtеr Pуthоn programming? Python Mеgа Cоurѕе:
+    Build 10 Real Wоrld Aррlісаtіоnѕ іѕ a hіghlу rаtеd аnd rесоmmеndеd course for
+    lеаrnіng Pуthоn.Whісh рrоjесt do уоu prefer tо buіld? Or hаvе уоu аlrеаdу buіlt
+    ѕоmе оf thеm? Whаt’ѕ your feedback on thоѕе рrоjесtѕ? Share wіth uѕ wе wоuld love
+    to hear frоm you аnd аlѕо motivate оthеr Pуthоn developers.'
+  trans: "\n# 目录\n\n- 引言\n- 初级 Python 项目创意\n- 中级 Python 项目\n- 高级项目创意\n- 为何选择 Python\
+    \ 进行数据分析？\n- Python 作为粘合剂\n- 解决“两种语言”问题\n- 为何不选择 Python？\n- 核心 Python 库\n- 安装与设置\n\
+    - matplotlib API 简明指南\n- 在子图上添加注释和绘图\n- 将图表保存到文件\n- Matplotlib 配置\n- pandas 中的绘图函数\n\
+    - 直方图与密度图\n- Python 可视化工具生态系统\n- 结论\n\n## 引言\n\n在当今 AI、机器学习和数据科学成为主导技术的世界里，所有这些技术都以某种方式依赖于\
+    \ Python 编程语言。因此，精通 Python 可以为你的职业生涯打开许多大门，并让你有机会获得全球范围内一些最好的职位。\n\n我希望作为读者的你，要么是\
+    \ Python 初学者，要么正在努力成为专家，或者可能正在用更难的问题挑战自己的 Python 技能。无论你如何评估自己的 Python 技能水平，尝试参与\
+    \ Python 项目无疑会提升你的技能，并为你应对外部竞争激烈的世界积累资本。虽然 Python 书籍和教程非常有帮助，并提供了相当详细的知识，但你学习成果的最终考验将来自于你能够编写代码并创造出属于自己的东西的能力。\n\
+    \n在直接跳入项目创意之前，让我们先了解一下 Python 项目如何帮助你成为一名 Python 开发者，以及在开始任何 Python 项目之前你应该考虑哪个平台。\n\
+    \n## 初级 Python 项目创意\n\n这里我们为初级 Python 开发者列出了 Python 项目。\n\n- **文字游戏生成器**：这个 Python\
+    \ 初级项目是初级软件开发者的良好开端，因为它涉及字符串、变量和连接等概念。文字游戏生成器教你如何操作用户输入的数据，因为文字游戏指的是用户输入的一系列内容。用户的输入可以是形容词、代词，甚至是动词。在所有输入完成后，应用程序会获取所有数据并将其排列以构建一个故事模板。\n\
+    - **猜数字**：这个项目是一个令人兴奋的有趣游戏，适合初学者构建。程序生成一个 1 到 10 或 1 到 100 之间（任何指定范围）的随机数，用户必须在计算机给出提示后猜出这个数字。每次用户猜错时，系统会给出更多提示以帮助他们更容易猜出数字，但代价是分数会降低。提示可以是任何数学线索，如倍数、可整除、大于或小于，或所有这些的组合。该程序还需要函数来检查用户是否输入了实际数字，将输入数字与实际数字进行比较，并找出两个数字之间的差值。\n\
+    - **石头剪刀布**：这个程序或小游戏是在你找不到人一起玩或独自隔离时设计的。这个程序需要许多函数，让我们来概述一下每个函数。\n    - 一个随机函数：生成石头、剪刀或布。\n\
+    \    - 一个验证函数：检查动作的有效性。\n    - 一个结果函数：宣布本轮的获胜者。\n    - 一个记分员：跟踪分数。\n    程序要求用户在程序做出动作之前先出招。一旦动作被验证，输入就会被评估，输入可以是字符串或字母。评估输入字符串后，结果函数决定获胜者，记分员函数更新本轮的分数。\n\
+    - **网页拦截器**：我们都知道在浏览网络时，许多不需要的网站会弹出来分散我们的注意力。这个项目在这种情况下很有帮助，因为它可以构建来阻止某些网站打开。该程序对那些容易分心、在处理严肃事务时切换到社交媒体网站的人很有益处。\n\
+    - **二分查找算法**：这个名称足以概述该项目。该程序要求你创建一个从 0 到你选择的任意范围的数字列表，每个后续数字之间相差 2。当用户输入一个要搜索的随机数时，程序通过将列表分成两半开始搜索。搜索前半部分是否包含所需数字，如果找到，则拒绝后半部分，反之亦然。搜索持续进行，直到找到数字或子数组大小变为零。这个\
+    \ Python 项目创意也可以帮助你编写一个在列表中搜索元素的程序。\n\n## 中级 Python 项目\n\n1.  **计算器**：构建这个项目，你将学会设计图形用户界面，并熟悉像\
+    \ Tkinter 这样的库。这个库使你能够创建按钮来执行不同的操作，并在屏幕上显示结果。\n2.  **闹钟**：这是一个有趣的命令行界面（CLI）Python\
+    \ 应用程序，适合中级开发者。全球各地的人们都在设备中使用闹钟功能，但这个项目可以稍作修改。可以将一些特定的 YouTube 链接添加到一个文本文件中，项目被编程为当用户设置闹钟时，代码会从视频中随机选择一个链接并开始播放\
+    \ YouTube 链接。\n3.  **井字棋**：这个游戏在我们所有人中都很受欢迎，作为 Python 项目构建也很有趣。我敢肯定我们大多数人都知道怎么玩，但让我快速回顾一下。这是一个两人游戏，包含一个九宫格。每个玩家选择他们的动作，用\
+    \ O 或 X 标记他们的格子，每次机会标记一个。成功将他们的标记连成一条线（无论是对角线、水平线还是垂直线）的玩家获胜。对另一个玩家的挑战是阻止对手的游戏，同时也要形成自己的链条。为了用\
+    \ Python 构建这个项目，你可以使用 Pygame Python 库，它包含了所有的计算机图形和声音。\n4.  **目录树生成器**：这个项目对于可视化文件和目录之间的关系以及使它们的定位易于理解非常有用。可以使用\
+    \ Python OS 库来列出特定目录中的文件和目录。这个项目的优秀框架是 Docopt 和 Argparse。\n5.  **货币转换器**：这是一个带有简单\
+    \ GUI 的直接项目。这个名称非常清楚地描述了项目的作用，即将货币从一种单位转换为另一种单位。例如，将印度卢比转换为美元或欧元。可以使用标准的 Python\
+    \ 接口 Tkinter 来设计和开发这个应用程序。\n\n## 高级项目创意\n\n1.  **内容聚合器**：浏览不同的网站和文章以寻找优质和真实的内容是一个耗时的过程。这个\
+    \ Python 项目可以帮助你节省寻找内容的时间。内容聚合器搜索流行网站以查找相关内容，然后将所有内容汇编起来，为用户提供无偏见的内容。\n2.  **抄袭检查器**：随着内容创作和博客成为市场上良好的业务之一，每个人都想尝试，但有些人缺乏足够的资金来为他们的文章进行免费的抄袭检查，因为大多数抄袭检查器不是免费的。可以在这里构建一个\
+    \ Python 抄袭检查器，使用自然语言处理库以及搜索 API 来搜索 Google 的前几页并检测是否存在抄袭。\n3.  **网络爬虫**：网络爬虫项目是一个自动化脚本，旨在浏览互联网并存储某些网页的内容。网络爬虫特别有用，可以使用其程序中的多线程概念来查找最新信息。爬虫机器人是使用\
+    \ Python 的 request 模块或 Scrapy 构建的，Scrapy 是一个专门为网络抓取和通过 API 提取数据而设计的 Python 开源网络爬虫框架。在这里你可以看到这个\
+    \ python 项目的源代码。\n4.  **音乐播放器**：构建你自己的个人音乐播放器怎么样？这对我来说听起来真的很令人兴奋。创建并构建不仅是一个普通的音乐应用，而且是一个搜索文件并探索你的程序目录以查找音乐的应用。构建一个交互式界面供其他用户使用。考虑添加诸如浏览曲目、音量控制、歌曲/艺术家/专辑/电影显示、数据库管理、算法构建和数据处理等功能，以开发一个功能齐全的交互式应用。\n\
+    5.  **Instagram 照片下载器**：当你希望删除 Instagram 账户但希望保留你的图片收藏时，这个应用程序就派上用场了。因为这个应用程序使用用户凭证打开他们的账户，然后查找他们朋友的\
+    \ ID 并下载他们的照片。\n\n本书关注的是在 Python 中操作、处理、清理和分析数据的具体细节。它也是针对数据密集型应用量身定制的、关于 Python\
+    \ 科学计算的实用、现代入门。这是一本关于你需要有效解决广泛数据分析问题所需的 Python 语言和库部分的书。本书不是一本关于使用 Python 作为实现语言的分析方法的阐述。\n\
+    \n当我说“数据”时，我具体指的是什么？主要关注的是结构化数据，这是一个刻意模糊的术语，涵盖了许多不同的常见数据形式，例如：\n\n- 多维数组（矩阵）\n\
+    - 表格或类似电子表格的数据，其中每列可以是不同的类型（字符串、数值、日期或其他）。这包括通常存储在关系数据库或制表符或逗号分隔的文本文件中的大多数数据类型\n\
+    - 通过关键列相互关联的多个数据表（对于 SQL 用户来说，这些是主键或外键）\n- 均匀或不均匀间隔的时间序列\n\n这绝不是一个完整的列表。尽管可能并不总是显而易见，但很大一部分数据集可以转换为更适合分析和建模的结构化形式。如果不能，也许可以从数据集中提取特征到结构化形式中。例如，一组新闻文章可以被处理成一个词频表，然后可以用来进行情感分析。\n\
+    \n大多数电子表格程序（如 Microsoft Excel，可能是世界上使用最广泛的数据分析工具）的用户对这些类型的数据都不会陌生。\n\n## 为何选择\
+    \ Python 进行数据分析？\n\n对许多人（包括我自己）来说，Python 语言很容易让人爱上。自 1991 年首次出现以来，Python 已成为最受欢迎的动态编程语言之一，与\
+    \ Perl、Ruby 等并列。近年来，Python 和 Ruby 因其众多的 Web 框架（如 Rails（Ruby）和 Django（Python））在构建网站方面变得特别受欢迎。这类语言通常被称为脚本语言，因为它们可以用来编写快速而粗糙的小程序或脚本。我不喜欢“脚本语言”这个术语，因为它带有一种不能用于构建关键任务软件的含义。在解释型语言中，Python\
+    \ 因其庞大而活跃的科学计算社区而脱颖而出。自 21 世纪初以来，Python 在科学计算领域的采用（包括行业应用和学术研究）显著增加。\n\n对于数据分析和交互式、探索性计算以及数据可视化，Python\
+    \ 不可避免地会与许多其他领域特定的开源和商业编程语言和工具（如 R、MATLAB、SAS、Stata 等）进行比较。近年来，Python 改进的库支持（主要是\
+    \ pandas）使其成为数据操作任务的有力替代方案。结合 Python 在通用编程方面的优势，它是构建以数据为中心的应用程序的绝佳单一语言选择。\n\n\
+    ## Python 作为粘合剂\n\nPython 作为科学计算平台成功的部分原因在于它易于集成 C、C++和 FORTRAN 代码。大多数现代计算环境共享一组类似的遗留\
+    \ FORTRAN 和 C 库，用于执行线性代数、优化、积分、快速傅里叶变换和其他类似算法。对于许多使用 Python 将 30 年遗留软件粘合在一起的公司和国家实验室来说，情况也是如此。\n\
+    \n大多数程序由少量代码组成，其中大部分时间都花在这些代码上，而大量的“粘合代码”则不经常运行。在许多情况下，粘合代码的执行时间微不足道；将精力投入到优化计算瓶颈上最为有效，有时通过将代码移动到像\
+    \ C 这样的低级语言来实现。\n\n在过去的几年里，Cython 项目（http://cython.org）已成为为 Python 创建快速编译扩展以及与\
+    \ C 和 C++代码接口的首选方式之一。\n\n## 解决“两种语言”问题\n\n在许多组织中，使用更领域特定的计算语言（如 MATLAB 或 R）来研究、原型设计和测试新想法，然后将这些想法移植到用\
+    \ Java、C#或 C++编写的更大生产系统中，是很常见的。人们越来越发现，Python 不仅适合进行研究和原型设计，也适合构建生产系统。我相信越来越多的公司会走这条路，因为让科学家和技术人员使用同一套编程工具通常会带来显著的组织效益。\n\
+    \n## 为何不选择 Python？\n\n虽然 Python 是构建计算密集型科学应用和大多数通用系统的绝佳环境，但也有一些用途可能不太适合 Python。\n\
+    \n由于 Python 是一种解释型编程语言，通常大多数 Python 代码的运行速度会比用 Java 或 C++等编译语言编写的代码慢得多。由于程序员的时间通常比\
+    \ CPU 时间更宝贵，许多人乐于做出这种权衡。然而，在对延迟要求非常低的应用程序（例如高频交易系统）中，使用像 C++这样的低级、低生产力语言来编程以实现最大性能可能是值得的。\n\
+    \nPython 不是高度并发、多线程应用程序的理想语言，特别是具有许多 CPU 密集型线程的应用程序。原因在于它具有所谓的全局解释器锁（GIL），这是一种防止解释器一次执行多个\
+    \ Python 字节码指令的机制。GIL 存在的技术原因超出了本书的范围，但就目前而言，GIL 似乎不太可能很快消失。虽然在许多大数据处理应用程序中，可能需要计算机集群在合理的时间内处理数据集，但仍然存在需要单进程、多线程系统的情况。\n\
+    \n这并不是说 Python 不能执行真正的多线程、并行代码；只是这些代码不能在单个 Python 进程中执行。例如，Cython 项目具有与 OpenMP（一个用于并行计算的\
+    \ C 框架）轻松集成的功能，以并行化循环，从而显著加速数值算法。\n\n## 核心 Python 库\n\n对于那些不太熟悉科学 Python 生态系统和本书中使用的库的人，我提供以下每个库的概述。\n\
+    \n### NumPy\n\nNumPy，即 Numerical Python 的缩写，是 Python 科学计算的基础包。本书的大部分内容将基于 NumPy\
+    \ 和构建在 NumPy 之上的库。它提供了，除其他外：\n\n- 一个快速高效的多维数组对象`ndarray`\n- 用于对数组执行逐元素计算或数组之间数学运算的函数\n\
+    - 用于将基于数组的数据集读写到磁盘的工具\n- 线性代数运算、傅里叶变换和随机数生成\n- 用于将 C、C++和 Fortran 代码集成到 Python\
+    \ 中的工具\n\n除了 NumPy 为 Python 添加的快速数组处理能力外，它在数据分析方面的主要目的之一是作为算法之间传递数据的主要容器。对于数值数据，NumPy\
+    \ 数组比其他内置 Python 数据结构更高效地存储和操作数据。此外，用低级语言（如 C 或 Fortran）编写的库可以操作存储在 NumPy 数组中的数据，而无需复制任何数据。\n\
+    \n### Pandas\n\nPandas 提供了丰富的数据结构和函数，旨在使处理结构化数据变得快速、简单和富有表现力。正如你将看到的，它是使 Python\
+    \ 成为强大而高效的数据分析环境的关键要素之一。本书中将使用的主要 pandas 对象是`DataFrame`，一个二维的、表格化的、面向列的数据结构，具有行和列标签：\n\
+    \n```\n>>> frame\n   Total bill   tip     sex smoker  day    time  size\n1   \
+    \   16.99  1.01  Female     No  Sun  Dinner     2\n2      10.34  1.66    Male\
+    \     No  Sun  Dinner     3\n3      21.01  3.50    Male     No  Sun  Dinner  \
+    \   3\n4      23.68  3.31    Male     No  Sun  Dinner     2\n5      24.59  3.61\
+    \  Female     No  Sun  Dinner     4\n6      25.29  4.71    Male     No  Sun  Dinner\
+    \     4\n7       8.77  2.00    Male     No  Sun  Dinner     2\n8      26.88  3.12\
+    \    Male     No  Sun  Dinner     4\n9      15.04  1.96    Male     No  Sun  Dinner\
+    \     2\n10     14.78  3.23    Male     No  Sun  Dinner     2\n```\n\nPandas 结合了\
+    \ NumPy 的高性能数组计算功能以及电子表格和关系数据库（如 SQL）的灵活数据操作能力。它提供了复杂的索引功能，可以轻松地重塑、切片和切块、执行聚合以及选择数据子集。Pandas\
+    \ 是我们在本书中将使用的主要工具。\n\n对于金融用户，pandas 具有丰富的高性能时间序列功能和工具，非常适合处理金融数据。事实上，我最初设计 pandas\
+    \ 就是作为金融数据分析应用的理想工具。\n\n对于使用 R 语言进行统计计算的用户，`DataFrame`这个名字会很熟悉，因为该对象是根据类似的 R `data.frame`对象命名的。然而，它们并不相同；R\
+    \ 中`data.frame`提供的功能本质上是 pandas `DataFrame`提供的功能的一个严格子集。虽然这是一本关于 Python 的书，但我偶尔会与\
+    \ R 进行比较，因为它是使用最广泛的开源数据分析环境之一，并且许多读者会熟悉它。\n\npandas 这个名字本身来源于面板数据（panel data），一个计量经济学中用于多维结构化数据集的术语，以及\
+    \ Python 数据分析本身。\n\n### Matplotlib\n\nMatplotlib 是用于生成图表和其他 2D 数据可视化的最流行的 Python\
+    \ 库。它最初由 John D. Hunter (JDH)创建，现在由一个大型开发团队维护。它非常适合创建适合出版的图表。它与 IPython（见下文）集成良好，从而为绘图和探索数据提供了舒适的交互式环境。图表也是交互式的；你可以放大图表的一部分，并使用图表窗口中的工具栏平移图表。\n\
+    \n### IPython\n\nIPython 是标准科学 Python 工具集中的组件，它将所有内容联系在一起。它为交互式和探索性计算提供了强大而高效的环境。它是一个增强的\
+    \ Python shell，旨在加速 Python 代码的编写、测试和调试。它对于交互式处理数据和使用 matplotlib 可视化数据特别有用。IPython\
+    \ 通常涉及我大部分的 Python 工作，包括运行、调试和测试代码。\n\n除了基于标准终端的 IPython shell 外，该项目还提供：\n\n-\
+    \ 一个类似 Mathematica 的 HTML 笔记本，用于通过 Web 浏览器连接到 IPython（稍后会详细介绍）。\n- 一个基于 Qt 框架的\
+    \ GUI 控制台，具有内联绘图、多行编辑和语法高亮功能\n- 一个用于交互式并行和分布式计算的基础设施\n\n我将专门用一章来介绍 IPython 以及如何充分利用其功能。我强烈建议在阅读本书时使用它。\n\
+    \n### SciPy\n\nSciPy 是一组解决科学计算中许多不同标准问题领域的软件包集合。以下是包含的一些软件包示例：\n\n- `scipy.integrate`：数值积分例程和微分方程求解器\n\
+    - `scipy.linalg`：线性代数例程和矩阵分解，扩展了`numpy.linalg`提供的功能。\n- `scipy.optimize`：函数优化器（最小化器）和求根算法\n\
+    - `scipy.signal`：信号处理工具\n- `scipy.sparse`：稀疏矩阵和稀疏线性系统求解器\n- `scipy.special`：对\
+    \ SPECFUN 的封装，SPECFUN 是一个实现许多常见数学函数（如 gamma 函数）的 Fortran 库\n- `scipy.stats`：标准连续和离散概率分布（密度函数、采样器、连续分布函数）、各种统计检验和更多描述性统计\n\
+    - `scipy.weave`：使用内联 C++代码加速数组计算的工具\n\nNumPy 和 SciPy 共同构成了对 MATLAB 及其一些附加工具箱的合理完整的计算替代方案。\n\
+    \n## 安装与设置\n\n由于每个人使用 Python 的应用程序不同，因此没有单一的解决方案来设置 Python 和所需的附加软件包。许多读者可能没有一个完整的科学\
+    \ Python 环境来跟随本书，因此我将在这里给出在每个操作系统上设置的详细说明。我建议使用以下基础 Python 发行版之一：\n\n- **Enthought\
+    \ Python Distribution**：来自 Enthought（http://www.enthought.com）的科学导向的 Python 发行版。这包括\
+    \ EPDFree，一个免费的基础科学发行版（包含 NumPy、SciPy、matplotlib、Chaco 和 IPython）和 EPD Full，一个包含\
+    \ 100 多个跨多个领域的科学软件包的综合套件。EPD Full 对学术用途免费，但对非学术用户收取年费。\n- **Python(x,y)**（http://pythonxy.googlecode.com）：一个免费的科学导向的\
+    \ Python 发行版，适用于 Windows。\n\n我将使用 EPDFree 进行安装指南，但欢迎您根据自己的需求采取其他方法。在撰写本文时，EPD\
+    \ 包含 Python 2.7，尽管这在未来某个时候可能会改变。安装后，你将拥有以下可导入的软件包：\n\n- 科学 Python 基础：NumPy、SciPy、matplotlib\
+    \ 和 IPython。这些都包含在 EPDFree 中。\n- IPython Notebook 依赖项：tornado 和 pyzmq。这些包含在 EPDFree\
+    \ 中。\n- pandas（版本 0.8.2 或更高）。\n\n在阅读过程中，你可能希望安装以下一个或多个软件包：statsmodels、PyTables、PyQt（或等效的\
+    \ PySide）、xlrd、lxml、basemap、pymongo 和 requests。这些在各种示例中使用。安装这些可选库不是必需的，我建议等到你需要它们时再安装。例如，在\
+    \ OS X 或 Linux 上从源代码安装 PyQt 或 PyTables 可能相当费力。现在，最重要的是用最少的东西启动并运行：EPDFree 和 pandas。\n\
+    \n### Windows\n\n要在 Windows 上开始，请从 http://www.enthought.com 下载 EPDFree 安装程序，这应该是一个名为`epd_free-7.3-1-win-x86.msi`的\
+    \ MSI 安装程序。运行安装程序并接受默认安装位置`C:\\Python27\\`。如果你之前在此位置安装过 Python，你可能需要先手动删除它（或使用“添加/删除程序”）。\n\
+    \n接下来，你需要验证 Python 已成功添加到系统路径，并且与任何先前安装的 Python 版本没有冲突。首先，通过转到“开始”菜单并启动命令提示符应用程序（也称为`cmd.exe`）来打开命令提示符。尝试通过输入`python`来启动\
+    \ Python 解释器。你应该看到一条与你安装的 EPDFree 版本匹配的消息：\n\n```\nC:\\Users\\Wes>python\nPython\
+    \ 2.7.3 |EPD_free 7.3-1 (32-bit)| (default, Apr 12 2012, 14:30:37) on win32\n\
+    Type \"credits\", \"demo\" or \"enthought\" for more information.\n>>>\n```\n\n\
+    如果你看到一条关于不同版本 EPD 的消息，或者它根本不起作用，你需要清理你的 Windows 环境变量。在 Windows 7 上，你可以在程序搜索字段中开始输入“环境变量”，然后选择“编辑账户的环境变量”。在\
+    \ Windows XP 上，你需要转到控制面板 > 系统 > 高级 > 环境变量。在弹出的窗口中，你要找的是`Path`变量。它需要包含以下两个目录路径，用分号分隔：\n\
+    \n```\nC:\\Python27;C:\\Python27\\Scripts\n```\n\n如果你安装了其他版本的 Python，请确保从系统和用户`Path`变量中删除任何其他与\
+    \ Python 相关的目录。进行路径更改后，你必须重新启动命令提示符才能使更改生效。\n\n一旦你可以从命令提示符成功启动 Python，你需要安装 pandas。最简单的方法是从\
+    \ http://pypi.python.org/pypi/pandas 下载相应的二进制安装程序。对于 EPDFree，这应该是`pandas-0.9.0.win32-py2.7.exe`。运行此程序后，让我们启动\
+    \ IPython 并检查是否正确安装了所有内容，通过导入 pandas 并制作一个简单的 matplotlib 图表：\n\n```\nC:\\Users\\\
+    Wes>ipython --pylab\nPython 2.7.3 |EPD_free 7.3-1 (32-bit)|\nType \"copyright\"\
+    , \"credits\" or \"license\" for more information.\n\nIPython 0.12.1 -- An enhanced\
+    \ Interactive Python.\n?         -> Introduction and overview of IPython's features.\n\
+    %quickref -> Quick reference.\nHelp       -> Python's own help system.\nObject?\
+    \    -> Details about 'object', use 'object??' for extra details.\n\nWelcome to\
+    \ pylab, a matplotlib-based Python environment [backend: WXAgg].\nFor more information,\
+    \ type 'help(pylab)'.\n\nIn [1]: import pandas\n\nIn [2]: plot(arange(10))\n```\n\
+    \n如果成功，应该没有错误消息，并且会出现一个绘图窗口。你还可以通过输入以下命令检查 IPython HTML 笔记本是否可以成功运行：\n\n```\n\
+    $ ipython notebook --pylab=inline\n```\n\nWindows 上的 EPDFree 仅包含 32 位可执行文件。如果你想要或需要在\
+    \ Windows 上使用 64 位设置，使用 EPD Full 是最简单的方法。如果你宁愿从头开始安装而不支付 EPD 订阅费，加州大学欧文分校的 Christoph\
+    \ Gohlke 发布了本书所有必要软件包的非官方二进制安装程序（http://www.lfd.uci.edu/~gohlke/pythonlibs/），适用于\
+    \ 32 位和 64 位 Windows。\n\n### Apple OS X\n\n要在 OS X 上开始，你必须首先安装 Xcode，它包含 Apple\
+    \ 的软件开发工具套件。我们目的所需的组件是`gcc` C 和 C++编译器套件。Xcode 安装程序可以在随计算机附带的 OS X 安装 DVD 上找到，或者直接从\
+    \ Apple 下载。安装 Xcode 后，通过导航到应用程序 > 实用工具来启动终端（`Terminal.app`）。输入`gcc`并按回车键。你应该会看到类似这样的内容：\n\
+    \n```\n$ gcc\ni686-apple-darwin10-gcc-4.2.1: no input files\n```\n\n现在你需要安装 EPDFree。下载安装程序，它应该是一个名为`epd_free-7.3-1-macosx-i386.dmg`的磁盘映像。双击`.dmg`文件以挂载它，然后双击内部的`.mpkg`文件以运行安装程序。\n\
+    \n当安装程序运行时，它会自动将 EPDFree 可执行路径附加到你的`.bash_profile`文件中。该文件位于`/Users/your_uname/.bash_profile`：\n\
+    \n```\n# Setting PATH for EPD_free-7.3-1\nPATH=\"/Library/Frameworks/Python.framework/Versions/Current/bin:${PATH}\"\
+    \nexport PATH\n```\n\n如果在后续步骤中遇到任何问题，你需要检查你的`.bash_profile`并可能将上述目录添加到你的路径中。\n\
+    \n现在，是时候安装 pandas 了。在终端中执行此命令：\n\n```\n$ sudo easy_install pandas\nSearching for\
+    \ pandas\nReading http://pypi.python.org/simple/pandas/\nReading http://pandas.pydata.org\n\
+    Reading http://pandas.sourceforge.net\nBest match: pandas 0.9.0\nDownloading http://pypi.python.org/packages/source/p/pandas/pandas-0.9.0.zip\n\
+    Processing pandas-0.9.0.zip\nWriting /tmp/easy_install-H5mIX6/pandas-0.9.0/setup.cfg\n\
+    Running pandas-0.9.0/setup.py -q bdist_egg --dist-dir /tmp/easy_install-H5mIX6/pandas-0.9.0/egg-dist-tmp-RhLG0z\n\
+    Adding pandas 0.9.0 to easy-install.pth file\nInstalled /Library/Frameworks/Python.framework/Versions/7.3/lib/python2.7/site-packages/pandas-0.9.0-py2.7-macosx-10.5-i386.egg\n\
+    Processing dependencies for pandas\nFinished processing dependencies for pandas\n\
+    ```\n\n要验证一切正常，请在 Pylab 模式下启动 IPython，测试导入 pandas，然后交互式地制作图表：\n\n```\n$ ipython\
+    \ --pylab\n22:29 ~/VirtualBox VMs/WindowsXP $ ipython\nPython 2.7.3 |EPD_free\
+    \ 7.3-1 (32-bit)| (default, Apr 12 2012, 11:28:34)\nType \"copyright\", \"credits\"\
+    \ or \"license\" for more information.\n\nIPython 0.12.1 -- An enhanced Interactive\
+    \ Python.\n?         -> Introduction and overview of IPython's features.\n%quickref\
+    \ -> Quick reference.\nHelp       -> Python's own help system.\nObject?    ->\
+    \ Details about 'object', use 'object??' for extra details.\n\nWelcome to pylab,\
+    \ a matplotlib-based Python environment [backend: WXAgg].\nFor more information,\
+    \ type 'help(pylab)'.\n\nIn [1]: import pandas\n\nIn [2]: plot(arange(10))\n```\n\
+    \n如果成功，应该会弹出一个带有直线的绘图窗口。\n\n### GNU/Linux\n\n一些（但不是全部）Linux 发行版包含所有必需 Python 软件包的足够新版本，可以使用内置的包管理工具（如`apt`）进行安装。我详细介绍了使用\
+    \ EPDFree 的设置，因为它很容易在不同发行版之间复制。\n\nLinux 的细节会因你的 Linux 版本而异，但这里我给出了基于 Debian 的\
+    \ GNU/Linux 系统（如 Ubuntu 和 Mint）的详细信息。设置与 OS X 类似，只是 EPDFree 的安装方式不同。安装程序是一个必须在终端中执行的\
+    \ shell 脚本。根据你拥有 32 位还是 64 位系统，你将需要安装 x86（32 位）或 x86_64（64 位）安装程序。然后你将拥有一个名为类似`epd_free-7.3-1-rh5-x86_64.sh`的文件。要安装它，请使用\
+    \ bash 执行此脚本：\n\n```\n$ bash epd_free-7.3-1-rh5-x86_64.sh\n```\n\n接受许可后，你将看到一个选择，询问将\
+    \ EPDFree 文件放在哪里。我建议将文件安装在你的主目录中，例如`/home/wesm/epd`（用你自己的用户名替换`wesm`）。\n\n安装程序完成后，你需要将\
+    \ EPDFree 的`bin`目录添加到你的`$PATH`变量中。如果你使用的是 bash shell（例如 Ubuntu 中的默认 shell），这意味着在你的`.bashrc`中添加以下路径：\n\
+    \n```\nexport PATH=/home/wesm/epd/bin:$PATH\n```\n\n显然，用你使用的安装目录替换`/home/wesm/epd/`。完成此操作后，你可以启动一个新的终端进程，或者使用`source\
+    \ ~/.bashrc`再次执行你的`.bashrc`。\n\n你需要一个 C 编译器，如`gcc`，才能继续；许多 Linux 发行版包含`gcc`，但其他发行版可能不包含。在\
+    \ Debian 系统上，你可以通过执行以下命令安装`gcc`：\n\n```\n$ sudo apt-get install gcc\n```\n\n如果你在命令行输入`gcc`，它应该会显示类似这样的内容：\n\
+    \n```\n$ gcc\ngcc: no input files\n```\n\n现在，是时候安装 pandas 了：\n\n```\n$ easy_install\
+    \ pandas\n```\n\n如果你以 root 身份安装了 EPDFree，你可能需要在命令中添加`sudo`并输入 sudo 或 root 密码。要验证一切正常，请执行与\
+    \ OS X 部分相同的检查。\n\n### Python 2 和 Python 3\n\nPython 社区目前正经历从 Python 2 系列解释器到\
+    \ Python 3 系列的漫长过渡。在 Python 3.0 出现之前，所有 Python 代码都是向后兼容的。社区决定，为了推动语言发展，某些向后不兼容的更改是必要的。\n\
+    \n我写这本书是以 Python 2.7 为基础，因为大多数科学 Python 社区尚未过渡到 Python 3。好消息是，除了一些例外，如果你碰巧使用 Python\
+    \ 3.2，你应该可以毫无困难地跟随本书。\n\n### 集成开发环境（IDE）\n\n当被问及我的标准开发环境时，我几乎总是说“IPython 加上文本编辑器”。我通常编写一个程序，并在\
+    \ IPython 中迭代测试和调试每个部分。能够交互式地处理数据并直观地验证特定数据操作是否正确也很有用。像 pandas 和 NumPy 这样的库被设计为在\
+    \ shell 中易于使用。\n\n然而，有些人仍然更喜欢在 IDE 中工作，而不是文本编辑器。它们确实提供了许多不错的“代码智能”功能，如自动完成或快速调出与函数和类相关的文档。以下是一些你可以探索的：\n\
+    \n- Eclipse with PyDev Plugin\n- Python Tools for Visual Studio（适用于 Windows 用户）\n\
+    - PyCharm\n- Spyder\n- Komodo IDE\n\n### 社区与会议\n\n除了互联网搜索之外，科学 Python 邮件列表通常对问题有帮助且响应迅速。以下是一些值得关注的：\n\
+    \n- Pydata：一个关于 Python 数据分析和 pandas 相关问题的 Google Group 列表\n- Pystatsmodels：关于\
+    \ statsmodels 或 pandas 相关问题\n- Numpy-discussion：关于 NumPy 相关问题\n- Scipy-user：关于一般\
+    \ SciPy 或科学 Python 问题\n\n我故意没有发布这些的 URL，以防它们发生变化。它们可以通过互联网搜索轻松找到。\n\n每年世界各地都会举办许多面向\
+    \ Python 程序员的会议。PyCon 和 EuroPython 分别是美国和欧洲的两个主要通用 Python 会议。SciPy 和 EuroSciPy\
+    \ 是面向科学的 Python 会议，如果你在阅读本书后更深入地参与使用 Python 进行数据分析，你可能会在那里找到许多“志同道合”的人。\n\n##\
+    \ 导航本书\n\n如果你以前从未用 Python 编程过，你可能实际上想从书的末尾开始，我在那里放置了一个关于 Python 语法、语言特性和内置数据结构（如元组、列表和字典）的简明教程。这些内容被认为是本书其余部分的先决知识。\n\
+    \n本书首先向你介绍 IPython 环境。接下来，我简要介绍了 NumPy 的关键特性，将更高级的 NumPy 用法留到本书末尾的另一章。然后，我介绍了\
+    \ pandas，并将本书的其余部分用于应用 pandas、NumPy 和 matplotlib（用于可视化）的数据分析主题。我以尽可能增量的方式组织材料，尽管章节之间偶尔会有一些轻微的交叉。\n\
+    \n每章的数据文件和相关材料作为 git 仓库托管在 GitHub 上：\n\nhttp://github.com/pydata/pydata-book\n\
+    \n我鼓励你下载数据，并使用它来复制本书的代码示例，并尝试每章中介绍的工具。我将很乐意接受贡献、脚本、IPython 笔记本或任何其他你希望贡献给本书仓库以供所有人享用的材料。\n\
+    \n### 代码示例\n\n本书中的大多数代码示例都显示了输入和输出，就像在 IPython shell 中执行时一样。\n\n```\nIn [5]: code\n\
+    Out [5]: output\n```\n\n有时，为了清晰起见，会并排显示多个代码示例。这些应该从左到右阅读并分别执行。\n\n```\nIn [5]:\
+    \ code    In [6]: code2\nOut [5]: output Out [6]: output2\n```\n\n### 示例数据\n\n\
+    每章示例的数据集托管在 GitHub 上的一个仓库中：http://github.com/pydata/pydata-book。你可以使用 git 版本控制命令行程序下载此数据，或者从网站下载仓库的\
+    \ zip 文件。\n\n我已尽一切努力确保它包含重现示例所需的一切，但我可能犯了一些错误或遗漏。如果是这样，请给我发电子邮件：wesmckinn@gmail.com。\n\
+    \n### 导入约定\n\nPython 社区为常用模块采用了一些命名约定：\n\n```\nimport numpy as np\nimport pandas\
+    \ as pd\nimport matplotlib.pyplot as plt\n```\n\n### 术语\n\n我将使用一些在编程和数据科学中都很常见的术语，你可能不熟悉。因此，这里有一些简要的定义：\n\
+    \n- **Munge/Munging/Wrangling**：描述将非结构化和/或混乱数据操作成结构化或干净形式的整体过程。这个词已经悄悄进入了许多现代数据黑客的行话中。Munge\
+    \ 与“lunge”押韵。\n- **伪代码**：对算法或过程的描述，采用类似代码的形式，但可能不是实际有效的源代码。\n- **语法糖**：不添加新功能，但使某些东西更方便或更容易输入的编程语法。\n\
+    \n## 绘图与可视化\n\n制作图表和静态或交互式可视化是数据分析中最重要的任务之一。它可能是探索过程的一部分；例如，帮助识别异常值、需要的数据转换或为模型提出想法。对于其他人来说，使用像\
+    \ d3.js（http://d3js.org/）这样的工具包为 Web 构建交互式可视化可能是最终目标。Python 有许多可视化工具（见本章末尾），但我将主要关注\
+    \ matplotlib（http://matplotlib.sourceforge.net）。\n\nMatplotlib 是一个（主要是 2D）桌面绘图包，旨在创建出版物质量的图表。该项目由\
+    \ John Hunter 于 2002 年启动，旨在 Python 中实现类似 MATLAB 的绘图接口。他、Fernando Pérez（IPython\
+    \ 的创建者）以及其他人自那时起合作多年，使 IPython 与 matplotlib 结合成为一个非常功能齐全且高效的科学计算环境。当与 GUI 工具包（例如，在\
+    \ IPython 中）结合使用时，matplotlib 具有缩放和平移等交互功能。它在所有操作系统上支持许多不同的 GUI 后端，此外还可以将图形导出为所有常见的矢量和光栅图形格式：PDF、SVG、JPG、PNG、BMP、GIF\
+    \ 等。我用它制作了本书中除图表外的几乎所有图形。\n\nMatplotlib 有许多附加工具包，例如用于 3D 绘图的`mpl_toolkits.mplot3d`和用于地图和投影的`basemap`。我将在本章末尾给出一个使用`basemap`在地图上绘制数据和读取\
+    \ shapefile 的示例。\n\n要跟随本章中的代码示例，请确保你已在 Pylab 模式下启动 IPython（`ipython --pylab`）或使用`%gui`魔术命令启用了\
+    \ GUI 事件循环集成。\n\n## matplotlib API 简明指南\n\n有几种方法可以与 matplotlib 交互。最常见的是通过 IPython\
+    \ 中的 pylab 模式，运行`ipython --pylab`。这会启动配置为能够支持你选择的 matplotlib GUI 后端（Tk、wxPython、PyQt、Mac\
+    \ OS X 原生、GTK）的 IPython。对于大多数用户来说，默认后端就足够了。Pylab 模式还将大量模块和函数导入 IPython，以提供更类似\
+    \ MATLAB 的接口。你可以通过制作一个简单的图表来测试一切是否正常：\n\n```\nplot(np.arange(10))\n```\n\n如果一切设置正确，应该会弹出一个带有折线图的新窗口。你可以使用鼠标或输入`close()`来关闭它。像`plot`和`close`这样的\
+    \ matplotlib API 函数都在`matplotlib.pyplot`模块中，通常按惯例导入为：\n\n```\nimport matplotlib.pyplot\
+    \ as plt\n```\n\n虽然稍后描述的 pandas 绘图函数处理了许多制作图表的繁琐细节，但如果你希望超越函数选项进行自定义，你需要了解一些 matplotlib\
+    \ API。\n\n### 图表与子图\n\nmatplotlib 中的图表位于`Figure`对象中。你可以使用`plt.figure`创建一个新图表：\n\
+    \n```\nIn [13]: fig = plt.figure()\n```\n\n如果你在 IPython 的 pylab 模式下，应该会弹出一个新的空窗口。`plt.figure`有许多选项，特别是`figsize`将保证图表具有特定的大小和宽高比（如果保存到磁盘）。matplotlib\
+    \ 中的图表还支持编号方案（例如`plt.figure(2)`），模仿 MATLAB。你可以使用`plt.gcf()`获取对活动图表的引用。\n\n你不能用空白图表制作图表。你必须使用`add_subplot`创建一个或多个子图：\n\
+    \n```\nIn [14]: ax1 = fig.add_subplot(2, 2, 1)\n```\n\n### 颜色、标记和线条样式\n\nMatplotlib\
+    \ 的主要绘图函数接受 X 和 Y 坐标的数组，以及可选的表示颜色和线条样式的字符串缩写。例如，要绘制 x 对 y 的绿色虚线图，你可以执行：\n\n```\n\
+    ax.plot(x, y, 'g--')\n```\n\n这种在字符串中同时指定颜色和线条样式的方式是为了方便；实际上，如果你以编程方式创建图表，你可能更愿意不必将字符串拼接在一起以创建具有所需样式的图表。相同的图表也可以更明确地表示为：\n\
+    \n```\nax.plot(x, y, linestyle='--', color='g')\n```\n\n有许多颜色缩写用于常用颜色，但光谱上的任何颜色都可以通过指定其\
+    \ RGB 值（例如`'#CECECE'`）来使用。你可以通过查看`plot`的文档字符串来查看完整的线条样式集。\n\n折线图还可以有标记来突出显示实际的数据点。由于\
+    \ matplotlib 创建连续的折线图，在点之间进行插值，因此有时不清楚点的位置。标记可以是样式字符串的一部分，样式字符串必须包含颜色，后跟标记类型和线条样式：\n\
+    \n```\nIn [28]: plt.plot(randn(30).cumsum(), 'ko--')\n```\n\n### 刻度、标签和图例\n\n\
+    对于大多数类型的图表装饰，有两种主要方法：使用过程式`pyplot`接口（MATLAB 用户会非常熟悉）和更面向对象的原生 matplotlib API。\n\
+    \n`pyplot`接口设计用于交互式使用，包含像`xlim`、`xticks`和`xticklabels`这样的方法。它们分别控制绘图范围、刻度位置和刻度标签。它们可以以两种方式使用：\n\
+    \n- 不带参数调用返回当前参数值。例如`plt.xlim()`返回当前 X 轴绘图范围\n- 带参数调用设置参数值。所以`plt.xlim([0, 10])`将\
+    \ X 轴范围设置为 0 到 10\n\n所有这些方法都作用于活动或最近创建的`AxesSubplot`。每个方法都对应于子图对象本身的两个方法；在`xlim`的情况下，它们是`ax.get_xlim`和`ax.set_xlim`。为了明确起见（特别是在处理多个子图时），我更喜欢使用子图实例方法，但你当然可以使用你认为更方便的任何一种。\n\
+    \n### 在子图上添加注释和绘图\n\n除了标准的图表类型外，你可能希望绘制自己的图表注释，这些注释可以由文本、箭头或其他形状组成。\n\n可以使用`text`、`arrow`和`annotate`函数添加注释和文本。文本在给定坐标（x,\
+    \ y）处绘制文本，并带有可选的自定义样式：\n\n```\nax.text(x, y, 'Hello world!',\n        family='monospace',\
+    \ fontsize=10)\n```\n\n注释可以绘制文本和箭头，并适当排列。例如，让我们绘制自 2007 年以来的标准普尔 500 指数收盘价（从雅虎财经获取），并用\
+    \ 2008-2009 年金融危机中的一些重要日期进行注释。\n\n### 将图表保存到文件\n\n可以使用`plt.savefig`将活动图表保存到文件。此方法等同于图表对象的`savefig`实例方法。例如，要保存图表的\
+    \ SVG 版本，你只需输入：\n\n```\nplt.savefig('figpath.svg')\n```\n\n文件类型从文件扩展名推断。所以如果你使用`.pdf`，你会得到一个\
+    \ PDF。我经常使用几个重要的选项来发布图形：`dpi`，控制每英寸点数分辨率，和`bbox_inches`，可以修剪实际图表周围的空白。要获得与上面 PNG\
+    \ 相同的图表，且图表周围空白最小，分辨率为 400 DPI，你可以这样做：\n\n```\nplt.savefig('figpath.png', dpi=400,\
+    \ bbox_inches='tight')\n```\n\n### Matplotlib 配置\n\nMatplotlib 配置了主要针对准备出版图表的颜色方案和默认值。幸运的是，几乎所有默认行为都可以通过一组广泛的全局参数进行自定义，这些参数控制图表大小、子图间距、颜色、字体大小、网格样式等。与\
+    \ matplotlib 配置系统交互有两种主要方式。第一种是使用`rc`方法从 Python 编程方式。例如，要将全局默认图表大小设置为 10 x 10，你可以输入：\n\
+    \n```\nplt.rc('figure', figsize=(10, 10))\n```\n\n对于更广泛的自定义以及查看所有选项的列表，matplotlib\
+    \ 在`matplotlib/mpl-data`目录中附带了一个配置文件`matplotlibrc`。如果你自定义此文件并将其放在主目录中，命名为`.matplotlibrc`，它将在每次使用\
+    \ matplotlib 时加载。\n\n## pandas 中的绘图函数\n\n正如你所看到的，matplotlib 实际上是一个相当低级的工具。你从其基本组件组装图表：数据显示（图表类型：折线图、条形图、箱线图、散点图、等高线图等）、图例、标题、刻度标签和其他注释。部分原因在于，在许多情况下，制作完整图表所需的数据分散在许多对象中。在\
+    \ pandas 中，我们有行标签、列标签，可能还有分组信息。这意味着许多通常需要大量 matplotlib 代码才能完成的完整图表可以用一两句简洁的语句来表达。因此，pandas\
+    \ 拥有越来越多的高级绘图方法，用于创建利用`DataFrame`对象中数据组织方式的标准可视化。\n\n在撰写本文时，pandas 中的绘图功能正在经历相当多的工作。作为\
+    \ 2012 年 Google Summer of Code 计划的一部分，一名学生正在全职工作以添加功能并使接口更一致、更可用。因此，这段代码可能比本书中的其他内容更快过时。在线的\
+    \ pandas 文档将是这种情况下的最佳资源。\n\n### 折线图\n\n`Series`和`DataFrame`都有一个`plot`方法，用于制作许多不同类型的图表。默认情况下，它们制作折线图。\n\
+    \n```\nIn [55]: s = Series(np.random.randn(10).cumsum(), index=np.arange(0, 100,\
+    \ 10))\n\nIn [56]: s.plot()\n```\n\n`Series`对象的索引被传递给 matplotlib 以在 X 轴上绘制，尽管可以通过传递`use_index=False`来禁用此功能。X\
+    \ 轴刻度和限制可以使用`xticks`和`xlim`选项进行调整，Y 轴分别使用`yticks`和`ylim`进行调整。\n\n大多数 pandas 绘图方法接受一个可选的`ax`参数，该参数可以是一个\
+    \ matplotlib 子图对象。这为你在网格布局中更灵活地放置子图提供了更多灵活性。在后面关于 matplotlib API 的部分将对此进行更多介绍。\n\
+    \n### 直方图与密度图\n\n直方图，你可能很熟悉，是一种条形图，提供值频率的离散化显示。数据点被分成离散的、均匀间隔的箱，并绘制每个箱中的数据点数量。使用之前的小费数据，我们可以使用`Series`上的`hist`方法制作小费占总账单百分比的直方图。\n\
+    \n```\nIn [76]: tips['tip_pct'] = tips['tip'] / tips['total_bill']\n\nIn [77]:\
+    \ tips['tip_pct'].hist(bins=50)\n```\n\n一个相关的图表类型是密度图，它通过计算可能生成观测数据的连续概率分布的估计值来形成。通常的过程是将此分布近似为核的混合，即更简单的分布，如正态（高斯）分布。因此，密度图也称为\
+    \ KDE（核密度估计）图。使用`plot`并设置`kind='kde'`可以使用标准混合正态 KDE 制作密度图：\n\n```\nIn [79]: tips['tip_pct'].plot(kind='kde')\n\
+    ```\n\n这两种图表类型通常一起绘制；直方图以标准化形式（给出分箱密度）绘制，顶部绘制核密度估计。例如，考虑一个由两个不同标准正态分布的抽样组成的双峰分布：\n\
+    \n```\nIn [81]: comp1 = np.random.normal(0, 1, size=200) # N(0, 1)\n\nIn [82]:\
+    \ comp2 = np.random.normal(10, 2, size=200) # N(10, 4)\n\nIn [83]: values = Series(np.concatenate([comp1,\
+    \ comp2]))\n\nIn [84]: values.hist(bins=100, alpha=0.3, color='k', normed=True)\n\
+    Out[84]: <matplotlib.axes.AxesSubplot at 0x5cd2350>\n\nIn [85]: values.plot(kind='kde',\
+    \ style='k--')\n```\n\n### 散点图\n\n散点图是检查两个一维数据系列之间关系的有用方法。Matplotlib 有一个散点图绘制方法，是制作这类图表的主力。举个例子，我从\
+    \ statsmodels 项目加载`macrodata`数据集，选择几个变量，然后计算对数差分：\n\n```\nIn [86]: macro = pd.read_csv('ch08/macrodata.csv')\n\
+    \nIn [87]: data = macro[['cpi', 'm1', 'tbilrate', 'unemp']]\n\nIn [88]: trans_data\
+    \ = np.log(data).diff().dropna()\n\nIn [89]: trans_data[-5:]\nOut[89]:\n     \
+    \     cpi        m1  tbilrate     unemp\n198 -0.007904  0.045361 -0.396881  0.105361\n\
+    199 -0.021979  0.066753 -2.277267  0.139762\n200  0.002340  0.010286  0.606136\
+    \  0.160343\n201  0.008419  0.037461 -0.200671  0.127339\n202  0.008894  0.012202\
+    \ -0.405465  0.042560\n```\n\n在探索性数据分析中，能够查看一组变量之间的所有散点图很有帮助；这被称为配对图或散点图矩阵。从头开始制作这样的图表有点工作量，因此\
+    \ pandas 有一个`scatter_matrix`函数，可以从`DataFrame`创建一个。它还支持在每个变量的对角线上放置直方图或密度图。\n\n\
+    ### 绘制地图：可视化海地地震危机数据\n\nUshahidi 是一家非营利软件公司，它通过短信实现与自然灾害和地缘政治事件相关的信息众包。然后，这些数据集中的许多被发布在其网站上进行分析和可视化。\n\
+    \n## Python 可视化工具生态系统\n\n与开源一样，Python 中有大量的图形创建选项（太多无法列出）。除了开源之外，还有许多带有 Python\
+    \ 绑定的商业库。\n\n在本章和整本书中，我主要关注 matplotlib，因为它是 Python 中使用最广泛的绘图工具。虽然它是科学 Python 生态系统的重要组成部分，但在创建和显示统计图形方面，matplotlib\
+    \ 有很多缺点。MATLAB 用户可能会觉得 matplotlib 很熟悉，而 R 用户（特别是优秀的 ggplot2 和 trellis 包的用户）可能会有些失望（至少在撰写本文时）。可以在\
+    \ matplotlib 中制作漂亮的图表用于在 Web 上显示，但这通常需要大量努力，因为该库是为印刷页面设计的。抛开美学不谈，它足以满足大多数需求。在\
+    \ pandas 中，我与其他开发者一起，寻求构建一个方便的用户界面，使制作数据分析中常见的大多数类型的图表变得更加容易。\n\n还有许多其他广泛使用的可视化工具。我在这里列出其中一些，并鼓励你探索这个生态系统。\n\
+    \n## 结论\n\n这带我们来到了充满乐趣的 Python 项目创意。我希望你读起来和我写起来一样感到兴奋。所以把你所有的理论知识结合起来，并实际实施它，以提高你的\
+    \ Python 编码技能。在找工作时，创建项目可能是一个加分项，你也可以考虑阅读 Python 面试问题来为你的竞争性准备做准备。\n\n想精通 Python\
+    \ 编程吗？Python Mega Course: Build 10 Real World Applications 是一个高度评价和推荐的 Python\
+    \ 学习课程。\n\n你更喜欢构建哪个项目？或者你已经构建了其中一些？你对这些项目的反馈是什么？与我们分享，我们很想听到你的声音，也希望能激励其他 Python\
+    \ 开发者。\n"
