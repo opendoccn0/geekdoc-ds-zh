@@ -1,0 +1,2677 @@
+groups:
+- md: "## INFORMATION GATHERING WITH PYTHON\n\nEXPLORE HOW TO PERFORM DNS ENUMERATION,\
+    \ GEOLOCATING IP ADDRESSES, PORT SCANNING AND MORE WITH PYTHON.\n\n![](img/d89b71af8e0203e42caafc5fced6524e_0_0.png)\n\
+    \n## About the Author\n\nI'm a self-taught Python programmer that likes to build\
+    \ automation scripts and ethical hacking tools as I'm enthused in cyber security,\
+    \ web scraping, and anything that involves data.\nMy real name is Abdeladim Fadheli,\
+    \ known online as [Abdou Rockikz](https://github.com/AbdouRockikz). Abdou is the\
+    \ short version of Abdeladim, and Rockikz is my pseudonym; you can call me Abdou!\n\
+    I've been programming for more than six years, I learned Python, and I guess I'm\
+    \ stuck here forever. I made this eBook for sharing knowledge that I know about\
+    \ the synergy of Python and information security.\nIf you have any inquiries,\
+    \ don't hesitate to [contact me here](https://100daysofcode.withgoogle.com/).\n\
+    \n## Preface\n\nWelcome to the fascinating world of cybersecurity, a realm that\
+    \ thrives on the constant interplay of defense and offense, of encryption and\
+    \ decryption, of locking and unlocking. This mini book is part of our Ethical\
+    \ Hacking with Python series that is an exploration of a lot of the techniques\
+    \ involved in penetration testing.\nThe purpose of this book is not to promote\
+    \ malicious hacking, but rather to delve into the world of ethical hacking and\
+    \ cybersecurity. The skills and techniques shared here aim to arm you, the reader,\
+    \ with the knowledge and understanding required to test and strengthen the security\
+    \ of your systems, or to embark on a career in cybersecurity.\nEach section in\
+    \ this book has been designed to be both informative and practical, offering you\
+    \ clear, step-by-step instructions on how to perform various information gathering\
+    \ techniques.\n\nThank you for joining me on this journey. I hope you find this\
+    \ book informative, engaging, and most importantly, inspiring as you delve into\
+    \ the world of cybersecurity.\nWelcome to the journey. Let's start gathering information\
+    \ about our target!\n\n## Notices and Disclaimers\n\nThe author is not responsible\
+    \ for any injury and/or damage to persons or properties caused by the tools or\
+    \ ideas discussed in this book. I instruct you to try the tools of this book on\
+    \ a testing file, machine or network. Do not use any script on any target until\
+    \ you have permission.\nThe information contained in this book is intended to\
+    \ promote responsible and ethical use. It is crucial to emphasize that the purpose\
+    \ of this book is to equip readers with the knowledge necessary to identify, understand,\
+    \ and defend against these threats, not to create or distribute harmful software.\
+    \ Misusing the knowledge presented in this book to create or propagate malware\
+    \ is illegal and unethical. Readers are strongly discouraged from engaging in\
+    \ any such activities, which can have severe legal and financial consequences.\n\
+    \n## Introduction\n\nInformation gathering is the process of gathering information\
+    \ from a target system. It is the first step in any penetration testing or security\
+    \ assessment. In this chapter, we will cover the following topics:\n**Extracting\
+    \ Domain Name Information** : We will use the WHOIS database and DNS enumeration\
+    \ to extract domain name information. We will also have a chance to build a subdomain\
+    \ enumeration tool using the requests library in Python.\n**Extracting IP Address\
+    \ Geolocation** : we will be using the IPinfo service to get geolocation from\
+    \ IP addresses.\n**Port Scanning and Enumeration** : First, we will build a simple\
+    \ port scanner, then dive into a threaded (i.e., faster) port scanner using the\
+    \ sockets library. After that, we will use Python's Nmap tool to enumerate open\
+    \ ports on a target system.\n\n## Extracting Domain Name Info\n\nA domain name\
+    \ is a string identifying a network domain. It represents an IP resource, such\
+    \ as a server hosting a website or just a computer accessing the Internet. In\
+    \ simple terms, what we know as the domain name is your website address that people\
+    \ type in the browser URL to visit.\n\nTo be able to get information about a specific\
+    \ domain, then you have to use WHOIS. WHOIS is a query and response protocol often\
+    \ used for querying databases that store registered domain names. It keeps and\
+    \ delivers the content in a human-readable format.\n\nSince every domain is registered\
+    \ in this database, we can simply query this database for information. We can\
+    \ use the python-whois library to do that in Python, which significantly simplifies\
+    \ this. To install it, open up the terminal or the cmd and type the following\
+    \ (you must have Python 3 installed and added to the PATH):\n\n```\n$ pip install\
+    \ python-whois requests\n```\n\nWe will also use requests to scan for subdomains\
+    \ later.\n\n## Validating a Domain Name\n\nBefore extracting domain name info,\
+    \ we have to know whether that domain exists. The below function handles that\
+    \ nicely:\n\n```\n# domain_validator.py\nimport whois  # pip install python-whois\n\
+    \ndef is_registered(domain_name):\n    \"\"\"A function that returns a boolean\
+    \ indicating\n    whether a `domain_name` is registered\"\"\"\n    try:\n    \
+    \    w = whois.whois(domain_name)\n    except Exception:\n        return False\n\
+    \    else:\n        return bool(w.domain_name)\n```\n\nWe're using `try`, `except`,\
+    \ and `else` blocks to verify a domain name. The `whois()` function from the `whois`\
+    \ module accepts the domain name as the first argument and returns the WHOIS information\
+    \ as a `whois.parser.WhoisCom` object if it succeeds and raises a `whois.parser.PywhoisError`\
+    \ error if the domain name does not exist.\n\nTherefore, we simply catch the exception\
+    \ using the general Python `Exception` class and return `False` in that case.\
+    \ Otherwise, if the domain exists, we wrap the domain name with the `bool()` function\
+    \ that evaluates to `True` whenever the object contains something, such as a non-empty\
+    \ list, like in our case.\n\nLet's try to run our function on an existing domain,\
+    \ such as google.com, and rerun it on a fake one:\n\n```\nif __name__ == \"__main__\"\
+    :\n    print(is_registered(\"google.com\"))\n    print(is_registered(\"something-that-do-not-exist.com\"\
+    ))\n```\n\nSave the file and name it `domain_validator.py` and run it:\n\n```\n\
+    $ python domain_validator.py\n```\n\nOutput:\n\n```\nTrue\nFalse\n```\n\nAs expected!\
+    \ Now we will use this function in the upcoming sections to only extract registered\
+    \ domains' information.\n\n## Extracting Domain WHOIS Info\n\nOpen up a new Python\
+    \ file in the same directory as the previous domain_validator.py script, call\
+    \ it something like domain_whois.py, and put the following code:\n\n```\nimport\
+    \ whois\nfrom domain_validator import is_registered\n\ndomain_name = \"google.com\"\
+    \nif is_registered(domain_name):\n    whois_info = whois.whois(domain_name)\n\
+    \    # print the registrar\n    print(\"Domain registrar:\", whois_info.registrar)\n\
+    \    # print the WHOIS server\n    print(\"WHOIS server:\", whois_info.whois_server)\n\
+    \    # get the creation time\n    print(\"Domain creation date:\", whois_info.creation_date)\n\
+    \    # get expiration date\n    print(\"Expiration date:\", whois_info.expiration_date)\n\
+    \    # print all other info\n    print(whois_info)\n```\n\nIf the domain name\
+    \ is registered, then we go ahead and print the most helpful information about\
+    \ this domain name, including the registrar (the company that manages the reservation\
+    \ of domain names, such as GoDaddy, NameCheap, etc.), the WHOIS server, and the\
+    \ domain creation and expiration dates. We also print out all the extracted info.\n\
+    \nEven though I highly suggest you run the code by yourself, I will share my output\
+    \ here as well:\n\n```\nDomain registrar: MarkMonitor, Inc.\nWHOIS server: whois.markmonitor.com\n\
+    Domain creation date: [datetime.datetime(1997, 9, 15, 4, 0), datetime.datetime(1997,\
+    \ 9, 15, 7, 0)]\nExpiration date: [datetime.datetime(2028, 9, 14, 4, 0), datetime.datetime(2028,\
+    \ 9, 13, 7, 0)]\n```\n\nWhen printing the `whois_info` object, you'll find a lot\
+    \ of information we didn't manually extract, such as the `name_servers`, `emails`,\
+    \ `country`, and more.\n\n## DNS Enumeration\n\nDNS Enumeration is the process\
+    \ of collecting information about a specific domain's DNS configuration. It is\
+    \ one of the most common reconnaissance techniques that can be useful for many\
+    \ purposes, such as identifying the nameservers, learning about the email services\
+    \ being used in a particular domain, and many more.\nWe will be using the `dnspython`\
+    \ library in Python to help us perform DNS queries and parse the responses conveniently.\
+    \ Let's install it:\n\n```\n$ pip install dnspython\n```\n\nOnce the library is\
+    \ installed, open up a new Python file `dns_enumeration.py`, and add the following:\n\
+    \n```\nimport dns.resolver\n\n# Set the target domain and record type\ntarget_domain\
+    \ = \"thepythoncode.com\"\nrecord_types = [\"A\", \"AAAA\", \"CNAME\", \"MX\"\
+    , \"NS\", \"SOA\", \"TXT\"]\n\n# Create a DNS resolver\nresolver = dns.resolver.Resolver()\n\
+    for record_type in record_types:\n```"
+  mdcn: "\n## 使用Python进行信息收集\n\n探索如何使用Python执行DNS枚举、IP地址地理定位、端口扫描等操作。\n\n![](img/d89b71af8e0203e42caafc5fced6524e_0_0.png)\n\
+    \n## 关于作者\n\n我是一名自学成才的Python程序员，热衷于构建自动化脚本和道德黑客工具，因为我对网络安全、网络爬虫以及任何涉及数据的事物都充满热情。\n\
+    我的真名是阿卜杜拉迪姆·法德赫利（Abdeladim Fadheli），在网络上以[Abdou Rockikz](https://github.com/AbdouRockikz)的身份为人所知。Abdou是Abdeladim的简称，Rockikz是我的化名；你可以叫我Abdou！\n\
+    我编程已经超过六年了，学习了Python，我想我这辈子都离不开它了。我制作这本电子书是为了分享我所知道的关于Python与信息安全协同工作的知识。\n如果你有任何疑问，请随时[在此联系我](https://100daysofcode.withgoogle.com/)。\n\
+    \n## 前言\n\n欢迎来到迷人的网络安全世界，这是一个防御与攻击、加密与解密、锁定与解锁不断相互作用的领域。这本迷你书是我们《使用Python进行道德黑客》系列的一部分，该系列深入探讨了渗透测试中涉及的许多技术。\n\
+    本书的目的不是宣扬恶意黑客行为，而是深入探讨道德黑客和网络安全的世界。这里分享的技能和技术旨在为你——读者——提供必要的知识和理解，以测试和加强系统的安全性，或投身于网络安全职业。\n\
+    本书的每个部分都经过精心设计，既提供信息又注重实践，为你提供关于如何执行各种信息收集技术的清晰、分步说明。\n\n感谢你与我一同踏上这段旅程。我希望你在深入网络安全世界时，能发现这本书内容丰富、引人入胜，最重要的是，能给你带来启发。\n\
+    欢迎踏上这段旅程。让我们开始收集关于目标的信息吧！\n\n## 声明与免责\n\n本书的作者对本书中讨论的工具或想法造成的任何人身伤害和/或财产损失概不负责。我建议你在测试文件、机器或网络上尝试本书的工具。未经许可，请勿在任何目标上使用任何脚本。\n\
+    本书包含的信息旨在促进负责任和合乎道德的使用。必须强调的是，本书的目的是让读者掌握识别、理解和防御这些威胁所需的知识，而不是创建或分发有害软件。滥用本书中介绍的知识来创建或传播恶意软件是非法且不道德的。强烈建议读者不要参与任何此类活动，否则可能面临严重的法律和财务后果。\n\
+    \n## 简介\n\n信息收集是从目标系统收集信息的过程。这是任何渗透测试或安全评估的第一步。在本章中，我们将涵盖以下主题：\n**提取域名信息**：我们将使用WHOIS数据库和DNS枚举来提取域名信息。我们还将有机会使用Python中的`requests`库构建一个子域名枚举工具。\n\
+    **提取IP地址地理位置**：我们将使用IPinfo服务从IP地址获取地理位置信息。\n**端口扫描与枚举**：首先，我们将构建一个简单的端口扫描器，然后使用`sockets`库深入探讨一个多线程（即更快）的端口扫描器。之后，我们将使用Python的Nmap工具来枚举目标系统上的开放端口。\n\
+    \n## 提取域名信息\n\n域名是标识网络域的字符串。它代表一个IP资源，例如托管网站的服务器或只是访问互联网的计算机。简单地说，我们熟知的域名就是人们在浏览器URL中输入以访问的网站地址。\n\
+    \n要获取关于特定域名的信息，你必须使用WHOIS。WHOIS是一种查询和响应协议，常用于查询存储已注册域名的数据库。它以人类可读的格式保存和提供内容。\n\
+    \n由于每个域名都注册在这个数据库中，我们可以简单地查询此数据库以获取信息。我们可以使用Python中的`python-whois`库来完成此操作，这大大简化了过程。要安装它，请打开终端或命令提示符并输入以下内容（你必须已安装Python\
+    \ 3并将其添加到PATH中）：\n\n```\n$ pip install python-whois requests\n```\n\n稍后我们还将使用`requests`来扫描子域名。\n\
+    \n## 验证域名\n\n在提取域名信息之前，我们必须知道该域名是否存在。以下函数可以很好地处理这个问题：\n\n```\n# domain_validator.py\n\
+    import whois  # pip install python-whois\n\ndef is_registered(domain_name):\n\
+    \    \"\"\"A function that returns a boolean indicating\n    whether a `domain_name`\
+    \ is registered\"\"\"\n    try:\n        w = whois.whois(domain_name)\n    except\
+    \ Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    ```\n\n我们使用`try`、`except`和`else`块来验证域名。`whois`模块中的`whois()`函数接受域名作为第一个参数，如果成功，它返回WHOIS信息作为一个`whois.parser.WhoisCom`对象；如果域名不存在，则抛出`whois.parser.PywhoisError`错误。\n\
+    \n因此，我们只需使用通用的Python `Exception`类捕获异常，并在这种情况下返回`False`。否则，如果域名存在，我们使用`bool()`函数包装域名，只要对象包含内容（例如非空列表，如我们的例子），该函数就会评估为`True`。\n\
+    \n让我们尝试在现有域名（如google.com）上运行我们的函数，并在虚假域名上重新运行：\n\n```\nif __name__ == \"__main__\"\
+    :\n    print(is_registered(\"google.com\"))\n    print(is_registered(\"something-that-do-not-exist.com\"\
+    ))\n```\n\n保存文件并命名为`domain_validator.py`，然后运行：\n\n```\n$ python domain_validator.py\n\
+    ```\n\n输出：\n\n```\nTrue\nFalse\n```\n\n正如预期的那样！现在我们将在接下来的部分中使用此函数，仅提取已注册域名的信息。\n\
+    \n## 提取域名WHOIS信息\n\n在与之前的domain_validator.py脚本相同的目录中打开一个新的Python文件，将其命名为类似`domain_whois.py`的名称，并放入以下代码：\n\
+    \n```\nimport whois\nfrom domain_validator import is_registered\n\ndomain_name\
+    \ = \"google.com\"\nif is_registered(domain_name):\n    whois_info = whois.whois(domain_name)\n\
+    \    # print the registrar\n    print(\"Domain registrar:\", whois_info.registrar)\n\
+    \    # print the WHOIS server\n    print(\"WHOIS server:\", whois_info.whois_server)\n\
+    \    # get the creation time\n    print(\"Domain creation date:\", whois_info.creation_date)\n\
+    \    # get expiration date\n    print(\"Expiration date:\", whois_info.expiration_date)\n\
+    \    # print all other info\n    print(whois_info)\n```\n\n如果域名已注册，那么我们继续打印有关此域名的最有用信息，包括注册商（管理域名预订的公司，如GoDaddy、NameCheap等）、WHOIS服务器以及域名的创建和到期日期。我们还打印出所有提取的信息。\n\
+    \n尽管我强烈建议你亲自运行代码，但我也会在这里分享我的输出：\n\n```\nDomain registrar: MarkMonitor, Inc.\n\
+    WHOIS server: whois.markmonitor.com\nDomain creation date: [datetime.datetime(1997,\
+    \ 9, 15, 4, 0), datetime.datetime(1997, 9, 15, 7, 0)]\nExpiration date: [datetime.datetime(2028,\
+    \ 9, 14, 4, 0), datetime.datetime(2028, 9, 13, 7, 0)]\n```\n\n打印`whois_info`对象时，你会发现许多我们没有手动提取的信息，例如`name_servers`、`emails`、`country`等。\n\
+    \n## DNS枚举\n\nDNS枚举是收集有关特定域名DNS配置信息的过程。它是最常见的侦察技术之一，可用于多种目的，例如识别名称服务器、了解特定域名中使用的电子邮件服务等等。\n\
+    我们将使用Python中的`dnspython`库来帮助我们方便地执行DNS查询和解析响应。让我们安装它：\n\n```\n$ pip install dnspython\n\
+    ```\n\n一旦库安装完毕，打开一个新的Python文件`dns_enumeration.py`，并添加以下内容：\n\n```\nimport dns.resolver\n\
+    \n# Set the target domain and record type\ntarget_domain = \"thepythoncode.com\"\
+    \nrecord_types = [\"A\", \"AAAA\", \"CNAME\", \"MX\", \"NS\", \"SOA\", \"TXT\"\
+    ]\n\n# Create a DNS resolver\nresolver = dns.resolver.Resolver()\nfor record_type\
+    \ in record_types:\n```\n"
+  merge: -1
+  raw:
+  - '[PAGE 0]
+
+
+    # INFORMATION GATHERING WITH PYTHON
+
+
+    EXPLORE HOW TO PERFORM DNS ENUMERATION, GEOLOCATING IP ADDRESSES, PORT SCANNING
+    AND MORE WITH PYTHON.
+
+
+    ![](img/d89b71af8e0203e42caafc5fced6524e_0_0.png)'
+  - '[PAGE 1]
+
+
+    # About the Author
+
+
+    I''m a self-taught Python programmer that likes to build automation scripts and
+    ethical hacking tools as I''m enthused in cyber security, web scraping, and anything
+    that involves data.
+
+    My real name is Abdeladim Fadheli, known online as [Abdou Rockikz](https://github.com/AbdouRockikz).
+    Abdou is the short version of Abdeladim, and Rockikz is my pseudonym; you can
+    call me Abdou!
+
+    I''ve been programming for more than six years, I learned Python, and I guess
+    I''m stuck here forever. I made this eBook for sharing knowledge that I know about
+    the synergy of Python and information security.
+
+    If you have any inquiries, don''t hesitate to [contact me here](https://100daysofcode.withgoogle.com/).
+
+
+    # Preface
+
+
+    Welcome to the fascinating world of cybersecurity, a realm that thrives on the
+    constant interplay of defense and offense, of encryption and decryption, of locking
+    and unlocking. This mini book is part of our Ethical Hacking with Python series
+    that is an exploration of a lot of the techniques involved in penetration testing.
+
+    The purpose of this book is not to promote malicious hacking, but rather to delve
+    into the world of ethical hacking and cybersecurity. The skills and techniques
+    shared here aim to arm you, the reader, with the knowledge and understanding required
+    to test and strengthen the security of your systems, or to embark on a career
+    in cybersecurity.
+
+    Each section in this book has been designed to be both informative and practical,
+    offering you clear, step-by-step instructions on how to perform various information
+    gathering techniques.'
+  - '[PAGE 2]
+
+
+    Thank you for joining me on this journey. I hope you find this book informative,
+    engaging, and most importantly, inspiring as you delve into the world of cybersecurity.
+
+    Welcome to the journey. Let''s start gathering information about our target!
+
+
+    # Notices and Disclaimers
+
+
+    The author is not responsible for any injury and/or damage to persons or properties
+    caused by the tools or ideas discussed in this book. I instruct you to try the
+    tools of this book on a testing file, machine or network. Do not use any script
+    on any target until you have permission.
+
+    The information contained in this book is intended to promote responsible and
+    ethical use. It is crucial to emphasize that the purpose of this book is to equip
+    readers with the knowledge necessary to identify, understand, and defend against
+    these threats, not to create or distribute harmful software. Misusing the knowledge
+    presented in this book to create or propagate malware is illegal and unethical.
+    Readers are strongly discouraged from engaging in any such activities, which can
+    have severe legal and financial consequences.
+
+
+    # Introduction
+
+
+    Information gathering is the process of gathering information from a target system.
+    It is the first step in any penetration testing or security assessment. In this
+    chapter, we will cover the following topics:
+
+    **Extracting Domain Name Information** : We will use the WHOIS database and DNS
+    enumeration to extract domain'
+  - '[PAGE 3]
+
+
+    name information. We will also have a chance to build a subdomain enumeration
+    tool using the requests library in Python.
+
+    **Extracting IP Address Geolocation** : we will be using the IPinfo service to
+    get geolocation from IP addresses.
+
+    **Port Scanning and Enumeration** : First, we will build a simple port scanner,
+    then dive into a threaded (i.e., faster) port scanner using the sockets library.
+    After that, we will use Python''s Nmap tool to enumerate open ports on a target
+    system.
+
+
+    # Extracting Domain Name Info
+
+
+    A domain name is a string identifying a network domain. It represents an IP resource,
+    such as a server hosting a website or just a computer accessing the Internet.
+    In simple terms, what we know as the domain name is your website address that
+    people type in the browser URL to visit.
+
+
+    To be able to get information about a specific domain, then you have to use WHOIS.
+    WHOIS is a query and response protocol often used for querying databases that
+    store registered domain names. It keeps and delivers the content in a human-readable
+    format.
+
+
+    Since every domain is registered in this database, we can simply query this database
+    for information. We can use the python-whois library to do that in Python, which
+    significantly simplifies this. To install it, open up the terminal or the cmd
+    and type the following (you must have Python 3 installed and added to the PATH):
+
+
+    ```
+
+    $ pip install python-whois requests
+
+    ```
+
+
+    We will also use requests to scan for subdomains later.'
+  - "[PAGE 4]\n\n# # Validating a Domain Name\n\nBefore extracting domain name info,\
+    \ we have to know whether that domain exists. The below function handles that\
+    \ nicely:\n\n```\n# domain_validator.py\nimport whois  # pip install python-whois\n\
+    \ndef is_registered(domain_name):\n    \"\"\"A function that returns a boolean\
+    \ indicating\n    whether a `domain_name` is registered\"\"\"\n    try:\n    \
+    \    w = whois.whois(domain_name)\n    except Exception:\n        return False\n\
+    \    else:\n        return bool(w.domain_name)\n```\n\nWe’re using `try`, `except`,\
+    \ and `else` blocks to verify a domain name. The `whois()` function from the `whois`\
+    \ module accepts the domain name as the first argument and returns the WHOIS information\
+    \ as a `whois.parser.WhoisCom` object if it succeeds and raises a `whois.parser.PywhoisError`\
+    \ error if the domain name does not exist.\n\nTherefore, we simply catch the exception\
+    \ using the general Python `Exception` class and return `False` in that case.\
+    \ Otherwise, if the domain exists, we wrap the domain name with the `bool()` function\
+    \ that evaluates to `True` whenever the object contains something, such as a non-empty\
+    \ list, like in our case.\n\nLet’s try to run our function on an existing domain,\
+    \ such as google.com, and rerun it on a fake one:\n\n```\nif __name__ == \"__main__\"\
+    :\n    print(is_registered(\"google.com\"))\n    print(is_registered(\"something-that-do-not-exist.com\"\
+    ))\n```\n\nSave the file and name it `domain_validator.py` and run it:"
+  - "[PAGE 5]\n\n```\n$ python domain_validator.py\n```\n\nOutput:\n\n```\nTrue\n\
+    False\n```\n\nAs expected! Now we will use this function in the upcoming sections\
+    \ to only extract registered domains’ information.\n\n# Extracting Domain WHOIS\
+    \ Info\n\nOpen up a new Python file in the same directory as the previous domain_validator.py\
+    \ script, call it something like domain_whois.py, and put the following code:\n\
+    \n```\nimport whois\nfrom domain_validator import is_registered\n\ndomain_name\
+    \ = \"google.com\"\nif is_registered(domain_name):\n    whois_info = whois.whois(domain_name)\n\
+    \    # print the registrar\n    print(\"Domain registrar:\", whois_info.registrar)\n\
+    \    # print the WHOIS server\n    print(\"WHOIS server:\", whois_info.whois_server)\n\
+    \    # get the creation time\n    print(\"Domain creation date:\", whois_info.creation_date)\n\
+    \    # get expiration date\n    print(\"Expiration date:\", whois_info.expiration_date)\n\
+    \    # print all other info\n    print(whois_info)\n```\n\nIf the domain name\
+    \ is registered, then we go ahead and print the most helpful information about\
+    \ this domain name, including the registrar (the company that manages the reservation\
+    \ of domain names, such as GoDaddy, NameCheap, etc.), the WHOIS server, and the\
+    \ domain creation and expiration dates. We also print out all the extracted info."
+  - '[PAGE 6]
+
+
+    Even though I highly suggest you run the code by yourself, I will share my output
+    here as well:
+
+
+    ```
+
+    Domain registrar: MarkMonitor, Inc.
+
+    WHOIS server: whois.markmonitor.com
+
+    Domain creation date: [datetime.datetime(1997, 9, 15, 4, 0), datetime.datetime(1997,
+    9, 15, 7, 0)]
+
+    Expiration date: [datetime.datetime(2028, 9, 14, 4, 0), datetime.datetime(2028,
+    9, 13, 7, 0)]
+
+    ```
+
+
+    When printing the `whois_info` object, you''ll find a lot of information we didn''t
+    manually extract, such as the `name_servers`, `emails`, `country`, and more.
+
+
+    # DNS Enumeration
+
+
+    DNS Enumeration is the process of collecting information about a specific domain''s
+    DNS configuration. It is one of the most common reconnaissance techniques that
+    can be useful for many purposes, such as identifying the nameservers, learning
+    about the email services being used in a particular domain, and many more.
+
+    We will be using the `dnspython` library in Python to help us perform DNS queries
+    and parse the responses conveniently. Let''s install it:
+
+
+    ```
+
+    $ pip install dnspython
+
+    ```
+
+
+    Once the library is installed, open up a new Python file `dns_enumeration.py`,
+    and add the following:
+
+
+    ```
+
+    import dns.resolver
+
+
+    # Set the target domain and record type
+
+    target_domain = "thepythoncode.com"
+
+    record_types = ["A", "AAAA", "CNAME", "MX", "NS", "SOA", "TXT"]
+
+
+    # Create a DNS resolver
+
+    resolver = dns.resolver.Resolver()
+
+    for record_type in record_types:
+
+    ```'
+- md: "We specify the most common DNS records: `A`, `AAAA`, `CNAME`, `MX`, `NS`, `SOA`,\
+    \ and `TXT`. You can look at [this Wikipedia page](https://en.wikipedia.org/wiki/List_of_DNS_record_types)\
+    \ to see all the available DNS records and their functions.\n\nWe create the `Resolver`\
+    \ object and use the `resolve()` method that accepts the target domain and the\
+    \ record type to extract the DNS information.\n\n```python\n# Perform DNS lookup\
+    \ for the target domain and record type\ntry:\n    answers = resolver.resolve(target_domain,\
+    \ record_type)\nexcept dns.resolver.NoAnswer:\n    continue\n# Print the DNS records\
+    \ found\nprint(f\"DNS records for {target_domain} ({record_type}):\")\nfor rdata\
+    \ in answers:\n    print(rdata)\n```\n\nHere’s my output:\n\n```\n$ python dns_enumeration.py\n\
+    \nDNS records for thepythoncode.com (A):\n99.81.207.218\n52.19.6.38\n34.247.123.251\n\
+    DNS records for thepythoncode.com (MX):\n0 thepythoncode-com.mail.protection.outlook.com.\n\
+    DNS records for thepythoncode.com (NS):\nsparrow.ezoicns.com.\nsiamese.ezoicns.com.\n\
+    giraffe.ezoicns.com.\nmanatee.ezoicns.com.\nDNS records for thepythoncode.com\
+    \ (SOA):\ngiraffe.ezoicns.com. awsdns-hostmaster.amazon.com.\n1 7200 900 1209600\
+    \ 86400\nDNS records for thepythoncode.com (TXT):\n\"v=spf1 include:spf.protection.outlook.com\
+    \ -all\"\n\"NETORGFT 5410317 .onmicrosoft.com\"\n\"google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM\"\
+    \n```\n\nAwesome! A lot of helpful info here:\n- We can see that `thepythoncode.com`\
+    \ is mapping to three different IP addresses (the A record); we can then use services\
+    \ such as IPInfo to know more about these IP addresses (we’ll see that in the\
+    \ next section).\n- The MX (Mail Exchange) record is used to identify the servers\
+    \ responsible for handling incoming emails for a domain. In our case, we clearly\
+    \ see that this domain is using the Outlook service.\n- For the NS record, `thepythoncode.com`\
+    \ has four different nameservers from `ezoicns.com`. NS records identify the DNS\
+    \ servers responsible for handling DNS queries for the domain. In other words,\
+    \ when a client wants to look up the IP address (such as a regular web browser)\
+    \ for `thepythoncode.com`, it will query one of these DNS servers for information.\n\
+    - `SOA` records contain administrative information about the zone and other information\
+    \ about DNS’s configuration, such as the time-to-live ( `TTL` ) for DNS records.\n\
+    - Finally, the `TXT` records store arbitrary text data associated with a domain.\
+    \ In our case, the `TXT` records contain various verification codes and other\
+    \ information used by different services to verify that they have permission to\
+    \ access the domain name. For example, the record \"`google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM`\"\
+    \ is used by Google to verify that a website owner has permission to access Google\
+    \ services for their domain.\n- The `SPF` ( [Sender Policy Framework](https://www.cloudflare.com/learning/email-security/dmarc-dkim-spf/)\
+    \ ) record in the `TXT` records is used to help protect against email spam and\
+    \ spoofing, as they contain instructions for receiving mail servers about which\
+    \ servers are allowed to send an email for a particular domain.\n\n## Scanning\
+    \ Subdomains\n\nIn simple terms, a subdomain is a domain that is a part of another\
+    \ domain. For example, Google has the Google Docs app, and the URL structure of\
+    \ this app is [https://docs.google.com](https://docs.google.com). Therefore, this\
+    \ is a subdomain of the original google.com domain.\n\nFinding subdomains of a\
+    \ particular website lets you explore its whole domain infrastructure. As a penetration\
+    \ tester, this tool is convenient for information gathering.\n\nThe technique\
+    \ we will use here is a dictionary attack; in other words, we will test all common\
+    \ subdomain names of that particular domain. Whenever we receive a response from\
+    \ the server, that's an indicator that the subdomain is alive.\n\nTo get started\
+    \ with the tool, we have to install the `requests` library (if you haven't already\
+    \ installed it):\n\n```\n$ pip install requests\n```\n\nMake a new Python file\
+    \ named `subdomain_scanner.py` and add the following:\n\n```python\nimport requests\n\
+    # the domain to scan for subdomains\ndomain = \"google.com\"\n```\n\nNow we will\
+    \ need an extensive list of subdomains to scan. I've used a list of 100 subdomains\
+    \ just for demonstration, but in the real world, you have to use a bigger list\
+    \ if you want to discover all subdomains. Check [this GitHub repository](https://github.com/)\
+    \ which contains up to 10K subdomains.\n\nGrab one of the text files in that repository\
+    \ and put it in the current directory under the `subdomains.txt` name. As mentioned,\
+    \ I have brought [the 100 list](https://github.com/) in my case.\n\nLet's read\
+    \ this subdomain list file:\n\n```python\n# read all subdomains\nwith open(\"\
+    subdomains.txt\") as file:\n    # read all content\n    content = file.read()\n\
+    \    # split by new lines\n    subdomains = content.splitlines()\n```\n\nWe use\
+    \ Python's built-in `open()` function to open the file; then we call the `read()`\
+    \ method from the file object to load the contents, and then we simply use the\
+    \ `splitlines()` string operation to make a Python list containing all the lines\
+    \ (in our case, subdomains).\n\nIf you're unsure about the `with` statement, it\
+    \ simply helps us close the file when we exit out of the `with` block, so the\
+    \ code looks cleaner.\n\nNow the `subdomains` list contains the subdomains we\
+    \ want to test. Let's start the loop:\n\n```python\n# a list of discovered subdomains\n\
+    discovered_subdomains = []\nfor subdomain in subdomains:\n    # construct the\
+    \ url\n    url = f\"http://{subdomain}.{domain}\"\n    try:\n        # if this\
+    \ raises an ERROR, that means the subdomain does not exist\n        requests.get(url)\n\
+    \    except requests.ConnectionError:\n        # if the subdomain does not exist,\
+    \ just pass, print nothing\n        pass\n    else:\n        print(\"[+] Discovered\
+    \ subdomain:\", url)\n        # append the discovered subdomain to our list\n\
+    \        discovered_subdomains.append(url)\n```\n\nFirst, we build up the URL\
+    \ to be suitable for sending a request and then use `requests.get()` function\
+    \ to get the HTTP response from the server; this will raise a `ConnectionError`\
+    \ exception whenever a server does not respond. That's why we wrapped it in a\
+    \ `try` / `except` block.\n\nWhen the exception is not raised, the subdomain exists,\
+    \ and we add it to our `discovered_subdomains` list. Let's write all the discovered\
+    \ subdomains to a file:\n\n```python\n# save the discovered subdomains into a\
+    \ file\nwith open(\"discovered_subdomains.txt\", \"w\") as f:\n    for subdomain\
+    \ in discovered_subdomains:\n        print(subdomain, file=f)\n```\n\nSave the\
+    \ file and run it:\n\n```\n$ python subdomain_scanner.py\n```\n\nIt will take\
+    \ some time to discover the subdomains, especially if you use a larger list. To\
+    \ speed up the process, you can change the `timeout` parameter in the `requests.get()`\
+    \ function and set it to 2 or 3 (seconds). Here's my output:\n\n```\nE:\\repos\\\
+    hacking-tools-book\\domain-names>python subdomain_scanner.py\n[+] Discovered subdomain:\
+    \ http://www.google.com\n[+] Discovered subdomain: http://mail.google.com\n[+]\
+    \ Discovered subdomain: http://m.google.com\n[+] Discovered subdomain: http://blog.google.com\n\
+    [+] Discovered subdomain: http://admin.google.com\n[+] Discovered subdomain: http://news.google.com\n\
+    [+] Discovered subdomain: http://support.google.com\n[+] Discovered subdomain:\
+    \ http://mobile.google.com\n[+] Discovered subdomain: http://docs.google.com\n\
+    [+] Discovered subdomain: http://calendar.google.com\n[+] Discovered subdomain:\
+    \ http://web.google.com\n[+] Discovered subdomain: http://email.google.com\n[+]\
+    \ Discovered subdomain: http://images.google.com\n[+] Discovered subdomain: http://video.google.com\n\
+    [+] Discovered subdomain: http://api.google.com\n[+] Discovered subdomain: http://search.google.com\n\
+    [+] Discovered subdomain: http://chat.google.com\n[+] Discovered subdomain: http://wap.google.com\n\
+    [+] Discovered subdomain: http://sites.google.com\n[+] Discovered subdomain: http://ads.google.com\n\
+    [+] Discovered subdomain: http://apps.google.com\n[+] Discovered subdomain: http://download.google.com\n\
+    [+] Discovered subdomain: http://store.google.com\n[+] Discovered subdomain: http://files.google.com\n\
+    [+] Discovered subdomain: http://sms.google.com\n[+] Discovered subdomain: http://ipv4.google.com\n\
+    ```\n\nAlternatively, you can use threads to speed up the process. Luckily, I've\
+    \ made a script for that. You're free to check it out [here](https://example.com/here)."
+  mdcn: "\n我们定义了最常见的 DNS 记录类型：`A`、`AAAA`、`CNAME`、`MX`、`NS`、`SOA` 和 `TXT`。你可以查看[这个维基百科页面](https://en.wikipedia.org/wiki/List_of_DNS_record_types)来了解所有可用的\
+    \ DNS 记录及其功能。\n\n我们创建 `Resolver` 对象，并使用 `resolve()` 方法。该方法接受目标域名和记录类型作为参数，以提取\
+    \ DNS 信息。\n\n```python\n# Perform DNS lookup for the target domain and record\
+    \ type\ntry:\n    answers = resolver.resolve(target_domain, record_type)\nexcept\
+    \ dns.resolver.NoAnswer:\n    continue\n# Print the DNS records found\nprint(f\"\
+    DNS records for {target_domain} ({record_type}):\")\nfor rdata in answers:\n \
+    \   print(rdata)\n```\n\n以下是我的输出：\n\n```\n$ python dns_enumeration.py\n\nDNS records\
+    \ for thepythoncode.com (A):\n99.81.207.218\n52.19.6.38\n34.247.123.251\nDNS records\
+    \ for thepythoncode.com (MX):\n0 thepythoncode-com.mail.protection.outlook.com.\n\
+    DNS records for thepythoncode.com (NS):\nsparrow.ezoicns.com.\nsiamese.ezoicns.com.\n\
+    giraffe.ezoicns.com.\nmanatee.ezoicns.com.\nDNS records for thepythoncode.com\
+    \ (SOA):\ngiraffe.ezoicns.com. awsdns-hostmaster.amazon.com.\n1 7200 900 1209600\
+    \ 86400\nDNS records for thepythoncode.com (TXT):\n\"v=spf1 include:spf.protection.outlook.com\
+    \ -all\"\n\"NETORGFT 5410317 .onmicrosoft.com\"\n\"google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM\"\
+    \n```\n\n太棒了！这里有很多有用的信息：\n- 我们可以看到 `thepythoncode.com` 映射到三个不同的 IP 地址（A 记录）；然后我们可以使用\
+    \ IPInfo 等服务来了解更多关于这些 IP 地址的信息（我们将在下一节看到）。\n- MX（邮件交换）记录用于标识负责处理域名传入邮件的服务器。在我们的例子中，我们清楚地看到该域名正在使用\
+    \ Outlook 服务。\n- 对于 NS 记录，`thepythoncode.com` 有四个来自 `ezoicns.com` 的不同域名服务器。NS\
+    \ 标识负责处理该域名 DNS 查询的 DNS 服务器。换句话说，当客户端（例如普通的 Web 浏览器）想要查找 `thepythoncode.com` 的\
+    \ IP 地址时，它将向这些 DNS 服务器之一查询信息。\n- `SOA` 记录包含有关区域的管理信息以及有关 DNS 配置的其他信息，例如 DNS 记录的生存时间（`TTL`）。\n\
+    - 最后，`TXT` 记录存储与域名关联的任意文本数据。在我们的例子中，`TXT` 记录包含各种验证代码和其他信息，这些信息被不同的服务用来验证它们是否有权访问该域名。例如，记录\
+    \ \"`google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM`\" 被\
+    \ Google 用于验证网站所有者是否有权访问其域名的 Google 服务。\n- `TXT` 记录中的 `SPF`（[发件人策略框架](https://www.cloudflare.com/learning/email-security/dmarc-dkim-spf/)）记录有助于防止电子邮件垃圾邮件和欺骗，因为它们包含关于哪些服务器被允许为特定域名发送电子邮件的指令，这些指令提供给接收邮件的服务器。\n\
+    \n## 扫描子域名\n\n简单来说，子域名是另一个域名的一部分。例如，Google 有一个 Google Docs 应用程序，该应用程序的 URL 结构是\
+    \ [https://docs.google.com](https://docs.google.com)。因此，这是原始 google.com 域名的一个子域名。\n\
+    \n查找特定网站的子域名可以让您探索其整个域名基础设施。作为渗透测试人员，这个工具在信息收集方面非常方便。\n\n我们将在这里使用的技术是字典攻击；换句话说，我们将测试该特定域名的所有常见子域名。每当我们从服务器收到响应时，这就是子域名存活的指标。\n\
+    \n要开始使用该工具，我们必须安装 `requests` 库（如果尚未安装）：\n\n```\n$ pip install requests\n```\n\n\
+    创建一个新的 Python 文件，命名为 `subdomain_scanner.py`，并添加以下内容：\n\n```python\nimport requests\n\
+    # the domain to scan for subdomains\ndomain = \"google.com\"\n```\n\n现在我们需要一个庞大的子域名列表来进行扫描。我使用了一个包含\
+    \ 100 个子域名的列表仅用于演示，但在现实世界中，如果你想发现所有子域名，你必须使用更大的列表。查看[这个 GitHub 仓库](https://github.com/)，其中包含多达\
+    \ 10K 个子域名。\n\n获取该仓库中的一个文本文件，并将其放在当前目录下，命名为 `subdomains.txt`。如前所述，在我的例子中，我带来了[100\
+    \ 个子域名的列表](https://github.com/)。\n\n让我们读取这个子域名列表文件：\n\n```python\n# read all subdomains\n\
+    with open(\"subdomains.txt\") as file:\n    # read all content\n    content =\
+    \ file.read()\n    # split by new lines\n    subdomains = content.splitlines()\n\
+    ```\n\n我们使用 Python 内置的 `open()` 函数打开文件；然后我们调用文件对象的 `read()` 方法来加载内容，接着我们简单地使用\
+    \ `splitlines()` 字符串操作来创建一个包含所有行（在我们的例子中是子域名）的 Python 列表。\n\n如果你不确定 `with` 语句，它只是帮助我们在退出\
+    \ `with` 块时关闭文件，这样代码看起来更整洁。\n\n现在 `subdomains` 列表包含了我们想要测试的子域名。让我们开始循环：\n\n```python\n\
+    # a list of discovered subdomains\ndiscovered_subdomains = []\nfor subdomain in\
+    \ subdomains:\n    # construct the url\n    url = f\"http://{subdomain}.{domain}\"\
+    \n    try:\n        # if this raises an ERROR, that means the subdomain does not\
+    \ exist\n        requests.get(url)\n    except requests.ConnectionError:\n   \
+    \     # if the subdomain does not exist, just pass, print nothing\n        pass\n\
+    \    else:\n        print(\"[+] Discovered subdomain:\", url)\n        # append\
+    \ the discovered subdomain to our list\n        discovered_subdomains.append(url)\n\
+    ```\n\n首先，我们构建适合发送请求的 URL，然后使用 `requests.get()` 函数从服务器获取 HTTP 响应；当服务器没有响应时，这将引发\
+    \ `ConnectionError` 异常。这就是为什么我们将其包装在 `try` / `except` 块中。\n\n当异常没有被引发时，子域名存在，我们将其添加到\
+    \ `discovered_subdomains` 列表中。让我们将所有发现的子域名写入一个文件：\n\n```python\n# save the discovered\
+    \ subdomains into a file\nwith open(\"discovered_subdomains.txt\", \"w\") as f:\n\
+    \    for subdomain in discovered_subdomains:\n        print(subdomain, file=f)\n\
+    ```\n\n保存文件并运行它：\n\n```\n$ python subdomain_scanner.py\n```\n\n发现子域名将需要一些时间，特别是如果你使用更大的列表。为了加快这个过程，你可以更改\
+    \ `requests.get()` 函数中的 `timeout` 参数，并将其设置为 2 或 3（秒）。以下是我的输出：\n\n```\nE:\\repos\\\
+    hacking-tools-book\\domain-names>python subdomain_scanner.py\n[+] Discovered subdomain:\
+    \ http://www.google.com\n[+] Discovered subdomain: http://mail.google.com\n[+]\
+    \ Discovered subdomain: http://m.google.com\n[+] Discovered subdomain: http://blog.google.com\n\
+    [+] Discovered subdomain: http://admin.google.com\n[+] Discovered subdomain: http://news.google.com\n\
+    [+] Discovered subdomain: http://support.google.com\n[+] Discovered subdomain:\
+    \ http://mobile.google.com\n[+] Discovered subdomain: http://docs.google.com\n\
+    [+] Discovered subdomain: http://calendar.google.com\n[+] Discovered subdomain:\
+    \ http://web.google.com\n[+] Discovered subdomain: http://email.google.com\n[+]\
+    \ Discovered subdomain: http://images.google.com\n[+] Discovered subdomain: http://video.google.com\n\
+    [+] Discovered subdomain: http://api.google.com\n[+] Discovered subdomain: http://search.google.com\n\
+    [+] Discovered subdomain: http://chat.google.com\n[+] Discovered subdomain: http://wap.google.com\n\
+    [+] Discovered subdomain: http://sites.google.com\n[+] Discovered subdomain: http://ads.google.com\n\
+    [+] Discovered subdomain: http://apps.google.com\n[+] Discovered subdomain: http://download.google.com\n\
+    [+] Discovered subdomain: http://store.google.com\n[+] Discovered subdomain: http://files.google.com\n\
+    [+] Discovered subdomain: http://sms.google.com\n[+] Discovered subdomain: http://ipv4.google.com\n\
+    ```\n\n或者，你可以使用线程来加快这个过程。幸运的是，我已经为此制作了一个脚本。你可以自由查看[这里](https://example.com/here)。\n"
+  merge: 0
+  raw:
+  - "[PAGE 7]\n\n```\n# Perform DNS lookup for the target domain and record type\n\
+    try:\n    answers = resolver.resolve(target_domain, record_type)\nexcept dns.resolver.NoAnswer:\n\
+    \    continue\n# Print the DNS records found\nprint(f\"DNS records for {target_domain}\
+    \ ({record_type}):\")\nfor rdata in answers:\n    print(rdata)\n```\n\nWe specify\
+    \ the most common DNS records: `A`, `AAAA`, `CNAME`, `MX`, `NS`, `SOA`, and `TXT`.\
+    \ You can look at [this Wikipedia page](https://en.wikipedia.org/wiki/List_of_DNS_record_types)\
+    \ to see all the available DNS records and their functions.\n\nWe create the `Resolver`\
+    \ object and use the `resolve()` method that accepts the target domain and the\
+    \ record type to extract the DNS information.\n\nHere’s my output:\n\n```\n$ python\
+    \ dns_enumeration.py\n\nDNS records for thepythoncode.com (A):\n99.81.207.218\n\
+    52.19.6.38\n34.247.123.251\nDNS records for thepythoncode.com (MX):\n0 thepythoncode-com.mail.protection.outlook.com.\n\
+    DNS records for thepythoncode.com (NS):\nsparrow.ezoicns.com.\nsiamese.ezoicns.com.\n\
+    giraffe.ezoicns.com.\nmanatee.ezoicns.com.\nDNS records for thepythoncode.com\
+    \ (SOA):\ngiraffe.ezoicns.com. awsdns-hostmaster.amazon.com.\n1 7200 900 1209600\
+    \ 86400\nDNS records for thepythoncode.com (TXT):\n\"v=spf1 include:spf.protection.outlook.com\
+    \ -all\"\n\"NETORGFT 5410317 .onmicrosoft.com\"\n\"google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM\"\
+    \n```"
+  - "[PAGE 8]\n\nAwesome! A lot of helpful info here:\n\tWe can see that `thepythoncode.com`\
+    \ is mapping to three different IP addresses (the A record); we can then use services\
+    \ such as IPInfo to know more about these IP addresses (we’ll see that in the\
+    \ next section).\nThe MX (Mail Exchange) record is used to identify the servers\
+    \ responsible for handling incoming emails for a domain. In our case, we clearly\
+    \ see that this domain is using the Outlook service.\nFor the NS record, `thepythoncode.com`\
+    \ has four different nameservers from `ezoicns.com`. NS records identify the DNS\
+    \ servers responsible for handling DNS queries for the domain. In other words,\
+    \ when a client wants to look up the IP address (such as a regular web browser)\
+    \ for `thepythoncode.com`, it will query one of these DNS servers for information.\n\
+    `SOA` records contain administrative information about the zone and other information\
+    \ about DNS’s configuration, such as the time-to-live ( `TTL` ) for DNS records.\n\
+    Finally, the `TXT` records store arbitrary text data associated with a domain.\
+    \ In our case, the `TXT` records contain various verification codes and other\
+    \ information used by different services to verify that they have permission to\
+    \ access the domain name. For example, the record \"`google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM`\"\
+    \ is used by Google to verify that a website owner has permission to access Google\
+    \ services for their domain.\nThe `SPF` ( [Sender Policy Framework](https://www.cloudflare.com/learning/email-security/dmarc-dkim-spf/)\
+    \ ) record in the `TXT` records is used to help protect against email spam and\
+    \ spoofing, as they contain instructions for receiving mail servers about which\
+    \ servers are allowed to send an email for a particular domain."
+  - '[PAGE 9]
+
+
+    # # Scanning Subdomains
+
+
+    In simple terms, a subdomain is a domain that is a part of another domain. For
+    example, Google has the Google Docs app, and the URL structure of this app is
+    [https://docs.google.com](https://docs.google.com) . Therefore, this is a subdomain
+    of the original google.com domain.
+
+
+    Finding subdomains of a particular website lets you explore its whole domain infrastructure.
+    As a penetration tester, this tool is convenient for information gathering.
+
+
+    The technique we will use here is a dictionary attack; in other words, we will
+    test all common subdomain names of that particular domain. Whenever we receive
+    a response from the server, that''s an indicator that the subdomain is alive.
+
+
+    To get started with the tool, we have to install the `requests` library (if you
+    haven''t already installed it):
+
+
+    ```
+
+    $ pip install requests
+
+    ```
+
+
+    Make a new Python file named `subdomain_scanner.py` and add the following:
+
+
+    ```
+
+    import requests
+
+    # the domain to scan for subdomains
+
+    domain = "google.com"
+
+    ```
+
+
+    Now we will need an extensive list of subdomains to scan. I''ve used a list of
+    100 subdomains just for demonstration, but in the real world, you have to use
+    a bigger list if you want to discover all subdomains. Check [this GitHub repository](https://github.com/)
+    which contains up to 10K subdomains.
+
+
+    Grab one of the text files in that repository and put it in the current directory
+    under the `subdomains.txt` name. As mentioned, I have brought [the 100 list](https://github.com/)
+    in my case.
+
+
+    Let''s read this subdomain list file:'
+  - "[PAGE 10]\n\n```\n# read all subdomains\nwith open(\"subdomains.txt\") as file:\n\
+    \    # read all content\n    content = file.read()\n    # split by new lines\n\
+    \    subdomains = content.splitlines()\n```\n\nWe use Python's built-in `open()`\
+    \ function to open the file; then we call the `read()` method from the file object\
+    \ to load the contents, and then we simply use the `splitlines()` string operation\
+    \ to make a Python list containing all the lines (in our case, subdomains).\n\n\
+    If you're unsure about the `with` statement, it simply helps us close the file\
+    \ when we exit out of the `with` block, so the code looks cleaner.\n\nNow the\
+    \ `subdomains` list contains the subdomains we want to test. Let's start the loop:\n\
+    \n```\n# a list of discovered subdomains\ndiscovered_subdomains = []\nfor subdomain\
+    \ in subdomains:\n    # construct the url\n    url = f\"http://{subdomain}.{domain}\"\
+    \n    try:\n        # if this raises an ERROR, that means the subdomain does not\
+    \ exist\n        requests.get(url)\n    except requests.ConnectionError:\n   \
+    \     # if the subdomain does not exist, just pass, print nothing\n        pass\n\
+    \    else:\n        print(\"[+] Discovered subdomain:\", url)\n        # append\
+    \ the discovered subdomain to our list\n        discovered_subdomains.append(url)\n\
+    ```\n\nFirst, we build up the URL to be suitable for sending a request and then\
+    \ use `requests.get()` function to get the HTTP response from the server; this\
+    \ will raise a `ConnectionError` exception whenever a"
+  - "[PAGE 11]\n\nserver does not respond. That's why we wrapped it in a `try` / `except`\
+    \ block.\n\nWhen the exception is not raised, the subdomain exists, and we add\
+    \ it to our `discovered_subdomains` list. Let's write all the discovered subdomains\
+    \ to a file:\n\n```\n# save the discovered subdomains into a file\nwith open(\"\
+    discovered_subdomains.txt\", \"w\") as f:\n    for subdomain in discovered_subdomains:\n\
+    \        print(subdomain, file=f)\n```\n\nSave the file and run it:\n\n```\n$\
+    \ python subdomain_scanner.py\n```\n\nIt will take some time to discover the subdomains,\
+    \ especially if you use a larger list. To speed up the process, you can change\
+    \ the `timeout` parameter in the `requests.get()` function and set it to 2 or\
+    \ 3 (seconds). Here's my output:\n\n```\nE:\\repos\\hacking-tools-book\\domain-names>python\
+    \ subdomain_scanner.py\n[+] Discovered subdomain: http://www.google.com\n[+] Discovered\
+    \ subdomain: http://mail.google.com\n[+] Discovered subdomain: http://m.google.com\n\
+    [+] Discovered subdomain: http://blog.google.com\n[+] Discovered subdomain: http://admin.google.com\n\
+    [+] Discovered subdomain: http://news.google.com\n[+] Discovered subdomain: http://support.google.com\n\
+    [+] Discovered subdomain: http://mobile.google.com\n[+] Discovered subdomain:\
+    \ http://docs.google.com\n[+] Discovered subdomain: http://calendar.google.com\n\
+    [+] Discovered subdomain: http://web.google.com\n[+] Discovered subdomain: http://email.google.com\n\
+    [+] Discovered subdomain: http://images.google.com\n[+] Discovered subdomain:\
+    \ http://video.google.com\n[+] Discovered subdomain: http://api.google.com\n[+]\
+    \ Discovered subdomain: http://search.google.com\n[+] Discovered subdomain: http://chat.google.com\n\
+    [+] Discovered subdomain: http://wap.google.com\n[+] Discovered subdomain: http://sites.google.com\n\
+    [+] Discovered subdomain: http://ads.google.com\n[+] Discovered subdomain: http://apps.google.com\n\
+    [+] Discovered subdomain: http://download.google.com\n[+] Discovered subdomain:\
+    \ http://store.google.com\n[+] Discovered subdomain: http://files.google.com\n\
+    [+] Discovered subdomain: http://sms.google.com\n[+] Discovered subdomain: http://ipv4.google.com\n\
+    ```\n\nAlternatively, you can use threads to speed up the process. Luckily, I've\
+    \ made a script for that. You're free to check it out [here](https://example.com/here)."
+- md: "## Putting Everything Together\n\nNow that we have the code for getting WHOIS\
+    \ info about a domain name and also discovering subdomains, let’s make a single\
+    \ Python script that does all that:\n\n```python\nimport requests\nimport whois\n\
+    import dns.resolver\nimport argparse\n\ndef is_registered(domain_name):\n    \"\
+    \"\"\n    A function that returns a boolean indicating\n    whether a `domain_name`\
+    \ is registered\n    \"\"\"\n    try:\n        w = whois.whois(domain_name)\n\
+    \    except Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    \ndef get_discovered_subdomains(domain, subdomain_list,\n                    \
+    \          timeout=2):\n    # a list of discovered subdomains\n    discovered_subdomains\
+    \ = []\n    for subdomain in subdomain_list:\n        # construct the url\n  \
+    \      url = f\"http://{subdomain}.{domain}\"\n        try:\n            # if\
+    \ this raises a connection error, that means the\n            # subdomain does\
+    \ not exist\n            requests.get(url, timeout=timeout)\n        except requests.ConnectionError:\n\
+    \            # if the subdomain does not exist, just pass, print\n           \
+    \ # nothing\n            pass\n        else:\n            print(\"[+] Discovered\
+    \ subdomain:\", url)\n            # append the discovered subdomain to our list\n\
+    \            discovered_subdomains.append(url)\n\n    return discovered_subdomains\n\
+    \ndef resolve_dns_records(target_domain):\n    \"\"\"A function that resolves\
+    \ DNS records for a target_domain\"\"\"\n    # List of record types to resolve\n\
+    \    record_types = [\"A\", \"AAAA\", \"CNAME\", \"MX\", \"NS\", \"SOA\", \"TXT\"\
+    ]\n    # Create a DNS resolver\n    resolver = dns.resolver.Resolver()\n    for\
+    \ record_type in record_types:\n        # Perform DNS lookup for the target domain\
+    \ and record type\n        try:\n            answers = resolver.resolve(target_domain,\
+    \ record_type)\n        except dns.resolver.NoAnswer:\n            continue\n\
+    \        # Print the DNS records found\n        print(f\"DNS records for {target_domain}\
+    \ ({record_type}):\")\n        for rdata in answers:\n            print(rdata)\n\
+    \nif __name__ == \"__main__\":\n    parser = argparse.ArgumentParser(description=\"\
+    Domain name information extractor, uses WHOIS db and scans for subdomains\")\n\
+    \    parser.add_argument(\"domain\", help=\"The domain name without http(s)\"\
+    )\n    parser.add_argument(\"-t\", \"--timeout\", type=int, default=2,\n     \
+    \                   help=\"The timeout in seconds for prompting the connection,\
+    \ default is 2\")\n    parser.add_argument(\"-s\", \"--subdomains\", default=\"\
+    subdomains.txt\",\n                        help=\"The file path that contains\
+    \ the list of subdomains to scan, default is subdomains.txt\")\n    parser.add_argument(\"\
+    -o\", \"--output\",\n                        help=\"The output file path resulting\
+    \ the discovered subdomains, default is {domain}-subdomains.txt\")\n\n    # parse\
+    \ the command-line arguments\n    args = parser.parse_args()\n    if is_registered(args.domain):\n\
+    \        whois_info = whois.whois(args.domain)\n        # print the registrar\n\
+    \        print(\"Domain registrar:\", whois_info.registrar)\n        # print the\
+    \ WHOIS server\n        print(\"WHOIS server:\", whois_info.whois_server)\n  \
+    \      # get the creation time\n        print(\"Domain creation date:\", whois_info.creation_date)\n\
+    \        # get expiration date\n        print(\"Expiration date:\", whois_info.expiration_date)\n\
+    \        # print all other info\n        print(whois_info)\n    print(\"=\" *\
+    \ 50, \"DNS records\", \"=\" * 50)\n    resolve_dns_records(args.domain)\n   \
+    \ print(\"=\" * 50, \"Scanning subdomains\", \"=\" * 50)\n    # read all subdomains\n\
+    \    with open(args.subdomains) as file:\n        # read all content\n       \
+    \ content = file.read()\n        # split by new lines\n        subdomains = content.splitlines()\n\
+    \        discovered_subdomains = get_discovered_subdomains(args.domain, subdomains)\n\
+    \        # make the discovered subdomains filename dependant on the domain\n \
+    \       discovered_subdomains_file = f\"{args.domain}-subdomains.txt\"\n     \
+    \   # save the discovered subdomains into a file\n        with open(discovered_subdomains_file,\
+    \ \"w\") as f:\n            for subdomain in discovered_subdomains:\n        \
+    \        print(subdomain, file=f)\n```\n\nThis code is all we did in this whole\
+    \ section:\n\nWe have wrapped the subdomain scanner in a function that accepts\
+    \ the target domain, the list of subdomains to scan, and the timeout in seconds.\
+    \ We’re also wrapping the DNS enumeration script in a function to use it in the\
+    \ main code. We are using the argparse module to parse the parameters passed from\
+    \ the command-lines. You can pass --help to verify them.\n\n## Running the Code\n\
+    \nI have saved the file named `domain_info_extractor.py`. Let’s give it a run:\n\
+    \n```\n$ python domain_info_extractor.py google.com\n```\n\nThis will start by\
+    \ getting WHOIS info and then discovering subdomains. If you feel it’s a bit slow,\
+    \ you can decrease the timeout to, say, a second:\n\n```\n$ python domain_info_extractor.py\
+    \ google.com -t 1\n```\n\nYou can change the subdomains list to [a larger one](https://example.com/larger_one)\
+    \ :\n\n```\n$ python domain_info_extractor.py google.com -t 1 --subdomains subdomains-10000.txt\n\
+    ```\n\nSince this is a hands-on book, a good challenge for you is to merge [the\
+    \ fast subdomain scanner](https://example.com/fast_scanner) with this combined\
+    \ `domain_info_extractor.py` script to create a powerful script that quickly scans\
+    \ for subdomains and retrieves domain info simultaneously.\n\n## Geolocating IP\
+    \ Addresses\n\nIP geolocation for information gathering is a very common task\
+    \ in information security. It is used to gather information about the user accessing\
+    \ the system, such as the country, city, address, and maybe even the latitude\
+    \ and longitude.\n\nIn this section, we are going to perform IP geolocation using\
+    \ Python. There are many ways to perform such a task, but the most common is using\
+    \ the [IPinfo service](https://ipinfo.io).\n\nIf you want to follow along, you\
+    \ should go ahead and register for an account at IPinfo. It's worth noting that\
+    \ the free version of the service is limited to 50,000 requests per month, so\
+    \ that's more than enough for us. Once registered, you go to the dashboard and\
+    \ grab your access token.\n\nTo use `ipinfo.io` in Python, we need to install\
+    \ its wrapper first:\n\n```\n$ pip install ipinfo\n```\n\nOpen up a new Python\
+    \ file named `get_ip_info.py` and add the following code:\n\n```python\nimport\
+    \ ipinfo\nimport sys\n\n# get the ip address from the command line\ntry:\n   \
+    \ ip_address = sys.argv[1]\nexcept IndexError:\n    ip_address = None\n\n# access\
+    \ token for ipinfo.io\naccess_token = '<put_your_access_token_here>'\n\n# create\
+    \ a client object with the access token\nhandler = ipinfo.getHandler(access_token)\n\
+    \n# get the ip info\ndetails = handler.getDetails(ip_address)\n\n# print the ip\
+    \ info\nfor key, value in details.all.items():\n    print(f\"{key}: {value}\"\
+    )\n```\n\nPretty straightforward, we create the handler with the access token,\
+    \ and then we use the `getDetails()` method to get the location of the IP address.\
+    \ Make sure you replace the `access_token` with the access token you find in your\
+    \ dashboard.\n\nLet's run it on an example:\n\n```\n$ python get_ip_info.py 43.250.192.0\n\
+    ip: 43.250.192.0\ncity: Singapore\nregion: Singapore\ncountry: SG\nloc: 1.2897,103.8501\n\
+    org: AS16509 Amazon.com, Inc.\npostal: 018989\ntimezone: Asia/Singapore\ncountry_name:\
+    \ Singapore\nlatitude: 1.2897\nlongitude: 103.8501\n```\n\nIf you do not pass\
+    \ any IP address, the script will use the IP address of the computer it is running\
+    \ on. This is useful if you want to run the script from a remote machine.\n\n\
+    Excellent! You've now learned how to perform IP geolocation in Python using the\
+    \ IPinfo.io service.\n\n## Port Scanning\n\nPort scanning is a method for determining\
+    \ which ports on a network device are open, whether it's a server, router, or\
+    \ a regular machine. A port scanner is just a script or program designed to probe\
+    \ a host for open ports.\n\nIn this section, you will make your own port scanner\
+    \ in Python using the socket library. The basic idea behind this simple port scanner\
+    \ is to try to connect to a specific host (website, server, or any device connected\
+    \ to the Internet/network) through a list of ports. If a successful connection\
+    \ has been established, the port is open.\n\nFor instance, when you visit a website,\
+    \ you have made a connection to it on port 80. Similarly, this script will try\
+    \ to connect to a host but on multiple ports. These tools are useful for hackers\
+    \ and penetration testers, so don't use this tool on a host you don't have permission\
+    \ to test!\n\n### Simple Port Scanner\n\nLet's get started with a simple version\
+    \ of a port scanner in Python. We will print in colors in this script, installing\
+    \ `colorama` :\n\n```\n$ pip install colorama\n```\n\nOpen up a new Python file\
+    \ and name it `port_scanner.py` :\n\n```python\nimport socket  # for connecting\n\
+    from colorama import init, Fore\n# some colors\ninit()\nGREEN = Fore.GREEN\nRESET\
+    \ = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n```\n\nThe `socket` module provides\
+    \ socket operations, functions for network-related tasks, and more. They are widely\
+    \ used on the Internet, as they are behind any connection to any network. Any\
+    \ network communication goes through a socket. More details are in [the official\
+    \ Python documentation](https://docs.python.org/3/library/socket.html).\n\nLet's\
+    \ define the function that is responsible for determining whether a port is open:\n\
+    \n```python\ndef is_port_open(host, port):\n    \"\"\"determine whether `host`\
+    \ has the `port` open\"\"\"\n    # creates a new socket\n    s = socket.socket()\n\
+    ```"
+  mdcn: "\n## 整合所有功能\n\n既然我们已经掌握了获取域名WHOIS信息和发现子域的代码，现在让我们创建一个能完成所有这些功能的单一Python脚本：\n\
+    \n```python\nimport requests\nimport whois\nimport dns.resolver\nimport argparse\n\
+    \ndef is_registered(domain_name):\n    \"\"\"\n    一个返回布尔值的函数，用于指示\n    `domain_name`\
+    \ 是否已注册\n    \"\"\"\n    try:\n        w = whois.whois(domain_name)\n    except\
+    \ Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    \ndef get_discovered_subdomains(domain, subdomain_list,\n                    \
+    \          timeout=2):\n    # 已发现的子域列表\n    discovered_subdomains = []\n    for\
+    \ subdomain in subdomain_list:\n        # 构建url\n        url = f\"http://{subdomain}.{domain}\"\
+    \n        try:\n            # 如果这里引发连接错误，则意味着\n            # 子域不存在\n         \
+    \   requests.get(url, timeout=timeout)\n        except requests.ConnectionError:\n\
+    \            # 如果子域不存在，直接跳过，不打印\n            # 任何内容\n            pass\n      \
+    \  else:\n            print(\"[+] Discovered subdomain:\", url)\n            #\
+    \ 将发现的子域添加到我们的列表中\n            discovered_subdomains.append(url)\n\n    return\
+    \ discovered_subdomains\n\ndef resolve_dns_records(target_domain):\n    \"\"\"\
+    一个解析目标域DNS记录的函数\"\"\"\n    # 要解析的记录类型列表\n    record_types = [\"A\", \"AAAA\",\
+    \ \"CNAME\", \"MX\", \"NS\", \"SOA\", \"TXT\"]\n    # 创建DNS解析器\n    resolver =\
+    \ dns.resolver.Resolver()\n    for record_type in record_types:\n        # 执行目标域和记录类型的DNS查询\n\
+    \        try:\n            answers = resolver.resolve(target_domain, record_type)\n\
+    \        except dns.resolver.NoAnswer:\n            continue\n        # 找到的DNS记录\n\
+    \        print(f\"DNS records for {target_domain} ({record_type}):\")\n      \
+    \  for rdata in answers:\n            print(rdata)\n\nif __name__ == \"__main__\"\
+    :\n    parser = argparse.ArgumentParser(description=\"域名信息提取器，使用WHOIS数据库并扫描子域\"\
+    )\n    parser.add_argument(\"domain\", help=\"不带http(s)的域名\")\n    parser.add_argument(\"\
+    -t\", \"--timeout\", type=int, default=2,\n                        help=\"连接超时时间（秒），默认为2\"\
+    )\n    parser.add_argument(\"-s\", \"--subdomains\", default=\"subdomains.txt\"\
+    ,\n                        help=\"包含要扫描的子域列表的文件路径，默认为subdomains.txt\")\n    parser.add_argument(\"\
+    -o\", \"--output\",\n                        help=\"生成发现的子域的输出文件路径，默认为{domain}-subdomains.txt\"\
+    )\n\n    # 解析命令行参数\n    args = parser.parse_args()\n    if is_registered(args.domain):\n\
+    \        whois_info = whois.whois(args.domain)\n        # 打印注册商\n        print(\"\
+    Domain registrar:\", whois_info.registrar)\n        # 打印WHOIS服务器\n        print(\"\
+    WHOIS server:\", whois_info.whois_server)\n        # 获取创建时间\n        print(\"\
+    Domain creation date:\", whois_info.creation_date)\n        # 获取过期日期\n       \
+    \ print(\"Expiration date:\", whois_info.expiration_date)\n        # 打印所有其他信息\n\
+    \        print(whois_info)\n    print(\"=\" * 50, \"DNS records\", \"=\" * 50)\n\
+    \    resolve_dns_records(args.domain)\n    print(\"=\" * 50, \"Scanning subdomains\"\
+    , \"=\" * 50)\n    # 读取所有子域\n    with open(args.subdomains) as file:\n       \
+    \ # 读取所有内容\n        content = file.read()\n        # 按换行符分割\n        subdomains\
+    \ = content.splitlines()\n        discovered_subdomains = get_discovered_subdomains(args.domain,\
+    \ subdomains)\n        # 使发现的子域文件名依赖于域名\n        discovered_subdomains_file =\
+    \ f\"{args.domain}-subdomains.txt\"\n        # 将发现的子域保存到文件中\n        with open(discovered_subdomains_file,\
+    \ \"w\") as f:\n            for subdomain in discovered_subdomains:\n        \
+    \        print(subdomain, file=f)\n```\n\n这段代码包含了我们在整个部分中所做的所有内容：\n\n我们将子域扫描器包装在一个函数中，该函数接受目标域、要扫描的子域列表和超时时间（以秒为单位）。我们还将DNS枚举脚本包装在一个函数中，以便在主代码中使用。我们使用`argparse`模块来解析从命令行传递的参数。你可以传递`--help`来验证它们。\n\
+    \n## 运行代码\n\n我已经将文件保存为`domain_info_extractor.py`。让我们运行一下：\n\n```\n$ python domain_info_extractor.py\
+    \ google.com\n```\n\n这将首先获取WHOIS信息，然后发现子域。如果你觉得有点慢，可以将超时时间减少到，比如一秒：\n\n```\n$\
+    \ python domain_info_extractor.py google.com -t 1\n```\n\n你可以将子域列表更改为[更大的列表](https://example.com/larger_one)：\n\
+    \n```\n$ python domain_info_extractor.py google.com -t 1 --subdomains subdomains-10000.txt\n\
+    ```\n\n既然这是一本实践手册，一个很好的挑战是将[快速子域扫描器](https://example.com/fast_scanner)与这个组合的`domain_info_extractor.py`脚本合并，创建一个强大的脚本，能够同时快速扫描子域并检索域名信息。\n\
+    \n## IP地理位置定位\n\n在信息安全领域，用于信息收集的IP地理位置定位是一项非常常见的任务。它用于收集有关访问系统用户的信息，例如国家、城市、地址，甚至可能是经纬度。\n\
+    \n在本节中，我们将使用Python执行IP地理位置定位。执行此类任务的方法有很多，但最常见的是使用[IPinfo服务](https://ipinfo.io)。\n\
+    \n如果你想跟随操作，你应该前往IPinfo注册一个账户。值得注意的是，该服务的免费版本每月限于50,000次请求，这对我们来说绰绰有余。注册后，你会进入仪表板并获取你的访问令牌。\n\
+    \n要在Python中使用`ipinfo.io`，我们首先需要安装其包装器：\n\n```\n$ pip install ipinfo\n```\n\n打开一个新的Python文件`get_ip_info.py`并添加以下代码：\n\
+    \n```python\nimport ipinfo\nimport sys\n\n# 从命令行获取IP地址\ntry:\n    ip_address =\
+    \ sys.argv[1]\nexcept IndexError:\n    ip_address = None\n\n# ipinfo.io的访问令牌\n\
+    access_token = '<put_your_access_token_here>'\n\n# 使用访问令牌创建客户端对象\nhandler = ipinfo.getHandler(access_token)\n\
+    \n# 获取IP信息\ndetails = handler.getDetails(ip_address)\n\n# 打印IP信息\nfor key, value\
+    \ in details.all.items():\n    print(f\"{key}: {value}\")\n```\n\n非常简单，我们用访问令牌创建处理程序，然后使用`getDetails()`方法获取IP地址的位置。确保将`access_token`替换为你在仪表板中找到的访问令牌。\n\
+    \n让我们在示例上运行它：\n\n```\n$ python get_ip_info.py 43.250.192.0\nip: 43.250.192.0\n\
+    city: Singapore\nregion: Singapore\ncountry: SG\nloc: 1.2897,103.8501\norg: AS16509\
+    \ Amazon.com, Inc.\npostal: 018989\ntimezone: Asia/Singapore\ncountry_name: Singapore\n\
+    latitude: 1.2897\nlongitude: 103.8501\n```\n\n如果你不传递任何IP地址，脚本将使用运行它的计算机的IP地址。如果你想从远程机器运行脚本，这很有用。\n\
+    \n太棒了！你现在学会了如何使用IPinfo.io服务在Python中执行IP地理位置定位。\n\n## 端口扫描\n\n端口扫描是一种确定网络设备上哪些端口是开放的方法，无论是服务器、路由器还是普通计算机。端口扫描器只是一个设计用于探测主机开放端口的脚本或程序。\n\
+    \n在本节中，你将使用Python的socket库制作自己的端口扫描器。这个简单端口扫描器背后的基本思想是尝试通过一系列端口连接到特定主机（网站、服务器或任何连接到互联网/网络的设备）。如果成功建立了连接，则端口是开放的。\n\
+    \n例如，当你访问一个网站时，你已经在端口80上与它建立了连接。类似地，这个脚本将尝试连接到主机，但在多个端口上。这些工具对黑客和渗透测试人员很有用，所以不要在未经许可测试的主机上使用此工具！\n\
+    \n### 简单端口扫描器\n\n让我们从一个简单的Python端口扫描器版本开始。我们将在脚本中以彩色打印，安装`colorama`：\n\n```\n\
+    $ pip install colorama\n```\n\n打开一个新的Python文件并将其命名为`port_scanner.py`：\n\n```python\n\
+    import socket  # 用于连接\nfrom colorama import init, Fore\n# 一些颜色\ninit()\nGREEN\
+    \ = Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n```\n\n`socket`模块提供套接字操作、用于网络相关任务的函数等。它们在互联网上广泛使用，因为它们是连接到任何网络的任何连接的基础。任何网络通信都经过套接字。更多细节请参见[官方Python文档](https://docs.python.org/3/library/socket.html)。\n\
+    \n让我们定义负责确定端口是否开放的函数：\n\n```python\ndef is_port_open(host, port):\n    \"\"\"\
+    确定`host`是否开放了`port`\"\"\"\n    # 创建一个新的套接字\n    s = socket.socket()\n```\n"
+  merge: 0
+  raw:
+  - "[PAGE 12]\n\n# Putting Everything Together\n\nNow that we have the code for getting\
+    \ WHOIS info about a domain name and also discovering subdomains, let’s make a\
+    \ single Python script that does all that:\n\n```\nimport requests\nimport whois\n\
+    import dns.resolver\nimport argparse\n\ndef is_registered(domain_name):\n    \"\
+    \"\"\n    A function that returns a boolean indicating\n    whether a `domain_name`\
+    \ is registered\n    \"\"\"\n    try:\n        w = whois.whois(domain_name)\n\
+    \    except Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    \ndef get_discovered_subdomains(domain, subdomain_list,\n                    \
+    \          timeout=2):\n    # a list of discovered subdomains\n    discovered_subdomains\
+    \ = []\n    for subdomain in subdomain_list:\n        # construct the url\n  \
+    \      url = f\"http://{subdomain}.{domain}\"\n        try:\n            # if\
+    \ this raises a connection error, that means the\n            # subdomain does\
+    \ not exist\n            requests.get(url, timeout=timeout)\n        except requests.ConnectionError:\n\
+    \            # if the subdomain does not exist, just pass, print\n           \
+    \ # nothing\n```"
+  - "[PAGE 13]\n\n```\npass\nelse:\n    print(\"[+] Discovered subdomain:\", url)\n\
+    \    # append the discovered subdomain to our list\n    discovered_subdomains.append(url)\n\
+    \nreturn discovered_subdomains\n\ndef resolve_dns_records(target_domain):\n  \
+    \  \"\"\"A function that resolves DNS records for a target_domain\"\"\"\n    #\
+    \ List of record types to resolve\n    record_types = [\"A\", \"AAAA\", \"CNAME\"\
+    , \"MX\", \"NS\", \"SOA\", \"TXT\"]\n    # Create a DNS resolver\n    resolver\
+    \ = dns.resolver.Resolver()\n    for record_type in record_types:\n        # Perform\
+    \ DNS lookup for the target domain and record type\n        try:\n           \
+    \ answers = resolver.resolve(target_domain, record_type)\n        except dns.resolver.NoAnswer:\n\
+    \            continue\n        # Print the DNS records found\n        print(f\"\
+    DNS records for {target_domain} ({record_type}):\")\n        for rdata in answers:\n\
+    \            print(rdata)\n\nif __name__ == \"__main__\":\n    parser = argparse.ArgumentParser(description=\"\
+    Domain name information extractor, uses WHOIS db and scans for subdomains\")\n\
+    \    parser.add_argument(\"domain\", help=\"The domain name without http(s)\"\
+    )\n    parser.add_argument(\"-t\", \"--timeout\", type=int, default=2,\n     \
+    \                   help=\"The timeout in seconds for prompting the connection,\
+    \ default is 2\")\n    parser.add_argument(\"-s\", \"--subdomains\", default=\"\
+    subdomains.txt\",\n```"
+  - "[PAGE 14]\n\n```\nhelp = \"The file path that contains the list of subdomains\
+    \ to scan, default is subdomains.txt\" )\nparser . add_argument ( \"-o\", \"--output\"\
+    ,\n    help = \"The output file path resulting the discovered subdomains, default\
+    \ is {domain} -subdomains.txt\" )\n\n# parse the command-line arguments\nargs\
+    \ = parser . parse_args ()\nif is_registered ( args . domain):\n    whois_info\
+    \ = whois . whois ( args . domain)\n    # print the registrar\n    print ( \"\
+    Domain registrar:\" , whois_info .registrar)\n    # print the WHOIS server\n \
+    \   print ( \"WHOIS server:\" , whois_info .whois_server)\n    # get the creation\
+    \ time\n    print ( \"Domain creation date:\" , whois_info .creation_date)\n \
+    \   # get expiration date\n    print ( \"Expiration date:\" , whois_info .expiration_date)\n\
+    \    # print all other info\n    print ( whois_info )\nprint ( \"=\" * 50 , \"\
+    DNS records\" , \"=\" * 50 )\nresolve_dns_records ( args . domain)\nprint ( \"\
+    =\" * 50 , \"Scanning subdomains\" , \"=\" * 50 )\n# read all subdomains\nwith\
+    \ open ( args . subdomains) as file :\n    # read all content\n    content = file\
+    \ . read ()\n    # split by new lines\n    subdomains = content . splitlines ()\n\
+    \    discovered_subdomains = get_discovered_subdomains ( args . domain, subdomains\
+    \ )\n    # make the discovered subdomains filename dependant on the domain\n \
+    \   discovered_subdomains_file = f\"{ args . domain } - subdomains.txt\"\n   \
+    \ # save the discovered subdomains into a file\n    with open ( discovered_subdomains_file\
+    \ , \"w\" ) as f :\n        for subdomain in discovered_subdomains :\n       \
+    \     print ( subdomain , file=f )\n```\n\nThis code is all we did in this whole\
+    \ section:"
+  - '[PAGE 15]
+
+
+    We have wrapped the subdomain scanner in a function that accepts the target domain,
+    the list of subdomains to scan, and the timeout in seconds. We’re also wrapping
+    the DNS enumeration script in a function to use it in the main code. We are using
+    the argparse module to parse the parameters passed from the command-lines. You
+    can pass --help to verify them.
+
+
+    # Running the Code
+
+
+    I have saved the file named `domain_info_extractor.py`. Let’s give it a run:
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com
+
+    ```
+
+
+    This will start by getting WHOIS info and then discovering subdomains. If you
+    feel it’s a bit slow, you can decrease the timeout to, say, a second:
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com -t 1
+
+    ```
+
+
+    You can change the subdomains list to [a larger one](https://example.com/larger_one)
+    :
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com -t 1 --subdomains subdomains-10000.txt
+
+    ```
+
+
+    Since this is a hands-on book, a good challenge for you is to merge [the fast
+    subdomain scanner](https://example.com/fast_scanner) with this combined `domain_info_extractor.py`
+    script to create a powerful script that quickly scans for subdomains and retrieves
+    domain info simultaneously.'
+  - "[PAGE 16]\n\n# Geolocating IP Addresses\n\nIP geolocation for information gathering\
+    \ is a very common task in information security. It is used to gather information\
+    \ about the user accessing the system, such as the country, city, address, and\
+    \ maybe even the latitude and longitude.\n\nIn this section, we are going to perform\
+    \ IP geolocation using Python. There are many ways to perform such a task, but\
+    \ the most common is using the [IPinfo service](https://ipinfo.io).\n\nIf you\
+    \ want to follow along, you should go ahead and register for an account at IPinfo.\
+    \ It's worth noting that the free version of the service is limited to 50,000\
+    \ requests per month, so that's more than enough for us. Once registered, you\
+    \ go to the dashboard and grab your access token.\n\nTo use `ipinfo.io` in Python,\
+    \ we need to install its wrapper first:\n\n```\n$ pip install ipinfo\n```\n\n\
+    Open up a new Python file named `get_ip_info.py` and add the following code:\n\
+    \n```\nimport ipinfo\nimport sys\n\n# get the ip address from the command line\n\
+    try:\n    ip_address = sys.argv[1]\nexcept IndexError:\n    ip_address = None\n\
+    \n# access token for ipinfo.io\naccess_token = '<put_your_access_token_here>'\n\
+    \n# create a client object with the access token\nhandler = ipinfo.getHandler(access_token)\n\
+    \n# get the ip info\ndetails = handler.getDetails(ip_address)\n\n# print the ip\
+    \ info\nfor key, value in details.all.items():\n```"
+  - '[PAGE 17]
+
+
+    ```
+
+    print(f"{key}: {value}")
+
+    ```
+
+
+    Pretty straightforward, we create the handler with the access token, and then
+    we use the `getDetails()` method to get the location of the IP address. Make sure
+    you replace the `access_token` with the access token you find in your dashboard.
+
+
+    Let''s run it on an example:
+
+
+    ```
+
+    $ python get_ip_info.py 43.250.192.0
+
+    ip: 43.250.192.0
+
+    city: Singapore
+
+    region: Singapore
+
+    country: SG
+
+    loc: 1.2897,103.8501
+
+    org: AS16509 Amazon.com, Inc.
+
+    postal: 018989
+
+    timezone: Asia/Singapore
+
+    country_name: Singapore
+
+    latitude: 1.2897
+
+    longitude: 103.8501
+
+    ```
+
+
+    If you do not pass any IP address, the script will use the IP address of the computer
+    it is running on. This is useful if you want to run the script from a remote machine.
+
+
+    Excellent! You''ve now learned how to perform IP geolocation in Python using the
+    IPinfo.io service.
+
+
+    # Port Scanning
+
+
+    Port scanning is a method for determining which ports on a network device are
+    open, whether it''s a server, router, or a regular machine. A port scanner is
+    just a script or program designed to probe a host for open ports.
+
+
+    In this section, you will make your own port scanner in Python using the socket
+    library. The basic idea behind this simple port scanner is to try to connect to
+    a specific host (website, server, or any device'
+  - "[PAGE 18]\n\nconnected to the Internet/network) through a list of ports. If a\
+    \ successful connection has been established, the port is open.\n\nFor instance,\
+    \ when you visit a website, you have made a connection to it on port 80. Similarly,\
+    \ this script will try to connect to a host but on multiple ports. These tools\
+    \ are useful for hackers and penetration testers, so don't use this tool on a\
+    \ host you don't have permission to test!\n\n# Simple Port Scanner\n\nLet's get\
+    \ started with a simple version of a port scanner in Python. We will print in\
+    \ colors in this script, installing `colorama` :\n\n```\n$ pip install colorama\n\
+    ```\n\nOpen up a new Python file and name it `port_scanner.py` :\n\n```\nimport\
+    \ socket  # for connecting\nfrom colorama import init, Fore\n# some colors\ninit()\n\
+    GREEN = Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n```\n\nThe\
+    \ `socket` module provides socket operations, functions for network-related tasks,\
+    \ and more. They are widely used on the Internet, as they are behind any connection\
+    \ to any network. Any network communication goes through a socket. More details\
+    \ are in [the official Python documentation](https://docs.python.org/3/library/socket.html).\n\
+    \nLet's define the function that is responsible for determining whether a port\
+    \ is open:\n\n```\ndef is_port_open(host, port):\n    \"\"\"determine whether\
+    \ `host` has the `port` open\"\"\"\n    # creates a new socket\n    s = socket.socket()\n\
+    ```"
+- md: "try:\n    # tries to connect to host using that port\n    s.connect((host,\
+    \ port))\n    # make timeout if you want it a little faster (less accuracy)\n\
+    \    s.settimeout(0.2)\nexcept:\n    # cannot connect, port is closed\n    # return\
+    \ false\n    return False\nelse:\n    # the connection was established, port is\
+    \ open!\n    return True\n\n`s.connect((host, port))` function tries to connect\
+    \ the socket to a remote address using the (host, port) tuple; it will raise an\
+    \ exception when it fails to connect to that host, that is why we have wrapped\
+    \ that line of code into a try-except block, so whenever an exception is raised,\
+    \ that's an indication for us that the port is closed, otherwise it is open.\n\
+    \nNow let's use the above function and iterate over a range of ports:\n\n```\n\
+    # get the host from the user\nhost = input(\"Enter the host:\")\n# iterate over\
+    \ ports, from 1 to 1024\nfor port in range(1, 1025):\n    if is_port_open(host,\
+    \ port):\n        print(f\"{GREEN}[+] {host}:{port} is open{RESET}\")\n    else:\n\
+    \        print(f\"{GRAY}[!] {host}:{port} is closed{RESET}\", end=\"\\r\")\n```\n\
+    \nThe above code will scan ports ranging from 1 all the way to 1024, you can change\
+    \ the range to 65535 (the maximum possible port number) if you want, but that\
+    \ will take longer to finish. You'll immediately notice that the script is relatively\
+    \ slow when running it. We can get away with that if we set a timeout of 200 milliseconds\
+    \ or so (using `settimeout(0.2)` method). However, this can reduce the reconnaissance's\
+    \ accuracy, especially when your latency is quite high. As a result, we need a\
+    \ better way to accelerate this.\n\n## Fast Port Scanner\n\nNow let's take our\
+    \ simple port scanner to a higher level. In this section, we'll write a threaded\
+    \ port scanner that can scan 200 or more ports simultaneously.\n\nOpen up a new\
+    \ Python file named `fast_port_scanner.py` and follow along. The below code is\
+    \ the same function we saw previously, which is responsible for scanning a single\
+    \ port. Since we're using threads, we need to use a lock so only one thread can\
+    \ print at a time. Otherwise, we will mess up the output, and we won't read anything\
+    \ useful:\n\n```\nimport argparse\nimport socket  # for connecting\nfrom colorama\
+    \ import init, Fore\nfrom threading import Thread, Lock\nfrom queue import Queue\n\
+    # some colors\ninit()\nGREEN = Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n\
+    # number of threads, feel free to tune this parameter as you wish\nN_THREADS =\
+    \ 200\n# thread queue\nq = Queue()\nprint_lock = Lock()\n\ndef port_scan(port):\n\
+    \    \"\"\"Scan a port on the global variable `host`\"\"\"\n    try:\n       \
+    \ s = socket.socket()\n        s.connect((host, port))\n    except:\n        with\
+    \ print_lock:\n            print(f\"{GRAY}{host:15}:{port:5} is closed {RESET}\"\
+    , end='\\r')\n    else:\n        with print_lock:\n            print(f\"{GREEN}{host:15}:{port:5}\
+    \ is open {RESET}\")\n    finally:\n        s.close()\n```\n\nSo this time, the\
+    \ function doesn't return anything; we just want to print whether the port is\
+    \ open (feel free to change it, though). We used the `Queue()` class from the\
+    \ built-in `queue` module that will help us with consuming ports, the two below\
+    \ functions are for producing and filling up the queue with port numbers and using\
+    \ threads to consume them:\n\n```\ndef scan_thread():\n    global q\n    while\
+    \ True:\n        # get the port number from the queue\n        worker = q.get()\n\
+    \        # scan that port number\n        port_scan(worker)\n        # tells the\
+    \ queue that the scanning for that port\n        # is done\n        q.task_done()\n\
+    \ndef main(host, ports):\n    global q\n    for t in range(N_THREADS):\n     \
+    \   # for each thread, start it\n        t = Thread(target=scan_thread)\n    \
+    \    # when we set daemon to true, that thread will end when\n        # the main\
+    \ thread ends\n        t.daemon = True\n        # start the daemon thread\n  \
+    \      t.start()\n    for worker in ports:\n        # for each port, put that\
+    \ port into the queue\n        # to start scanning\n        q.put(worker)\n  \
+    \  # wait the threads ( port scanners ) to finish\n    q.join()\n```\n\nThe job\
+    \ of the `scan_thread()` function is to get port numbers from the queue, scan\
+    \ it, and add it to the accomplished tasks, whereas the `main()` function is responsible\
+    \ for filling up the queue with the port numbers and spawning `N_THREADS` threads\
+    \ to consume them.\n\nNote the `q.get()` will block until a single item is available\
+    \ in the queue. `q.put()` puts a single item into the queue, and `q.join()` waits\
+    \ for all daemon threads to finish (i.e., until the queue is empty).\n\nFinally,\
+    \ let's make a simple argument parser so we can pass the host and port numbers\
+    \ range from the command line:\n\n```\nif __name__ == \"__main__\":\n    # parse\
+    \ some parameters passed\n    parser = argparse.ArgumentParser(description=\"\
+    Fast port scanner\")\n    parser.add_argument(\"host\", help=\"Host to scan.\"\
+    )\n    parser.add_argument(\"--ports\", \"-p\", dest=\"port_range\", default=\"\
+    1-65535\", help=\"Port range to scan, default is 1-65535 (all ports)\")\n    args\
+    \ = parser.parse_args()\n    host, port_range = args.host, args.port_range\n \
+    \   start_port, end_port = port_range.split(\"-\")\n    start_port, end_port =\
+    \ int(start_port), int(end_port)\n    ports = [p for p in range(start_port, end_port)]\n\
+    \    main(host, ports)\n```\n\nHere is a screenshot of when I tried to scan my\
+    \ home router:\n\n![](img/d89b71af8e0203e42caafc5fced6524e_23_0.png)\n\nAwesome!\
+    \ It finished scanning 5000 ports in less than 2 seconds! You can use the default\
+    \ range (1 to 65535), which will take several seconds to few minutes to complete.\n\
+    \nIf you see your scanner is freezing on a single port, that's a sign you need\
+    \ to decrease your number of threads. If the server you're probing has a high\
+    \ ping, you should reduce `N_THREADS` to 100, 50, or even lower; try to experiment\
+    \ with this parameter.\n\nPort scanning proves to be useful in many cases. An\
+    \ authorized penetration tester can use this tool to see which ports are open,\
+    \ reveal the presence of potential security devices such as firewalls, and test\
+    \ the network security and the strength of a machine.\n\nIt is also a popular\
+    \ reconnaissance tool for hackers that are seeking weak points to gain access\
+    \ to the target machine. Most penetration testers often use Nmap to scan ports,\
+    \ as it does not just provide port scanning, but shows services and operating\
+    \ systems that are running, and much more advanced techniques. In the next section,\
+    \ we will use Nmap and its Python wrapper for advanced port scanning.\n\n## Port\
+    \ Scanning with Nmap\n\nIn this section, we will make a Python script that uses\
+    \ the Nmap tool to scan ports, show running services on particular ports, and\
+    \ more. To get started, you must first install the Nmap program, which you can\
+    \ download [here](here). Download the files based on your operating system. If\
+    \ you’re on Kali Linux, you don’t have to install it as it’s pre-installed on\
+    \ your machine. I personally did not have any problems installing on Windows.\
+    \ Just ensure you install <u>Npcap</u> along with it.\n\nOnce you have Nmap installed,\
+    \ install the Python wrapper:\n\n```\n$ pip install python-nmap\n```\n\nOpen up\
+    \ a new Python file called `nmap_port_scanner.py` and import the following:\n\n\
+    ```\nimport nmap, sys\n```\n\nWe will be using the built-in <u>sys module</u>\
+    \ to get the host from the command line:\n\n```\n# get the target host(s) from\
+    \ the command-line arguments\ntarget = sys.argv[1]\n```\n\nNext, let's initialize\
+    \ the Nmap port scanner and start scanning the target:\n\n```\n# initialize the\
+    \ Nmap port scanner\nnm = nmap.PortScanner()\nprint(\"[*] Scanning...\")\n# scanning\
+    \ my router\nnm.scan(target)\n```\n\nAfter the scan is finished, we print some\
+    \ scanning statistics and the equivalent command using the Nmap command:\n\n```\n\
+    # get scan statistics\nscan_stats = nm.scanstats()\nprint(f\"[{scan_stats['timestr']}]\
+    \ Elapsed: {scan_stats['elapsed']}s \" \\\n      f\"Up hosts: {scan_stats['uphosts']}\
+    \   Down hosts: {scan_stats['downhosts']}   \" \\\n      f\"Total hosts: {scan_stats['totalhosts']}\"\
+    )\nequivalent_commandline = nm.command_line()\nprint(f\"[*] Equivalent command:\
+    \ {equivalent_commandline}\")\n```\n\nFor each scanned host, we extract the hostname,\
+    \ IP, and MAC addresses, as well as the vendor details.\n\n```\n# get host name\n\
+    hostname = nm[host].hostname()\n# get the addresses\naddresses = nm[host].get(\"\
+    addresses\")\n# get the IPv4\nipv4 = addresses.get(\"ipv4\")\n# get the MAC address\
+    \ of this host\nmac_address = addresses.get(\"mac\")\n# extract the vendor if\
+    \ available\nvendor = nm[host].get(\"vendor\")\n```\n\nLet's now get the TCP and\
+    \ UDP opened ports:\n\n```\n# get the open TCP ports\nopen_tcp_ports = nm[host].all_tcp()\n\
+    # get the open UDP ports\nopen_udp_ports = nm[host].all_udp()\n# print details\n\
+    print(\"=\" * 30, host, \"=\" * 30)\nprint(f\"Hostname: {hostname} IPv4: {ipv4}\
+    \ MAC: {mac_address}\")\nprint(f\"Vendor: {vendor}\")\nif open_tcp_ports or open_udp_ports:\n\
+    \    print(\"-\" * 30, \"Ports Open\", \"-\" * 30)\n    for tcp_port in open_tcp_ports:\n\
+    \        # get all the details available for the port\n        port_details =\
+    \ nm[host].tcp(tcp_port)\n        port_state = port_details.get(\"state\")\n \
+    \       port_up_reason = port_details.get(\"reason\")\n        port_service_name\
+    \ = port_details.get(\"name\")\n        port_product_name = port_details.get(\"\
+    product\")\n        port_product_version = port_details.get(\"version\")\n   \
+    \     port_extrainfo = port_details.get(\"extrainfo\")\n        port_cpe = port_details.get(\"\
+    cpe\")\n        print(f\"  TCP Port: {tcp_port}  Status: {port_state}  Reason:\
+    \ {port_up_reason}\")\n        print(f\"  Service: {port_service_name}  Product:\
+    \ {port_product_name}  Version: {port_product_version}\")\n```"
+  mdcn: "\ntry:\n    # 尝试使用该端口连接主机\n    s.connect((host, port))\n    # 如果想要更快一点（精度稍低），可以设置超时时间\n\
+    \    s.settimeout(0.2)\nexcept:\n    # 无法连接，端口是关闭的\n    # 返回 false\n    return\
+    \ False\nelse:\n    # 连接建立成功，端口是开放的！\n    return True\n\n`s.connect((host, port))`\
+    \ 函数尝试使用（主机，端口）元组将套接字连接到远程地址；当无法连接到该主机时，它会引发一个异常，这就是我们将那行代码包裹在 try-except 块中的原因，这样每当引发异常时，就表明端口是关闭的，否则就是开放的。\n\
+    \n现在，让我们使用上面的函数，遍历一系列端口：\n\n```\n# 从用户获取主机\nhost = input(\"Enter the host:\")\n\
+    # 遍历端口，从 1 到 1024\nfor port in range(1, 1025):\n    if is_port_open(host, port):\n\
+    \        print(f\"{GREEN}[+] {host}:{port} is open{RESET}\")\n    else:\n    \
+    \    print(f\"{GRAY}[!] {host}:{port} is closed{RESET}\", end=\"\\r\")\n```\n\n\
+    上述代码将扫描从 1 到 1024 的端口，如果你想，也可以将范围更改为 65535（最大可能的端口号），但那样会花费更长的时间来完成。你运行脚本时会立即注意到它相对较慢。如果设置大约\
+    \ 200 毫秒的超时时间（使用 `settimeout(0.2)` 方法），我们可以解决这个问题。然而，这可能会降低侦察的准确性，尤其是在你的延迟相当高的情况下。因此，我们需要一种更好的方法来加速这个过程。\n\
+    \n## 快速端口扫描器\n\n现在，让我们将简单的端口扫描器提升到一个更高的水平。在本节中，我们将编写一个线程化的端口扫描器，它可以同时扫描 200 个或更多的端口。\n\
+    \n打开一个名为 `fast_port_scanner.py` 的新 Python 文件并跟着做。以下代码是我们之前看到的同一个函数，它负责扫描单个端口。由于我们使用了线程，我们需要使用一个锁，以便一次只有一个线程可以打印。否则，我们会打乱输出，无法读取任何有用的信息：\n\
+    \n```\nimport argparse\nimport socket  # for connecting\nfrom colorama import\
+    \ init, Fore\nfrom threading import Thread, Lock\nfrom queue import Queue\n# some\
+    \ colors\ninit()\nGREEN = Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n\
+    # number of threads, feel free to tune this parameter as you wish\nN_THREADS =\
+    \ 200\n# thread queue\nq = Queue()\nprint_lock = Lock()\n\ndef port_scan(port):\n\
+    \    \"\"\"Scan a port on the global variable `host`\"\"\"\n    try:\n       \
+    \ s = socket.socket()\n        s.connect((host, port))\n    except:\n        with\
+    \ print_lock:\n            print(f\"{GRAY}{host:15}:{port:5} is closed {RESET}\"\
+    , end='\\r')\n    else:\n        with print_lock:\n            print(f\"{GREEN}{host:15}:{port:5}\
+    \ is open {RESET}\")\n    finally:\n        s.close()\n```\n\n所以这次，函数不返回任何东西；我们只想打印端口是否开放（当然，你也可以修改它）。我们使用了内置\
+    \ `queue` 模块中的 `Queue()` 类，它将帮助我们消费端口，下面的两个函数负责生产并将端口号填充到队列中，然后使用线程来消费它们：\n\n\
+    ```\ndef scan_thread():\n    global q\n    while True:\n        # get the port\
+    \ number from the queue\n        worker = q.get()\n        # scan that port number\n\
+    \        port_scan(worker)\n        # tells the queue that the scanning for that\
+    \ port\n        # is done\n        q.task_done()\n\ndef main(host, ports):\n \
+    \   global q\n    for t in range(N_THREADS):\n        # for each thread, start\
+    \ it\n        t = Thread(target=scan_thread)\n        # when we set daemon to\
+    \ true, that thread will end when\n        # the main thread ends\n        t.daemon\
+    \ = True\n        # start the daemon thread\n        t.start()\n    for worker\
+    \ in ports:\n        # for each port, put that port into the queue\n        #\
+    \ to start scanning\n        q.put(worker)\n    # wait the threads ( port scanners\
+    \ ) to finish\n    q.join()\n```\n\n`scan_thread()` 函数的工作是获取端口号，扫描它，并将其添加到已完成的任务中，而\
+    \ `main()` 函数负责用端口号填充队列，并生成 `N_THREADS` 个线程来消费它们。\n\n请注意，`q.get()` 会阻塞，直到队列中有一个项目可用。`q.put()`\
+    \ 将一个项目放入队列，而 `q.join()` 等待所有守护线程完成（即，直到队列为空）。\n\n最后，让我们做一个简单的参数解析器，这样我们就可以从命令行传递主机和端口号范围：\n\
+    \n```\nif __name__ == \"__main__\":\n    # parse some parameters passed\n    parser\
+    \ = argparse.ArgumentParser(description=\"Fast port scanner\")\n    parser.add_argument(\"\
+    host\", help=\"Host to scan.\")\n    parser.add_argument(\"--ports\", \"-p\",\
+    \ dest=\"port_range\", default=\"1-65535\", help=\"Port range to scan, default\
+    \ is 1-65535 (all ports)\")\n    args = parser.parse_args()\n    host, port_range\
+    \ = args.host, args.port_range\n    start_port, end_port = port_range.split(\"\
+    -\")\n    start_port, end_port = int(start_port), int(end_port)\n    ports = [p\
+    \ for p in range(start_port, end_port)]\n    main(host, ports)\n```\n\n这是我尝试扫描我的家庭路由器时的截图：\n\
+    \n![](img/d89b71af8e0203e42caafc5fced6524e_23_0.png)\n\n太棒了！它在不到 2 秒的时间内完成了 5000\
+    \ 个端口的扫描！你可以使用默认范围（1 到 65535），这将需要几秒钟到几分钟的时间来完成。\n\n如果你看到你的扫描器卡在一个端口上，那就意味着你需要减少线程数量。如果你探测的服务器有很高的延迟（ping\
+    \ 高），你应该将 `N_THREADS` 减少到 100、50 甚至更低；试着试验一下这个参数。\n\n端口扫描在很多情况下被证明是有用的。授权的渗透测试人员可以使用此工具来查看哪些端口是开放的，揭示防火墙等潜在安全设备的存在，并测试网络安全性和机器的强度。\n\
+    \n对于寻求弱点以获取目标机器访问权限的黑客来说，它也是一种流行的侦察工具。大多数渗透测试人员经常使用 Nmap 来扫描端口，因为它不仅提供端口扫描，还显示正在运行的服务和操作系统，以及更多高级技术。在下一节中，我们将使用\
+    \ Nmap 及其 Python 封装器进行高级端口扫描。\n\n## 使用 Nmap 进行端口扫描\n\n在本节中，我们将制作一个使用 Nmap 工具扫描端口、显示特定端口上运行的服务等的\
+    \ Python 脚本。首先，你必须先安装 Nmap 程序，你可以从[这里](here)下载。根据你的操作系统下载文件。如果你使用的是 Kali Linux，你不需要安装它，因为它已经预装在你的机器上了。我个人在\
+    \ Windows 上安装没有任何问题。只需确保随附安装 <u>Npcap</u>。\n\n一旦你安装了 Nmap，就安装 Python 封装器：\n\n\
+    ```\n$ pip install python-nmap\n```\n\n打开一个名为 `nmap_port_scanner.py` 的新 Python\
+    \ 文件并导入以下内容：\n\n```\nimport nmap, sys\n```\n\n我们将使用内置的 <u>sys 模块</u>从命令行获取主机：\n\
+    \n```\n# get the target host(s) from the command-line arguments\ntarget = sys.argv[1]\n\
+    ```\n\n接下来，让我们初始化 Nmap 端口扫描器并开始扫描目标：\n\n```\n# initialize the Nmap port scanner\n\
+    nm = nmap.PortScanner()\nprint(\"[*] Scanning...\")\n# scanning my router\nnm.scan(target)\n\
+    ```\n\n扫描完成后，我们打印一些扫描统计信息和使用 Nmap 命令的等效命令：\n\n```\n# get scan statistics\nscan_stats\
+    \ = nm.scanstats()\nprint(f\"[{scan_stats['timestr']}] Elapsed: {scan_stats['elapsed']}s\
+    \ \" \\\n      f\"Up hosts: {scan_stats['uphosts']}   Down hosts: {scan_stats['downhosts']}\
+    \   \" \\\n      f\"Total hosts: {scan_stats['totalhosts']}\")\nequivalent_commandline\
+    \ = nm.command_line()\nprint(f\"[*] Equivalent command: {equivalent_commandline}\"\
+    )\n```\n\n对于每个扫描过的主机，我们提取主机名、IP 和 MAC 地址，以及供应商详情。\n\n```\n# get host name\nhostname\
+    \ = nm[host].hostname()\n# get the addresses\naddresses = nm[host].get(\"addresses\"\
+    )\n# get the IPv4\nipv4 = addresses.get(\"ipv4\")\n# get the MAC address of this\
+    \ host\nmac_address = addresses.get(\"mac\")\n# extract the vendor if available\n\
+    vendor = nm[host].get(\"vendor\")\n```\n\n现在让我们获取 TCP 和 UDP 的开放端口：\n\n```\n# get\
+    \ the open TCP ports\nopen_tcp_ports = nm[host].all_tcp()\n# get the open UDP\
+    \ ports\nopen_udp_ports = nm[host].all_udp()\n# print details\nprint(\"=\" * 30,\
+    \ host, \"=\" * 30)\nprint(f\"Hostname: {hostname} IPv4: {ipv4} MAC: {mac_address}\"\
+    )\nprint(f\"Vendor: {vendor}\")\nif open_tcp_ports or open_udp_ports:\n    print(\"\
+    -\" * 30, \"Ports Open\", \"-\" * 30)\n    for tcp_port in open_tcp_ports:\n \
+    \       # get all the details available for the port\n        port_details = nm[host].tcp(tcp_port)\n\
+    \        port_state = port_details.get(\"state\")\n        port_up_reason = port_details.get(\"\
+    reason\")\n        port_service_name = port_details.get(\"name\")\n        port_product_name\
+    \ = port_details.get(\"product\")\n        port_product_version = port_details.get(\"\
+    version\")\n        port_extrainfo = port_details.get(\"extrainfo\")\n       \
+    \ port_cpe = port_details.get(\"cpe\")\n        print(f\"  TCP Port: {tcp_port}\
+    \  Status: {port_state}  Reason: {port_up_reason}\")\n        print(f\"  Service:\
+    \ {port_service_name}  Product: {port_product_name}  Version: {port_product_version}\"\
+    )\n```\n"
+  merge: 0
+  raw:
+  - "[PAGE 19]\n\n```\ntry:\n    # tries to connect to host using that port\n    s.connect((host,\
+    \ port))\n    # make timeout if you want it a little faster (less accuracy)\n\
+    \    s.settimeout(0.2)\nexcept:\n    # cannot connect, port is closed\n    # return\
+    \ false\n    return False\nelse:\n    # the connection was established, port is\
+    \ open!\n    return True\n```\n\ns.connect((host, port)) function tries to connect\
+    \ the socket to a remote address using the (host, port) tuple; it will raise an\
+    \ exception when it fails to connect to that host, that is why we have wrapped\
+    \ that line of code into a try-except block, so whenever an exception is raised,\
+    \ that's an indication for us that the port is closed, otherwise it is open.\n\
+    \nNow let's use the above function and iterate over a range of ports:\n\n```\n\
+    # get the host from the user\nhost = input(\"Enter the host:\")\n# iterate over\
+    \ ports, from 1 to 1024\nfor port in range(1, 1025):\n    if is_port_open(host,\
+    \ port):\n        print(f\"{GREEN}[+] {host}:{port} is open{RESET}\")\n    else:\n\
+    \        print(f\"{GRAY}[!] {host}:{port} is closed{RESET}\", end=\"\\r\")\n```\n\
+    \nThe above code will scan ports ranging from 1 all the way to 1024, you can change\
+    \ the range to 65535 (the maximum possible port number) if you want, but that\
+    \ will take longer to finish.\nYou'll immediately notice that the script is relatively\
+    \ slow when running it. We can get away with that if we set a timeout of 200 milliseconds\
+    \ or so (using settimeout(0.2) method). However, this"
+  - "[PAGE 20]\n\ncan reduce the reconnaissance's accuracy, especially when your latency\
+    \ is quite high. As a result, we need a better way to accelerate this.\n\n# Fast\
+    \ Port Scanner\n\nNow let's take our simple port scanner to a higher level. In\
+    \ this section, we'll write a threaded port scanner that can scan 200 or more\
+    \ ports simultaneously.\n\nOpen up a new Python file named `fast_port_scanner.py`\
+    \ and follow along. The below code is the same function we saw previously, which\
+    \ is responsible for scanning a single port. Since we're using threads, we need\
+    \ to use a lock so only one thread can print at a time. Otherwise, we will mess\
+    \ up the output, and we won't read anything useful:\n\n```\nimport argparse\n\
+    import socket  # for connecting\nfrom colorama import init, Fore\nfrom threading\
+    \ import Thread, Lock\nfrom queue import Queue\n# some colors\ninit()\nGREEN =\
+    \ Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n# number of threads,\
+    \ feel free to tune this parameter as you wish\nN_THREADS = 200\n# thread queue\n\
+    q = Queue()\nprint_lock = Lock()\n\ndef port_scan(port):\n    \"\"\"Scan a port\
+    \ on the global variable `host`\"\"\"\n    try:\n        s = socket.socket()\n\
+    ```"
+  - "[PAGE 21]\n\n```\ns.connect((host, port))\nexcept:\n    with print_lock:\n  \
+    \      print(f\"{GRAY}{host:15}:{port:5} is closed {RESET}\", end='\\r')\nelse:\n\
+    \    with print_lock:\n        print(f\"{GREEN}{host:15}:{port:5} is open {RESET}\"\
+    )\nfinally:\n    s.close()\n```\n\nSo this time, the function doesn't return anything;\
+    \ we just want to print whether the port is open (feel free to change it, though).\n\
+    We used the `Queue()` class from the built-in `queue` module that will help us\
+    \ with consuming ports, the two below functions are for producing and filling\
+    \ up the queue with port numbers and using threads to consume them:\n\n```\ndef\
+    \ scan_thread():\n    global q\n    while True:\n        # get the port number\
+    \ from the queue\n        worker = q.get()\n        # scan that port number\n\
+    \        port_scan(worker)\n        # tells the queue that the scanning for that\
+    \ port\n        # is done\n        q.task_done()\n\ndef main(host, ports):\n \
+    \   global q\n    for t in range(N_THREADS):\n        # for each thread, start\
+    \ it\n        t = Thread(target=scan_thread)\n        # when we set daemon to\
+    \ true, that thread will end when\n        # the main thread ends\n        t.daemon\
+    \ = True\n        # start the daemon thread\n        t.start()\n```"
+  - "[PAGE 22]\n\n```\nfor worker in ports:\n    # for each port, put that port into\
+    \ the queue\n    # to start scanning\n    q.put(worker)\n# wait the threads (\
+    \ port scanners ) to finish\nq.join()\n```\n\nThe job of the `scan_thread()` function\
+    \ is to get port numbers from the queue, scan it, and add it to the accomplished\
+    \ tasks, whereas the `main()` function is responsible for filling up the queue\
+    \ with the port numbers and spawning `N_THREADS` threads to consume them.\n\n\
+    Note the `q.get()` will block until a single item is available in the queue. `q.put()`\
+    \ puts a single item into the queue, and `q.join()` waits for all daemon threads\
+    \ to finish (i.e., until the queue is empty).\n\nFinally, let's make a simple\
+    \ argument parser so we can pass the host and port numbers range from the command\
+    \ line:\n\n```\nif __name__ == \"__main__\":\n    # parse some parameters passed\n\
+    \    parser = argparse.ArgumentParser(description=\"Fast port scanner\")\n   \
+    \ parser.add_argument(\"host\", help=\"Host to scan.\")\n    parser.add_argument(\"\
+    --ports\", \"-p\", dest=\"port_range\", default=\"1-65535\", help=\"Port range\
+    \ to scan, default is 1-65535 (all ports)\")\n    args = parser.parse_args()\n\
+    \    host, port_range = args.host, args.port_range\n    start_port, end_port =\
+    \ port_range.split(\"-\")\n    start_port, end_port = int(start_port), int(end_port)\n\
+    \    ports = [p for p in range(start_port, end_port)]\n    main(host, ports)\n\
+    ```\n\nHere is a screenshot of when I tried to scan my home router:"
+  - '[PAGE 23]
+
+
+    ![](img/d89b71af8e0203e42caafc5fced6524e_23_0.png)
+
+
+    Awesome! It finished scanning 5000 ports in less than 2 seconds!
+
+    You can use the default range (1 to 65535), which will take several seconds to
+    few minutes to complete.
+
+
+    If you see your scanner is freezing on a single port, that''s a sign you need
+    to decrease your number of threads. If the server you''re probing has a high ping,
+    you should reduce `N_THREADS` to 100, 50, or even lower; try to experiment with
+    this parameter.
+
+
+    Port scanning proves to be useful in many cases. An authorized penetration tester
+    can use this tool to see which ports are open, reveal the presence of potential
+    security devices such as firewalls, and test the network security and the strength
+    of a machine.
+
+
+    It is also a popular reconnaissance tool for hackers that are seeking weak points
+    to gain access to the target machine. Most penetration testers often use Nmap
+    to scan ports, as it does not just provide port scanning, but shows services and
+    operating systems that are running, and much more advanced techniques. In the
+    next section, we will use Nmap and its Python wrapper for advanced port scanning.
+
+
+    # ## Port Scanning with Nmap
+
+
+    In this section, we will make a Python script that uses the Nmap tool to scan
+    ports, show running services on particular ports, and more.
+
+    To get started, you must first install the Nmap program, which you can download
+    [here](here). Download the files based on your operating system. If you’re on
+    Kali Linux, you don’t have to install it as it’s pre-'
+  - "[PAGE 24]\n\ninstalled on your machine. I personally did not have any problems\n\
+    installing on Windows. Just ensure you install <u>Npcap</u> along with it.\n\n\
+    Once you have Nmap installed, install the Python wrapper:\n\n```\n$ pip install\
+    \ python-nmap\n```\n\nOpen up a new Python file called `nmap_port_scanner.py`\
+    \ and\nimport the following:\n\n```\nimport nmap, sys\n```\n\nWe will be using\
+    \ the built-in <u>sys module</u> to get the host from the\ncommand line:\n\n```\n\
+    # get the target host(s) from the command-line arguments\ntarget = sys.argv[1]\n\
+    ```\n\nNext, let's initialize the Nmap port scanner and start scanning the\ntarget:\n\
+    \n```\n# initialize the Nmap port scanner\nnm = nmap.PortScanner()\nprint(\"[*]\
+    \ Scanning...\")\n# scanning my router\nnm.scan(target)\n```\n\nAfter the scan\
+    \ is finished, we print some scanning statistics and the\nequivalent command using\
+    \ the Nmap command:\n\n```\n# get scan statistics\nscan_stats = nm.scanstats()\n\
+    print(f\"[{scan_stats['timestr']}] Elapsed: {scan_stats['elapsed']}s \" \\\n \
+    \     f\"Up hosts: {scan_stats['uphosts']}   Down hosts: {scan_stats['downhosts']}\
+    \   \" \\\n      f\"Total hosts: {scan_stats['totalhosts']}\")\nequivalent_commandline\
+    \ = nm.command_line()\nprint(f\"[*] Equivalent command: {equivalent_commandline}\"\
+    )\n```"
+  - "[PAGE 25]\n\n```\n# get host name\nhostname = nm[host].hostname()\n# get the\
+    \ addresses\naddresses = nm[host].get(\"addresses\")\n# get the IPv4\nipv4 = addresses.get(\"\
+    ipv4\")\n# get the MAC address of this host\nmac_address = addresses.get(\"mac\"\
+    )\n# extract the vendor if available\nvendor = nm[host].get(\"vendor\")\n```\n\
+    \nFor each scanned host, we extract the hostname, IP, and MAC addresses, as well\
+    \ as the vendor details.\n\nLet's now get the TCP and UDP opened ports:\n\n```\n\
+    # get the open TCP ports\nopen_tcp_ports = nm[host].all_tcp()\n# get the open\
+    \ UDP ports\nopen_udp_ports = nm[host].all_udp()\n# print details\nprint(\"=\"\
+    \ * 30, host, \"=\" * 30)\nprint(f\"Hostname: {hostname} IPv4: {ipv4} MAC: {mac_address}\"\
+    )\nprint(f\"Vendor: {vendor}\")\nif open_tcp_ports or open_udp_ports:\n    print(\"\
+    -\" * 30, \"Ports Open\", \"-\" * 30)\n    for tcp_port in open_tcp_ports:\n \
+    \       # get all the details available for the port\n        port_details = nm[host].tcp(tcp_port)\n\
+    \        port_state = port_details.get(\"state\")\n        port_up_reason = port_details.get(\"\
+    reason\")\n        port_service_name = port_details.get(\"name\")\n        port_product_name\
+    \ = port_details.get(\"product\")\n        port_product_version = port_details.get(\"\
+    version\")\n        port_extrainfo = port_details.get(\"extrainfo\")\n       \
+    \ port_cpe = port_details.get(\"cpe\")\n        print(f\"  TCP Port: {tcp_port}\
+    \  Status: {port_state}  Reason: {port_up_reason}\")\n        print(f\"  Service:\
+    \ {port_service_name}  Product: {port_product_name}  Version: {port_product_version}\"\
+    )\n```"
+- md: "Excellent, we can simply get the TCP opened ports using the `all_tcp()` method.\
+    \ After that, we iterate over all opened ports and print various information such\
+    \ as the service being used and its version, and more. You can do the same for\
+    \ UDP ports.\n\nHere's a sample output when scanning my home network:\n\n```\n\
+    [*] Scanning...\n[Wed Jul 20 17:04:28 2022] Elapsed : 198.11s Up hosts : 4\nDown\
+    \ hosts : 252  Total hosts : 256\n[*] Equivalent command : nmap -oX - -sV 192.168.1.1/24\n\
+    ============================ 192.168.1.1 ============================\nHostname\
+    \ :  IPv4 : 192.168.1.1  MAC : 68:FF:7B:B7:83:BE\nVendor : { '68:FF:7B:B7:83:BE'\
+    \ : 'Tp-link Technologies' }\n--- Ports Open ---\nTCP Port : 21  Status : open\
+    \  Reason : syn-ack\nService : ftp  Product : vsftpd  Version : 2.0.8 or later\n\
+    Extra info :  CPE : cpe:/a:vsftpd:vsftpd\n---\nTCP Port : 22  Status : open  Reason\
+    \ : syn-ack\nService : ssh  Product : Dropbear sshd  Version : 2012.55\nExtra\
+    \ info : protocol 2.0  CPE : cpe:/o:linux:linux_kernel\n---\nTCP Port : 23  Status\
+    \ : open  Reason : syn-ack\nService : telnet  Product :  Version : \nExtra info\
+    \ :  CPE : \n---\nTCP Port : 53  Status : open  Reason : syn-ack\nService : domain\
+    \  Product : dnsmasq  Version : 2.67\nExtra info :  CPE : cpe:/a:thekelleys:dnsmasq:2.67\n\
+    ---\nTCP Port : 80  Status : open  Reason : syn-ack\nService : http  Product :\
+    \  Version : \nExtra info : CPE :\n---\nTCP Port : 139 Status : open Reason :\
+    \ syn-ack\nService : netbios-ssn Product : Samba smbd Version : 3.X - 4.X\nExtra\
+    \ info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba\n---\nTCP Port : 445 Status\
+    \ : open Reason : syn-ack\nService : netbios-ssn Product : Samba smbd Version\
+    \ : 3.X - 4.X\nExtra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba\n---\n\
+    TCP Port : 1900 Status : open Reason : syn-ack\nService : upnp Product : Portable\
+    \ SDK for UPnP devices\nVersion : 1.6.19\nExtra info : Linux 3.4.11-rt19; UPnP\
+    \ 1.0 CPE : cpe:/o:linux:linux_kernel:3.4.11-rt19\n---\nTCP Port : 8200 Status\
+    \ : open Reason : syn-ack\nService : upnp Product : MiniDLNA Version : 1.1.4\n\
+    Extra info : Linux 2.6.32-71.el6.i686; DLNADOC 1.50; UPnP 1.0\nCPE : cpe:/o:linux:linux_kernel:2.6.32\n\
+    ---\nTCP Port : 20005 Status : open Reason : syn-ack\nService : btx Product :\
+    \ Version :\nExtra info : CPE :\n---\n========================= 192.168.1.103\
+    \ =========================\nHostname : oldpc.me IPv4 : 192.168.1.103 MAC : CA:F7:0A:7E:84:7D\n\
+    Vendor : {}\n========================= 192.168.1.106 =========================\n\
+    Hostname : IPv4 : 192.168.1.106 MAC : 04:A2:22:95:7A:C0\nVendor : { '04:A2:22:95:7A:C0'\
+    \ : 'Arcadyan' }\n========================= 192.168.1.109 =========================\n\
+    Hostname : IPv4 : 192.168.1.109 MAC : None\nVendor : {}\n--- Ports Open ---\n\n\
+    TCP Port : 135  Status : open  Reason : syn-ack\nService : msrpc  Product : Microsoft\
+    \ Windows RPC  Version : \nExtra info :  CPE : cpe:/o:microsoft:windows\n\nTCP\
+    \ Port : 139  Status : open  Reason : syn-ack\nService : netbios-ssn  Product\
+    \ : Microsoft Windows netbios-ssn\nVersion : \nExtra info :  CPE : cpe:/o:microsoft:windows\n\
+    \nTCP Port : 5432  Status : open  Reason : syn-ack\nService : postgresql  Product\
+    \ : PostgreSQL DB  Version : 9.6.0\nor later\nExtra info :  CPE : cpe:/a:postgresql:postgresql\n\
+    ```\n\nFor instance, my home router has a lot of information to be extracted,\
+    \ it has the FTP port open using the vsftpd version 2.0.8 or later. It’s also\
+    \ using Dropbear sshd version 2012.55, or Portable SDK for UPnP devices version\
+    \ 1.6.19 on port 1900, and various other ports as well.\n\nFor the connected devices,\
+    \ a total of 3 machines were detected, we were able to get the IP and MAC address\
+    \ on most of them, and we even found that 192.168.1.109 has a PostgreSQL server\
+    \ listening on port 5432.\n\nAlright! There are a ton of things to do from here.\
+    \ One of them is trying the asynchronous version of the Nmap port scanner. I encourage\
+    \ you to check the official documentation of python-nmap for detailed information.\n\
+    \n## Wrap Up\n\nIn this mini book, we have done a great job making valuable tools\
+    \ you can utilize during your information-gathering phase. We started by extracting\
+    \ information about domain names using WHOIS database and DNS enumeration, then\
+    \ we built a simple subdomain scanner. Next, we created a tool that can be used\
+    \ to extract geolocation information about IP addresses. Finally, we made three\
+    \ scripts for port scanning; the first one is a simple port scanner, the second\
+    \ one is a threaded port scanner, and the third one is a port scanner that is\
+    \ based on Nmap that scans not only ports but various information about the service\
+    \ running on those ports."
+  mdcn: "\n很好，我们可以简单地通过 `all_tcp()` 方法获取 TCP 开放端口。之后，我们遍历所有开放端口并打印各种信息，例如使用的服务及其版本等等。对于\
+    \ UDP 端口，你也可以做同样的事情。\n\n以下是在扫描我的家庭网络时的输出样本：\n\n```\n[*] Scanning...\n[Wed Jul\
+    \ 20 17:04:28 2022] Elapsed : 198.11s Up hosts : 4\nDown hosts : 252  Total hosts\
+    \ : 256\n[*] Equivalent command : nmap -oX - -sV 192.168.1.1/24\n============================\
+    \ 192.168.1.1 ============================\nHostname :  IPv4 : 192.168.1.1  MAC\
+    \ : 68:FF:7B:B7:83:BE\nVendor : { '68:FF:7B:B7:83:BE' : 'Tp-link Technologies'\
+    \ }\n--- Ports Open ---\nTCP Port : 21  Status : open  Reason : syn-ack\nService\
+    \ : ftp  Product : vsftpd  Version : 2.0.8 or later\nExtra info :  CPE : cpe:/a:vsftpd:vsftpd\n\
+    ---\nTCP Port : 22  Status : open  Reason : syn-ack\nService : ssh  Product :\
+    \ Dropbear sshd  Version : 2012.55\nExtra info : protocol 2.0  CPE : cpe:/o:linux:linux_kernel\n\
+    ---\nTCP Port : 23  Status : open  Reason : syn-ack\nService : telnet  Product\
+    \ :  Version : \nExtra info :  CPE : \n---\nTCP Port : 53  Status : open  Reason\
+    \ : syn-ack\nService : domain  Product : dnsmasq  Version : 2.67\nExtra info :\
+    \  CPE : cpe:/a:thekelleys:dnsmasq:2.67\n---\nTCP Port : 80  Status : open  Reason\
+    \ : syn-ack\nService : http  Product :  Version : \nExtra info : CPE :\n---\n\
+    TCP Port : 139 Status : open Reason : syn-ack\nService : netbios-ssn Product :\
+    \ Samba smbd Version : 3.X - 4.X\nExtra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba\n\
+    ---\nTCP Port : 445 Status : open Reason : syn-ack\nService : netbios-ssn Product\
+    \ : Samba smbd Version : 3.X - 4.X\nExtra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba\n\
+    ---\nTCP Port : 1900 Status : open Reason : syn-ack\nService : upnp Product :\
+    \ Portable SDK for UPnP devices\nVersion : 1.6.19\nExtra info : Linux 3.4.11-rt19;\
+    \ UPnP 1.0 CPE : cpe:/o:linux:linux_kernel:3.4.11-rt19\n---\nTCP Port : 8200 Status\
+    \ : open Reason : syn-ack\nService : upnp Product : MiniDLNA Version : 1.1.4\n\
+    Extra info : Linux 2.6.32-71.el6.i686; DLNADOC 1.50; UPnP 1.0\nCPE : cpe:/o:linux:linux_kernel:2.6.32\n\
+    ---\nTCP Port : 20005 Status : open Reason : syn-ack\nService : btx Product :\
+    \ Version :\nExtra info : CPE :\n---\n========================= 192.168.1.103\
+    \ =========================\nHostname : oldpc.me IPv4 : 192.168.1.103 MAC : CA:F7:0A:7E:84:7D\n\
+    Vendor : {}\n========================= 192.168.1.106 =========================\n\
+    Hostname : IPv4 : 192.168.1.106 MAC : 04:A2:22:95:7A:C0\nVendor : { '04:A2:22:95:7A:C0'\
+    \ : 'Arcadyan' }\n========================= 192.168.1.109 =========================\n\
+    Hostname : IPv4 : 192.168.1.109 MAC : None\nVendor : {}\n--- Ports Open ---\n\n\
+    TCP Port : 135  Status : open  Reason : syn-ack\nService : msrpc  Product : Microsoft\
+    \ Windows RPC  Version : \nExtra info :  CPE : cpe:/o:microsoft:windows\n\nTCP\
+    \ Port : 139  Status : open  Reason : syn-ack\nService : netbios-ssn  Product\
+    \ : Microsoft Windows netbios-ssn\nVersion : \nExtra info :  CPE : cpe:/o:microsoft:windows\n\
+    \nTCP Port : 5432  Status : open  Reason : syn-ack\nService : postgresql  Product\
+    \ : PostgreSQL DB  Version : 9.6.0\nor later\nExtra info :  CPE : cpe:/a:postgresql:postgresql\n\
+    ```\n\n例如，我的家庭路由器有很多可以提取的信息，它开放了 FTP 端口，使用的是 vsftpd 2.0.8 或更高版本。它还在端口 1900 上使用了\
+    \ Dropbear sshd 2012.55 版本，或 Portable SDK for UPnP devices 1.6.19 版本，以及其他各种端口。\n\
+    \n对于已连接的设备，共检测到 3 台机器，我们能够获取其中大多数设备的 IP 和 MAC 地址，我们甚至发现 192.168.1.109 上有一个 PostgreSQL\
+    \ 服务器在监听 5432 端口。\n\n好了！接下来有很多事情可以做。其中之一是尝试 Nmap 端口扫描器的异步版本。我鼓励你查阅 python-nmap\
+    \ 的官方文档以获取详细信息。\n\n## 总结\n\n在这本小书中，我们完成了一项出色的工作，制作了你可以在信息收集阶段使用的有价值工具。我们首先使用 WHOIS\
+    \ 数据库和 DNS 枚举来提取有关域名的信息，然后构建了一个简单的子域名扫描器。接下来，我们创建了一个可用于提取有关 IP 地址地理位置信息的工具。最后，我们制作了三个用于端口扫描的脚本；第一个是简单的端口扫描器，第二个是多线程端口扫描器，第三个是基于\
+    \ Nmap 的端口扫描器，它不仅扫描端口，还扫描这些端口上运行服务的各种信息。\n"
+  merge: 0
+  raw:
+  - "[PAGE 26]\n\n```\nprint(f\"  Extra info: {port_extrainfo}  CPE: {port_cpe} \"\
+    )\nprint(\"-\" * 50)\nif open_udp_ports:\n    print(open_udp_ports)\n```\n\nExcellent,\
+    \ we can simply get the TCP opened ports using the `all_tcp()` method. After that,\
+    \ we iterate over all opened ports and print various information such as the service\
+    \ being used and its version, and more. You can do the same for UDP ports.\n\n\
+    Here's a sample output when scanning my home network:\n\n```\n[*] Scanning...\n\
+    [Wed Jul 20 17:04:28 2022] Elapsed : 198.11s Up hosts : 4\nDown hosts : 252  Total\
+    \ hosts : 256\n[*] Equivalent command : nmap -oX - -sV 192.168.1.1/24\n============================\
+    \ 192.168.1.1 ============================\nHostname :  IPv4 : 192.168.1.1  MAC\
+    \ : 68:FF:7B:B7:83:BE\nVendor : { '68:FF:7B:B7:83:BE' : 'Tp-link Technologies'\
+    \ }\n--- Ports Open ---\nTCP Port : 21  Status : open  Reason : syn-ack\nService\
+    \ : ftp  Product : vsftpd  Version : 2.0.8 or later\nExtra info :  CPE : cpe:/a:vsftpd:vsftpd\n\
+    ---\nTCP Port : 22  Status : open  Reason : syn-ack\nService : ssh  Product :\
+    \ Dropbear sshd  Version : 2012.55\nExtra info : protocol 2.0  CPE : cpe:/o:linux:linux_kernel\n\
+    ---\nTCP Port : 23  Status : open  Reason : syn-ack\nService : telnet  Product\
+    \ :  Version : \nExtra info :  CPE : \n---\nTCP Port : 53  Status : open  Reason\
+    \ : syn-ack\nService : domain  Product : dnsmasq  Version : 2.67\nExtra info :\
+    \  CPE : cpe:/a:thekelleys:dnsmasq:2.67\n---\nTCP Port : 80  Status : open  Reason\
+    \ : syn-ack\nService : http  Product :  Version : \n```"
+  - '[PAGE 27]
+
+
+    ```
+
+    Extra info : CPE :
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 139 Status : open Reason : syn-ack
+
+    Service : netbios-ssn Product : Samba smbd Version : 3.X - 4.X
+
+    Extra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 445 Status : open Reason : syn-ack
+
+    Service : netbios-ssn Product : Samba smbd Version : 3.X - 4.X
+
+    Extra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 1900 Status : open Reason : syn-ack
+
+    Service : upnp Product : Portable SDK for UPnP devices
+
+    Version : 1.6.19
+
+    Extra info : Linux 3.4.11-rt19; UPnP 1.0 CPE : cpe:/o:linux:linux_kernel:3.4.11-rt19
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 8200 Status : open Reason : syn-ack
+
+    Service : upnp Product : MiniDLNA Version : 1.1.4
+
+    Extra info : Linux 2.6.32-71.el6.i686; DLNADOC 1.50; UPnP 1.0
+
+    CPE : cpe:/o:linux:linux_kernel:2.6.32
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 20005 Status : open Reason : syn-ack
+
+    Service : btx Product : Version :
+
+    Extra info : CPE :
+
+    --- ----------------------------------------------------------------------------
+
+    ========================= 192.168.1.103 =========================
+
+    Hostname : oldpc.me IPv4 : 192.168.1.103 MAC : CA:F7:0A:7E:84:7D
+
+    Vendor : {}
+
+    ========================= 192.168.1.106 =========================
+
+    Hostname : IPv4 : 192.168.1.106 MAC : 04:A2:22:95:7A:C0
+
+    Vendor : { ''04:A2:22:95:7A:C0'' : ''Arcadyan'' }
+
+    ========================= 192.168.1.109 =========================
+
+    Hostname : IPv4 : 192.168.1.109 MAC : None
+
+    Vendor : {}
+
+    ```'
+  - "[PAGE 28]\n\n```\n--- Ports Open ---\n\nTCP Port : 135  Status : open  Reason\
+    \ : syn-ack\nService : msrpc  Product : Microsoft Windows RPC  Version : \nExtra\
+    \ info :  CPE : cpe:/o:microsoft:windows\n\nTCP Port : 139  Status : open  Reason\
+    \ : syn-ack\nService : netbios-ssn  Product : Microsoft Windows netbios-ssn\n\
+    Version : \nExtra info :  CPE : cpe:/o:microsoft:windows\n\nTCP Port : 5432  Status\
+    \ : open  Reason : syn-ack\nService : postgresql  Product : PostgreSQL DB  Version\
+    \ : 9.6.0\nor later\nExtra info :  CPE : cpe:/a:postgresql:postgresql\n```\n\n\
+    For instance, my home router has a lot of information to be extracted, it has\
+    \ the FTP port open using the vsftpd version 2.0.8 or later. It’s also using Dropbear\
+    \ sshd version 2012.55, or Portable SDK for UPnP devices version 1.6.19 on port\
+    \ 1900, and various other ports as well.\n\nFor the connected devices, a total\
+    \ of 3 machines were detected, we were able to get the IP and MAC address on most\
+    \ of them, and we even found that 192.168.1.109 has a PostgreSQL server listening\
+    \ on port 5432.\n\nAlright! There are a ton of things to do from here. One of\
+    \ them is trying the asynchronous version of the Nmap port scanner. I encourage\
+    \ you to check the official documentation of python-nmap for detailed information.\n\
+    \n# Wrap Up\n\nIn this mini book, we have done a great job making valuable tools\
+    \ you can utilize during your information-gathering phase. We started by extracting\
+    \ information about domain names using WHOIS"
+  - '[PAGE 29]
+
+
+    database and DNS enumeration, then we built a simple subdomain scanner. Next,
+    we created a tool that can be used to extract geolocation information about IP
+    addresses. Finally, we made three scripts for port scanning; the first one is
+    a simple port scanner, the second one is a threaded port scanner, and the third
+    one is a port scanner that is based on Nmap that scans not only ports but various
+    information about the service running on those ports.'
+pages:
+- img_proc: true
+  md: '# INFORMATION GATHERING WITH PYTHON
+
+
+    EXPLORE HOW TO PERFORM DNS ENUMERATION, GEOLOCATING IP ADDRESSES, PORT SCANNING
+    AND MORE WITH PYTHON.
+
+
+    ![](img/d89b71af8e0203e42caafc5fced6524e_0_0.png)'
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: '# About the Author
+
+
+    I''m a self-taught Python programmer that likes to build automation scripts and
+    ethical hacking tools as I''m enthused in cyber security, web scraping, and anything
+    that involves data.
+
+    My real name is Abdeladim Fadheli, known online as [Abdou Rockikz](https://github.com/AbdouRockikz).
+    Abdou is the short version of Abdeladim, and Rockikz is my pseudonym; you can
+    call me Abdou!
+
+    I''ve been programming for more than six years, I learned Python, and I guess
+    I''m stuck here forever. I made this eBook for sharing knowledge that I know about
+    the synergy of Python and information security.
+
+    If you have any inquiries, don''t hesitate to [contact me here](https://100daysofcode.withgoogle.com/).
+
+
+    # Preface
+
+
+    Welcome to the fascinating world of cybersecurity, a realm that thrives on the
+    constant interplay of defense and offense, of encryption and decryption, of locking
+    and unlocking. This mini book is part of our Ethical Hacking with Python series
+    that is an exploration of a lot of the techniques involved in penetration testing.
+
+    The purpose of this book is not to promote malicious hacking, but rather to delve
+    into the world of ethical hacking and cybersecurity. The skills and techniques
+    shared here aim to arm you, the reader, with the knowledge and understanding required
+    to test and strengthen the security of your systems, or to embark on a career
+    in cybersecurity.
+
+    Each section in this book has been designed to be both informative and practical,
+    offering you clear, step-by-step instructions on how to perform various information
+    gathering techniques.'
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: 'Thank you for joining me on this journey. I hope you find this book informative,
+    engaging, and most importantly, inspiring as you delve into the world of cybersecurity.
+
+    Welcome to the journey. Let''s start gathering information about our target!
+
+
+    # Notices and Disclaimers
+
+
+    The author is not responsible for any injury and/or damage to persons or properties
+    caused by the tools or ideas discussed in this book. I instruct you to try the
+    tools of this book on a testing file, machine or network. Do not use any script
+    on any target until you have permission.
+
+    The information contained in this book is intended to promote responsible and
+    ethical use. It is crucial to emphasize that the purpose of this book is to equip
+    readers with the knowledge necessary to identify, understand, and defend against
+    these threats, not to create or distribute harmful software. Misusing the knowledge
+    presented in this book to create or propagate malware is illegal and unethical.
+    Readers are strongly discouraged from engaging in any such activities, which can
+    have severe legal and financial consequences.
+
+
+    # Introduction
+
+
+    Information gathering is the process of gathering information from a target system.
+    It is the first step in any penetration testing or security assessment. In this
+    chapter, we will cover the following topics:
+
+    **Extracting Domain Name Information** : We will use the WHOIS database and DNS
+    enumeration to extract domain'
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: 'name information. We will also have a chance to build a subdomain enumeration
+    tool using the requests library in Python.
+
+    **Extracting IP Address Geolocation** : we will be using the IPinfo service to
+    get geolocation from IP addresses.
+
+    **Port Scanning and Enumeration** : First, we will build a simple port scanner,
+    then dive into a threaded (i.e., faster) port scanner using the sockets library.
+    After that, we will use Python''s Nmap tool to enumerate open ports on a target
+    system.
+
+
+    # Extracting Domain Name Info
+
+
+    A domain name is a string identifying a network domain. It represents an IP resource,
+    such as a server hosting a website or just a computer accessing the Internet.
+    In simple terms, what we know as the domain name is your website address that
+    people type in the browser URL to visit.
+
+
+    To be able to get information about a specific domain, then you have to use WHOIS.
+    WHOIS is a query and response protocol often used for querying databases that
+    store registered domain names. It keeps and delivers the content in a human-readable
+    format.
+
+
+    Since every domain is registered in this database, we can simply query this database
+    for information. We can use the python-whois library to do that in Python, which
+    significantly simplifies this. To install it, open up the terminal or the cmd
+    and type the following (you must have Python 3 installed and added to the PATH):
+
+
+    ```
+
+    $ pip install python-whois requests
+
+    ```
+
+
+    We will also use requests to scan for subdomains later.'
+  merge: -1
+  pgno: 3
+- img_proc: true
+  md: "# # Validating a Domain Name\n\nBefore extracting domain name info, we have\
+    \ to know whether that domain exists. The below function handles that nicely:\n\
+    \n```\n# domain_validator.py\nimport whois  # pip install python-whois\n\ndef\
+    \ is_registered(domain_name):\n    \"\"\"A function that returns a boolean indicating\n\
+    \    whether a `domain_name` is registered\"\"\"\n    try:\n        w = whois.whois(domain_name)\n\
+    \    except Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    ```\n\nWe’re using `try`, `except`, and `else` blocks to verify a domain name.\
+    \ The `whois()` function from the `whois` module accepts the domain name as the\
+    \ first argument and returns the WHOIS information as a `whois.parser.WhoisCom`\
+    \ object if it succeeds and raises a `whois.parser.PywhoisError` error if the\
+    \ domain name does not exist.\n\nTherefore, we simply catch the exception using\
+    \ the general Python `Exception` class and return `False` in that case. Otherwise,\
+    \ if the domain exists, we wrap the domain name with the `bool()` function that\
+    \ evaluates to `True` whenever the object contains something, such as a non-empty\
+    \ list, like in our case.\n\nLet’s try to run our function on an existing domain,\
+    \ such as google.com, and rerun it on a fake one:\n\n```\nif __name__ == \"__main__\"\
+    :\n    print(is_registered(\"google.com\"))\n    print(is_registered(\"something-that-do-not-exist.com\"\
+    ))\n```\n\nSave the file and name it `domain_validator.py` and run it:"
+  merge: -1
+  pgno: 4
+- img_proc: true
+  md: "```\n$ python domain_validator.py\n```\n\nOutput:\n\n```\nTrue\nFalse\n```\n\
+    \nAs expected! Now we will use this function in the upcoming sections to only\
+    \ extract registered domains’ information.\n\n# Extracting Domain WHOIS Info\n\
+    \nOpen up a new Python file in the same directory as the previous domain_validator.py\
+    \ script, call it something like domain_whois.py, and put the following code:\n\
+    \n```\nimport whois\nfrom domain_validator import is_registered\n\ndomain_name\
+    \ = \"google.com\"\nif is_registered(domain_name):\n    whois_info = whois.whois(domain_name)\n\
+    \    # print the registrar\n    print(\"Domain registrar:\", whois_info.registrar)\n\
+    \    # print the WHOIS server\n    print(\"WHOIS server:\", whois_info.whois_server)\n\
+    \    # get the creation time\n    print(\"Domain creation date:\", whois_info.creation_date)\n\
+    \    # get expiration date\n    print(\"Expiration date:\", whois_info.expiration_date)\n\
+    \    # print all other info\n    print(whois_info)\n```\n\nIf the domain name\
+    \ is registered, then we go ahead and print the most helpful information about\
+    \ this domain name, including the registrar (the company that manages the reservation\
+    \ of domain names, such as GoDaddy, NameCheap, etc.), the WHOIS server, and the\
+    \ domain creation and expiration dates. We also print out all the extracted info."
+  merge: -1
+  pgno: 5
+- img_proc: true
+  md: 'Even though I highly suggest you run the code by yourself, I will share my
+    output here as well:
+
+
+    ```
+
+    Domain registrar: MarkMonitor, Inc.
+
+    WHOIS server: whois.markmonitor.com
+
+    Domain creation date: [datetime.datetime(1997, 9, 15, 4, 0), datetime.datetime(1997,
+    9, 15, 7, 0)]
+
+    Expiration date: [datetime.datetime(2028, 9, 14, 4, 0), datetime.datetime(2028,
+    9, 13, 7, 0)]
+
+    ```
+
+
+    When printing the `whois_info` object, you''ll find a lot of information we didn''t
+    manually extract, such as the `name_servers`, `emails`, `country`, and more.
+
+
+    # DNS Enumeration
+
+
+    DNS Enumeration is the process of collecting information about a specific domain''s
+    DNS configuration. It is one of the most common reconnaissance techniques that
+    can be useful for many purposes, such as identifying the nameservers, learning
+    about the email services being used in a particular domain, and many more.
+
+    We will be using the `dnspython` library in Python to help us perform DNS queries
+    and parse the responses conveniently. Let''s install it:
+
+
+    ```
+
+    $ pip install dnspython
+
+    ```
+
+
+    Once the library is installed, open up a new Python file `dns_enumeration.py`,
+    and add the following:
+
+
+    ```
+
+    import dns.resolver
+
+
+    # Set the target domain and record type
+
+    target_domain = "thepythoncode.com"
+
+    record_types = ["A", "AAAA", "CNAME", "MX", "NS", "SOA", "TXT"]
+
+
+    # Create a DNS resolver
+
+    resolver = dns.resolver.Resolver()
+
+    for record_type in record_types:
+
+    ```'
+  merge: -1
+  pgno: 6
+- img_proc: true
+  md: "```\n# Perform DNS lookup for the target domain and record type\ntry:\n   \
+    \ answers = resolver.resolve(target_domain, record_type)\nexcept dns.resolver.NoAnswer:\n\
+    \    continue\n# Print the DNS records found\nprint(f\"DNS records for {target_domain}\
+    \ ({record_type}):\")\nfor rdata in answers:\n    print(rdata)\n```\n\nWe specify\
+    \ the most common DNS records: `A`, `AAAA`, `CNAME`, `MX`, `NS`, `SOA`, and `TXT`.\
+    \ You can look at [this Wikipedia page](https://en.wikipedia.org/wiki/List_of_DNS_record_types)\
+    \ to see all the available DNS records and their functions.\n\nWe create the `Resolver`\
+    \ object and use the `resolve()` method that accepts the target domain and the\
+    \ record type to extract the DNS information.\n\nHere’s my output:\n\n```\n$ python\
+    \ dns_enumeration.py\n\nDNS records for thepythoncode.com (A):\n99.81.207.218\n\
+    52.19.6.38\n34.247.123.251\nDNS records for thepythoncode.com (MX):\n0 thepythoncode-com.mail.protection.outlook.com.\n\
+    DNS records for thepythoncode.com (NS):\nsparrow.ezoicns.com.\nsiamese.ezoicns.com.\n\
+    giraffe.ezoicns.com.\nmanatee.ezoicns.com.\nDNS records for thepythoncode.com\
+    \ (SOA):\ngiraffe.ezoicns.com. awsdns-hostmaster.amazon.com.\n1 7200 900 1209600\
+    \ 86400\nDNS records for thepythoncode.com (TXT):\n\"v=spf1 include:spf.protection.outlook.com\
+    \ -all\"\n\"NETORGFT 5410317 .onmicrosoft.com\"\n\"google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM\"\
+    \n```"
+  merge: -1
+  pgno: 7
+- img_proc: true
+  md: "Awesome! A lot of helpful info here:\n\tWe can see that `thepythoncode.com`\
+    \ is mapping to three different IP addresses (the A record); we can then use services\
+    \ such as IPInfo to know more about these IP addresses (we’ll see that in the\
+    \ next section).\nThe MX (Mail Exchange) record is used to identify the servers\
+    \ responsible for handling incoming emails for a domain. In our case, we clearly\
+    \ see that this domain is using the Outlook service.\nFor the NS record, `thepythoncode.com`\
+    \ has four different nameservers from `ezoicns.com`. NS records identify the DNS\
+    \ servers responsible for handling DNS queries for the domain. In other words,\
+    \ when a client wants to look up the IP address (such as a regular web browser)\
+    \ for `thepythoncode.com`, it will query one of these DNS servers for information.\n\
+    `SOA` records contain administrative information about the zone and other information\
+    \ about DNS’s configuration, such as the time-to-live ( `TTL` ) for DNS records.\n\
+    Finally, the `TXT` records store arbitrary text data associated with a domain.\
+    \ In our case, the `TXT` records contain various verification codes and other\
+    \ information used by different services to verify that they have permission to\
+    \ access the domain name. For example, the record \"`google-site-verification=yJTOgIk39vl3779N3QhPF-mAR36QE00J6LdXHeID4fM`\"\
+    \ is used by Google to verify that a website owner has permission to access Google\
+    \ services for their domain.\nThe `SPF` ( [Sender Policy Framework](https://www.cloudflare.com/learning/email-security/dmarc-dkim-spf/)\
+    \ ) record in the `TXT` records is used to help protect against email spam and\
+    \ spoofing, as they contain instructions for receiving mail servers about which\
+    \ servers are allowed to send an email for a particular domain."
+  merge: -1
+  pgno: 8
+- img_proc: true
+  md: '# # Scanning Subdomains
+
+
+    In simple terms, a subdomain is a domain that is a part of another domain. For
+    example, Google has the Google Docs app, and the URL structure of this app is
+    [https://docs.google.com](https://docs.google.com) . Therefore, this is a subdomain
+    of the original google.com domain.
+
+
+    Finding subdomains of a particular website lets you explore its whole domain infrastructure.
+    As a penetration tester, this tool is convenient for information gathering.
+
+
+    The technique we will use here is a dictionary attack; in other words, we will
+    test all common subdomain names of that particular domain. Whenever we receive
+    a response from the server, that''s an indicator that the subdomain is alive.
+
+
+    To get started with the tool, we have to install the `requests` library (if you
+    haven''t already installed it):
+
+
+    ```
+
+    $ pip install requests
+
+    ```
+
+
+    Make a new Python file named `subdomain_scanner.py` and add the following:
+
+
+    ```
+
+    import requests
+
+    # the domain to scan for subdomains
+
+    domain = "google.com"
+
+    ```
+
+
+    Now we will need an extensive list of subdomains to scan. I''ve used a list of
+    100 subdomains just for demonstration, but in the real world, you have to use
+    a bigger list if you want to discover all subdomains. Check [this GitHub repository](https://github.com/)
+    which contains up to 10K subdomains.
+
+
+    Grab one of the text files in that repository and put it in the current directory
+    under the `subdomains.txt` name. As mentioned, I have brought [the 100 list](https://github.com/)
+    in my case.
+
+
+    Let''s read this subdomain list file:'
+  merge: -1
+  pgno: 9
+- img_proc: true
+  md: "```\n# read all subdomains\nwith open(\"subdomains.txt\") as file:\n    # read\
+    \ all content\n    content = file.read()\n    # split by new lines\n    subdomains\
+    \ = content.splitlines()\n```\n\nWe use Python's built-in `open()` function to\
+    \ open the file; then we call the `read()` method from the file object to load\
+    \ the contents, and then we simply use the `splitlines()` string operation to\
+    \ make a Python list containing all the lines (in our case, subdomains).\n\nIf\
+    \ you're unsure about the `with` statement, it simply helps us close the file\
+    \ when we exit out of the `with` block, so the code looks cleaner.\n\nNow the\
+    \ `subdomains` list contains the subdomains we want to test. Let's start the loop:\n\
+    \n```\n# a list of discovered subdomains\ndiscovered_subdomains = []\nfor subdomain\
+    \ in subdomains:\n    # construct the url\n    url = f\"http://{subdomain}.{domain}\"\
+    \n    try:\n        # if this raises an ERROR, that means the subdomain does not\
+    \ exist\n        requests.get(url)\n    except requests.ConnectionError:\n   \
+    \     # if the subdomain does not exist, just pass, print nothing\n        pass\n\
+    \    else:\n        print(\"[+] Discovered subdomain:\", url)\n        # append\
+    \ the discovered subdomain to our list\n        discovered_subdomains.append(url)\n\
+    ```\n\nFirst, we build up the URL to be suitable for sending a request and then\
+    \ use `requests.get()` function to get the HTTP response from the server; this\
+    \ will raise a `ConnectionError` exception whenever a"
+  merge: -1
+  pgno: 10
+- img_proc: true
+  md: "server does not respond. That's why we wrapped it in a `try` / `except` block.\n\
+    \nWhen the exception is not raised, the subdomain exists, and we add it to our\
+    \ `discovered_subdomains` list. Let's write all the discovered subdomains to a\
+    \ file:\n\n```\n# save the discovered subdomains into a file\nwith open(\"discovered_subdomains.txt\"\
+    , \"w\") as f:\n    for subdomain in discovered_subdomains:\n        print(subdomain,\
+    \ file=f)\n```\n\nSave the file and run it:\n\n```\n$ python subdomain_scanner.py\n\
+    ```\n\nIt will take some time to discover the subdomains, especially if you use\
+    \ a larger list. To speed up the process, you can change the `timeout` parameter\
+    \ in the `requests.get()` function and set it to 2 or 3 (seconds). Here's my output:\n\
+    \n```\nE:\\repos\\hacking-tools-book\\domain-names>python subdomain_scanner.py\n\
+    [+] Discovered subdomain: http://www.google.com\n[+] Discovered subdomain: http://mail.google.com\n\
+    [+] Discovered subdomain: http://m.google.com\n[+] Discovered subdomain: http://blog.google.com\n\
+    [+] Discovered subdomain: http://admin.google.com\n[+] Discovered subdomain: http://news.google.com\n\
+    [+] Discovered subdomain: http://support.google.com\n[+] Discovered subdomain:\
+    \ http://mobile.google.com\n[+] Discovered subdomain: http://docs.google.com\n\
+    [+] Discovered subdomain: http://calendar.google.com\n[+] Discovered subdomain:\
+    \ http://web.google.com\n[+] Discovered subdomain: http://email.google.com\n[+]\
+    \ Discovered subdomain: http://images.google.com\n[+] Discovered subdomain: http://video.google.com\n\
+    [+] Discovered subdomain: http://api.google.com\n[+] Discovered subdomain: http://search.google.com\n\
+    [+] Discovered subdomain: http://chat.google.com\n[+] Discovered subdomain: http://wap.google.com\n\
+    [+] Discovered subdomain: http://sites.google.com\n[+] Discovered subdomain: http://ads.google.com\n\
+    [+] Discovered subdomain: http://apps.google.com\n[+] Discovered subdomain: http://download.google.com\n\
+    [+] Discovered subdomain: http://store.google.com\n[+] Discovered subdomain: http://files.google.com\n\
+    [+] Discovered subdomain: http://sms.google.com\n[+] Discovered subdomain: http://ipv4.google.com\n\
+    ```\n\nAlternatively, you can use threads to speed up the process. Luckily, I've\
+    \ made a script for that. You're free to check it out [here](https://example.com/here)."
+  merge: -1
+  pgno: 11
+- img_proc: true
+  md: "# Putting Everything Together\n\nNow that we have the code for getting WHOIS\
+    \ info about a domain name and also discovering subdomains, let’s make a single\
+    \ Python script that does all that:\n\n```\nimport requests\nimport whois\nimport\
+    \ dns.resolver\nimport argparse\n\ndef is_registered(domain_name):\n    \"\"\"\
+    \n    A function that returns a boolean indicating\n    whether a `domain_name`\
+    \ is registered\n    \"\"\"\n    try:\n        w = whois.whois(domain_name)\n\
+    \    except Exception:\n        return False\n    else:\n        return bool(w.domain_name)\n\
+    \ndef get_discovered_subdomains(domain, subdomain_list,\n                    \
+    \          timeout=2):\n    # a list of discovered subdomains\n    discovered_subdomains\
+    \ = []\n    for subdomain in subdomain_list:\n        # construct the url\n  \
+    \      url = f\"http://{subdomain}.{domain}\"\n        try:\n            # if\
+    \ this raises a connection error, that means the\n            # subdomain does\
+    \ not exist\n            requests.get(url, timeout=timeout)\n        except requests.ConnectionError:\n\
+    \            # if the subdomain does not exist, just pass, print\n           \
+    \ # nothing\n```"
+  merge: -1
+  pgno: 12
+- img_proc: true
+  md: "```\npass\nelse:\n    print(\"[+] Discovered subdomain:\", url)\n    # append\
+    \ the discovered subdomain to our list\n    discovered_subdomains.append(url)\n\
+    \nreturn discovered_subdomains\n\ndef resolve_dns_records(target_domain):\n  \
+    \  \"\"\"A function that resolves DNS records for a target_domain\"\"\"\n    #\
+    \ List of record types to resolve\n    record_types = [\"A\", \"AAAA\", \"CNAME\"\
+    , \"MX\", \"NS\", \"SOA\", \"TXT\"]\n    # Create a DNS resolver\n    resolver\
+    \ = dns.resolver.Resolver()\n    for record_type in record_types:\n        # Perform\
+    \ DNS lookup for the target domain and record type\n        try:\n           \
+    \ answers = resolver.resolve(target_domain, record_type)\n        except dns.resolver.NoAnswer:\n\
+    \            continue\n        # Print the DNS records found\n        print(f\"\
+    DNS records for {target_domain} ({record_type}):\")\n        for rdata in answers:\n\
+    \            print(rdata)\n\nif __name__ == \"__main__\":\n    parser = argparse.ArgumentParser(description=\"\
+    Domain name information extractor, uses WHOIS db and scans for subdomains\")\n\
+    \    parser.add_argument(\"domain\", help=\"The domain name without http(s)\"\
+    )\n    parser.add_argument(\"-t\", \"--timeout\", type=int, default=2,\n     \
+    \                   help=\"The timeout in seconds for prompting the connection,\
+    \ default is 2\")\n    parser.add_argument(\"-s\", \"--subdomains\", default=\"\
+    subdomains.txt\",\n```"
+  merge: -1
+  pgno: 13
+- img_proc: true
+  md: "```\nhelp = \"The file path that contains the list of subdomains to scan, default\
+    \ is subdomains.txt\" )\nparser . add_argument ( \"-o\", \"--output\",\n    help\
+    \ = \"The output file path resulting the discovered subdomains, default is {domain}\
+    \ -subdomains.txt\" )\n\n# parse the command-line arguments\nargs = parser . parse_args\
+    \ ()\nif is_registered ( args . domain):\n    whois_info = whois . whois ( args\
+    \ . domain)\n    # print the registrar\n    print ( \"Domain registrar:\" , whois_info\
+    \ .registrar)\n    # print the WHOIS server\n    print ( \"WHOIS server:\" , whois_info\
+    \ .whois_server)\n    # get the creation time\n    print ( \"Domain creation date:\"\
+    \ , whois_info .creation_date)\n    # get expiration date\n    print ( \"Expiration\
+    \ date:\" , whois_info .expiration_date)\n    # print all other info\n    print\
+    \ ( whois_info )\nprint ( \"=\" * 50 , \"DNS records\" , \"=\" * 50 )\nresolve_dns_records\
+    \ ( args . domain)\nprint ( \"=\" * 50 , \"Scanning subdomains\" , \"=\" * 50\
+    \ )\n# read all subdomains\nwith open ( args . subdomains) as file :\n    # read\
+    \ all content\n    content = file . read ()\n    # split by new lines\n    subdomains\
+    \ = content . splitlines ()\n    discovered_subdomains = get_discovered_subdomains\
+    \ ( args . domain, subdomains )\n    # make the discovered subdomains filename\
+    \ dependant on the domain\n    discovered_subdomains_file = f\"{ args . domain\
+    \ } - subdomains.txt\"\n    # save the discovered subdomains into a file\n   \
+    \ with open ( discovered_subdomains_file , \"w\" ) as f :\n        for subdomain\
+    \ in discovered_subdomains :\n            print ( subdomain , file=f )\n```\n\n\
+    This code is all we did in this whole section:"
+  merge: -1
+  pgno: 14
+- img_proc: true
+  md: 'We have wrapped the subdomain scanner in a function that accepts the target
+    domain, the list of subdomains to scan, and the timeout in seconds. We’re also
+    wrapping the DNS enumeration script in a function to use it in the main code.
+    We are using the argparse module to parse the parameters passed from the command-lines.
+    You can pass --help to verify them.
+
+
+    # Running the Code
+
+
+    I have saved the file named `domain_info_extractor.py`. Let’s give it a run:
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com
+
+    ```
+
+
+    This will start by getting WHOIS info and then discovering subdomains. If you
+    feel it’s a bit slow, you can decrease the timeout to, say, a second:
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com -t 1
+
+    ```
+
+
+    You can change the subdomains list to [a larger one](https://example.com/larger_one)
+    :
+
+
+    ```
+
+    $ python domain_info_extractor.py google.com -t 1 --subdomains subdomains-10000.txt
+
+    ```
+
+
+    Since this is a hands-on book, a good challenge for you is to merge [the fast
+    subdomain scanner](https://example.com/fast_scanner) with this combined `domain_info_extractor.py`
+    script to create a powerful script that quickly scans for subdomains and retrieves
+    domain info simultaneously.'
+  merge: -1
+  pgno: 15
+- img_proc: true
+  md: "# Geolocating IP Addresses\n\nIP geolocation for information gathering is a\
+    \ very common task in information security. It is used to gather information about\
+    \ the user accessing the system, such as the country, city, address, and maybe\
+    \ even the latitude and longitude.\n\nIn this section, we are going to perform\
+    \ IP geolocation using Python. There are many ways to perform such a task, but\
+    \ the most common is using the [IPinfo service](https://ipinfo.io).\n\nIf you\
+    \ want to follow along, you should go ahead and register for an account at IPinfo.\
+    \ It's worth noting that the free version of the service is limited to 50,000\
+    \ requests per month, so that's more than enough for us. Once registered, you\
+    \ go to the dashboard and grab your access token.\n\nTo use `ipinfo.io` in Python,\
+    \ we need to install its wrapper first:\n\n```\n$ pip install ipinfo\n```\n\n\
+    Open up a new Python file named `get_ip_info.py` and add the following code:\n\
+    \n```\nimport ipinfo\nimport sys\n\n# get the ip address from the command line\n\
+    try:\n    ip_address = sys.argv[1]\nexcept IndexError:\n    ip_address = None\n\
+    \n# access token for ipinfo.io\naccess_token = '<put_your_access_token_here>'\n\
+    \n# create a client object with the access token\nhandler = ipinfo.getHandler(access_token)\n\
+    \n# get the ip info\ndetails = handler.getDetails(ip_address)\n\n# print the ip\
+    \ info\nfor key, value in details.all.items():\n```"
+  merge: -1
+  pgno: 16
+- img_proc: true
+  md: '```
+
+    print(f"{key}: {value}")
+
+    ```
+
+
+    Pretty straightforward, we create the handler with the access token, and then
+    we use the `getDetails()` method to get the location of the IP address. Make sure
+    you replace the `access_token` with the access token you find in your dashboard.
+
+
+    Let''s run it on an example:
+
+
+    ```
+
+    $ python get_ip_info.py 43.250.192.0
+
+    ip: 43.250.192.0
+
+    city: Singapore
+
+    region: Singapore
+
+    country: SG
+
+    loc: 1.2897,103.8501
+
+    org: AS16509 Amazon.com, Inc.
+
+    postal: 018989
+
+    timezone: Asia/Singapore
+
+    country_name: Singapore
+
+    latitude: 1.2897
+
+    longitude: 103.8501
+
+    ```
+
+
+    If you do not pass any IP address, the script will use the IP address of the computer
+    it is running on. This is useful if you want to run the script from a remote machine.
+
+
+    Excellent! You''ve now learned how to perform IP geolocation in Python using the
+    IPinfo.io service.
+
+
+    # Port Scanning
+
+
+    Port scanning is a method for determining which ports on a network device are
+    open, whether it''s a server, router, or a regular machine. A port scanner is
+    just a script or program designed to probe a host for open ports.
+
+
+    In this section, you will make your own port scanner in Python using the socket
+    library. The basic idea behind this simple port scanner is to try to connect to
+    a specific host (website, server, or any device'
+  merge: -1
+  pgno: 17
+- img_proc: true
+  md: "connected to the Internet/network) through a list of ports. If a successful\
+    \ connection has been established, the port is open.\n\nFor instance, when you\
+    \ visit a website, you have made a connection to it on port 80. Similarly, this\
+    \ script will try to connect to a host but on multiple ports. These tools are\
+    \ useful for hackers and penetration testers, so don't use this tool on a host\
+    \ you don't have permission to test!\n\n# Simple Port Scanner\n\nLet's get started\
+    \ with a simple version of a port scanner in Python. We will print in colors in\
+    \ this script, installing `colorama` :\n\n```\n$ pip install colorama\n```\n\n\
+    Open up a new Python file and name it `port_scanner.py` :\n\n```\nimport socket\
+    \  # for connecting\nfrom colorama import init, Fore\n# some colors\ninit()\n\
+    GREEN = Fore.GREEN\nRESET = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n```\n\nThe\
+    \ `socket` module provides socket operations, functions for network-related tasks,\
+    \ and more. They are widely used on the Internet, as they are behind any connection\
+    \ to any network. Any network communication goes through a socket. More details\
+    \ are in [the official Python documentation](https://docs.python.org/3/library/socket.html).\n\
+    \nLet's define the function that is responsible for determining whether a port\
+    \ is open:\n\n```\ndef is_port_open(host, port):\n    \"\"\"determine whether\
+    \ `host` has the `port` open\"\"\"\n    # creates a new socket\n    s = socket.socket()\n\
+    ```"
+  merge: -1
+  pgno: 18
+- img_proc: true
+  md: "```\ntry:\n    # tries to connect to host using that port\n    s.connect((host,\
+    \ port))\n    # make timeout if you want it a little faster (less accuracy)\n\
+    \    s.settimeout(0.2)\nexcept:\n    # cannot connect, port is closed\n    # return\
+    \ false\n    return False\nelse:\n    # the connection was established, port is\
+    \ open!\n    return True\n```\n\ns.connect((host, port)) function tries to connect\
+    \ the socket to a remote address using the (host, port) tuple; it will raise an\
+    \ exception when it fails to connect to that host, that is why we have wrapped\
+    \ that line of code into a try-except block, so whenever an exception is raised,\
+    \ that's an indication for us that the port is closed, otherwise it is open.\n\
+    \nNow let's use the above function and iterate over a range of ports:\n\n```\n\
+    # get the host from the user\nhost = input(\"Enter the host:\")\n# iterate over\
+    \ ports, from 1 to 1024\nfor port in range(1, 1025):\n    if is_port_open(host,\
+    \ port):\n        print(f\"{GREEN}[+] {host}:{port} is open{RESET}\")\n    else:\n\
+    \        print(f\"{GRAY}[!] {host}:{port} is closed{RESET}\", end=\"\\r\")\n```\n\
+    \nThe above code will scan ports ranging from 1 all the way to 1024, you can change\
+    \ the range to 65535 (the maximum possible port number) if you want, but that\
+    \ will take longer to finish.\nYou'll immediately notice that the script is relatively\
+    \ slow when running it. We can get away with that if we set a timeout of 200 milliseconds\
+    \ or so (using settimeout(0.2) method). However, this"
+  merge: -1
+  pgno: 19
+- img_proc: true
+  md: "can reduce the reconnaissance's accuracy, especially when your latency is quite\
+    \ high. As a result, we need a better way to accelerate this.\n\n# Fast Port Scanner\n\
+    \nNow let's take our simple port scanner to a higher level. In this section, we'll\
+    \ write a threaded port scanner that can scan 200 or more ports simultaneously.\n\
+    \nOpen up a new Python file named `fast_port_scanner.py` and follow along. The\
+    \ below code is the same function we saw previously, which is responsible for\
+    \ scanning a single port. Since we're using threads, we need to use a lock so\
+    \ only one thread can print at a time. Otherwise, we will mess up the output,\
+    \ and we won't read anything useful:\n\n```\nimport argparse\nimport socket  #\
+    \ for connecting\nfrom colorama import init, Fore\nfrom threading import Thread,\
+    \ Lock\nfrom queue import Queue\n# some colors\ninit()\nGREEN = Fore.GREEN\nRESET\
+    \ = Fore.RESET\nGRAY = Fore.LIGHTBLACK_EX\n# number of threads, feel free to tune\
+    \ this parameter as you wish\nN_THREADS = 200\n# thread queue\nq = Queue()\nprint_lock\
+    \ = Lock()\n\ndef port_scan(port):\n    \"\"\"Scan a port on the global variable\
+    \ `host`\"\"\"\n    try:\n        s = socket.socket()\n```"
+  merge: -1
+  pgno: 20
+- img_proc: true
+  md: "```\ns.connect((host, port))\nexcept:\n    with print_lock:\n        print(f\"\
+    {GRAY}{host:15}:{port:5} is closed {RESET}\", end='\\r')\nelse:\n    with print_lock:\n\
+    \        print(f\"{GREEN}{host:15}:{port:5} is open {RESET}\")\nfinally:\n   \
+    \ s.close()\n```\n\nSo this time, the function doesn't return anything; we just\
+    \ want to print whether the port is open (feel free to change it, though).\nWe\
+    \ used the `Queue()` class from the built-in `queue` module that will help us\
+    \ with consuming ports, the two below functions are for producing and filling\
+    \ up the queue with port numbers and using threads to consume them:\n\n```\ndef\
+    \ scan_thread():\n    global q\n    while True:\n        # get the port number\
+    \ from the queue\n        worker = q.get()\n        # scan that port number\n\
+    \        port_scan(worker)\n        # tells the queue that the scanning for that\
+    \ port\n        # is done\n        q.task_done()\n\ndef main(host, ports):\n \
+    \   global q\n    for t in range(N_THREADS):\n        # for each thread, start\
+    \ it\n        t = Thread(target=scan_thread)\n        # when we set daemon to\
+    \ true, that thread will end when\n        # the main thread ends\n        t.daemon\
+    \ = True\n        # start the daemon thread\n        t.start()\n```"
+  merge: -1
+  pgno: 21
+- img_proc: true
+  md: "```\nfor worker in ports:\n    # for each port, put that port into the queue\n\
+    \    # to start scanning\n    q.put(worker)\n# wait the threads ( port scanners\
+    \ ) to finish\nq.join()\n```\n\nThe job of the `scan_thread()` function is to\
+    \ get port numbers from the queue, scan it, and add it to the accomplished tasks,\
+    \ whereas the `main()` function is responsible for filling up the queue with the\
+    \ port numbers and spawning `N_THREADS` threads to consume them.\n\nNote the `q.get()`\
+    \ will block until a single item is available in the queue. `q.put()` puts a single\
+    \ item into the queue, and `q.join()` waits for all daemon threads to finish (i.e.,\
+    \ until the queue is empty).\n\nFinally, let's make a simple argument parser so\
+    \ we can pass the host and port numbers range from the command line:\n\n```\n\
+    if __name__ == \"__main__\":\n    # parse some parameters passed\n    parser =\
+    \ argparse.ArgumentParser(description=\"Fast port scanner\")\n    parser.add_argument(\"\
+    host\", help=\"Host to scan.\")\n    parser.add_argument(\"--ports\", \"-p\",\
+    \ dest=\"port_range\", default=\"1-65535\", help=\"Port range to scan, default\
+    \ is 1-65535 (all ports)\")\n    args = parser.parse_args()\n    host, port_range\
+    \ = args.host, args.port_range\n    start_port, end_port = port_range.split(\"\
+    -\")\n    start_port, end_port = int(start_port), int(end_port)\n    ports = [p\
+    \ for p in range(start_port, end_port)]\n    main(host, ports)\n```\n\nHere is\
+    \ a screenshot of when I tried to scan my home router:"
+  merge: -1
+  pgno: 22
+- img_proc: true
+  md: '![](img/d89b71af8e0203e42caafc5fced6524e_23_0.png)
+
+
+    Awesome! It finished scanning 5000 ports in less than 2 seconds!
+
+    You can use the default range (1 to 65535), which will take several seconds to
+    few minutes to complete.
+
+
+    If you see your scanner is freezing on a single port, that''s a sign you need
+    to decrease your number of threads. If the server you''re probing has a high ping,
+    you should reduce `N_THREADS` to 100, 50, or even lower; try to experiment with
+    this parameter.
+
+
+    Port scanning proves to be useful in many cases. An authorized penetration tester
+    can use this tool to see which ports are open, reveal the presence of potential
+    security devices such as firewalls, and test the network security and the strength
+    of a machine.
+
+
+    It is also a popular reconnaissance tool for hackers that are seeking weak points
+    to gain access to the target machine. Most penetration testers often use Nmap
+    to scan ports, as it does not just provide port scanning, but shows services and
+    operating systems that are running, and much more advanced techniques. In the
+    next section, we will use Nmap and its Python wrapper for advanced port scanning.
+
+
+    # ## Port Scanning with Nmap
+
+
+    In this section, we will make a Python script that uses the Nmap tool to scan
+    ports, show running services on particular ports, and more.
+
+    To get started, you must first install the Nmap program, which you can download
+    [here](here). Download the files based on your operating system. If you’re on
+    Kali Linux, you don’t have to install it as it’s pre-'
+  merge: -1
+  pgno: 23
+- img_proc: true
+  md: "installed on your machine. I personally did not have any problems\ninstalling\
+    \ on Windows. Just ensure you install <u>Npcap</u> along with it.\n\nOnce you\
+    \ have Nmap installed, install the Python wrapper:\n\n```\n$ pip install python-nmap\n\
+    ```\n\nOpen up a new Python file called `nmap_port_scanner.py` and\nimport the\
+    \ following:\n\n```\nimport nmap, sys\n```\n\nWe will be using the built-in <u>sys\
+    \ module</u> to get the host from the\ncommand line:\n\n```\n# get the target\
+    \ host(s) from the command-line arguments\ntarget = sys.argv[1]\n```\n\nNext,\
+    \ let's initialize the Nmap port scanner and start scanning the\ntarget:\n\n```\n\
+    # initialize the Nmap port scanner\nnm = nmap.PortScanner()\nprint(\"[*] Scanning...\"\
+    )\n# scanning my router\nnm.scan(target)\n```\n\nAfter the scan is finished, we\
+    \ print some scanning statistics and the\nequivalent command using the Nmap command:\n\
+    \n```\n# get scan statistics\nscan_stats = nm.scanstats()\nprint(f\"[{scan_stats['timestr']}]\
+    \ Elapsed: {scan_stats['elapsed']}s \" \\\n      f\"Up hosts: {scan_stats['uphosts']}\
+    \   Down hosts: {scan_stats['downhosts']}   \" \\\n      f\"Total hosts: {scan_stats['totalhosts']}\"\
+    )\nequivalent_commandline = nm.command_line()\nprint(f\"[*] Equivalent command:\
+    \ {equivalent_commandline}\")\n```"
+  merge: -1
+  pgno: 24
+- img_proc: true
+  md: "```\n# get host name\nhostname = nm[host].hostname()\n# get the addresses\n\
+    addresses = nm[host].get(\"addresses\")\n# get the IPv4\nipv4 = addresses.get(\"\
+    ipv4\")\n# get the MAC address of this host\nmac_address = addresses.get(\"mac\"\
+    )\n# extract the vendor if available\nvendor = nm[host].get(\"vendor\")\n```\n\
+    \nFor each scanned host, we extract the hostname, IP, and MAC addresses, as well\
+    \ as the vendor details.\n\nLet's now get the TCP and UDP opened ports:\n\n```\n\
+    # get the open TCP ports\nopen_tcp_ports = nm[host].all_tcp()\n# get the open\
+    \ UDP ports\nopen_udp_ports = nm[host].all_udp()\n# print details\nprint(\"=\"\
+    \ * 30, host, \"=\" * 30)\nprint(f\"Hostname: {hostname} IPv4: {ipv4} MAC: {mac_address}\"\
+    )\nprint(f\"Vendor: {vendor}\")\nif open_tcp_ports or open_udp_ports:\n    print(\"\
+    -\" * 30, \"Ports Open\", \"-\" * 30)\n    for tcp_port in open_tcp_ports:\n \
+    \       # get all the details available for the port\n        port_details = nm[host].tcp(tcp_port)\n\
+    \        port_state = port_details.get(\"state\")\n        port_up_reason = port_details.get(\"\
+    reason\")\n        port_service_name = port_details.get(\"name\")\n        port_product_name\
+    \ = port_details.get(\"product\")\n        port_product_version = port_details.get(\"\
+    version\")\n        port_extrainfo = port_details.get(\"extrainfo\")\n       \
+    \ port_cpe = port_details.get(\"cpe\")\n        print(f\"  TCP Port: {tcp_port}\
+    \  Status: {port_state}  Reason: {port_up_reason}\")\n        print(f\"  Service:\
+    \ {port_service_name}  Product: {port_product_name}  Version: {port_product_version}\"\
+    )\n```"
+  merge: -1
+  pgno: 25
+- img_proc: true
+  md: "```\nprint(f\"  Extra info: {port_extrainfo}  CPE: {port_cpe} \")\nprint(\"\
+    -\" * 50)\nif open_udp_ports:\n    print(open_udp_ports)\n```\n\nExcellent, we\
+    \ can simply get the TCP opened ports using the `all_tcp()` method. After that,\
+    \ we iterate over all opened ports and print various information such as the service\
+    \ being used and its version, and more. You can do the same for UDP ports.\n\n\
+    Here's a sample output when scanning my home network:\n\n```\n[*] Scanning...\n\
+    [Wed Jul 20 17:04:28 2022] Elapsed : 198.11s Up hosts : 4\nDown hosts : 252  Total\
+    \ hosts : 256\n[*] Equivalent command : nmap -oX - -sV 192.168.1.1/24\n============================\
+    \ 192.168.1.1 ============================\nHostname :  IPv4 : 192.168.1.1  MAC\
+    \ : 68:FF:7B:B7:83:BE\nVendor : { '68:FF:7B:B7:83:BE' : 'Tp-link Technologies'\
+    \ }\n--- Ports Open ---\nTCP Port : 21  Status : open  Reason : syn-ack\nService\
+    \ : ftp  Product : vsftpd  Version : 2.0.8 or later\nExtra info :  CPE : cpe:/a:vsftpd:vsftpd\n\
+    ---\nTCP Port : 22  Status : open  Reason : syn-ack\nService : ssh  Product :\
+    \ Dropbear sshd  Version : 2012.55\nExtra info : protocol 2.0  CPE : cpe:/o:linux:linux_kernel\n\
+    ---\nTCP Port : 23  Status : open  Reason : syn-ack\nService : telnet  Product\
+    \ :  Version : \nExtra info :  CPE : \n---\nTCP Port : 53  Status : open  Reason\
+    \ : syn-ack\nService : domain  Product : dnsmasq  Version : 2.67\nExtra info :\
+    \  CPE : cpe:/a:thekelleys:dnsmasq:2.67\n---\nTCP Port : 80  Status : open  Reason\
+    \ : syn-ack\nService : http  Product :  Version : \n```"
+  merge: -1
+  pgno: 26
+- img_proc: true
+  md: '```
+
+    Extra info : CPE :
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 139 Status : open Reason : syn-ack
+
+    Service : netbios-ssn Product : Samba smbd Version : 3.X - 4.X
+
+    Extra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 445 Status : open Reason : syn-ack
+
+    Service : netbios-ssn Product : Samba smbd Version : 3.X - 4.X
+
+    Extra info : workgroup : WORKGROUP CPE : cpe:/a:samba:samba
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 1900 Status : open Reason : syn-ack
+
+    Service : upnp Product : Portable SDK for UPnP devices
+
+    Version : 1.6.19
+
+    Extra info : Linux 3.4.11-rt19; UPnP 1.0 CPE : cpe:/o:linux:linux_kernel:3.4.11-rt19
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 8200 Status : open Reason : syn-ack
+
+    Service : upnp Product : MiniDLNA Version : 1.1.4
+
+    Extra info : Linux 2.6.32-71.el6.i686; DLNADOC 1.50; UPnP 1.0
+
+    CPE : cpe:/o:linux:linux_kernel:2.6.32
+
+    --- ----------------------------------------------------------------------------
+
+    TCP Port : 20005 Status : open Reason : syn-ack
+
+    Service : btx Product : Version :
+
+    Extra info : CPE :
+
+    --- ----------------------------------------------------------------------------
+
+    ========================= 192.168.1.103 =========================
+
+    Hostname : oldpc.me IPv4 : 192.168.1.103 MAC : CA:F7:0A:7E:84:7D
+
+    Vendor : {}
+
+    ========================= 192.168.1.106 =========================
+
+    Hostname : IPv4 : 192.168.1.106 MAC : 04:A2:22:95:7A:C0
+
+    Vendor : { ''04:A2:22:95:7A:C0'' : ''Arcadyan'' }
+
+    ========================= 192.168.1.109 =========================
+
+    Hostname : IPv4 : 192.168.1.109 MAC : None
+
+    Vendor : {}
+
+    ```'
+  merge: -1
+  pgno: 27
+- img_proc: true
+  md: "```\n--- Ports Open ---\n\nTCP Port : 135  Status : open  Reason : syn-ack\n\
+    Service : msrpc  Product : Microsoft Windows RPC  Version : \nExtra info :  CPE\
+    \ : cpe:/o:microsoft:windows\n\nTCP Port : 139  Status : open  Reason : syn-ack\n\
+    Service : netbios-ssn  Product : Microsoft Windows netbios-ssn\nVersion : \nExtra\
+    \ info :  CPE : cpe:/o:microsoft:windows\n\nTCP Port : 5432  Status : open  Reason\
+    \ : syn-ack\nService : postgresql  Product : PostgreSQL DB  Version : 9.6.0\n\
+    or later\nExtra info :  CPE : cpe:/a:postgresql:postgresql\n```\n\nFor instance,\
+    \ my home router has a lot of information to be extracted, it has the FTP port\
+    \ open using the vsftpd version 2.0.8 or later. It’s also using Dropbear sshd\
+    \ version 2012.55, or Portable SDK for UPnP devices version 1.6.19 on port 1900,\
+    \ and various other ports as well.\n\nFor the connected devices, a total of 3\
+    \ machines were detected, we were able to get the IP and MAC address on most of\
+    \ them, and we even found that 192.168.1.109 has a PostgreSQL server listening\
+    \ on port 5432.\n\nAlright! There are a ton of things to do from here. One of\
+    \ them is trying the asynchronous version of the Nmap port scanner. I encourage\
+    \ you to check the official documentation of python-nmap for detailed information.\n\
+    \n# Wrap Up\n\nIn this mini book, we have done a great job making valuable tools\
+    \ you can utilize during your information-gathering phase. We started by extracting\
+    \ information about domain names using WHOIS"
+  merge: -1
+  pgno: 28
+- img_proc: true
+  md: database and DNS enumeration, then we built a simple subdomain scanner. Next,
+    we created a tool that can be used to extract geolocation information about IP
+    addresses. Finally, we made three scripts for port scanning; the first one is
+    a simple port scanner, the second one is a threaded port scanner, and the third
+    one is a port scanner that is based on Nmap that scans not only ports but various
+    information about the service running on those ports.
+  merge: -1
+  pgno: 29
+toc:
+- - '#'
+  - Python 信息收集：DNS 枚举、IP 地址地理定位、高级端口扫描等
+- - '##'
+  - 使用Python进行信息收集
+- - '##'
+  - 关于作者
+- - '##'
+  - 前言
+- - '##'
+  - 声明与免责
+- - '##'
+  - 简介
+- - '##'
+  - 提取域名信息
+- - '##'
+  - 验证域名
+- - '###'
+  - domain_validator.py
+- - '###'
+  - 提取域名WHOIS信息
+- - '##'
+  - DNS枚举
+- - '###'
+  - Set the target domain and record type
+- - '###'
+  - Create a DNS resolver
+- - '###'
+  - Perform DNS lookup for the target domain and record type
+- - '###'
+  - Print the DNS records found
+- - '##'
+  - 扫描子域名
+- - '###'
+  - the domain to scan for subdomains
+- - '###'
+  - read all subdomains
+- - '###'
+  - a list of discovered subdomains
+- - '###'
+  - save the discovered subdomains into a file
+- - '##'
+  - 整合所有功能
+- - '##'
+  - 运行代码
+- - '##'
+  - IP地理位置定位
+- - '###'
+  - 从命令行获取IP地址
+- - '###'
+  - ipinfo.io的访问令牌
+- - '###'
+  - 使用访问令牌创建客户端对象
+- - '###'
+  - 获取IP信息
+- - '###'
+  - 打印IP信息
+- - '##'
+  - 端口扫描
+- - '###'
+  - 简单端口扫描器
+- - '####'
+  - 一些颜色
+- - '####'
+  - 从用户获取主机
+- - '####'
+  - 遍历端口，从 1 到 1024
+- - '###'
+  - 快速端口扫描器
+- - '####'
+  - some colors
+- - '####'
+  - number of threads, feel free to tune this parameter as you wish
+- - '####'
+  - thread queue
+- - '###'
+  - 使用 Nmap 进行端口扫描
+- - '####'
+  - get the target host(s) from the command-line arguments
+- - '####'
+  - initialize the Nmap port scanner
+- - '####'
+  - scanning my router
+- - '####'
+  - get scan statistics
+- - '####'
+  - get host name
+- - '####'
+  - get the addresses
+- - '####'
+  - get the IPv4
+- - '####'
+  - get the MAC address of this host
+- - '####'
+  - extract the vendor if available
+- - '####'
+  - get the open TCP ports
+- - '####'
+  - get the open UDP ports
+- - '####'
+  - print details
+- - '##'
+  - 总结
