@@ -1,0 +1,2 @@
++   [基于 Fine–Kinney 的模糊多准则职业风险评估：方法、案例研究与 Python 应用（模糊性与软计算研究第 398 卷）](README.md)
++   [基于 Fine–Kinney 的模糊多准则职业风险评估：方法、案例研究与 Python 应用（模糊性与软计算研究第 398 卷）](finekinney-based-fuzzy-multi-criteria-occupational-risk-asse.md)
