@@ -1,0 +1,435 @@
+groups:
+- md: "# Index\n\nNote: Page numbers followed by *f* indicate figures, *t* indicate\
+    \ tables, and *b* indicate boxes.\n\n**A**\n\n- Amplitude, 129\n- Anaconda Powershell\
+    \ environment, 22\n- Artificial neural networks, 363–364, 364–365*f*\n- Autocorrelation,\
+    \ 281–282\n- Auxiliary parameters, 114–115\n\n**B**\n\n- Back-propagation, 373\n\
+    - Band-pass filters, 300–304, 301–304*f*, 304*b*\n- Bayes theorem, 93, 144\n-\
+    \ Bootstrap confidence intervals, 410–417, 411–415*b*, 411*f*, 413*f*, 415*f*\n\
+    - Bradley-Fayyad, 268–269\n\n**C**\n\n- Causal filter, 123–124\n- Cells, 22\n\
+    - Cell-string/cellstr, 74\n- Central Limit Theorem, 88–89\n- Chemical element,\
+    \ 240\n- Chi-squared test, 398–400\n- Colormaps, 63–64\n- Complementary technique,\
+    \ 54–55\n- Computing autocorrelation, 283–284\n- Conditional probability, 91\n\
+    - Conductivity-temperature-depth (CTD), 343\n- Convolution, power spectral density,\
+    \ 284–285\n- Correlation, 100\n  - covariance, 277–283, 278–279*b*, 278*f*, 279*t*,\
+    \ 280–281*f*, 282*b*, 283*f*\n  - negative, 100\n  - positive, 100\n  - uncorrelated,\
+    \ 100\n- Cross-correlation, 285–287, 286*b*\n  - align time series, 287–290, 287*b*,\
+    \ 289–291*f*\n- Cubic interpolation, 323–325, 324*f*, 325*b*\n\n**D**\n\n- Damped\
+    \ least squared, 149\n- Data drop-outs, 50\n- Data kernel, 113\n- Data outliers,\
+    \ 72\n\n**E**\n\n- Edapy folder, 22\n- El Niño Southern Ocean (ENSO), 260–262\n\
+    - Empirical orthogonal function (EOF) analysis, 273*b*\n- Error propagation, 106,\
+    \ 131\n\n**F**\n\n- Factor loading, 245\n- Factors analysis, 239\n- Fast Fourier\
+    \ transform (FFT), 181–182\n- Filters, 234*b*\n  - cascades, inverse filters,\
+    \ 227–230, 228*f*, 229–230*b*\n  - coefficients, 123–124\n  - estimation, 235–236*b*\n\
+    \  - least squares estimation, 291–296, 293–295*b*, 296*f*\n  - polynomials, 225–227\n\
+    \  - problem, 237\n  - time-dependent behavior\n    - convolution, 209–210\n \
+    \   - problems, 211–221, 211–214*b*, 212*f*, 215–216*f*, 216–221*b*\n  - sensitive,\
+    \ 205–208, 206*f*, 208–209*f*\n- Flatness, 153\n- Forgy, 267\n- Format-string,\
+    \ 75\n- Fourier analysis, 118\n- Fourier series, 173\n- Fourier transforms\n \
+    \ - missing data, 342–346, 343*f*, 344–345*b*, 346*f*\n  - two dimensions, 340–342,\
+    \ 341–342*b*\n  - windowing, 310–312, 312–313*f*\n- F-test, 391\n\n**G**\n\n-\
+    \ Gaussian process regression, 329–333, 329–332*b*, 332*f*\n  - kriging, 325–328,\
+    \ 326*f*\n  - tuning parameters, 333–334, 335*f*\n- Gradient descent method, 359–361,\
+    \ 361*f*\n- Gram matrix, 131\n- Grid search, 126\n  - covariance, error behavior,\
+    \ 136–138\n  - curve fitting, 114–119, 115–117*b*, 117*f*, 119*b*\n  - error prediction,\
+    \ 124–129, 125*f*, 126–128*b*, 127*f*\n  - least squares estimate, 129–131, 129*f*\n\
+    \  - mixtures/mixing process, 119–121, 120*f*\n  - quantitative models, data,\
+    \ model parameters, 111–114\n  - simplest linear problem, 131–136, 133*b*, 135–136*b*,\
+    \ 137*f*\n  - weighted averages, 121–124, 122–123*b*, 123*f*\n\n**H**\n\n- Hamming\
+    \ window function, 311–312\n- Heat transfer, 211\n- Histogram, 55\n- Hudson river\
+    \ discharge, 221–223, 222*f*\n\n**I**\n\n- Impulse response, 207\n- Interpolation\n\
+    \  - linear, 320–322, 321–322*b*, 321–322*f*\n  - prior information, 319–320,\
+    \ 320*f*\n  - two-dimensions, 335–340, 336*f*, 337–340*b*, 340*f*\n- Interquartile,\
+    \ 85\n\n**J**\n\n- Jacobian determinant, 102–103\n\n**M**\n\n- MATLAB®, computer-based\
+    \ data analysis, 2–21\n  - element access, 9–10\n  - function representation,\
+    \ 10–12, 10–11*f*\n  - getting started, 2–4, 3*f*\n  - load data from file, 15–16,\
+    \ 16*f*\n  - looping mechanism, 12–14\n  - matrix inverse, 14–15\n  - navigating\
+    \ folders, 4–5\n  - plotting data, 16–19, 18–19*f*\n  - saving data to file, 19–20\n\
+    \  - scripts, debugging, 20–21\n    - cut, paste code, 20\n    - forethought,\
+    \ 20\n    - inscrutable script, 21\n    - save old scripts, 20\n    - start small,\
+    \ 21\n    - test datasets, 21\n    - use comments, 21, 21*f*\n    - variables\
+    \ name consistency, 20\n  - simple arithmetic, algebra, 5–6\n  - standard matrix\
+    \ arithmetic, 7–9\n  - vectors, matrices, 6–7\n- Matplotlib, 22\n- Maximum likelihood\
+    \ point/mode, 80\n- Median, 81\n  - nonlinear filter, 375–381, 375*f*, 377*f*,\
+    \ 378*b*, 379–380*f*\n  - training, 372–375, 373–374*b*, 374*f*\n- Newton’s method,\
+    \ 356\n- Nonlinear problems, iterative least squares, 356–357\n- Normal distribution,\
+    \ 148*f*\n- Normal probability density function, 87\n- Null Hypothesis, 385–386\n\
+    - Numpy module, 27–28\n- Nyquist frequency, 173\n\n**O**\n\n- Optimal window functions,\
+    \ 313–316, 315–316*f*\n- Ozone, 288\n\n**P**\n\n- Periodicities, Fourier analysis\n\
+    \  - area under a function, 190–191, 191*b*, 191*f*\n  - complex exponentials,\
+    \ 182–186, 184–186*b*\n  - convolution, 196–197\n  - derivative function, 193–194,\
+    \ 194*b*, 194*f*\n  - integral function, 195, 195*b*, 196*f*\n  - integral transform,\
+    \ 187\n  - models, 173–182, 174*f*, 175*b*, 177*f*, 178–181*b*, 181*f*\n  - nontransient\
+    \ signals, 197–202, 198–199*b*, 199*f*\n  - normal curve, 188\n  - sinusoidal\
+    \ oscillations, 171–173, 172*f*\n  - spikes, 188–190, 189–190*f*\n  - time-delayed\
+    \ function, 192–193, 192*f*, 193*b*\n- Polynomial approximations, Taylor series,\
+    \ 350–351, 351*f*\n- Power spectral density, 202*b*\n- Precomputation, function,\
+    \ table lookup, 361–363, 362*f*\n- Prediction error filter, 223–225, 224–225*f*\n\
+    - Principle of least squares, 125\n- Probability distribution, 78\n- Probability\
+    \ theory, 88–89\n  - Bayesian inference, 93\n  - covariance, 100–102, 100–101*f*,\
+    \ 101*b*\n  - joint probabilities, 90–93, 91–92*f*\n  - joint probability density\
+    \ functions, 94–99, 94*f*, 95–99*b*, 98*f*\n  - linear functions, multivariate\
+    \ data, 105–108, 107*f*\n  - mean, median, mode, 79–84, 80*f*, 81–84*b*, 82*f*,\
+    \ 84*f*\n  - multivariate normal p.d.f, 102–105, 104–105*b*\n  - probability density\
+    \ functions, 87–89, 88*f*\n  - random variables, 77–79, 78–79*f*\n  - functions,\
+    \ 89–90, 91*f*\n  - variance, 85–87, 85–86*f*, 86–87*b*\n- Projection Onto Convex\
+    \ Sets (POCS), 344–346\n- Python, computer-based data analysis, 22–46\n  - column-vectors,\
+    \ matrices, 28–29\n  - element access, 32–33\n  - functions representation, 33–36,\
+    \ 34–35*f*\n  - installation, 22\n  - Jupyter notebook, edapy_01.ipynb, 22–24,\
+    \ 23*f*\n  - list-like data, 27–28\n  - load data from file, 38–39, 39*f*\n  -\
+    \ looping mechanism, 36–38\n  - matrix inverse, 38\n  - navigating folders, 25–26\n\
+    \  - plotting data, 39–42, 41*f*\n  - saving data to file, 42\n  - scripts, debugging,\
+    \ 42–44\n    - cut, paste code, 43\n    - forethought, 43\n    - inscrutable script,\
+    \ 43\n    - save old scripts, 43\n    - start small, 43\n    - test datasets,\
+    \ 43\n    - use comments, 43–44, 44*f*\n    - variables name consistency, 43\n\
+    \  - short script, 25\n  - simple arithmetic, algebra, 26–27\n  - standard matrix\
+    \ arithmetic, 30–32\n\n**R**\n\n- Random-partition, 269\n- Reality checks, 50\n\
+    - Recursive smoothing filter, 231–233, 232–233*b*, 232*f*\n- Reynolds channel\
+    \ water quality data, 305–310, 306–307*f*, 310*b*, 311*f*\n- R-mode factor analysis,\
+    \ 272*b*\n- Roughness, 152\n\n**S**\n\n- Scipy module, 22\n- Sectral peak, 402–407,\
+    \ 404–406*f*, 406*b*\n  - correlated time series, 407–410, 408*f*\n- Shape of\
+    \ error surface, 129\n- Sidelobe, 298\n- Singular value decomposition, 246\n-\
+    \ Sinusoid, unknown frequency, 357–359, 358–359*f*\n- Small number approximation,\
+    \ 351–352\n  - covariance, 355–356\n  - distance, sphere, 352, 353*f*\n  - variance,\
+    \ 353–354, 354*f*\n- Smoothing of data, time series, 296–299, 297*f*, 299*f*\n\
+    - Spectra design, 200*b*\n- Standard error\n  - mean (σₘ), 131–132\n  - model\
+    \ parameter (σₘₘ), 131\n- Student’s t-probability density function, 389\n- Subplot\
+    \ concept, 62–63\n- Systematic explorations MATLAB, Python\n  - Atlantic rock\
+    \ dataset, scatter plots, 69–73, 70–72*b*, 70–71*f*\n  - black rock forest temperature\
+    \ data, 47–58, 48–49*b*, 50–52*f*, 51–55*b*, 54*f*, 56–57*f*, 57–58*b*\n  - character\
+    \ strings, 73–75, 73–74*b*\n  - graphics, 59–66, 59–62*b*, 60–61*f*, 63*f*, 64–66*b*\n\
+    \  - Neuse river hydrograph, explore rate data, 66–69, 67*f*, 67–69*b*\n\n**T**\n\
+    \n- Taper, 311–312\n- Taylor series, multiple dimensions, 354–355\n- Testing improvement,\
+    \ 400–401, 401*f*\n- Time series, 11\n- Total error distribution, 386–388, 387–388*f*,\
+    \ 388*b*\n\n**U**\n\n- Undirected data analysis, 239\n  - Atlantic Rocks dataset,\
+    \ 246–248, 246*b*, 247*f*, 247*t*, 248*b*, 270–273, 271*f*, 271*t*\n  - climate\
+    \ analysis center (CAC), 258–262, 259–262*f*\n  - clusters, 262–267, 264–266*b*\n\
+    \  - factors determining, 242–246\n  - K mean cluster, 267–269, 267–269*b*, 270*f*,\
+    \ 274*b*\n  - natural orderings, 256–258\n  - Q-mode factor analysis, 255–256,\
+    \ 256*f*\n  - samples, 239–242, 240*f*, 242*f*\n  - spiky factors, 249–254, 250*f*,\
+    \ 251–253*b*, 254*f*\n  - weighting elements, 254, 255*f*\n- Uniform probability\
+    \ density function, 87\n\n**V**\n\n- Variance estimate\n  - posterior, 134\n \
+    \ - prior, 134\n- Varimax factor, 251–252\n- View, 32–33\n\n**W**\n\n- Weighted\
+    \ error, 150–151\n\n**Z**\n\n- z-transform, 227"
+  mdcn: "\n# 索引\n\n注意：页码后跟 *f* 表示图，*t* 表示表，*b* 表示框。\n\n**A**\n\n-   振幅, 129\n-   Anaconda\
+    \ Powershell 环境, 22\n-   人工神经网络, 363–364, 364–365*f*\n-   自相关, 281–282\n-   辅助参数,\
+    \ 114–115\n\n**B**\n\n-   反向传播, 373\n-   带通滤波器, 300–304, 301–304*f*, 304*b*\n\
+    -   贝叶斯定理, 93, 144\n-   自助法置信区间, 410–417, 411–415*b*, 411*f*, 413*f*, 415*f*\n\
+    -   Bradley-Fayyad, 268–269\n\n**C**\n\n-   因果滤波器, 123–124\n-   元胞, 22\n-   元胞数组/字符串元胞,\
+    \ 74\n-   中心极限定理, 88–89\n-   化学元素, 240\n-   卡方检验, 398–400\n-   色彩映射图, 63–64\n\
+    -   互补技术, 54–55\n-   计算自相关, 283–284\n-   条件概率, 91\n-   电导率-温度-深度 (CTD), 343\n\
+    -   卷积, 功率谱密度, 284–285\n-   相关性, 100\n    -   协方差, 277–283, 278–279*b*, 278*f*,\
+    \ 279*t*, 280–281*f*, 282*b*, 283*f*\n    -   负相关, 100\n    -   正相关, 100\n   \
+    \ -   不相关, 100\n-   互相关, 285–287, 286*b*\n    -   对齐时间序列, 287–290, 287*b*, 289–291*f*\n\
+    -   三次插值, 323–325, 324*f*, 325*b*\n\n**D**\n\n-   阻尼最小二乘法, 149\n-   数据缺失, 50\n\
+    -   数据核, 113\n-   数据离群值, 72\n\n**E**\n\n-   Edapy 文件夹, 22\n-   厄尔尼诺南方涛动 (ENSO),\
+    \ 260–262\n-   经验正交函数 (EOF) 分析, 273*b*\n-   误差传播, 106, 131\n\n**F**\n\n-   因子载荷,\
+    \ 245\n-   因子分析, 239\n-   快速傅里叶变换 (FFT), 181–182\n-   滤波器, 234*b*\n    -   级联,\
+    \ 逆滤波器, 227–230, 228*f*, 229–230*b*\n    -   系数, 123–124\n    -   估计, 235–236*b*\n\
+    \    -   最小二乘估计, 291–296, 293–295*b*, 296*f*\n    -   多项式, 225–227\n    -   问题,\
+    \ 237\n    -   时变行为\n        -   卷积, 209–210\n        -   问题, 211–221, 211–214*b*,\
+    \ 212*f*, 215–216*f*, 216–221*b*\n    -   敏感型, 205–208, 206*f*, 208–209*f*\n-\
+    \   平坦度, 153\n-   Forgy, 267\n-   格式化字符串, 75\n-   傅里叶分析, 118\n-   傅里叶级数, 173\n\
+    -   傅里叶变换\n    -   缺失数据, 342–346, 343*f*, 344–345*b*, 346*f*\n    -   二维, 340–342,\
+    \ 341–342*b*\n    -   加窗, 310–312, 312–313*f*\n-   F检验, 391\n\n**G**\n\n-   高斯过程回归,\
+    \ 329–333, 329–332*b*, 332*f*\n    -   克里金法, 325–328, 326*f*\n    -   调谐参数, 333–334,\
+    \ 335*f*\n-   梯度下降法, 359–361, 361*f*\n-   格拉姆矩阵, 131\n-   网格搜索, 126\n    -   协方差,\
+    \ 误差行为, 136–138\n    -   曲线拟合, 114–119, 115–117*b*, 117*f*, 119*b*\n    -   误差预测,\
+    \ 124–129, 125*f*, 126–128*b*, 127*f*\n    -   最小二乘估计, 129–131, 129*f*\n    -\
+    \   混合物/混合过程, 119–121, 120*f*\n    -   定量模型, 数据, 模型参数, 111–114\n    -   最简单线性问题,\
+    \ 131–136, 133*b*, 135–136*b*, 137*f*\n    -   加权平均, 121–124, 122–123*b*, 123*f*\n\
+    \n**H**\n\n-   汉明窗函数, 311–312\n-   热传递, 211\n-   直方图, 55\n-   哈德逊河流量, 221–223,\
+    \ 222*f*\n\n**I**\n\n-   脉冲响应, 207\n-   插值\n    -   线性, 320–322, 321–322*b*, 321–322*f*\n\
+    \    -   先验信息, 319–320, 320*f*\n    -   二维, 335–340, 336*f*, 337–340*b*, 340*f*\n\
+    -   四分位距, 85\n\n**J**\n\n-   雅可比行列式, 102–103\n\n**M**\n\n-   MATLAB®, 基于计算机的数据分析,\
+    \ 2–21\n    -   元素访问, 9–10\n    -   函数表示, 10–12, 10–11*f*\n    -   入门, 2–4, 3*f*\n\
+    \    -   从文件加载数据, 15–16, 16*f*\n    -   循环机制, 12–14\n    -   矩阵求逆, 14–15\n   \
+    \ -   浏览文件夹, 4–5\n    -   绘制数据, 16–19, 18–19*f*\n    -   保存数据到文件, 19–20\n    -\
+    \   脚本, 调试, 20–21\n        -   剪切, 粘贴代码, 20\n        -   预先考虑, 20\n        - \
+    \  晦涩难懂的脚本, 21\n        -   保存旧脚本, 20\n        -   从简单开始, 21\n        -   测试数据集,\
+    \ 21\n        -   使用注释, 21, 21*f*\n        -   变量命名一致性, 20\n    -   简单算术, 代数,\
+    \ 5–6\n    -   标准矩阵运算, 7–9\n    -   向量, 矩阵, 6–7\n-   Matplotlib, 22\n-   最大似然点/众数,\
+    \ 80\n-   中位数, 81\n    -   非线性滤波器, 375–381, 375*f*, 377*f*, 378*b*, 379–380*f*\n\
+    \    -   训练, 372–375, 373–374*b*, 374*f*\n-   牛顿法, 356\n-   非线性问题, 迭代最小二乘法, 356–357\n\
+    -   正态分布, 148*f*\n-   正态概率密度函数, 87\n-   零假设, 385–386\n-   Numpy 模块, 27–28\n- \
+    \  奈奎斯特频率, 173\n\n**O**\n\n-   最优窗函数, 313–316, 315–316*f*\n-   臭氧, 288\n\n**P**\n\
+    \n-   周期性, 傅里叶分析\n    -   函数曲线下的面积, 190–191, 191*b*, 191*f*\n    -   复指数函数, 182–186,\
+    \ 184–186*b*\n    -   卷积, 196–197\n    -   导函数, 193–194, 194*b*, 194*f*\n    -\
+    \   积分函数, 195, 195*b*, 196*f*\n    -   积分变换, 187\n    -   模型, 173–182, 174*f*,\
+    \ 175*b*, 177*f*, 178–181*b*, 181*f*\n    -   非瞬态信号, 197–202, 198–199*b*, 199*f*\n\
+    \    -   正态曲线, 188\n    -   正弦振荡, 171–173, 172*f*\n    -   尖峰, 188–190, 189–190*f*\n\
+    \    -   时延函数, 192–193, 192*f*, 193*b*\n-   多项式逼近, 泰勒级数, 350–351, 351*f*\n-  \
+    \ 功率谱密度, 202*b*\n-   预计算, 函数, 表查找, 361–363, 362*f*\n-   预测误差滤波器, 223–225, 224–225*f*\n\
+    -   最小二乘原理, 125\n-   概率分布, 78\n-   概率论, 88–89\n    -   贝叶斯推断, 93\n    -   协方差,\
+    \ 100–102, 100–101*f*, 101*b*\n    -   联合概率, 90–93, 91–92*f*\n    -   联合概率密度函数,\
+    \ 94–99, 94*f*, 95–99*b*, 98*f*\n    -   线性函数, 多变量数据, 105–108, 107*f*\n    - \
+    \  均值, 中位数, 众数, 79–84, 80*f*, 81–84*b*, 82*f*, 84*f*\n    -   多元正态概率密度函数, 102–105,\
+    \ 104–105*b*\n    -   概率密度函数, 87–89, 88*f*\n    -   随机变量, 77–79, 78–79*f*\n  \
+    \  -   函数, 89–90, 91*f*\n    -   方差, 85–87, 85–86*f*, 86–87*b*\n-   凸集投影 (POCS),\
+    \ 344–346\n-   Python, 基于计算机的数据分析, 22–46\n    -   列向量, 矩阵, 28–29\n    -   元素访问,\
+    \ 32–33\n    -   函数表示, 33–36, 34–35*f*\n    -   安装, 22\n    -   Jupyter notebook,\
+    \ edapy_01.ipynb, 22–24, 23*f*\n    -   列表式数据, 27–28\n    -   从文件加载数据, 38–39,\
+    \ 39*f*\n    -   循环机制, 36–38\n    -   矩阵求逆, 38\n    -   浏览文件夹, 25–26\n    -  \
+    \ 绘制数据, 39–42, 41*f*\n    -   保存数据到文件, 42\n    -   脚本, 调试, 42–44\n        -  \
+    \ 剪切, 粘贴代码, 43\n        -   预先考虑, 43\n        -   晦涩难懂的脚本, 43\n        -   保存旧脚本,\
+    \ 43\n        -   从简单开始, 43\n        -   测试数据集, 43\n        -   使用注释, 43–44, 44*f*\n\
+    \        -   变量命名一致性, 43\n    -   简短脚本, 25\n    -   简单算术, 代数, 26–27\n    -   标准矩阵运算,\
+    \ 30–32\n\n**R**\n\n-   随机分区, 269\n-   真实性检验, 50\n-   递归平滑滤波器, 231–233, 232–233*b*,\
+    \ 232*f*\n-   雷诺兹海峡水质数据, 305–310, 306–307*f*, 310*b*, 311*f*\n-   R型因子分析, 272*b*\n\
+    -   粗糙度, 152\n\n**S**\n\n-   Scipy 模块, 22\n-   频谱峰值, 402–407, 404–406*f*, 406*b*\n\
+    \    -   相关时间序列, 407–410, 408*f*\n-   误差曲面形状, 129\n-   旁瓣, 298\n-   奇异值分解, 246\n\
+    -   正弦波, 未知频率, 357–359, 358–359*f*\n-   小数近似, 351–352\n    -   协方差, 355–356\n\
+    \    -   距离, 球体, 352, 353*f*\n    -   方差, 353–354, 354*f*\n-   数据平滑, 时间序列, 296–299,\
+    \ 297*f*, 299*f*\n-   频谱设计, 200*b*\n-   标准误差\n    -   均值 (σₘ), 131–132\n    -\
+    \   模型参数 (σₘₘ), 131\n-   学生t概率密度函数, 389\n-   子图概念, 62–63\n-   系统性探索 MATLAB, Python\n\
+    \    -   大西洋岩石数据集, 散点图, 69–73, 70–72*b*, 70–71*f*\n    -   黑岩森林温度数据, 47–58, 48–49*b*,\
+    \ 50–52*f*, 51–55*b*, 54*f*, 56–57*f*, 57–58*b*\n    -   字符串, 73–75, 73–74*b*\n\
+    \    -   图形, 59–66, 59–62*b*, 60–61*f*, 63*f*, 64–66*b*\n    -   纽斯河水文图, 探索速率数据,\
+    \ 66–69, 67*f*, 67–69*b*\n\n**T**\n\n-   衰减, 311–312\n-   泰勒级数, 多维度, 354–355\n\
+    -   检验改进, 400–401, 401*f*\n-   时间序列, 11\n-   总误差分布, 386–388, 387–388*f*, 388*b*\n\
+    \n**U**\n\n-   无监督数据分析, 239\n    -   大西洋岩石数据集, 246–248, 246*b*, 247*f*, 247*t*,\
+    \ 248*b*, 270–273, 271*f*, 271*t*\n    -   气候分析中心 (CAC), 258–262, 259–262*f*\n\
+    \    -   聚类, 262–267, 264–266*b*\n    -   确定因素, 242–246\n    -   K均值聚类, 267–269,\
+    \ 267–269*b*, 270*f*, 274*b*\n    -   自然排序, 256–258\n    -   Q型因子分析, 255–256,\
+    \ 256*f*\n    -   样本, 239–242, 240*f*, 242*f*\n    -   尖峰因子, 249–254, 250*f*,\
+    \ 251–253*b*, 254*f*\n    -   元素加权, 254, 255*f*\n-   均匀概率密度函数, 87\n\n**V**\n\n\
+    -   方差估计\n    -   后验, 134\n    -   先验, 134\n-   方差最大因子, 251–252\n-   视图, 32–33\n\
+    \n**W**\n\n-   加权误差, 150–151\n\n**Z**\n\n-   z变换, 227\n"
+  merge: -1
+  raw:
+  - "[PAGE 0]\n\n# Index\n\nNote: Page numbers followed by *f* indicate figures, *t*\
+    \ indicate tables, and *b* indicate boxes.\n\n+   **A**\n\n- Amplitude, 129\n\
+    - Anaconda Powershell environment, 22\n- Artificial neural networks, 363–364,\
+    \ 364–365*f*\n- Autocorrelation, 281–282\n- Auxiliary parameters, 114–115\n\n\
+    **B**\n\n- Back-propagation, 373\n- Band-pass filters, 300–304, 301–304*f*, 304*b*\n\
+    - Bayes theorem, 93, 144\n- Bootstrap confidence intervals, 410–417, 411–415*b*,\
+    \ 411*f*, 413*f*, 415*f*\n- Bradley-Fayyad, 268–269\n\n**C**\n\n- Causal filter,\
+    \ 123–124\n- Cells, 22\n- Cell-string/cellstr, 74\n- Central Limit Theorem, 88–89\n\
+    - Chemical element, 240\n- Chi-squared test, 398–400\n- Colormaps, 63–64\n- Complementary\
+    \ technique, 54–55\n- Computing autocorrelation, 283–284\n- Conditional probability,\
+    \ 91\n- Conductivity-temperature-depth (CTD), 343\n- Convolution, power spectral\
+    \ density, 284–285\n- Correlation, 100\n  - covariance, 277–283, 278–279*b*, 278*f*,\
+    \ 279*t*, 280–281*f*, 282*b*, 283*f*\n  - negative, 100\n  - positive, 100\n \
+    \ - uncorrelated, 100\n- Cross-correlation, 285–287, 286*b*\n  - align time series,\
+    \ 287–290, 287*b*, 289–291*f*\n- Cubic interpolation, 323–325, 324*f*, 325*b*\n\
+    \n**D**\n\n- Damped least squared, 149\n- Data drop-outs, 50\n- Data kernel, 113\n\
+    - Data outliers, 72\n\n**E**\n\n- Edapy folder, 22\n- El Niño Southern Ocean (ENSO),\
+    \ 260–262\n- Empirical orthogonal function (EOF) analysis, 273*b*\n- Error propagation,\
+    \ 106, 131\n\n**F**\n\n- Factor loading, 245\n- Factors analysis, 239\n- Fast\
+    \ Fourier transform (FFT), 181–182\n- Filters, 234*b*\n  - cascades, inverse filters,\
+    \ 227–230, 228*f*, 229–230*b*\n  - coefficients, 123–124\n  - estimation, 235–236*b*\n\
+    \  - least squares estimation, 291–296, 293–295*b*, 296*f*\n  - polynomials, 225–227\n\
+    \  - problem, 237\n  - time-dependent behavior\n    - convolution, 209–210\n \
+    \   - problems, 211–221, 211–214*b*, 212*f*, 215–216*f*, 216–221*b*\n  - sensitive,\
+    \ 205–208, 206*f*, 208–209*f*\n- Flatness, 153\n- Forgy, 267\n- Format-string,\
+    \ 75\n- Fourier analysis, 118\n- Fourier series, 173\n- Fourier transforms\n \
+    \ - missing data, 342–346, 343*f*, 344–345*b*, 346*f*\n  - two dimensions, 340–342,\
+    \ 341–342*b*\n  - windowing, 310–312, 312–313*f*\n- F-test, 391"
+  - "[PAGE 1]\n\n**G**\n\nGaussian process regression, 329–333, 329–332b, 332f\n\n\
+    kriging, 325–328, 326f\n\ntuning parameters, 333–334, 335f\n\nGradient descent\
+    \ method, 359–361, 361f\n\nGram matrix, 131\n\nGrid search, 126\n\ncovariance,\
+    \ error behavior, 136–138\ncurve fitting, 114–119, 115–117b, 117f, 119b\nerror\
+    \ prediction, 124–129, 125f, 126–128b, 127f\nleast squares estimate, 129–131,\
+    \ 129f\nmixtures/mixing process, 119–121, 120f\nquantitative models, data, model\
+    \ parameters,\n    111–114\nsimplest linear problem, 131–136, 133b,\n    135–136b,\
+    \ 137f\nweighted averages, 121–124, 122–123b, 123f\n\n**H**\n\nHamming window\
+    \ function, 311–312\n\nHeat transfer, 211\n\nHistogram, 55\n\nHudson river discharge,\
+    \ 221–223, 222f\n\n**M**\n\nMATLAB®, computer-based data analysis, 2–21\n\nelement\
+    \ access, 9–10\n\nfunction representation, 10–12, 10–11f\n\ngetting started, 2–4,\
+    \ 3f\n\nload data from file, 15–16, 16f\n\nlooping mechanism, 12–14\n\nmatrix\
+    \ inverse, 14–15\n\nnavigating folders, 4–5\n\nplotting data, 16–19, 18–19f\n\n\
+    saving data to file, 19–20\n\nscripts, debugging, 20–21\n\ncut, paste code, 20\n\
+    \nforethought, 20\n\ninscrutable script, 21\n\nsave old scripts, 20\n\nstart small,\
+    \ 21\n\ntest datasets, 21\n\nuse comments, 21, 21f\n\nvariables name consistency,\
+    \ 20\n\nsimple arithmetic, algebra, 5–6\n\nstandard matrix arithmetic, 7–9\n\n\
+    vectors, matrices, 6–7\n\nHypothesis testing\n\ncommon scenarios, 391–398, 392–393t,\n\
+    394–396b, 398b\n\nprobability density function, 389–391, 389–391b,\n390f\n\n**I**\n\
+    \nImpulse response, 207\n\nInterpolation\n\nlinear, 320–322, 321–322b, 321–322f\n\
+    \nprior information, 319–320, 320f\n\ntwo-dimensions, 335–340, 336f, 337–340b,\
+    \ 340f\n\nInterquartile, 85\n\nMatplotlib, 22\n\nMaximum likelihood point/mode,\
+    \ 80\n\n**J**\n\nJacobian determinant, 102–103\n\nMedian, 81"
+  - "[PAGE 2]\n\nnonlinear filter, 375–381, 375f, 377f, 378b, 379–380f\ntraining,\
+    \ 372–375, 373–374b, 374f\nNewton’s method, 356\nNonlinear problems, iterative\
+    \ least squares, 356–357\nNormal distribution, 148f\nNormal probability density\
+    \ function, 87\nNull Hypothesis, 385–386\nNumpy module, 27–28\nNyquist frequency,\
+    \ 173\n\n# O\n\n+   - Optimal window functions, 313–316, 315–316f\n- Ozone, 288\n\
+    \n# P\n\n+   - Periodicities, Fourier analysis\n    - area under a function, 190–191,\
+    \ 191b, 191f\n    - complex exponentials, 182–186, 184–186b\n    - convolution,\
+    \ 196–197\n    - derivative function, 193–194, 194b, 194f\n    - integral function,\
+    \ 195, 195b, 196f\n    - integral transform, 187\n    - models, 173–182, 174f,\
+    \ 175b, 177f, 178–181b, 181f\n    - nontransient signals, 197–202, 198–199b, 199f\n\
+    \    - normal curve, 188\n    - sinusoidal oscillations, 171–173, 172f\n    -\
+    \ spikes, 188–190, 189–190f\n    - time-delayed function, 192–193, 192f, 193b\n\
+    - Polynomial approximations, Taylor series, 350–351, 351f\n- Power spectral density,\
+    \ 202b\n- Precomputation, function, table lookup, 361–363, 362f\n- Prediction\
+    \ error filter, 223–225, 224–225f\n- Principle of least squares, 125\n- Probability\
+    \ distribution, 78\n- Probability theory, 88–89\n    - Bayesian inference, 93\n\
+    \    - covariance, 100–102, 100–101f, 101b\n    - joint probabilities, 90–93,\
+    \ 91–92f\n    - joint probability density functions, 94–99, 94f, 95–99b, 98f\n\
+    \    - linear functions, multivariate data, 105–108, 107f\n    - mean, median,\
+    \ mode, 79–84, 80f, 81–84b, 82f, 84f\n    - multivariate normal p.d.f, 102–105,\
+    \ 104–105b\n    - probability density functions, 87–89, 88f\n\nrandom variables,\
+    \ 77–79, 78–79f\nfunctions, 89–90, 91f\nvariance, 85–87, 85–86f, 86–87b\nProjection\
+    \ Onto Convex Sets (POCS), 344–346\nPython, computer-based data analysis, 22–46\n\
+    column-vectors, matrices, 28–29\nelement access, 32–33\nfunctions representation,\
+    \ 33–36, 34–35f\ninstallation, 22\nJupyter notebook, edapy_01.ipynb, 22–24, 23f\n\
+    list-like data, 27–28\nload data from file, 38–39, 39f\nlooping mechanism, 36–38\n\
+    matrix inverse, 38\nnavigating folders, 25–26\nplotting data, 39–42, 41f\nsaving\
+    \ data to file, 42\nscripts, debugging, 42–44\ncut, paste code, 43\nforethought,\
+    \ 43\ninscrutable script, 43\nsave old scripts, 43\nstart small, 43\ntest datasets,\
+    \ 43\nuse comments, 43–44, 44f\nvariables name consistency, 43\nshort script,\
+    \ 25\nsimple arithmetic, algebra, 26–27\nstandard matrix arithmetic, 30–32\n\n\
+    # R\n\n+   - Random-partition, 269\n- Reality checks, 50\n- Recursive smoothing\
+    \ filter, 231–233, 232–233b, 232f\n- Reynolds channel water quality data, 305–310,\
+    \ 306–307f, 310b, 311f\n- R-mode factor analysis, 272b\n- Roughness, 152\n\n#\
+    \ S\n\n+   - Scipy module, 22\n- Sectral peak, 402–407, 404–406f, 406b\n    -\
+    \ correlated time series, 407–410, 408f\n- Shape of error surface, 129\n- Sidelobe,\
+    \ 298\n- Singular value decomposition, 246\n- Sinusoid, unknown frequency, 357–359,\
+    \ 358–359f"
+  - "[PAGE 3]\n\nSmall number approximation, 351–352\n    covariance, 355–356\n  \
+    \  distance, sphere, 352, 353f\n    variance, 353–354, 354f\n\nSmoothing of data,\
+    \ time series, 296–299, 297f, 299f\n\nSpectra design, 200b\n\nStandard error\n\
+    \    mean (σₘ), 131–132\n    model parameter (σₘₘ), 131\n\nStudent’s t-probability\
+    \ density function, 389\n\nSubplot concept, 62–63\n\nSystematic explorations MATLAB,\
+    \ Python\n    Atlantic rock dataset, scatter plots, 69–73, 70–72b, 70–71f\n  \
+    \  black rock forest temperature data, 47–58, 48–49b, 50–52f, 51–55b, 54f, 56–57f,\
+    \ 57–58b\n    character strings, 73–75, 73–74b\n    graphics, 59–66, 59–62b, 60–61f,\
+    \ 63f, 64–66b\n    Neuse river hydrograph, explore rate data, 66–69, 67f, 67–69b\n\
+    \n# T\n\nTaper, 311–312\n\nTaylor series, multiple dimensions, 354–355\n\nTesting\
+    \ improvement, 400–401, 401f\n\nTime series, 11\n\nTotal error distribution, 386–388,\
+    \ 387–388f, 388b\n\n# U\n\nUndirected data analysis, 239\n\n    Atlantic Rocks\
+    \ dataset, 246–248, 246b, 247f, 247t, 248b, 270–273, 271f, 271t\n\n    climate\
+    \ analysis center (CAC), 258–262, 259–262f\n\n    clusters, 262–267, 264–266b\n\
+    \n    factors determining, 242–246\n\n    K mean cluster, 267–269, 267–269b, 270f,\
+    \ 274b\n\n    natural orderings, 256–258\n\n    Q-mode factor analysis, 255–256,\
+    \ 256f\n\n    samples, 239–242, 240f, 242f\n\n    spiky factors, 249–254, 250f,\
+    \ 251–253b, 254f\n\n    weighting elements, 254, 255f\n\nUniform probability density\
+    \ function, 87\n\n# V\n\nVariance estimate\n    posterior, 134\n    prior, 134\n\
+    \nVarimax factor, 251–252\n\nView, 32–33\n\n# W\n\nWeighted error, 150–151\n\n\
+    # Z\n\nz-transform, 227"
+pages:
+- img_proc: true
+  md: "# Index\n\nNote: Page numbers followed by *f* indicate figures, *t* indicate\
+    \ tables, and *b* indicate boxes.\n\n+   **A**\n\n- Amplitude, 129\n- Anaconda\
+    \ Powershell environment, 22\n- Artificial neural networks, 363–364, 364–365*f*\n\
+    - Autocorrelation, 281–282\n- Auxiliary parameters, 114–115\n\n**B**\n\n- Back-propagation,\
+    \ 373\n- Band-pass filters, 300–304, 301–304*f*, 304*b*\n- Bayes theorem, 93,\
+    \ 144\n- Bootstrap confidence intervals, 410–417, 411–415*b*, 411*f*, 413*f*,\
+    \ 415*f*\n- Bradley-Fayyad, 268–269\n\n**C**\n\n- Causal filter, 123–124\n- Cells,\
+    \ 22\n- Cell-string/cellstr, 74\n- Central Limit Theorem, 88–89\n- Chemical element,\
+    \ 240\n- Chi-squared test, 398–400\n- Colormaps, 63–64\n- Complementary technique,\
+    \ 54–55\n- Computing autocorrelation, 283–284\n- Conditional probability, 91\n\
+    - Conductivity-temperature-depth (CTD), 343\n- Convolution, power spectral density,\
+    \ 284–285\n- Correlation, 100\n  - covariance, 277–283, 278–279*b*, 278*f*, 279*t*,\
+    \ 280–281*f*, 282*b*, 283*f*\n  - negative, 100\n  - positive, 100\n  - uncorrelated,\
+    \ 100\n- Cross-correlation, 285–287, 286*b*\n  - align time series, 287–290, 287*b*,\
+    \ 289–291*f*\n- Cubic interpolation, 323–325, 324*f*, 325*b*\n\n**D**\n\n- Damped\
+    \ least squared, 149\n- Data drop-outs, 50\n- Data kernel, 113\n- Data outliers,\
+    \ 72\n\n**E**\n\n- Edapy folder, 22\n- El Niño Southern Ocean (ENSO), 260–262\n\
+    - Empirical orthogonal function (EOF) analysis, 273*b*\n- Error propagation, 106,\
+    \ 131\n\n**F**\n\n- Factor loading, 245\n- Factors analysis, 239\n- Fast Fourier\
+    \ transform (FFT), 181–182\n- Filters, 234*b*\n  - cascades, inverse filters,\
+    \ 227–230, 228*f*, 229–230*b*\n  - coefficients, 123–124\n  - estimation, 235–236*b*\n\
+    \  - least squares estimation, 291–296, 293–295*b*, 296*f*\n  - polynomials, 225–227\n\
+    \  - problem, 237\n  - time-dependent behavior\n    - convolution, 209–210\n \
+    \   - problems, 211–221, 211–214*b*, 212*f*, 215–216*f*, 216–221*b*\n  - sensitive,\
+    \ 205–208, 206*f*, 208–209*f*\n- Flatness, 153\n- Forgy, 267\n- Format-string,\
+    \ 75\n- Fourier analysis, 118\n- Fourier series, 173\n- Fourier transforms\n \
+    \ - missing data, 342–346, 343*f*, 344–345*b*, 346*f*\n  - two dimensions, 340–342,\
+    \ 341–342*b*\n  - windowing, 310–312, 312–313*f*\n- F-test, 391"
+  merge: -1
+  pgno: 0
+- img_proc: true
+  md: "**G**\n\nGaussian process regression, 329–333, 329–332b, 332f\n\nkriging, 325–328,\
+    \ 326f\n\ntuning parameters, 333–334, 335f\n\nGradient descent method, 359–361,\
+    \ 361f\n\nGram matrix, 131\n\nGrid search, 126\n\ncovariance, error behavior,\
+    \ 136–138\ncurve fitting, 114–119, 115–117b, 117f, 119b\nerror prediction, 124–129,\
+    \ 125f, 126–128b, 127f\nleast squares estimate, 129–131, 129f\nmixtures/mixing\
+    \ process, 119–121, 120f\nquantitative models, data, model parameters,\n    111–114\n\
+    simplest linear problem, 131–136, 133b,\n    135–136b, 137f\nweighted averages,\
+    \ 121–124, 122–123b, 123f\n\n**H**\n\nHamming window function, 311–312\n\nHeat\
+    \ transfer, 211\n\nHistogram, 55\n\nHudson river discharge, 221–223, 222f\n\n\
+    **M**\n\nMATLAB®, computer-based data analysis, 2–21\n\nelement access, 9–10\n\
+    \nfunction representation, 10–12, 10–11f\n\ngetting started, 2–4, 3f\n\nload data\
+    \ from file, 15–16, 16f\n\nlooping mechanism, 12–14\n\nmatrix inverse, 14–15\n\
+    \nnavigating folders, 4–5\n\nplotting data, 16–19, 18–19f\n\nsaving data to file,\
+    \ 19–20\n\nscripts, debugging, 20–21\n\ncut, paste code, 20\n\nforethought, 20\n\
+    \ninscrutable script, 21\n\nsave old scripts, 20\n\nstart small, 21\n\ntest datasets,\
+    \ 21\n\nuse comments, 21, 21f\n\nvariables name consistency, 20\n\nsimple arithmetic,\
+    \ algebra, 5–6\n\nstandard matrix arithmetic, 7–9\n\nvectors, matrices, 6–7\n\n\
+    Hypothesis testing\n\ncommon scenarios, 391–398, 392–393t,\n394–396b, 398b\n\n\
+    probability density function, 389–391, 389–391b,\n390f\n\n**I**\n\nImpulse response,\
+    \ 207\n\nInterpolation\n\nlinear, 320–322, 321–322b, 321–322f\n\nprior information,\
+    \ 319–320, 320f\n\ntwo-dimensions, 335–340, 336f, 337–340b, 340f\n\nInterquartile,\
+    \ 85\n\nMatplotlib, 22\n\nMaximum likelihood point/mode, 80\n\n**J**\n\nJacobian\
+    \ determinant, 102–103\n\nMedian, 81"
+  merge: -1
+  pgno: 1
+- img_proc: true
+  md: "nonlinear filter, 375–381, 375f, 377f, 378b, 379–380f\ntraining, 372–375, 373–374b,\
+    \ 374f\nNewton’s method, 356\nNonlinear problems, iterative least squares, 356–357\n\
+    Normal distribution, 148f\nNormal probability density function, 87\nNull Hypothesis,\
+    \ 385–386\nNumpy module, 27–28\nNyquist frequency, 173\n\n# O\n\n+   - Optimal\
+    \ window functions, 313–316, 315–316f\n- Ozone, 288\n\n# P\n\n+   - Periodicities,\
+    \ Fourier analysis\n    - area under a function, 190–191, 191b, 191f\n    - complex\
+    \ exponentials, 182–186, 184–186b\n    - convolution, 196–197\n    - derivative\
+    \ function, 193–194, 194b, 194f\n    - integral function, 195, 195b, 196f\n  \
+    \  - integral transform, 187\n    - models, 173–182, 174f, 175b, 177f, 178–181b,\
+    \ 181f\n    - nontransient signals, 197–202, 198–199b, 199f\n    - normal curve,\
+    \ 188\n    - sinusoidal oscillations, 171–173, 172f\n    - spikes, 188–190, 189–190f\n\
+    \    - time-delayed function, 192–193, 192f, 193b\n- Polynomial approximations,\
+    \ Taylor series, 350–351, 351f\n- Power spectral density, 202b\n- Precomputation,\
+    \ function, table lookup, 361–363, 362f\n- Prediction error filter, 223–225, 224–225f\n\
+    - Principle of least squares, 125\n- Probability distribution, 78\n- Probability\
+    \ theory, 88–89\n    - Bayesian inference, 93\n    - covariance, 100–102, 100–101f,\
+    \ 101b\n    - joint probabilities, 90–93, 91–92f\n    - joint probability density\
+    \ functions, 94–99, 94f, 95–99b, 98f\n    - linear functions, multivariate data,\
+    \ 105–108, 107f\n    - mean, median, mode, 79–84, 80f, 81–84b, 82f, 84f\n    -\
+    \ multivariate normal p.d.f, 102–105, 104–105b\n    - probability density functions,\
+    \ 87–89, 88f\n\nrandom variables, 77–79, 78–79f\nfunctions, 89–90, 91f\nvariance,\
+    \ 85–87, 85–86f, 86–87b\nProjection Onto Convex Sets (POCS), 344–346\nPython,\
+    \ computer-based data analysis, 22–46\ncolumn-vectors, matrices, 28–29\nelement\
+    \ access, 32–33\nfunctions representation, 33–36, 34–35f\ninstallation, 22\nJupyter\
+    \ notebook, edapy_01.ipynb, 22–24, 23f\nlist-like data, 27–28\nload data from\
+    \ file, 38–39, 39f\nlooping mechanism, 36–38\nmatrix inverse, 38\nnavigating folders,\
+    \ 25–26\nplotting data, 39–42, 41f\nsaving data to file, 42\nscripts, debugging,\
+    \ 42–44\ncut, paste code, 43\nforethought, 43\ninscrutable script, 43\nsave old\
+    \ scripts, 43\nstart small, 43\ntest datasets, 43\nuse comments, 43–44, 44f\n\
+    variables name consistency, 43\nshort script, 25\nsimple arithmetic, algebra,\
+    \ 26–27\nstandard matrix arithmetic, 30–32\n\n# R\n\n+   - Random-partition, 269\n\
+    - Reality checks, 50\n- Recursive smoothing filter, 231–233, 232–233b, 232f\n\
+    - Reynolds channel water quality data, 305–310, 306–307f, 310b, 311f\n- R-mode\
+    \ factor analysis, 272b\n- Roughness, 152\n\n# S\n\n+   - Scipy module, 22\n-\
+    \ Sectral peak, 402–407, 404–406f, 406b\n    - correlated time series, 407–410,\
+    \ 408f\n- Shape of error surface, 129\n- Sidelobe, 298\n- Singular value decomposition,\
+    \ 246\n- Sinusoid, unknown frequency, 357–359, 358–359f"
+  merge: -1
+  pgno: 2
+- img_proc: true
+  md: "Small number approximation, 351–352\n    covariance, 355–356\n    distance,\
+    \ sphere, 352, 353f\n    variance, 353–354, 354f\n\nSmoothing of data, time series,\
+    \ 296–299, 297f, 299f\n\nSpectra design, 200b\n\nStandard error\n    mean (σₘ),\
+    \ 131–132\n    model parameter (σₘₘ), 131\n\nStudent’s t-probability density function,\
+    \ 389\n\nSubplot concept, 62–63\n\nSystematic explorations MATLAB, Python\n  \
+    \  Atlantic rock dataset, scatter plots, 69–73, 70–72b, 70–71f\n    black rock\
+    \ forest temperature data, 47–58, 48–49b, 50–52f, 51–55b, 54f, 56–57f, 57–58b\n\
+    \    character strings, 73–75, 73–74b\n    graphics, 59–66, 59–62b, 60–61f, 63f,\
+    \ 64–66b\n    Neuse river hydrograph, explore rate data, 66–69, 67f, 67–69b\n\n\
+    # T\n\nTaper, 311–312\n\nTaylor series, multiple dimensions, 354–355\n\nTesting\
+    \ improvement, 400–401, 401f\n\nTime series, 11\n\nTotal error distribution, 386–388,\
+    \ 387–388f, 388b\n\n# U\n\nUndirected data analysis, 239\n\n    Atlantic Rocks\
+    \ dataset, 246–248, 246b, 247f, 247t, 248b, 270–273, 271f, 271t\n\n    climate\
+    \ analysis center (CAC), 258–262, 259–262f\n\n    clusters, 262–267, 264–266b\n\
+    \n    factors determining, 242–246\n\n    K mean cluster, 267–269, 267–269b, 270f,\
+    \ 274b\n\n    natural orderings, 256–258\n\n    Q-mode factor analysis, 255–256,\
+    \ 256f\n\n    samples, 239–242, 240f, 242f\n\n    spiky factors, 249–254, 250f,\
+    \ 251–253b, 254f\n\n    weighting elements, 254, 255f\n\nUniform probability density\
+    \ function, 87\n\n# V\n\nVariance estimate\n    posterior, 134\n    prior, 134\n\
+    \nVarimax factor, 251–252\n\nView, 32–33\n\n# W\n\nWeighted error, 150–151\n\n\
+    # Z\n\nz-transform, 227"
+  merge: -1
+  pgno: 3
+toc:
+- - '##'
+  - MatLab 或 Python 环境数据分析：原理、应用与展望
+- - '#'
+  - 索引
