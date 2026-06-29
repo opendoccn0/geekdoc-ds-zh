@@ -1,0 +1,2 @@
++   [Python 科学编程入门指南（Simula SpringerBriefs on Computing 第 6 册）](README.md)
++   [Python 科学编程入门指南（Simula SpringerBriefs on Computing 第 6 册）](introduction-to-scientific-programming-with-python-simula-sp.md)
